@@ -1,25 +1,172 @@
 {
   "version": 1,
-  "cycle": 1,
+  "cycle": 2,
   "used_in_cycle": [
+    "propina-por-error",
     "jefe-no-sabia-quien-era",
     "mi-novia-y-mi-auto-viejo",
-    "propina-por-error"
+    "el-ascensor-del-septimo",
+    "mi-mejor-amigo-y-su-bici"
   ],
   "history": {
     "jefe-no-sabia-quien-era": {
-      "uses": 2,
-      "last_used": "2026-12-19T08:26:23+00:00",
-      "cycle": 1
+      "uses": 3,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 2
     },
     "mi-novia-y-mi-auto-viejo": {
-      "uses": 2,
-      "last_used": "2026-12-19T13:21:58+00:00",
-      "cycle": 1
+      "uses": 3,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 2
     },
     "propina-por-error": {
+      "uses": 2,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 2
+    },
+    "mi-hermano-y-la-operacion": {
       "uses": 1,
-      "last_used": "2026-12-19T09:02:15+00:00",
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "mi-mejor-amigo-y-mi-proyecto": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "luz-en-la-ventana": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "el-error-en-la-factura": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "el-reloj-heredado": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "mi-suegra-me-humillo": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "practicante-era-el-hijo": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "maestra-me-acuso": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "el-ascensor-del-septimo": {
+      "uses": 2,
+      "last_used": "2026-12-19T20:51:23+00:00",
+      "cycle": 2
+    },
+    "el-gato-de-la-vecina": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "mi-mejor-amigo-y-su-bici": {
+      "uses": 2,
+      "last_used": "2026-12-19T20:52:06+00:00",
+      "cycle": 2
+    },
+    "vecino-llamo-a-la-policia": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "entradas-falsas-de-mi-papa": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "el-paquete-equivocado": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "vacaciones-con-mi-amiga": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "el-examen-en-blanco": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "mi-amigo-de-la-infancia": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "renuncie-por-orgullo": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "carta-escondida-de-mi-abuela": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "sobre-con-dinero": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "el-perro-y-la-vecina": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "mensaje-equivocado": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "el-billete-roto": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "me-acusaron-de-copiar": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "nadie-me-invito-a-la-fiesta": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "mi-abuelo-y-la-silla-vacia": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "mi-novia-cambio-la-fecha": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "mi-inquilino-no-pagaba": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
+      "cycle": 1
+    },
+    "llamada-de-mi-propio-numero": {
+      "uses": 1,
+      "last_used": "2026-12-19T20:49:14+00:00",
       "cycle": 1
     }
   }
