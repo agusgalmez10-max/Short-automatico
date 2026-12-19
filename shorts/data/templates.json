@@ -1,36 +1,36 @@
 {
-  "version": 1,
-  "description": "Plantillas editables para temas libres (--topic 'frase libre') y respaldo del generador local. Usa {tema} y {Tema} como marcadores. Cada opción es un guion completo.",
+  "version": 2,
+  "description": "Plantillas editables para temas libres (--topic 'frase libre'), con estilo de historia en primera persona y giro final. Usa {tema} y {Tema} como marcadores. Cada opción es un guion completo.",
   "custom": [
     {
-      "title": "{Tema}: lo que debes saber",
-      "hook": "¿Alguna vez te has preguntado por {tema}? Hoy lo miramos con ojos de científico.",
+      "title": "{Tema}: la historia que nadie te contó",
+      "hook": "¡Nadie me creyó cuando conté lo que viví con {tema}!",
       "ideas": [
-        {"text": "Todo empieza con una buena pregunta: ¿qué sabemos sobre {tema} y cómo lo sabemos?", "visual": "telescope", "label": "Empecemos por preguntar", "key": "¿Qué sabemos?"},
-        {"text": "La ciencia avanza observando, comparando y comprobando cada explicación.", "visual": "orbit", "label": "Observar y comprobar", "key": "Método"},
-        {"text": "Y cuando entendemos cómo funciona, también entendemos por qué vale la pena cuidarlo.", "visual": "screen", "label": "Entender para valorar", "key": "Entender"}
+        {"text": "Todo empezó como una broma entre amigos, hasta que la cosa se puso seria de verdad.", "visual": "heart", "label": "Empezó como una broma", "key": "Todo cambió"},
+        {"text": "Cuando quise reaccionar, ya era tarde y todos me miraban esperando que dijera algo.", "visual": "clock", "label": "Ya era tarde", "key": "Todos miraban"},
+        {"text": "Entonces recordé lo que me había enseñado mi abuela: la verdad siempre encuentra su momento.", "visual": "scale", "label": "La verdad aparece", "key": "Mi abuela"}
       ],
-      "closing": "Eso es {tema} en menos de un minuto. Sígueme para más curiosidades."
+      "closing": "Al final, {tema} me dio una lección que nunca voy a olvidar. Sígueme para más historias."
     },
     {
-      "title": "¿Cuánto sabes de {tema}?",
-      "hook": "{Tema} parece un tema complicado, pero hoy lo vas a entender en segundos.",
+      "title": "Lo que me pasó con {tema}",
+      "hook": "¿Alguna vez viviste algo raro con {tema}? ¡Porque a mí me pasó algo increíble!",
       "ideas": [
-        {"text": "Empieza por lo básico: todo fenómeno tiene una causa y un efecto que podemos observar.", "visual": "robot", "label": "Causa y efecto", "key": "Observa"},
-        {"text": "Los científicos hacen preguntas, prueban ideas y comparan resultados con cuidado.", "visual": "scale", "label": "Probar y comparar", "key": "Prueba"},
-        {"text": "Así, poco a poco, lo que parecía un misterio se convierte en conocimiento útil.", "visual": "rocket", "label": "Del misterio al saber", "key": "Conocimiento"}
+        {"text": "Era un día común hasta que una persona que no conocía me habló de {tema}.", "visual": "screen", "label": "Un día común", "key": "Alguien me habló"},
+        {"text": "Lo que me contó sonaba imposible, pero cada palabra encajaba con lo que yo había vivido.", "visual": "clock", "label": "Sonaba imposible", "key": "Todo encajaba"},
+        {"text": "Cuando por fin entendí todo, no pude evitar reírme de lo que había pensado al principio.", "visual": "heart", "label": "Entendí todo", "key": "Me reí"}
       ],
-      "closing": "Sigue explorando: {tema} guarda más de lo que parece. Sígueme para más."
+      "closing": "Desde ese día, {tema} es mi historia favorita para contar. Sígueme para más historias."
     },
     {
       "title": "{Tema} en menos de un minuto",
-      "hook": "Hay algo sobre {tema} que casi nadie te cuenta. Te lo explico rápido.",
+      "hook": "¡Lo que descubrí sobre {tema} me dejó sin palabras!",
       "ideas": [
-        {"text": "Primero, aleja las ideas falsas: una buena explicación se apoya en pruebas.", "visual": "blackhole", "label": "Adiós a los mitos", "key": "Pruebas"},
-        {"text": "Segundo, mira el contexto: nada ocurre aislado, todo forma parte de un sistema.", "visual": "satellite", "label": "Todo está conectado", "key": "Contexto"},
-        {"text": "Tercero, pregúntate cómo lo sabemos y qué falta todavía por descubrir.", "visual": "telescope", "label": "Sigue preguntando", "key": "¿Cómo lo sabemos?"}
+        {"text": "Todo comenzó cuando alguien me dijo que no era lo que yo creía.", "visual": "screen", "label": "No era lo que creía", "key": "Una sorpresa"},
+        {"text": "Le seguí la pista, hice preguntas y encontré una historia que nadie me había contado.", "visual": "clock", "label": "Le seguí la pista", "key": "Muchas preguntas"},
+        {"text": "Y al final, la verdad resultó mucho más increíble que cualquier mentira.", "visual": "heart", "label": "La verdad increíble", "key": "Al final"}
       ],
-      "closing": "Eso es {tema} en pocas palabras. Sígueme para más curiosidades."
+      "closing": "Eso es lo que aprendí con {tema}. Sígueme para más historias."
     }
   ]
 }

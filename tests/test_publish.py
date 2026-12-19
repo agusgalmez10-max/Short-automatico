@@ -69,7 +69,7 @@ def status_resource(
         status["failureReason"] = failure_reason or "codec"
     return {
         "id": video_id,
-        "snippet": {"title": "Título de prueba #Shorts", "channelTitle": "Canal de prueba", "categoryId": "28"},
+        "snippet": {"title": "Título de prueba #Shorts", "channelTitle": "Canal de prueba", "categoryId": "24"},
         "status": status,
         "processingDetails": {"processingStatus": processing},
     }
@@ -201,31 +201,31 @@ def make_run(
 def test_metadata_from_guion_builds_youtube_payload():
     script = {
         "title": "¿Para qué sirve el hipo?",
-        "category": "ciencia",
+        "category": "familia",
         "hook": "Gancho.",
         "ideas": [{"text": "Idea uno."}, {"text": "Idea dos."}],
         "closing": "Cierre.",
         "full_text": "Gancho. Idea uno. Idea dos. Cierre.",
     }
-    topic = {"id": "hipo", "subject": "El hipo", "title": "¿Para qué sirve el hipo?", "category": "ciencia"}
+    topic = {"id": "hipo", "subject": "El hipo", "title": "¿Para qué sirve el hipo?", "category": "familia"}
     meta = build_publish_metadata(script, topic, visibility="public", brand="Bit Curioso")
     assert len(meta.title) <= 100 and meta.title.endswith("#Shorts")
     assert meta.title == "¿Para qué sirve el hipo? #Shorts"
     assert "Gancho. Idea uno. Idea dos. Cierre." in meta.description
-    assert "#Shorts" in meta.description and "#Ciencia" in meta.description
-    assert meta.category_id == "28"
+    assert "#Shorts" in meta.description and "#Familia" in meta.description
+    assert meta.category_id == "24"
     assert meta.privacy_status == "public"
     assert meta.made_for_kids is False
     assert meta.language == "es-419" and meta.default_audio_language == "es-419"
     assert meta.notify_subscribers is True
     assert meta.publish_at is None
-    assert "Shorts" in meta.tags and any(t.casefold() == "ciencia" for t in meta.tags)
+    assert "Shorts" in meta.tags and any(t.casefold() == "familia" for t in meta.tags)
     assert any("#" in t for t in meta.tags) is False
     body = metadata_to_api_body(meta)
     assert body["snippet"]["title"] == meta.title
     assert body["snippet"]["description"] == meta.description
     assert body["snippet"]["tags"] == meta.tags
-    assert body["snippet"]["categoryId"] == "28"
+    assert body["snippet"]["categoryId"] == "24"
     assert body["snippet"]["defaultLanguage"] == "es-419"
     assert body["snippet"]["defaultAudioLanguage"] == "es-419"
     assert body["status"] == {"privacyStatus": "public", "selfDeclaredMadeForKids": False}
@@ -300,7 +300,7 @@ def test_full_upload_flow_payload_status_and_history(settings):
     assert query["notifySubscribers"] == ["true"]
     body = json.loads(init_calls[0]["data"].decode("utf-8"))
     assert body["snippet"]["title"].endswith("#Shorts") and len(body["snippet"]["title"]) <= 100
-    assert body["snippet"]["categoryId"] == "28"
+    assert body["snippet"]["categoryId"] == "24"
     assert body["snippet"]["defaultLanguage"] == "es-419"
     assert body["snippet"]["defaultAudioLanguage"] == "es-419"
     assert body["snippet"]["tags"] and "Shorts" in body["snippet"]["tags"]
@@ -689,7 +689,7 @@ def test_publish_only_unknown_video_derives_metadata(settings, tmp_path):
     assert result["status"] == "uploaded"
     body = json.loads(fake.stage_calls("init")[0]["data"].decode("utf-8"))
     assert body["snippet"]["title"] == "Mi Video Suelto #Shorts"
-    assert body["snippet"]["categoryId"] == "28"
+    assert body["snippet"]["categoryId"] == "24"
     entry = result["entry"]
     assert entry["mode"] == "publish-only" and entry["title"] == "Mi Video Suelto"
 

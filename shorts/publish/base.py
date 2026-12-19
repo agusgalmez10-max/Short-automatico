@@ -14,7 +14,7 @@ class PublishMetadata:
     title: str
     description: str
     tags: list[str] = field(default_factory=list)
-    category_id: str = "28"  # Science & Technology en YouTube
+    category_id: str = "24"  # Entertainment en YouTube (historias)
     privacy_status: str = "public"
     made_for_kids: bool = False
     language: str = "es-419"

@@ -1,4 +1,4 @@
-"""Banco local de temas, temas libres con plantillas y rotación persistente para no repetir."""
+"""Banco local de historias en primera persona, temas libres con plantillas y rotación persistente para no repetir."""
 from __future__ import annotations
 
 import hashlib
@@ -13,10 +13,14 @@ from .utils import atomic_write_json, now_iso, read_json, slugify
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
 CATEGORY_LABELS = {
-    "astronomia": "Astronomía",
-    "ciencia": "Ciencia",
-    "tecnologia": "Tecnología",
-    "curiosidades": "Curiosidades",
+    "trabajo": "Trabajo",
+    "amor": "Amor y pareja",
+    "familia": "Familia",
+    "escuela": "Escuela",
+    "dinero": "Dinero",
+    "vecinos": "Vecinos",
+    "amistad": "Amistad",
+    "misterio": "Misterio",
     "personalizado": "Tema libre",
 }
 

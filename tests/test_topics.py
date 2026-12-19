@@ -12,14 +12,16 @@ from shorts.topics import TopicError, TopicRotation, load_bank, make_custom_topi
 
 def test_bank_has_valid_topics(settings):
     bank = load_bank(settings.topics_path)
-    assert len(bank) >= 20
+    assert len(bank) >= 24
     assert len({t.id for t in bank}) == len(bank)
     categories = {t.category for t in bank}
-    assert {"astronomia", "ciencia", "tecnologia", "curiosidades"} <= categories
+    assert {"trabajo", "amor", "familia", "escuela", "dinero", "vecinos", "amistad", "misterio"} <= categories
     for topic in bank:
         assert 3 <= len(topic.ideas) <= 4, topic.id
         assert topic.hook.endswith("?") or topic.hook.endswith("!"), topic.id
         assert "Sígueme" in topic.closing, topic.id
+        # Historias en primera persona: el gancho habla de "mi" o "yo".
+        assert any(word in topic.hook.lower() for word in ("mi ", "me ", "yo ", "nadie me")), topic.id
         for idea in topic.ideas:
             assert idea["visual"] in ALLOWED_VISUALS, (topic.id, idea["visual"])
             assert idea["label"], topic.id

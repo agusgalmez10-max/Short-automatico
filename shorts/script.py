@@ -187,22 +187,26 @@ class OpenAICompatibleGenerator:
 
     def _prompt(self, topic: Topic) -> tuple[str, str]:
         system = (
-            "Eres guionista de videos educativos verticales en español latino (es-419), claro, cercano y correcto. "
-            "Escribes guiones originales, sin copiar frases de otras fuentes y sin inventar datos. "
+            "Eres guionista de Shorts de historias en primera persona al estilo de 'La Historia de Él': relatos "
+            "adictivos, cotidianos, con un giro final que sorprende. Escribes en español latino (es-419), claro y directo. "
+            "Escribes guiones ORIGINALES, sin copiar frases ni personajes de otros canales. "
             "Responde SOLO con un objeto JSON válido, sin markdown."
         )
         user = (
-            f"Tema: {topic.title}\nAsunto: {topic.subject}\nCategoría: {topic.category}\n"
-            f"Contexto verificado que puedes usar: {topic.hook} {' '.join(i['text'] for i in topic.ideas)} {topic.closing}\n\n"
-            "Escribe un guion ORIGINAL de 25 a 35 segundos para un Short vertical, en español latino (es-419).\n"
-            "Estructura: un gancho inicial (pregunta o dato sorprendente), exactamente 3 ideas claras y un cierre con invitación a seguir.\n"
+            f"Idea base: {topic.title}\nAsunto: {topic.subject}\nCategoría: {topic.category}\n"
+            f"Puntos de apoyo que puedes usar: {topic.hook} {' '.join(i['text'] for i in topic.ideas)} {topic.closing}\n\n"
+            "Escribe una historia ORIGINAL en PRIMERA PERSONA de 25 a 35 segundos para un Short vertical, en español latino (es-419).\n"
+            "Estilo: alguien común cuenta en primera persona algo que le pasó, con un conflicto claro y un giro final "
+            "(venganza justa, revelación o emoción) que deje al espectador con ganas de más.\n"
+            "Estructura: un gancho inicial que atrape (exclamación o pregunta en primera persona), exactamente 3 ideas "
+            "que avancen la historia y un cierre con el giro final y la invitación a seguir (incluye 'Sígueme').\n"
             "Extension total: entre 60 y 85 palabras. Frases cortas. No uses emojis ni hashtags.\n"
             "Para que la voz las pronuncie bien, escribe los numeros con palabras (por ejemplo: 'doscientos cuarenta y tres').\n"
-            "Usa unicamente datos verdaderos y comprobables; si no estas seguro de una cifra, omitela.\n"
+            "No uses violencia grafica ni contenido sensible; el relato debe ser apto para todo publico.\n"
             f"El campo 'visual' de cada idea debe ser uno de: {', '.join(ALLOWED_VISUALS)}.\n"
             "'label' es un titulo corto en pantalla (maximo 30 caracteres). 'key' es una cifra o dato corto (maximo 16 caracteres).\n\n"
             "Devuelve este JSON exacto:\n"
-            '{"title": "titulo llamativo (max 55 caracteres)", "hook": "...", '
+            '{"title": "titulo llamativo en primera persona (max 55 caracteres)", "hook": "...", '
             '"ideas": [{"text": "...", "visual": "orbit", "label": "...", "key": "..."}, '
             '{"text": "...", "visual": "scale", "label": "...", "key": "..."}, '
             '{"text": "...", "visual": "screen", "label": "...", "key": "..."}], '

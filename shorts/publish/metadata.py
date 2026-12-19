@@ -8,7 +8,7 @@ from typing import Any
 
 from .base import PublishConfigError, PublishMetadata
 
-CATEGORY_ID = "28"  # Science & Technology
+CATEGORY_ID = "24"  # Entertainment
 YOUTUBE_TITLE_MAX = 100
 YOUTUBE_DESCRIPTION_MAX = 5000
 YOUTUBE_TAGS_MAX_CHARS = 500
@@ -16,29 +16,41 @@ DEFAULT_VISIBILITY = "public"
 ALLOWED_VISIBILITIES = ("public", "private", "unlisted")
 
 CATEGORY_NAMES = {
-    "astronomia": "Astronomía",
-    "ciencia": "Ciencia",
-    "tecnologia": "Tecnología",
-    "curiosidades": "Curiosidades",
-    "personalizado": "Ciencia",
+    "trabajo": "Trabajo",
+    "amor": "Amor y pareja",
+    "familia": "Familia",
+    "escuela": "Escuela",
+    "dinero": "Dinero",
+    "vecinos": "Vecinos",
+    "amistad": "Amistad",
+    "misterio": "Misterio",
+    "personalizado": "Historia",
 }
 
 HASHTAGS_BY_CATEGORY: dict[str, list[str]] = {
-    "astronomia": ["#Shorts", "#Astronomía", "#Espacio", "#Ciencia"],
-    "ciencia": ["#Shorts", "#Ciencia", "#Curiosidades", "#CienciaEnEspañol"],
-    "tecnologia": ["#Shorts", "#Tecnología", "#Ciencia", "#Innovación"],
-    "curiosidades": ["#Shorts", "#Curiosidades", "#Ciencia", "#DatosCuriosos"],
-    "personalizado": ["#Shorts", "#Ciencia", "#Curiosidades", "#AprendeEnCorto"],
+    "trabajo": ["#Shorts", "#Historia", "#Trabajo", "#HistoriasReales"],
+    "amor": ["#Shorts", "#Historia", "#Amor", "#HistoriasReales"],
+    "familia": ["#Shorts", "#Historia", "#Familia", "#HistoriasReales"],
+    "escuela": ["#Shorts", "#Historia", "#Escuela", "#HistoriasReales"],
+    "dinero": ["#Shorts", "#Historia", "#Dinero", "#HistoriasReales"],
+    "vecinos": ["#Shorts", "#Historia", "#Vecinos", "#HistoriasReales"],
+    "amistad": ["#Shorts", "#Historia", "#Amistad", "#HistoriasReales"],
+    "misterio": ["#Shorts", "#Historia", "#Misterio", "#HistoriasReales"],
+    "personalizado": ["#Shorts", "#Historia", "#HistoriasReales"],
 }
 
-BASE_TAGS = ["Shorts", "ciencia", "educación", "español latino", "aprende en corto"]
+BASE_TAGS = ["Shorts", "historias", "historias en español", "español latino", "relatos"]
 
 TAGS_BY_CATEGORY: dict[str, list[str]] = {
-    "astronomia": ["astronomía", "espacio", "universo", "planetas"],
-    "ciencia": ["ciencia", "curiosidades científicas", "divulgación"],
-    "tecnologia": ["tecnología", "innovación", "divulgación tecnológica"],
-    "curiosidades": ["curiosidades", "datos curiosos", "sabías que"],
-    "personalizado": ["divulgación", "curiosidades"],
+    "trabajo": ["trabajo", "jefe", "oficina", "historia de vida"],
+    "amor": ["amor", "pareja", "novia", "historia de vida"],
+    "familia": ["familia", "hermanos", "abuela", "historia de vida"],
+    "escuela": ["escuela", "colegio", "maestra", "historia de vida"],
+    "dinero": ["dinero", "historias", "suerte", "historia de vida"],
+    "vecinos": ["vecinos", "barrio", "misterio", "historia de vida"],
+    "amistad": ["amistad", "amigos", "traición", "historia de vida"],
+    "misterio": ["misterio", "historia", "secreto", "historia de vida"],
+    "personalizado": ["historia", "relato", "historias en español"],
 }
 
 
@@ -50,7 +62,7 @@ def build_youtube_title(raw_title: Any, *, max_length: int = YOUTUBE_TITLE_MAX, 
     """Crea un título <= 100 caracteres que termina con #Shorts (sin duplicar el hashtag)."""
     title = _clean_text(raw_title).replace("<", "").replace(">", "").strip("\"'")
     if not title:
-        title = "Short de ciencia"
+        title = "Historia increíble"
     hashtag = hashtag if hashtag.startswith("#") else f"#{hashtag}"
     match = re.search(r"#shorts\b", title, flags=re.IGNORECASE)
     if match:
@@ -149,7 +161,7 @@ def build_publish_metadata(
 
     category = str(script.get("category") or topic.get("category") or "personalizado")
     category_label = CATEGORY_NAMES.get(category, category.title())
-    base_title = script.get("title") or topic.get("title") or topic.get("subject") or "Short de ciencia"
+    base_title = script.get("title") or topic.get("title") or topic.get("subject") or "Historia increíble"
     title = build_youtube_title(base_title)
 
     hashtags = list(HASHTAGS_BY_CATEGORY.get(category, HASHTAGS_BY_CATEGORY["personalizado"]))
@@ -167,7 +179,7 @@ def build_publish_metadata(
     if summary:
         description_parts.append(summary)
         description_parts.append("")
-    description_parts.append(f"Tema: {topic_title}")
+    description_parts.append(f"Historia: {topic_title}")
     description_parts.append("Voz: Piper TTS en español latino (es-419). Música: CC0 1.0, sintetizada por código.")
     description_parts.append("")
     description_parts.append(" ".join(hashtags))
@@ -252,7 +264,7 @@ def load_run_context(video_path: Path | str) -> dict[str, Any]:
         from ..utils import slugify
 
         stem = re.sub(r"^\d{4}-\d{2}-\d{2}[_-]", "", path.stem)
-        readable = re.sub(r"[-_]+", " ", stem).strip().title() or "Short de ciencia"
+        readable = re.sub(r"[-_]+", " ", stem).strip().title() or "Historia increíble"
         script = {
             "topic_id": topic.get("id") or f"video-{slugify(stem)}",
             "title": readable,

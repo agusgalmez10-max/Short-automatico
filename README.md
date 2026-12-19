@@ -1,6 +1,6 @@
 # Bit Curioso Shorts — FASE 1 + FASE 2
 
-Sistema automático que crea videos educativos verticales tipo YouTube Short en español latino (`es-419`) sobre astronomía, ciencia, tecnología y curiosidades, y los **publica de verdad en YouTube** con OAuth 2.0 y la YouTube Data API v3. Incluye un workflow de GitHub Actions para generar y publicar solo, con `schedule` y `workflow_dispatch`.
+Sistema automático que crea Shorts verticales en español latino (`es-419`) con **historias adictivas en primera persona al estilo de «La Historia de Él»**: alguien común cuenta lo que le pasó, con un giro final que sorprende. Hay de todo: trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio. Los **publica de verdad en YouTube** con OAuth 2.0 y la YouTube Data API v3. Incluye un workflow de GitHub Actions para generar y publicar solo, con `schedule` y `workflow_dispatch`.
 
 - Formato de salida: **MP4 vertical 1080x1920, 30 fps, H.264 (yuv420p) + AAC estéreo 48 kHz**, de **20 a 40 segundos**. El formato vertical ya cumple para Shorts.
 - Sin APIs de pago ni créditos de prueba. La generación funciona sin conexión una vez instalados los recursos; la publicación solo necesita las credenciales OAuth.
@@ -10,8 +10,8 @@ Sistema automático que crea videos educativos verticales tipo YouTube Short en 
 
 | Requisito | Estado |
 |---|---|
-| Tema automático con banco local y rotación sin repeticiones (24 temas) | Hecho (`shorts/data/topics.json`, estado en `state/topics.json`) |
-| Guion original de 20–40 s (gancho, 3–4 ideas, cierre) | Hecho: plantillas locales editables + LLM gratuito opcional por `.env` |
+| Historia automática con banco local y rotación sin repeticiones (24 historias en 8 categorías) | Hecho (`shorts/data/topics.json`, estado en `state/topics.json`) |
+| Guion original de 20–40 s en primera persona (gancho, 3–4 ideas, giro final) | Hecho: banco de historias + plantillas locales editables + LLM gratuito opcional por `.env` |
 | Animaciones 2D por código con stickman, voz Piper `es_MX-claude-high`, subtítulos quemados, música CC0 y render verificado | Hecho (FASE 1) |
 | **Publicación real en YouTube** (OAuth 2.0 + Data API v3, REST propio sin SDK de Google) | Hecho: `shorts/publish/`; comando `python -m shorts publish --video ...` y `make --auto --publish` |
 | Dedupe por hash SHA-256 del MP4 y por tema/ID ya publicado; reintentos sin volver a subir | Hecho: `state/published.json`, `state/publish_inflight.json` y `state/history.json` |
@@ -93,7 +93,7 @@ python -m shorts make --auto --publish
 
 # Generar sin publicar (solo FASE 1):
 python -m shorts make --auto
-python -m shorts make --topic venus-dia-largo
+python -m shorts make --topic jefe-no-sabia-quien-era
 python -m shorts make --topic "la fotosíntesis"
 
 # Generar y publicar con opciones:
@@ -113,7 +113,7 @@ python -m shorts doctor
 python -m shorts publish --help
 ```
 
-`publish --video RUTA` funciona con la carpeta de una ejecución (`manifest.json`/`guion.json` junto al MP4) o con un MP4 suelto (deriva título y tema del nombre). La salida muestra:
+`publish --video RUTA` funciona con la carpeta de una ejecución (`manifest.json`/`guion.json` junto al MP4) o con un MP4 suelto (deriva título e historia del nombre). La salida muestra:
 
 ```text
 Publicación en YouTube:
@@ -164,8 +164,8 @@ Si faltan credenciales, `publish` (o `make --publish`) falla con un mensaje que 
 - Subida resumible: `POST https://youtube.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&notifySubscribers=true` (cabeceras `X-Upload-Content-Length`, `X-Upload-Content-Type: video/mp4`), y luego `PUT` del MP4 a la URL `Location` devuelta. Si la conexión se corta, se consulta `bytes */total` y se reanuda desde el byte confirmado con `Content-Range`. Si la sesión caduca (404/410), se abre una sesión nueva (máximo 2).
 - Cuerpo (`snippet` + `status`):
   - `title` ≤ 100 caracteres, atractivo y con `#Shorts` al final (se recorta sin partir palabras y sin duplicar el hashtag).
-  - `description` con el resumen del guion, el tema, créditos de voz/música y hashtags de la categoría.
-  - `tags` (sin `#`, máximo 15 y 500 caracteres), `categoryId = "28"` (Science & Technology), `defaultLanguage = "es-419"`, `defaultAudioLanguage = "es-419"`.
+  - `description` con el resumen del guion, el título de la historia, créditos de voz/música y hashtags de la categoría.
+  - `tags` (sin `#`, máximo 15 y 500 caracteres), `categoryId = "24"` (Entertainment), `defaultLanguage = "es-419"`, `defaultAudioLanguage = "es-419"`.
   - `privacyStatus`: `public` (por defecto), `private` o `unlisted`. Si hay `publishAt`, se fuerza `private` y se añade `publishAt` en UTC (`...Z`); la hora debe ser futura y con zona horaria.
   - `selfDeclaredMadeForKids = false`, `notifySubscribers = true`.
 - Verificación: `GET https://youtube.googleapis.com/youtube/v3/videos?part=status,snippet,processingDetails&id=<id>` (si la API rechaza `processingDetails` por permisos, se reintenta solo con `status,snippet`). Se registra:
@@ -282,7 +282,7 @@ output/AAAA-MM-DD_slug/
 output/2026-12-19_hipo/2026-12-19_hipo.mp4
 ```
 
-Tema `hipo` — «¿Para qué sirve el hipo?»: **29.87 s**, **1080x1920**, **30 fps**, H.264 High/yuv420p + AAC LC estéreo 48 kHz, 3.94 MB, volumen medio **-14.8 dB**, 21 subtítulos. También se generaron `output/2026-12-19_venus-dia-largo/` (32.53 s) y `output/2026-12-19_la-fotosintesis/` (30.67 s). Esos MP4 locales no se versionan (los crea el pipeline o el workflow).
+Muestras de la versión anterior (datos curiosos): tema `hipo` — «¿Para qué sirve el hipo?»: **29.87 s**, **1080x1920**, **30 fps**, H.264 High/yuv420p + AAC LC estéreo 48 kHz, 3.94 MB, volumen medio **-14.8 dB**, 21 subtítulos. También se generaron `output/2026-12-19_venus-dia-largo/` (32.53 s) y `output/2026-12-19_la-fotosintesis/` (30.67 s). Esos MP4 locales no se versionan (los crea el pipeline o el workflow).
 
 ## 11. Limitaciones conocidas
 
@@ -292,7 +292,8 @@ Tema `hipo` — «¿Para qué sirve el hipo?»: **29.87 s**, **1080x1920**, **30
 - **Refresh token en modo *Testing*:** caduca a los 7 días.
 - **Dedupe por tema:** un tema del banco publicado una vez no se vuelve a subir automáticamente (para repetirlo con otro video habría que quitarlo de `state/published.json` y del historial). Los temas libres usan `video-<slug>` como id.
 - **Subtítulos:** sincronía proporcional por frase (puede haber < 0,2–0,3 s de desfase dentro de una frase); no hay alineación por palabra.
-- **Temas libres:** las plantillas genéricas no aportan datos específicos; para riqueza de contenido hace falta el LLM opcional.
+- **Estilo de las historias:** el banco tiene 24 relatos originales en primera persona con giro final, de 8 categorías (trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio). No se copian guiones ni personajes de otros canales. Si activas el LLM, revisa que el guion mantenga la primera persona, el giro y la invitación a seguir.
+- **Temas libres:** las plantillas de historia son genéricas; para relatos más ricos hace falta el LLM opcional.
 - **Duración:** guiones de 52–100 palabras; fuera de 20–40 s se alarga el cierre, se acelera la voz (hasta 1,35x) o se falla con mensaje claro.
 - **Voz y música:** una sola voz sintética y una pista CC0 sencilla y repetitiva pensada como fondo.
 - **Rendimiento:** render en un proceso y un núcleo (~35–60 s por video en 2 OCPU).
