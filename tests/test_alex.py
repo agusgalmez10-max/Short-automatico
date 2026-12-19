@@ -7,7 +7,7 @@ from types import SimpleNamespace
 import pytest
 from PIL import Image
 
-from shorts import alex
+from shorts import alex, render
 from shorts.config import Settings
 from shorts.scenes import ScenePainter
 from shorts.topics import load_bank
@@ -75,6 +75,16 @@ def test_alex_voice_and_bank_art(settings):
         assert mode in ("historia", "alex-generico"), topic.id
         assert set(images) == set(range(len(topic.ideas) + 2)), topic.id
         assert all(path.is_file() for path in images.values()), topic.id
+
+
+def test_all_videos_use_the_same_stickman(settings):
+    assert render.STICKMAN_CHARACTER == "Bit"
+    bank = load_bank(settings.topics_path)
+    for topic in bank:
+        scenes = _scenes(len(topic.ideas) + 2, len(topic.ideas))
+        images, mode = render.art_for_render(settings, SimpleNamespace(topic_id=topic.id), scenes)
+        assert images == {}, topic.id
+        assert mode == render.STICKMAN_ART_MODE == "stickman"
 
 
 def test_generic_alex_set_covers_any_scene_list(settings):

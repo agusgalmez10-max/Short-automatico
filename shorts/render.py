@@ -11,7 +11,6 @@ from typing import Any, Sequence
 
 from PIL import Image, ImageDraw
 
-from . import alex
 from .art import H, IDEA_THEME_ORDER, INK, THEMES, W, WHITE, ease_in_out, fit_lines, load_font, mix
 from .scenes import FONT_NAMES, ScenePainter
 from .subtitles import active_cue
@@ -20,6 +19,16 @@ from .utils import ExternalCommandError, ToolMissingError, retry_call, run_comma
 TRANSITION_SECONDS = 0.28
 CAPTION_BOTTOM = 1684
 CAPTION_TOP_LIMIT = 1420
+STICKMAN_CHARACTER = "Bit"
+STICKMAN_ART_MODE = "stickman"
+
+
+def art_for_render(settings: Any, script: Any, scenes: Sequence[Any]) -> tuple[dict[int, Path], str]:
+    """Arte de todas las escenas: siempre el mismo stickman (Bit, dibujado 2D por código).
+
+    No se usan imágenes externas: así todos los videos tienen el mismo personaje.
+    """
+    return {}, STICKMAN_ART_MODE
 
 
 class RenderError(RuntimeError):
@@ -363,13 +372,8 @@ def render_final_video(
 ) -> dict[str, Any]:
     """Renderiza, mezcla, une y verifica el MP4. Reintenta el render si algo falla."""
     log = logger or logging.getLogger("shorts.render")
-    art_images, art_mode = alex.images_for_scenes(settings, getattr(script, "topic_id", ""), timeline.scenes)
-    if art_mode == "historia":
-        log.info("Arte: Alex en %d escenas de assets/alex/%s.", len(art_images), script.topic_id)
-    elif art_mode == "alex-generico":
-        log.info("Arte: Alex con el set genérico en %d escenas (la historia no tiene arte propio).", len(art_images))
-    else:
-        log.info("Arte: ilustraciones 2D (faltan las imágenes de Alex).")
+    art_images, _art_mode = art_for_render(settings, script, timeline.scenes)
+    log.info("Arte: stickman %s (2D por código) en las %d escenas.", STICKMAN_CHARACTER, len(timeline.scenes))
     renderer = VideoRenderer(
         settings, timeline, script.title, cues, art_images=art_images, seed=seed, logger=log
     )
@@ -395,4 +399,5 @@ def render_final_video(
 __all__ = [
     "CaptionPainter", "VideoRenderer", "RenderError", "VerificationError", "pick_theme", "check_fonts",
     "mux_audio", "probe_media", "verify_video", "render_final_video", "TRANSITION_SECONDS",
+    "STICKMAN_CHARACTER", "STICKMAN_ART_MODE", "art_for_render",
 ]

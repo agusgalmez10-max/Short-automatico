@@ -7,12 +7,15 @@ import shutil
 from pathlib import Path
 from typing import Any
 
-from . import __version__, alex
+from . import __version__
 from .audio import build_voice_track, mix_audio
 from .config import Settings
 from .history import HistoryStore
 from .music import generate_music, seed_from_text, write_music_license
-from .render import RenderError, VerificationError, render_final_video
+from .render import (
+    RenderError, STICKMAN_ART_MODE, STICKMAN_CHARACTER, VerificationError, art_for_render,
+    render_final_video,
+)
 from .script import VideoScript, generate_script
 from .subtitles import build_cues, write_srt
 from .timeline import Timeline, build_timeline, extend_last_scene
@@ -281,7 +284,7 @@ def make_video(
             }
         )
         history.upsert(entry)
-        art_images, art_mode = alex.images_for_scenes(settings, topic.id, timeline.scenes)
+        art_images, art_mode = art_for_render(settings, script, timeline.scenes)
         manifest = {
             "app_version": __version__,
             "run_id": run_id,
@@ -289,8 +292,8 @@ def make_video(
             "mode": mode,
             "video": {"file": video_name, "path": str(final_path), "verification": summary},
             "art": {
-                "character": alex.NARRATOR,
-                "mode": art_mode,
+                "character": STICKMAN_CHARACTER,
+                "mode": STICKMAN_ART_MODE,
                 "images": [_rel(settings, path) for path in art_images.values()],
             },
             "topic": topic.to_dict(),

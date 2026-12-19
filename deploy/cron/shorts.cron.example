@@ -5,7 +5,7 @@
 # Verifica la hora del servidor con: date ; timedatectl
 #
 # min  hora  día  mes  día_semana  comando
-0      8     *    *    *            /home/ubuntu/bit-curioso-shorts/scripts/run_auto.sh
+0      1     *    *    *            /home/ubuntu/bit-curioso-shorts/scripts/run_auto.sh
 0      20    *    *    *            /home/ubuntu/bit-curioso-shorts/scripts/run_auto.sh
 #
 # Notas:

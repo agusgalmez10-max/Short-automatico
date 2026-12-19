@@ -2,6 +2,116 @@
   "version": 1,
   "entries": [
     {
+      "run_id": "2026-12-19_mi-novia-y-mi-auto-viejo-2",
+      "created_at": "2026-12-19T13:21:09+00:00",
+      "updated_at": "2026-12-19T13:21:58+00:00",
+      "finished_at": "2026-12-19T13:21:58+00:00",
+      "status": "success",
+      "mode": "topic",
+      "topic_id": "mi-novia-y-mi-auto-viejo",
+      "topic": "Mi auto viejo",
+      "category": "amor",
+      "title": "Mi novia se burló de mi auto viejo frente a todos sus amigos",
+      "video_path": "output/2026-12-19_mi-novia-y-mi-auto-viejo-2/2026-12-19_mi-novia-y-mi-auto-viejo-2.mp4",
+      "run_dir": "output/2026-12-19_mi-novia-y-mi-auto-viejo-2",
+      "duration_seconds": 32.933,
+      "script": {
+        "topic_id": "mi-novia-y-mi-auto-viejo",
+        "topic": "Mi auto viejo",
+        "category": "amor",
+        "title": "Mi novia se burló de mi auto viejo frente a todos sus amigos",
+        "hook": "¡Mi novia se burló de mi auto viejo frente a todos sus amigos!",
+        "ideas": [
+          "Lo hice para no presumir, pero ella no lo sabía y hacía chistes sobre lo mal que sonaba el motor.",
+          "Esa noche, cuando llegamos al restaurante, un hombre con traje me abrazó y le agradeció por salvar a su hijo.",
+          "Ella me miró sin entender: ese hombre era el dueño del lugar y yo había pagado su operación sin contarlo."
+        ],
+        "closing": "Ella lloró, entendió todo y jamás volvió a burlarse de nadie. Sígueme para más historias.",
+        "scenes": [
+          {
+            "index": 0,
+            "kind": "hook",
+            "text": "¡Mi novia se burló de mi auto viejo frente a todos sus amigos!",
+            "visual": "hook",
+            "label": "",
+            "key": ""
+          },
+          {
+            "index": 1,
+            "kind": "idea",
+            "text": "Lo hice para no presumir, pero ella no lo sabía y hacía chistes sobre lo mal que sonaba el motor.",
+            "visual": "screen",
+            "label": "Chistes de mi auto",
+            "key": "Sonido raro"
+          },
+          {
+            "index": 2,
+            "kind": "idea",
+            "text": "Esa noche, cuando llegamos al restaurante, un hombre con traje me abrazó y le agradeció por salvar a su hijo.",
+            "visual": "heart",
+            "label": "Un hombre me abrazó",
+            "key": "Gracias"
+          },
+          {
+            "index": 3,
+            "kind": "idea",
+            "text": "Ella me miró sin entender: ese hombre era el dueño del lugar y yo había pagado su operación sin contarlo.",
+            "visual": "scale",
+            "label": "El dueño del lugar",
+            "key": "Una operación"
+          },
+          {
+            "index": 4,
+            "kind": "outro",
+            "text": "Ella lloró, entendió todo y jamás volvió a burlarse de nadie. Sígueme para más historias.",
+            "visual": "outro",
+            "label": "",
+            "key": ""
+          }
+        ],
+        "full_text": "¡Mi novia se burló de mi auto viejo frente a todos sus amigos! Lo hice para no presumir, pero ella no lo sabía y hacía chistes sobre lo mal que sonaba el motor. Esa noche, cuando llegamos al restaurante, un hombre con traje me abrazó y le agradeció por salvar a su hijo. Ella me miró sin entender: ese hombre era el dueño del lugar y yo había pagado su operación sin contarlo. Ella lloró, entendió todo y jamás volvió a burlarse de nadie. Sígueme para más historias.",
+        "word_count": 88,
+        "created_at": "2026-12-19T13:21:09+00:00",
+        "generator": "local-plantillas",
+        "topic_source": "banco-local",
+        "notes": ""
+      },
+      "generator": "local-plantillas",
+      "tts": {
+        "engine": "piper-tts",
+        "model": "/workspace/chats/64ceb3a460ead8e52603aa25/models/piper/es_MX-ald-medium.onnx",
+        "voice": "es_MX-ald-medium",
+        "language": "es-MX (es-419)",
+        "license": "Piper TTS (GPL-3.0-or-later); modelo es_MX-ald-medium (voz fija; ver MODEL_CARD en models/piper)"
+      },
+      "music_license": {
+        "license": "CC0-1.0",
+        "title": "Fondo cósmico sintetizado",
+        "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros."
+      },
+      "subtitles_path": "output/2026-12-19_mi-novia-y-mi-auto-viejo-2/subtitles.srt",
+      "verification": {
+        "duration_seconds": 32.933,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "video_codec": "h264",
+        "pix_fmt": "yuv420p",
+        "video_profile": "High",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_duration_seconds": 32.933,
+        "has_audio": true,
+        "size_bytes": 4277413,
+        "bit_rate": 1039047,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "audio_mean_volume_db": -14.8
+      },
+      "errors": [],
+      "app_version": "1.0.0"
+    },
+    {
       "run_id": "2026-12-19_propina-por-error",
       "created_at": "2026-12-19T09:01:15+00:00",
       "updated_at": "2026-12-19T09:02:15+00:00",
