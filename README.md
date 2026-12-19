@@ -1,6 +1,6 @@
 # Bit Curioso Shorts — FASE 1 + FASE 2
 
-Sistema automático que crea Shorts verticales en español latino (`es-419`) con **historias adictivas en primera persona al estilo de «La Historia de Él»**: alguien común cuenta lo que le pasó, con un giro final que sorprende. Hay de todo: trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio. El protagonista fijo es **Bit**, un stickman dibujado por código que se ve igual en todos los videos y escenas (cuerpo blanco, cabeza crema y guantes y botas del color de acento), con la misma voz (`es_MX-ald-medium`), pero vive una historia distinta en cada video. Los **publica de verdad en YouTube** con OAuth 2.0 y la YouTube Data API v3. Incluye un workflow de GitHub Actions para generar y publicar solo, con `schedule` y `workflow_dispatch`.
+Sistema automático que crea Shorts verticales en español latino (`es-419`) con **historias adictivas en primera persona al estilo de «La Historia de Él»**: alguien común cuenta lo que le pasó, con un giro final que sorprende. Hay de todo: trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio. El protagonista fijo es **Nico**, un stickman dibujado por código que se ve igual en todos los videos y escenas (cuerpo blanco, cabeza crema y guantes y botas del color de acento), con la misma voz (`es_MX-ald-medium`), pero vive una historia distinta en cada video. Los **publica de verdad en YouTube** con OAuth 2.0 y la YouTube Data API v3. Incluye un workflow de GitHub Actions para generar y publicar solo, con `schedule` y `workflow_dispatch`.
 
 - Formato de salida: **MP4 vertical 1080x1920, 30 fps, H.264 (yuv420p) + AAC estéreo 48 kHz**, de **20 a 40 segundos**. El formato vertical ya cumple para Shorts.
 - Sin APIs de pago ni créditos de prueba. La generación funciona sin conexión una vez instalados los recursos; la publicación solo necesita las credenciales OAuth.
@@ -12,7 +12,7 @@ Sistema automático que crea Shorts verticales en español latino (`es-419`) con
 |---|---|
 | Historia automática con banco local y rotación sin repeticiones (24 historias en 8 categorías) | Hecho (`shorts/data/topics.json`, estado en `state/topics.json`) |
 | Guion original de 20–40 s en primera persona (gancho, 3–4 ideas, giro final) | Hecho: banco de historias + plantillas locales editables + LLM gratuito opcional por `.env` |
-| Personaje fijo: el mismo stickman **Bit** dibujado 2D por código en todas las escenas de todos los videos, voz Piper `es_MX-ald-medium` (masculina, es-419), subtítulos quemados, música CC0 y render verificado | Hecho |
+| Personaje fijo: el mismo stickman **Nico** dibujado 2D por código en todas las escenas de todos los videos, voz Piper `es_MX-ald-medium` (masculina, es-419), subtítulos quemados, música CC0 y render verificado | Hecho |
 | **Publicación real en YouTube** (OAuth 2.0 + Data API v3, REST propio sin SDK de Google) | Hecho: `shorts/publish/`; comando `python -m shorts publish --video ...` y `make --auto --publish` |
 | Dedupe por hash SHA-256 del MP4 y por tema/ID ya publicado; reintentos sin volver a subir | Hecho: `state/published.json`, `state/publish_inflight.json` y `state/history.json` |
 | Reintentos con backoff (5xx, 429, cuota, red) y mensajes claros si faltan variables | Hecho |
@@ -88,11 +88,11 @@ python -m shorts doctor
 
 **Voz:** Piper TTS (`piper-tts`, GPL-3.0-or-later) con el modelo libre `es_MX-ald-medium` (voz masculina joven, dataset `Aldo`, licencia Unlicense según su `MODEL_CARD`). Es siempre la misma voz para el personaje. No se usa `edge-tts` ni servicios externos de voz. Si la voz falla, el pipeline falla de forma clara y no genera audio falso.
 
-### Personaje fijo: Bit, el stickman
+### Personaje fijo: Nico, el stickman
 
-- **Todos los videos y Shorts usan el mismo stickman**, Bit, dibujado por código en `shorts/art.py` (`draw_stickman`): cuerpo blanco, cabeza color crema, ojos negros, sonrisa y guantes y botas del color de acento de la escena. No se usan imágenes externas ni arte generado por IA.
+- **Todos los videos y Shorts usan el mismo stickman**, Nico, dibujado por código en `shorts/art.py` (`draw_stickman`): cuerpo blanco, cabeza color crema, ojos negros, sonrisa y guantes y botas del color de acento de la escena. No se usan imágenes externas ni arte generado por IA.
 - El stickman aparece en las tres partes de cada video: en el gancho entra caminando, señala y salta; en cada idea hace el mismo recorrido de poses; en el cierre saluda y salta de alegría. Las poses son `walk`, `point`, `jump`, `wave` y `cheer`.
-- `shorts/render.py` (`art_for_render`) devuelve siempre el modo `stickman` (sin imágenes), así que cualquier historia del banco o tema libre se ve igual. El manifiesto lo registra como `"art": {"character": "Bit", "mode": "stickman", "images": []}`.
+- `shorts/render.py` (`art_for_render`) devuelve siempre el modo `stickman` (sin imágenes), así que cualquier historia del banco o tema libre se ve igual. El manifiesto lo registra como `"art": {"character": "Nico", "mode": "stickman", "images": []}`.
 - Las imágenes 3D de Alex que había antes en `assets/alex/` siguen en el repo como referencia, pero el render ya no las usa.
 
 ## 4. Uso de la CLI
@@ -293,7 +293,7 @@ output/2026-12-19_jefe-no-sabia-quien-era/2026-12-19_jefe-no-sabia-quien-era.mp4
 output/2026-12-19_mi-novia-y-mi-auto-viejo/2026-12-19_mi-novia-y-mi-auto-viejo.mp4
 ```
 
-Muestras nuevas (hechas con el arte 3D de Alex antes del cambio a stickman; el render actual usa siempre a Bit): `jefe-no-sabia-quien-era` — «Mi jefe me despidió frente a todos, pero no sabía quién era mi abuela»: **33.50 s**, 1080x1920, 30 fps, H.264 + AAC, imagen de Alex en las 5 escenas; `mi-novia-y-mi-auto-viejo` — «Mi novia se burló de mi auto viejo frente a todos sus amigos»: **32.87 s**, igual formato y arte. Los MP4 locales no se versionan (los crea el pipeline o el workflow).
+Muestras nuevas (hechas con el arte 3D de Alex antes del cambio a stickman; el render actual usa siempre a Nico): `jefe-no-sabia-quien-era` — «Mi jefe me despidió frente a todos, pero no sabía quién era mi abuela»: **33.50 s**, 1080x1920, 30 fps, H.264 + AAC, imagen de Alex en las 5 escenas; `mi-novia-y-mi-auto-viejo` — «Mi novia se burló de mi auto viejo frente a todos sus amigos»: **32.87 s**, igual formato y arte. Los MP4 locales no se versionan (los crea el pipeline o el workflow).
 
 Muestra anterior (datos curiosos, arte 2D):
 
@@ -310,8 +310,8 @@ Muestras de la versión anterior (datos curiosos): tema `hipo` — «¿Para qué
 - **Estilo de las historias:** el banco tiene 24 relatos originales en primera persona con giro final, de 8 categorías (trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio). No se copian guiones ni personajes de otros canales. Si activas el LLM, revisa que el guion mantenga la primera persona, el giro y la invitación a seguir.
 - **Temas libres:** las plantillas de historia son genéricas; para relatos más ricos hace falta el LLM opcional.
 - **Duración:** guiones de 52–100 palabras; fuera de 20–40 s se alarga el cierre, se acelera la voz (hasta 1,35x) o se falla con mensaje claro.
-- **Voz y música:** una sola voz sintética fija (la de Alex) y una pista CC0 sencilla y repetitiva pensada como fondo.
-- **Bit (stickman):** el personaje es un dibujo 2D simple hecho por código; los fondos y las ilustraciones de cada idea sí varían (planetas, corazones, etc.), pero el stickman es siempre el mismo. Las imágenes 3D de Alex en `assets/alex/` no se usan en el render.
+- **Voz y música:** una sola voz sintética fija (la de Nico) y una pista CC0 sencilla y repetitiva pensada como fondo.
+- **Nico (stickman):** el personaje es un dibujo 2D simple hecho por código; los fondos y las ilustraciones de cada idea sí varían (planetas, corazones, etc.), pero el stickman es siempre el mismo. Las imágenes 3D de Alex en `assets/alex/` no se usan en el render.
 - **Rendimiento:** render en un proceso y un núcleo (~35–60 s por video en 2 OCPU).
 - **`batch` y estado:** no hay bloqueo dentro del pipeline (sí en `run_auto.sh` con `flock` y en Actions con `concurrency`); no lances dos `make`/`publish` manuales simultáneos sobre el mismo `state/`.
 - **LLM externo:** latencia, cuota y calidad dependen del proveedor; revisa los datos de un guion generado por LLM antes de publicar.

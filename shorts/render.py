@@ -19,12 +19,12 @@ from .utils import ExternalCommandError, ToolMissingError, retry_call, run_comma
 TRANSITION_SECONDS = 0.28
 CAPTION_BOTTOM = 1684
 CAPTION_TOP_LIMIT = 1420
-STICKMAN_CHARACTER = "Bit"
+STICKMAN_CHARACTER = "Nico"
 STICKMAN_ART_MODE = "stickman"
 
 
 def art_for_render(settings: Any, script: Any, scenes: Sequence[Any]) -> tuple[dict[int, Path], str]:
-    """Arte de todas las escenas: siempre el mismo stickman (Bit, dibujado 2D por código).
+    """Arte de todas las escenas: siempre el mismo stickman (Nico, dibujado 2D por código).
 
     No se usan imágenes externas: así todos los videos tienen el mismo personaje.
     """

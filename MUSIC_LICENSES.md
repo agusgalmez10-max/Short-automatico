@@ -16,7 +16,7 @@
 ## Voz
 
 - **Piper TTS** (`piper-tts`): software libre bajo **GPL-3.0-or-later**.
-- **Modelo de voz `es_MX-ald-medium`** (voz fija de Alex): publicado por el proyecto Piper voices (`rhasspy/piper-voices`); su `MODEL_CARD` indica idioma es_MX (es-419), voz masculina joven, calidad medium, 22 050 Hz y dataset `Aldo` (`rmcpantoja/Ald_Mexican_Spanish_speech_dataset`) con licencia **Unlicense** (dominio público).
+- **Modelo de voz `es_MX-ald-medium`** (voz fija de Nico): publicado por el proyecto Piper voices (`rhasspy/piper-voices`); su `MODEL_CARD` indica idioma es_MX (es-419), voz masculina joven, calidad medium, 22 050 Hz y dataset `Aldo` (`rmcpantoja/Ald_Mexican_Spanish_speech_dataset`) con licencia **Unlicense** (dominio público).
 - **Imágenes de Alex** (`assets/alex/`): generadas para este proyecto con IA (estilo animado 3D) y guardadas en el repositorio; no provienen de otros canales ni de material con derechos de terceros.
 
 ## FFmpeg

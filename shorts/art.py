@@ -406,7 +406,7 @@ def draw_stickman(
     scale: float = 1.0,
     body: str = "#F7FAFF",
 ) -> None:
-    """Dibuja a Bit, el stickman del canal. Poses: idle, walk, point, jump, wave, cheer."""
+    """Dibuja a Nico, el stickman del canal. Poses: idle, walk, point, jump, wave, cheer."""
     s = float(scale)
     f = 1 if facing >= 0 else -1
     phase = t * 9.0

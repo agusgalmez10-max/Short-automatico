@@ -78,7 +78,7 @@ def test_alex_voice_and_bank_art(settings):
 
 
 def test_all_videos_use_the_same_stickman(settings):
-    assert render.STICKMAN_CHARACTER == "Bit"
+    assert render.STICKMAN_CHARACTER == "Nico"
     bank = load_bank(settings.topics_path)
     for topic in bank:
         scenes = _scenes(len(topic.ideas) + 2, len(topic.ideas))
