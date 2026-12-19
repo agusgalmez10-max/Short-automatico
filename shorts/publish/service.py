@@ -141,9 +141,11 @@ def publish_video(
     effective_visibility = visibility if visibility is not None else (settings.yt_visibility or "public")
     effective_publish_at = publish_at if publish_at is not None else (settings.yt_publish_at or None)
     current_time = now() if callable(now) else now
+    manifest = context.get("manifest")
+    is_short = not (isinstance(manifest, dict) and str(manifest.get("format") or "").lower() == "long")
     metadata = build_publish_metadata(
         script, topic, visibility=effective_visibility, publish_at=effective_publish_at, brand=settings.brand,
-        now=current_time,
+        now=current_time, shorts=is_short,
     )
     if metadata.publish_at:
         log.info(

@@ -1,16 +1,16 @@
-# Ejemplo de crontab para generar 2 videos al día (horas configurables).
+# Ejemplo de crontab para generar el video largo diario (hora configurable).
 # Instalación:
 #   crontab -e
-# y pega las dos líneas de abajo cambiando RUTA y las horas (formato de 24 h, hora local del servidor).
+# y pega la línea de abajo cambiando RUTA y la hora (formato de 24 h, hora local del servidor).
 # Verifica la hora del servidor con: date ; timedatectl
 #
 # min  hora  día  mes  día_semana  comando
-0      1     *    *    *            /home/ubuntu/bit-curioso-shorts/scripts/run_auto.sh
-0      20    *    *    *            /home/ubuntu/bit-curioso-shorts/scripts/run_auto.sh
+0      17    *    *    *            /home/ubuntu/bit-curioso-shorts/scripts/run_auto.sh
 #
 # Notas:
-# - run_auto.sh ya hace "cd" al proyecto, usa .venv/bin/python y escribe en logs/cron.log.
+# - Son las 17:00 (5 de la tarde). run_auto.sh hace "cd" al proyecto, usa .venv/bin/python,
+#   ejecuta "python -m shorts make --auto --long" y escribe en logs/cron.log.
 # - Usa un candado (flock): si una ejecución anterior sigue en curso, la nueva se omite sin error.
 # - No hace falta cuenta de usuario gráfica ni variables de entorno especiales: .env se lee del proyecto.
-# - Si tu zona horaria no es la que quieres, ejecuta por ejemplo: sudo timedatectl set-timezone America/Mexico_City
-#   (o antepone TZ=America/Mexico_City en las líneas de cron si tu cron lo admite).
+# - Si tu zona horaria no es la que quieres, ejecuta por ejemplo: sudo timedatectl set-timezone America/Argentina/Buenos_Aires
+#   (o antepone TZ=America/Argentina/Buenos_Aires en la línea de cron si tu cron lo admite).

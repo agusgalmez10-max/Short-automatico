@@ -1,5 +1,5 @@
 [Unit]
-Description=Bit Curioso Shorts - genera un video vertical automatico
+Description=Bit Curioso - genera el video largo diario automatico (14-20 min)
 Documentation=file://__APP_DIR__/README.md
 After=network-online.target
 Wants=network-online.target
@@ -15,4 +15,4 @@ ExecStart=__APP_DIR__/scripts/run_auto.sh
 Nice=10
 IOSchedulingClass=best-effort
 IOSchedulingPriority=6
-TimeoutStartSec=45min
+TimeoutStartSec=120min

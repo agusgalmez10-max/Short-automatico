@@ -72,7 +72,7 @@ def test_history_empty_and_after_manual_record(tmp_path, capsys, monkeypatch):
 def test_topics_text_output(tmp_path):
     proc = _run_cli(["topics"], tmp_path)
     assert proc.returncode == 0, proc.stderr
-    assert "Banco local: 24 temas" in proc.stdout
+    assert "Banco local: 32 temas" in proc.stdout
     assert "jefe-no-sabia-quien-era" in proc.stdout
 
 
@@ -83,6 +83,8 @@ def test_publish_parser_accepts_visibility_and_schedule():
     make = parser.parse_args(["make", "--auto", "--publish", "--visibility", "unlisted"])
     assert make.publish is True and make.visibility == "unlisted"
     assert parser.parse_args(["make", "--auto"]).publish is False
+    long_make = parser.parse_args(["make", "--auto", "--long", "--publish"])
+    assert long_make.long is True and long_make.auto is True and long_make.publish is True
     with pytest.raises(SystemExit):
         parser.parse_args(["publish", "--video", "x.mp4", "--visibility", "oculto"])
 

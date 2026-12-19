@@ -35,7 +35,7 @@ from .base import (
     PublishResult,
 )
 from .http import HttpResponse, NetworkError, Transport, UrllibTransport
-from .metadata import ALLOWED_VISIBILITIES, metadata_to_api_body, shorts_url
+from .metadata import ALLOWED_VISIBILITIES, metadata_to_api_body, shorts_url, video_url
 from .registry import PublishedRegistry
 
 # Endpoints oficiales de Google (referencia REST de YouTube Data API v3, diciembre de 2026).
@@ -522,7 +522,7 @@ class YouTubeApi:
             )
         return summarize_video_resource(items[0])
 
-    def verify_upload(self, video_id: str, *, attempts: int = 3, interval: float = 3.0) -> dict[str, Any]:
+    def verify_upload(self, video_id: str, *, attempts: int = 3, interval: float = 3.0, is_short: bool = True) -> dict[str, Any]:
         """Consulta videos.list hasta que el video deje de estar 'processing' o se agoten los intentos."""
         polls = max(1, int(attempts))
         info: dict[str, Any] = {}
@@ -539,7 +539,7 @@ class YouTubeApi:
         info["state"] = state
         info["poll_attempts"] = used
         info["video_id"] = info.get("video_id") or video_id
-        info["url"] = shorts_url(video_id)
+        info["url"] = video_url(video_id, is_short=is_short)
         return info
 
 
@@ -659,7 +659,7 @@ class YouTubePublisher(Publisher):
             platform="youtube",
             status="duplicate",
             video_id=video_id,
-            url=existing.get("url") or shorts_url(video_id),
+            url=existing.get("url") or video_url(video_id, is_short=metadata.is_short),
             title=metadata.title,
             visibility=existing.get("privacy_status") or existing.get("visibility") or metadata.privacy_status,
             publish_at=existing.get("publish_at"),
@@ -707,13 +707,14 @@ class YouTubePublisher(Publisher):
         inflight = self.registry.get_inflight(sha256)
         if inflight and inflight.get("video_id"):
             video_id = str(inflight["video_id"])
-            url = str(inflight.get("url") or shorts_url(video_id))
+            url = str(inflight.get("url") or video_url(video_id, is_short=metadata.is_short))
             self.log.info("Existe una subida previa sin verificar (%s). Verifico su estado sin volver a subir.", video_id)
             try:
                 info = self.api.verify_upload(
                     video_id,
                     attempts=self.settings.yt_verify_attempts,
                     interval=self.settings.yt_verify_interval,
+                    is_short=metadata.is_short,
                 )
             except PublishError as exc:
                 exc.video_id = exc.video_id or video_id
@@ -744,7 +745,7 @@ class YouTubePublisher(Publisher):
         video_id = str(video.get("id") or "")
         if not video_id:
             raise YouTubeApiError("YouTube no devolvió el ID del video.")
-        url = shorts_url(video_id)
+        url = video_url(video_id, is_short=metadata.is_short)
         # Guardar ANTES de verificar: si la verificación falla, el siguiente intento no vuelve a subir.
         self.registry.set_inflight(
             {
@@ -762,6 +763,7 @@ class YouTubePublisher(Publisher):
         try:
             info = self.api.verify_upload(
                 video_id, attempts=self.settings.yt_verify_attempts, interval=self.settings.yt_verify_interval,
+                is_short=metadata.is_short,
             )
         except PublishError as exc:
             exc.video_id = video_id
@@ -775,7 +777,7 @@ class YouTubePublisher(Publisher):
         sha256: str, topic_id: str, run_id: str, *, attempts: int, reused: bool,
     ) -> PublishResult:
         video_id = str(info.get("video_id") or video.get("id") or "")
-        url = str(info.get("url") or shorts_url(video_id))
+        url = str(info.get("url") or video_url(video_id, is_short=metadata.is_short))
         state = str(info.get("state") or "unknown")
         if state == "failed":
             reason = (

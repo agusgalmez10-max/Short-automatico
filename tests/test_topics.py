@@ -75,6 +75,24 @@ def test_rotation_prefers_least_used_and_persists(settings):
     assert reloaded.remaining() == len(bank) - 1
 
 
+def test_long_selection_uses_rotation_and_fits_duration_range(settings):
+    from shorts.pipeline import select_long_topics
+    from shorts.script import estimate_story_seconds
+
+    bank = load_bank(settings.topics_path)
+    rotation = TopicRotation(settings.topic_state_path, bank, seed=3)
+    chosen = select_long_topics(
+        bank, rotation, target_seconds=settings.long_target_duration, max_seconds=settings.long_max_duration,
+    )
+    ids = [t.id for t in chosen]
+    assert len(ids) == len(set(ids)) and len(ids) >= 20
+    estimate = sum(estimate_story_seconds(t) for t in chosen)
+    assert estimate >= settings.long_target_duration or len(chosen) == len(bank)
+    # Con el banco actual el compilado estimado entra en el rango de 14 a 20 minutos.
+    assert 840.0 <= estimate <= 1200.0
+    assert settings.long_min_duration == 840.0 and settings.long_max_duration == 1200.0
+
+
 def test_custom_topic_uses_editable_template(settings):
     topic = make_custom_topic("la fotosíntesis", settings.templates_path)
     assert topic.custom is True

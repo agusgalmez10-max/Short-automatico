@@ -147,17 +147,32 @@ class VideoRenderer:
         self.width = int(settings.width)
         self.height = int(settings.height)
         check_fonts(settings)
-        self.painters: list[ScenePainter] = []
-        for scene in timeline.scenes:
-            theme = pick_theme(scene.kind, scene.index if scene.kind == "idea" else 1)
-            self.painters.append(
-                ScenePainter(
-                    scene, title=title, brand=settings.brand, fonts_dir=settings.fonts_dir,
-                    theme_name=theme, total_scenes=len(timeline.scenes), seed=seed,
-                    image_path=(art_images or {}).get(scene.index),
-                )
-            )
+        self.title = title
+        self._seed = seed
+        self._art_images = dict(art_images or {})
+        # Los pintores se crean bajo demanda y se conservan solo los últimos: en compilados
+        # largos (más de 100 escenas) así no se acumulan fondos en memoria.
+        self._painters: dict[int, ScenePainter] = {}
+        self._painter_order: list[int] = []
         self.caption = CaptionPainter(settings.fonts_dir, accent=THEMES["cosmos"]["accent"])
+
+    def _painter_for(self, index: int) -> ScenePainter:
+        painter = self._painters.get(index)
+        if painter is not None:
+            return painter
+        scene = self.timeline.scenes[index]
+        theme = pick_theme(scene.kind, scene.index if scene.kind == "idea" else 1)
+        painter = ScenePainter(
+            scene, title=str(getattr(scene, "title", "") or "") or self.title, brand=self.settings.brand,
+            fonts_dir=self.settings.fonts_dir, theme_name=theme, total_scenes=len(self.timeline.scenes),
+            seed=self._seed, image_path=self._art_images.get(scene.index),
+        )
+        self._painters[index] = painter
+        self._painter_order.append(index)
+        while len(self._painter_order) > 2:
+            old = self._painter_order.pop(0)
+            self._painters.pop(old, None)
+        return painter
 
     def _draw_caption(self, frame: Image.Image, cue: Any | None) -> None:
         if cue is None:
@@ -170,7 +185,7 @@ class VideoRenderer:
         cues = self.cues
         n_scenes = len(self.timeline.scenes)
         for i, scene in enumerate(self.timeline.scenes):
-            painter = self.painters[i]
+            painter = self._painter_for(i)
             accent = THEMES[painter.theme_name]["accent"]
             accent2 = THEMES[painter.theme_name]["accent2"]
             for f in range(scene.frames):

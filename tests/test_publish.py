@@ -232,6 +232,26 @@ def test_metadata_from_guion_builds_youtube_payload():
     assert "publishAt" not in body["status"]
 
 
+def test_long_video_metadata_has_no_shorts_and_uses_watch_url(settings):
+    configure(settings)
+    video, run_dir = make_run(settings, run_name="2026-12-19_compilado-32-historias")
+    manifest = json.loads((run_dir / "manifest.json").read_text(encoding="utf-8"))
+    manifest["format"] = "long"
+    manifest["script"]["title"] = "32 historias con giro final #Shorts"
+    (run_dir / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False), encoding="utf-8")
+    meta = build_publish_metadata(manifest["script"], manifest["topic"], visibility="public", shorts=False)
+    assert "#Shorts" not in meta.title and len(meta.title) <= 100
+    assert meta.title == "32 historias con giro final"
+    assert "#Shorts" not in meta.description and "#Historia" in meta.description
+    assert "Shorts" not in meta.tags and meta.is_short is False
+    fake = FakeTransport()
+    result = publish_video(settings, video, transport=fake, sleep=lambda s: None)
+    assert result["status"] == "uploaded"
+    assert result["url"] == "https://www.youtube.com/watch?v=VID123"
+    body = json.loads(fake.stage_calls("init")[0]["data"].decode("utf-8"))
+    assert "#Shorts" not in body["snippet"]["title"]
+
+
 def test_title_is_limited_to_100_chars_and_keeps_shorts():
     long_title = "Una pregunta larguísima sobre el universo " * 5
     title = build_youtube_title(long_title)

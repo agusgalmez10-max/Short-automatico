@@ -91,6 +91,10 @@ class Settings:
     min_duration: float = 20.0
     max_duration: float = 40.0
     target_duration: float = 29.5
+    # Video largo diario (compilado de historias): 14 a 20 minutos.
+    long_min_duration: float = 840.0
+    long_max_duration: float = 1200.0
+    long_target_duration: float = 1000.0
     retries: int = 3
     retry_delay: float = 1.0
     music_volume: float = 0.16
@@ -154,6 +158,9 @@ class Settings:
             piper_model=model_path,
             piper_voice=model_path.stem,
             tts_length_scale=float(_env("SHORTS_TTS_LENGTH_SCALE", "1.0") or 1.0),
+            long_min_duration=float(_env("SHORTS_LONG_MIN_DURATION", "840") or 840.0),
+            long_max_duration=float(_env("SHORTS_LONG_MAX_DURATION", "1200") or 1200.0),
+            long_target_duration=float(_env("SHORTS_LONG_TARGET_DURATION", "1000") or 1000.0),
             brand=_env("SHORTS_BRAND", "Bit Curioso") or "Bit Curioso",
             music_volume=float(_env("SHORTS_MUSIC_VOLUME", "0.16") or 0.16),
             retries=int(_env("SHORTS_RETRIES", "3") or 3),

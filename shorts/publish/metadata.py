@@ -59,11 +59,26 @@ def _clean_text(value: Any) -> str:
 
 
 def build_youtube_title(raw_title: Any, *, max_length: int = YOUTUBE_TITLE_MAX, hashtag: str = "#Shorts") -> str:
-    """Crea un título <= 100 caracteres que termina con #Shorts (sin duplicar el hashtag)."""
+    """Crea un título <= 100 caracteres que termina con #Shorts (sin duplicar el hashtag).
+
+    Si hashtag es vacío, el título es para un video largo: se quita cualquier #Shorts y no se agrega.
+    """
     title = _clean_text(raw_title).replace("<", "").replace(">", "").strip("\"'")
     if not title:
         title = "Historia increíble"
-    hashtag = hashtag if hashtag.startswith("#") else f"#{hashtag}"
+    hashtag = str(hashtag or "").strip()
+    if not hashtag or hashtag == "#":
+        title = re.sub(r"\s*#shorts\b", "", title, flags=re.IGNORECASE).strip() or "Historia increíble"
+        if len(title) > max_length:
+            cut = title[:max_length].rstrip()
+            if " " in cut:
+                candidate = cut.rsplit(" ", 1)[0].rstrip(" -–—,;:")
+                if len(candidate) >= max_length * 0.6:
+                    cut = candidate
+            title = cut.rstrip(" -–—,;:") or "Historia increíble"
+        return title
+    if not hashtag.startswith("#"):
+        hashtag = f"#{hashtag}"
     match = re.search(r"#shorts\b", title, flags=re.IGNORECASE)
     if match:
         # Ya tiene #Shorts: si sobra longitud, recorta solo la parte anterior.
@@ -119,6 +134,15 @@ def shorts_url(video_id: str) -> str:
     return f"https://youtube.com/shorts/{video_id}"
 
 
+def watch_url(video_id: str) -> str:
+    return f"https://www.youtube.com/watch?v={video_id}"
+
+
+def video_url(video_id: str, *, is_short: bool = True) -> str:
+    """URL del video en YouTube: /shorts/... para Shorts y /watch?v=... para videos largos."""
+    return shorts_url(video_id) if is_short else watch_url(video_id)
+
+
 def _sanitize_tags(candidates: list[str]) -> list[str]:
     seen: set[str] = set()
     tags: list[str] = []
@@ -147,8 +171,12 @@ def build_publish_metadata(
     publish_at: str | None = None,
     brand: str = "Bit Curioso",
     now: datetime | None = None,
+    shorts: bool = True,
 ) -> PublishMetadata:
-    """Construye los metadatos de YouTube a partir del guion y el tema."""
+    """Construye los metadatos de YouTube a partir del guion y el tema.
+
+    `shorts=False` es para videos largos: sin #Shorts en título, descripción ni tags.
+    """
     topic = topic or {}
     visibility = (visibility or DEFAULT_VISIBILITY).strip().lower()
     if visibility not in ALLOWED_VISIBILITIES:
@@ -162,11 +190,14 @@ def build_publish_metadata(
     category = str(script.get("category") or topic.get("category") or "personalizado")
     category_label = CATEGORY_NAMES.get(category, category.title())
     base_title = script.get("title") or topic.get("title") or topic.get("subject") or "Historia increíble"
-    title = build_youtube_title(base_title)
+    title = build_youtube_title(base_title) if shorts else build_youtube_title(base_title, hashtag="")
 
     hashtags = list(HASHTAGS_BY_CATEGORY.get(category, HASHTAGS_BY_CATEGORY["personalizado"]))
-    if "#Shorts" not in hashtags:
-        hashtags.insert(0, "#Shorts")
+    if shorts:
+        if "#Shorts" not in hashtags:
+            hashtags.insert(0, "#Shorts")
+    else:
+        hashtags = [h for h in hashtags if h.lower() != "#shorts"]
 
     summary = _clean_text(script.get("full_text"))
     if not summary:
@@ -186,7 +217,8 @@ def build_publish_metadata(
     description = "\n".join(description_parts).strip()[:YOUTUBE_DESCRIPTION_MAX]
 
     subject = _clean_text(topic.get("subject"))
-    candidates = [*hashtags, *BASE_TAGS, brand, subject, category_label, *TAGS_BY_CATEGORY.get(category, [])]
+    base_tags = BASE_TAGS if shorts else [t for t in BASE_TAGS if t.lower() != "shorts"]
+    candidates = [*hashtags, *base_tags, brand, subject, category_label, *TAGS_BY_CATEGORY.get(category, [])]
     # Quita el '#' de los hashtags para usarlos como tags normales.
     candidates = [c.lstrip("#") if c.startswith("#") else c for c in candidates]
     tags = _sanitize_tags(candidates)
@@ -202,6 +234,7 @@ def build_publish_metadata(
         default_audio_language="es-419",
         notify_subscribers=True,
         publish_at=publish_at_utc,
+        is_short=shorts,
     )
 
 
@@ -293,6 +326,6 @@ def load_run_context(video_path: Path | str) -> dict[str, Any]:
 
 __all__ = [
     "CATEGORY_ID", "ALLOWED_VISIBILITIES", "HASHTAGS_BY_CATEGORY", "YOUTUBE_TITLE_MAX",
-    "build_youtube_title", "normalize_publish_at", "shorts_url", "build_publish_metadata",
-    "metadata_to_api_body", "load_run_context",
+    "build_youtube_title", "normalize_publish_at", "shorts_url", "watch_url", "video_url",
+    "build_publish_metadata", "metadata_to_api_body", "load_run_context",
 ]

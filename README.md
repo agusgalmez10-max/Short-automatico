@@ -1,8 +1,8 @@
-# Bit Curioso Shorts — FASE 1 + FASE 2
+# Bit Curioso — Videos automáticos (FASE 1 + FASE 2)
 
-Sistema automático que crea Shorts verticales en español latino (`es-419`) con **historias adictivas en primera persona al estilo de «La Historia de Él»**: alguien común cuenta lo que le pasó, con un giro final que sorprende. Hay de todo: trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio. El protagonista fijo es **Nico**, un stickman dibujado por código que se ve igual en todos los videos y escenas (cuerpo blanco, cabeza crema y guantes y botas del color de acento), con la misma voz (`es_MX-ald-medium`), pero vive una historia distinta en cada video. Los **publica de verdad en YouTube** con OAuth 2.0 y la YouTube Data API v3. Incluye un workflow de GitHub Actions para generar y publicar solo, con `schedule` y `workflow_dispatch`.
+Sistema automático que crea videos verticales en español latino (`es-419`) con **historias adictivas en primera persona al estilo de «La Historia de Él»**: alguien común cuenta lo que le pasó, con un giro final que sorprende. Hay de todo: trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio. Todos los días a las **17:00 (hora de Argentina)** genera y publica en YouTube un **video largo de 14 a 20 minutos**: un compilado de historias del banco (32 historias) con el protagonista fijo **Nico**, un stickman dibujado por código que se ve igual en todas las historias y escenas (cuerpo blanco, cabeza crema y guantes y botas del color de acento), y la misma voz (`es_MX-ald-medium`) en todos los videos. También se puede generar un Short individual de 20–40 s (sin `--long`). Los **publica de verdad en YouTube** con OAuth 2.0 y la YouTube Data API v3. Incluye un workflow de GitHub Actions para generar y publicar solo, con `schedule` y `workflow_dispatch`.
 
-- Formato de salida: **MP4 vertical 1080x1920, 30 fps, H.264 (yuv420p) + AAC estéreo 48 kHz**, de **20 a 40 segundos**. El formato vertical ya cumple para Shorts.
+- Formato de salida: **MP4 vertical 1080x1920, 30 fps, H.264 (yuv420p) + AAC estéreo 48 kHz**, de **14 a 20 minutos** en el video largo diario (y de **20 a 40 segundos** si se genera un Short suelto).
 - Sin APIs de pago ni créditos de prueba. La generación funciona sin conexión una vez instalados los recursos; la publicación solo necesita las credenciales OAuth.
 - Guion, voz, subtítulos, música, animaciones, edición, subida y registro se hacen solos.
 
@@ -10,15 +10,16 @@ Sistema automático que crea Shorts verticales en español latino (`es-419`) con
 
 | Requisito | Estado |
 |---|---|
-| Historia automática con banco local y rotación sin repeticiones (24 historias en 8 categorías) | Hecho (`shorts/data/topics.json`, estado en `state/topics.json`) |
+| Historia automática con banco local y rotación sin repeticiones (32 historias en 8 categorías) | Hecho (`shorts/data/topics.json`, estado en `state/topics.json`) |
+| **Video largo diario** de 14 a 20 minutos (compilado de historias con Nico y la misma voz), todos los días a las 17:00 (hora de Argentina) | Hecho: `python -m shorts make --auto --long --publish` y cron `0 20 * * *` en Actions |
 | Guion original de 20–40 s en primera persona (gancho, 3–4 ideas, giro final) | Hecho: banco de historias + plantillas locales editables + LLM gratuito opcional por `.env` |
 | Personaje fijo: el mismo stickman **Nico** dibujado 2D por código en todas las escenas de todos los videos, voz Piper `es_MX-ald-medium` (masculina, es-419), subtítulos quemados, música CC0 y render verificado | Hecho |
-| **Publicación real en YouTube** (OAuth 2.0 + Data API v3, REST propio sin SDK de Google) | Hecho: `shorts/publish/`; comando `python -m shorts publish --video ...` y `make --auto --publish` |
+| **Publicación real en YouTube** (OAuth 2.0 + Data API v3, REST propio sin SDK de Google) | Hecho: `shorts/publish/`; comando `python -m shorts publish --video ...` y `make --auto --long --publish` |
 | Dedupe por hash SHA-256 del MP4 y por tema/ID ya publicado; reintentos sin volver a subir | Hecho: `state/published.json`, `state/publish_inflight.json` y `state/history.json` |
 | Reintentos con backoff (5xx, 429, cuota, red) y mensajes claros si faltan variables | Hecho |
 | Verificación con `videos.list` (procesando / privado / oculto / publicado / fallido) | Hecho y registrado en el historial |
 | Workflow de GitHub Actions (`schedule` + `workflow_dispatch`, artefacto 1 día, `state/` persistente) | Hecho: `.github/workflows/shorts.yml` |
-| Pruebas | `pytest`: **69 pasan, 2 omitidas** (end-to-end lento y prueba real de YouTube, ambas opcionales) |
+| Pruebas | `pytest`: **72 pasan, 2 omitidas** (end-to-end lento y prueba real de YouTube, ambas opcionales) |
 
 ## 2. Estructura del proyecto
 
@@ -50,7 +51,7 @@ Sistema automático que crea Shorts verticales en español latino (`es-419`) con
 ├── scripts/
 │   ├── setup.sh                 # fuentes OFL, voz Piper y FFmpeg estático si falta
 │   ├── install_ubuntu.sh        # instalación completa en Ubuntu
-│   ├── run_auto.sh              # make --auto sin interfaz (cron/systemd)
+│   ├── run_auto.sh              # make --auto --long sin interfaz (cron/systemd)
 │   └── install_systemd.sh
 ├── deploy/systemd/, deploy/cron/
 ├── tests/                       # unitarias + end-to-end y publicación real opcionales
@@ -93,12 +94,19 @@ python -m shorts doctor
 - **Todos los videos y Shorts usan el mismo stickman**, Nico, dibujado por código en `shorts/art.py` (`draw_stickman`): cuerpo blanco, cabeza color crema, ojos negros, sonrisa y guantes y botas del color de acento de la escena. No se usan imágenes externas ni arte generado por IA.
 - El stickman aparece en las tres partes de cada video: en el gancho entra caminando, señala y salta; en cada idea hace el mismo recorrido de poses; en el cierre saluda y salta de alegría. Las poses son `walk`, `point`, `jump`, `wave` y `cheer`.
 - `shorts/render.py` (`art_for_render`) devuelve siempre el modo `stickman` (sin imágenes), así que cualquier historia del banco o tema libre se ve igual. El manifiesto lo registra como `"art": {"character": "Nico", "mode": "stickman", "images": []}`.
+- El **video largo diario** (`make --auto --long`) arma un solo guion con varias historias del banco y un solo render: cada historia muestra su título en el gancho, el stickman Nico aparece en todas las escenas y la voz es la misma. Los cierres intermedios no repiten «Sígueme»: solo el final del video invita a seguir. El manifiesto lo registra con `"format": "long"` y la lista `compilation.topics`.
 - Las imágenes 3D de Alex que había antes en `assets/alex/` siguen en el repo como referencia, pero el render ya no las usa.
 
 ## 4. Uso de la CLI
 
 ```bash
-# Generar un video (tema automático con rotación) y publicarlo en YouTube:
+# Generar el video largo diario (14-20 min, compilado de historias) y publicarlo en YouTube:
+python -m shorts make --auto --long --publish
+
+# Generar solo el video largo (sin publicar):
+python -m shorts make --auto --long
+
+# Generar un Short individual (tema automático con rotación) y publicarlo en YouTube:
 python -m shorts make --auto --publish
 
 # Generar sin publicar (solo FASE 1):
@@ -149,6 +157,7 @@ Copia `.env.example` a `.env`. `.env` está en `.gitignore`; **nunca** se sube a
 | `SHORTS_YT_BACKOFF_BASE`, `SHORTS_YT_BACKOFF_MAX` | `2.0`, `60.0` | Espera exponencial: `base·2^(fallo-1)`, con tope |
 | `SHORTS_YT_TIMEOUT` | `120` | Timeout HTTP en segundos |
 | `SHORTS_YT_VERIFY_ATTEMPTS`, `SHORTS_YT_VERIFY_INTERVAL` | `3`, `3.0` | Consultas a `videos.list` y espera entre ellas mientras el video esté `processing` |
+| `SHORTS_LONG_MIN_DURATION`, `SHORTS_LONG_MAX_DURATION`, `SHORTS_LONG_TARGET_DURATION` | `840`, `1200`, `1000` | Rango y objetivo en segundos del video largo diario (14–20 min; objetivo 16:40) |
 | `SHORTS_BRAND`, `SHORTS_OUTPUT_DIR`, `SHORTS_STATE_DIR`, `SHORTS_LOGS_DIR`, `SHORTS_MUSIC_VOLUME`, `SHORTS_RETRIES`, `SHORTS_RETRY_DELAY`, `SHORTS_PIPER_MODEL`, `SHORTS_TTS_LENGTH_SCALE`, `SHORTS_FFMPEG`, `SHORTS_FFPROBE` | — | Ajustes de la FASE 1 (ver `.env.example`) |
 | `SHORTS_LLM_BASE_URL`, `SHORTS_LLM_API_KEY`, `SHORTS_LLM_MODEL`, `SHORTS_LLM_TIMEOUT` | vacías | LLM gratuito **opcional** compatible con OpenAI; sin ellas se usan plantillas locales |
 
@@ -173,15 +182,15 @@ Si faltan credenciales, `publish` (o `make --publish`) falla con un mensaje que 
 - Renovación del token: `POST https://oauth2.googleapis.com/token` con `grant_type=refresh_token`.
 - Subida resumible: `POST https://youtube.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&notifySubscribers=true` (cabeceras `X-Upload-Content-Length`, `X-Upload-Content-Type: video/mp4`), y luego `PUT` del MP4 a la URL `Location` devuelta. Si la conexión se corta, se consulta `bytes */total` y se reanuda desde el byte confirmado con `Content-Range`. Si la sesión caduca (404/410), se abre una sesión nueva (máximo 2).
 - Cuerpo (`snippet` + `status`):
-  - `title` ≤ 100 caracteres, atractivo y con `#Shorts` al final (se recorta sin partir palabras y sin duplicar el hashtag).
-  - `description` con el resumen del guion, el título de la historia, créditos de voz/música y hashtags de la categoría.
+  - `title` ≤ 100 caracteres, atractivo y con `#Shorts` al final (se recorta sin partir palabras y sin duplicar el hashtag). En videos largos (`"format": "long"` en el manifiesto) no se agrega `#Shorts`: el título va limpio.
+  - `description` con el resumen del guion, el título de la historia, créditos de voz/música y hashtags de la categoría (sin `#Shorts` en videos largos).
   - `tags` (sin `#`, máximo 15 y 500 caracteres), `categoryId = "24"` (Entertainment), `defaultLanguage = "es-419"`, `defaultAudioLanguage = "es-419"`.
   - `privacyStatus`: `public` (por defecto), `private` o `unlisted`. Si hay `publishAt`, se fuerza `private` y se añade `publishAt` en UTC (`...Z`); la hora debe ser futura y con zona horaria.
   - `selfDeclaredMadeForKids = false`, `notifySubscribers = true`.
 - Verificación: `GET https://youtube.googleapis.com/youtube/v3/videos?part=status,snippet,processingDetails&id=<id>` (si la API rechaza `processingDetails` por permisos, se reintenta solo con `status,snippet`). Se registra:
   - `state`: `processing` (procesando), `private` (privado), `unlisted` (oculto), `published` (público), `failed` (falló o fue rechazado) o `unknown`.
   - `upload_status` (`uploaded`/`processed`/`failed`/`rejected`), `processing_status` (`processing`/`succeeded`/`failed`/`terminated`), `privacy_status`, `publish_at`, progreso y códigos de fallo, con `checked_at` y `poll_attempts`.
-- Resultado: se guarda `video_id`, `url = https://youtube.com/shorts/<id>`, estado y verificación.
+- Resultado: se guarda `video_id`, `url = https://youtube.com/shorts/<id>` (o `https://www.youtube.com/watch?v=<id>` en videos largos), estado y verificación.
 
 ### 5.3 Deduplicación (no publicar dos veces)
 
@@ -211,13 +220,13 @@ Además, justo después de que YouTube confirma la subida y **antes** de verific
 
 `.github/workflows/shorts.yml` se ejecuta en `ubuntu-latest` y tiene:
 
-- **Disparadores:** `schedule` con cron `0 4,23 * * *` (01:00 y 20:00 hora de Argentina, UTC-3 = 04:00 y 23:00 UTC; edita el cron en el YAML para cambiar las horas) y `workflow_dispatch` manual con dos campos opcionales: `visibility` y `publish_at`.
-- **Permisos:** `permissions: contents: write` (para empujar `state/`), `concurrency` sin cancelar ejecuciones en curso, `timeout-minutes: 30`.
-- **Pasos:** checkout → Python 3.11 con caché pip → `apt-get install ffmpeg` → `pip install -r requirements.txt` → caché de `models/piper` → `bash scripts/setup.sh` (voz y fuentes) → `python -m shorts doctor` → **`python -m shorts make --auto --publish`** → artefacto y commit de `state/`.
+- **Disparadores:** `schedule` con cron `0 20 * * *` (17:00 hora de Argentina, UTC-3 = 20:00 UTC; todos los días un video largo de 14–20 min; edita el cron en el YAML para cambiar la hora) y `workflow_dispatch` manual con dos campos opcionales: `visibility` y `publish_at`.
+- **Permisos:** `permissions: contents: write` (para empujar `state/`), `concurrency` sin cancelar ejecuciones en curso, `timeout-minutes: 120` (el render largo tarda bastante más que un Short).
+- **Pasos:** checkout → Python 3.11 con caché pip → `apt-get install ffmpeg` → `pip install -r requirements.txt` → caché de `models/piper` → `bash scripts/setup.sh` (voz y fuentes) → `python -m shorts doctor` → **`python -m shorts make --auto --long --publish`** → artefacto y commit de `state/`.
 - **Secretos usados:** `secrets.GOOGLE_CLIENT_ID`, `secrets.GOOGLE_CLIENT_SECRET`, `secrets.YOUTUBE_REFRESH_TOKEN`.
 - **Variables opcionales del repositorio** (Settings → Secrets and variables → Actions → *Variables*): `SHORTS_YT_VISIBILITY` (por defecto `public`) y `SHORTS_YT_PUBLISH_AT` (vacía). Los campos de `workflow_dispatch` tienen prioridad. `SHORTS_BRAND` también se puede definir como variable.
 - **Persistencia entre ejecuciones:** el paso final (`if: always()`) hace `git add -A state/`, commit con `github-actions[bot]` (`[skip ci]`) y `git push` usando el `GITHUB_TOKEN` del workflow. Así `history.json`, `topics.json`, `published.json` y `publish_inflight.json` sobreviven y no se repiten temas ni videos, incluso si la publicación falló. Si `state/` no cambió, no hace commit.
-- **Artefacto:** sube `output/**/*.mp4` (con `manifest.json`, `guion.json`, `subtitles.srt`) como artefacto `short-<run_id>-<attempt>` con **retención de 1 día** (`actions/upload-artifact@v4`, `if-no-files-found: ignore`). `output/` y `logs/` no se commitean.
+- **Artefacto:** sube `output/**/*.mp4` (con `manifest.json`, `guion.json`, `subtitles.srt`) como artefacto `video-<run_id>-<attempt>` con **retención de 1 día** (`actions/upload-artifact@v4`, `if-no-files-found: ignore`). `output/` y `logs/` no se commitean.
 
 ### 6.1 Configurar el repositorio (una vez)
 
@@ -228,7 +237,7 @@ Además, justo después de que YouTube confirma la subida y **antes** de verific
    - `YOUTUBE_REFRESH_TOKEN`
 3. (Opcional) En **Variables**, crea `SHORTS_YT_VISIBILITY` (`public`, `private` o `unlisted`) y/o `SHORTS_YT_PUBLISH_AT`.
 4. Comprueba en **Settings → Actions → General** que *Workflow permissions* permita leer y escribir (el YAML ya declara `contents: write`; si la organización lo restringe, habilítalo).
-5. Prueba manual: pestaña **Actions** → **Shorts automaticos (generar y publicar)** → **Run workflow**. Para la primera prueba elige `visibility: private` y deja `publish_at` vacío. Revisa el resumen, el artefacto (MP4) y el enlace `https://youtube.com/shorts/<id>` en los logs.
+5. Prueba manual: pestaña **Actions** → **Videos automaticos (generar y publicar)** → **Run workflow**. Para la primera prueba elige `visibility: private` y deja `publish_at` vacío. Revisa el resumen, el artefacto (MP4) y el enlace `https://www.youtube.com/watch?v=<id>` en los logs.
 6. Cuando funcione en privado, cambia la variable a `public` o lanza otro `Run workflow` con `visibility: public` (recuerda la auditoría de la API si YouTube aún restringe la visibilidad pública).
 
 También puedes ejecutar el workflow a mano con `publish_at` (p. ej. `2026-12-20T15:00:00Z`) para programar la salida; se subirá como privado y YouTube lo publicará a esa hora.
@@ -237,7 +246,7 @@ También puedes ejecutar el workflow a mano con `publish_at` (p. ej. `2026-12-20
 
 ```bash
 python -m pytest -q
-# 64 passed, 2 skipped
+# 72 passed, 2 skipped
 
 # End-to-end del pipeline real (lento; genera 2 videos):
 SHORTS_RUN_E2E=1 python -m pytest -q tests/test_media.py::test_full_pipeline_end_to_end
@@ -249,6 +258,7 @@ SHORTS_RUN_LIVE_PUBLISH=1 SHORTS_LIVE_VISIBILITY=private python -m pytest -q tes
 
 - `tests/test_publish.py` usa una **API simulada** (`FakeTransport`): flujo de subida y cuerpo enviado, reanudación tras corte de red con `Content-Range`, reintentos con backoff (503, 429, 403 cuota, 500 en subida), error no reintentable, `invalid_grant`, credenciales faltantes, dedupe por hash/tema (registro e historial), inflight reutilizado sin resubir, procesamiento fallido, polling de `processing` a `private`/`published`/`unlisted`, `publishAt`, fallback sin `processingDetails`, MP4 suelto y política de backoff.
 - `tests/test_publish_live.py` se omite salvo `SHORTS_RUN_LIVE_PUBLISH=1`; por defecto sube en `private` para no publicar sin querer.
+- `tests/test_script.py` y `tests/test_topics.py` cubren el compilado largo: unión de historias, un solo «Sígueme» al final, selección con rotación y rango de 14–20 minutos. `tests/test_publish.py` cubre que un video largo se publica sin `#Shorts` y con URL `watch?v=`.
 - La prueba real contra la API de YouTube **no se ejecutó en este entorno** porque no hay credenciales reales; el flujo está cubierto con la API simulada.
 
 ## 8. Despliegue en una VM Ubuntu (opcional, FASE 1)
@@ -258,20 +268,20 @@ Además de GitHub Actions, el proyecto se puede ejecutar en una VM Ubuntu (por e
 ```bash
 sudo bash scripts/install_ubuntu.sh
 nano .env                       # marca, credenciales OAuth si publicas desde la VM, LLM opcional
-.venv/bin/python -m shorts make --auto
-sudo bash scripts/install_systemd.sh 01:00 20:00   # o usa deploy/cron/shorts.cron.example
+.venv/bin/python -m shorts make --auto --long
+sudo bash scripts/install_systemd.sh 17:00   # o usa deploy/cron/shorts.cron.example
 ```
 
-- `scripts/run_auto.sh` ejecuta `python -m shorts make --auto` con `flock` y logs en `logs/cron.log`. Para publicar desde la VM, añade `--publish` o define credenciales y ejecuta `python -m shorts make --auto --publish`.
-- Los timers de systemd y el cron usan la hora local del servidor; el `schedule` de GitHub Actions usa UTC.
+- `scripts/run_auto.sh` ejecuta `python -m shorts make --auto --long` con `flock` y logs en `logs/cron.log`. Para publicar desde la VM, añade `--publish` o define credenciales y ejecuta `python -m shorts make --auto --long --publish`.
+- Los timers de systemd y el cron usan la hora local del servidor (por defecto 17:00); el `schedule` de GitHub Actions usa UTC (`0 20 * * *` = 17:00 en Argentina).
 - No uses a la vez Actions y la VM con el mismo `state/` (cada uno tendría su propio registro de publicados y podrían duplicarse videos).
 
 ## 9. Qué produce cada ejecución
 
 ```text
-output/AAAA-MM-DD_slug/
+output/AAAA-MM-DD_slug/       # en el video largo: AAAA-MM-DD_compilado-32-historias
 ├── AAAA-MM-DD_slug.mp4      # video final H.264 + AAC
-├── guion.json               # tema, guion, generador
+├── guion.json               # tema, guion, generador (en el largo: tema, historias y guion)
 ├── timeline.json            # escenas, audio real, subtítulos, voz y música
 ├── subtitles.srt
 ├── music_license.json       # licencia CC0
@@ -281,12 +291,15 @@ output/AAAA-MM-DD_slug/
 └── render/                  # video silencioso y log de FFmpeg
 ```
 
-- `state/history.json`: ejecuciones (más reciente primero) con `run_id`, tema, título, guion, ruta del video, duración, verificación, estado de generación (`running`/`success`/`failed`), errores y `youtube` (`status`, `video_id`, `url`, `state`, `verification`, `error`...).
+- `manifest.json` del video largo lleva `"format": "long"`, `"compilation": {"count", "topics", "titles"}` y el `"art"` de Nico; el video se publica sin `#Shorts` y con URL `https://www.youtube.com/watch?v=<id>`.
+- `state/history.json`: ejecuciones (más reciente primero) con `run_id`, tema, título, guion, ruta del video, duración, verificación, estado de generación (`running`/`success`/`failed`), errores y `youtube` (`status`, `video_id`, `url`, `state`, `verification`, `error`...). En el video largo la entrada guarda además `"mode": "long"` y la lista `topics` de las historias usadas.
 - `state/topics.json`: ciclo y temas usados (se marca usado solo si el video termina bien).
 - `state/published.json` y `state/publish_inflight.json`: registro de publicados y subidas en curso.
 - `logs/shorts.log`: detalle de todas las etapas.
 
 ## 10. Video de muestra (FASE 1)
+
+**Video largo diario de muestra:** `output/2026-12-19_compilado-32-historias/2026-12-19_compilado-32-historias.mp4` — «32 historias con giro final que te van a sorprender»: **942.17 s (15.70 min)**, 32 historias, 160 escenas, 691 subtítulos, 1080x1920, 30 fps, H.264 + AAC, 121.2 MB, volumen medio **-15.0 dB**, manifiesto `"format": "long"` y `"art": {"character": "Nico", "mode": "stickman"}`. Cada historia muestra su título en el gancho y el stickman Nico; los cierres intermedios no dicen «Sígueme» y la escena final (160/160) tiene el único «¡SÍGUEME!». Se generó con `python -m shorts make --auto --long` (~18 min en 2 núcleos: voz 5 min, música 45 s, render 17 min). Los MP4 locales no se versionan (los crea el pipeline o el workflow).
 
 ```text
 output/2026-12-19_jefe-no-sabia-quien-era/2026-12-19_jefe-no-sabia-quien-era.mp4
@@ -307,12 +320,14 @@ Muestras de la versión anterior (datos curiosos): tema `hipo` — «¿Para qué
 - **Refresh token en modo *Testing*:** caduca a los 7 días.
 - **Dedupe por tema:** un tema del banco publicado una vez no se vuelve a subir automáticamente (para repetirlo con otro video habría que quitarlo de `state/published.json` y del historial). Los temas libres usan `video-<slug>` como id.
 - **Subtítulos:** sincronía proporcional por frase (puede haber < 0,2–0,3 s de desfase dentro de una frase); no hay alineación por palabra.
-- **Estilo de las historias:** el banco tiene 24 relatos originales en primera persona con giro final, de 8 categorías (trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio). No se copian guiones ni personajes de otros canales. Si activas el LLM, revisa que el guion mantenga la primera persona, el giro y la invitación a seguir.
+- **Estilo de las historias:** el banco tiene 32 relatos originales en primera persona con giro final, de 8 categorías (trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio). No se copian guiones ni personajes de otros canales. Si activas el LLM, revisa que el guion mantenga la primera persona, el giro y la invitación a seguir.
+- **Video largo diario y repetición:** con 32 historias de ~30 s cada una, el compilado diario de ~16–17 min usa casi todo el banco, así que la mayoría de las historias se repite al día siguiente (cambia el orden). Cada historia nueva que agregues a `shorts/data/topics.json` suma unos 30 s de contenido nuevo. El compilado siempre usa historias del banco (el LLM opcional no se usa en `--long`).
+- **Límite de 15 minutos de YouTube:** las cuentas sin verificar por teléfono no pueden subir videos de más de 15 minutos. Si el canal está verificado, los 14–20 min funcionan; si no, verifícalo o baja `SHORTS_LONG_TARGET_DURATION` (p. ej. `870` = 14:30) para quedar por debajo de 15 min.
 - **Temas libres:** las plantillas de historia son genéricas; para relatos más ricos hace falta el LLM opcional.
-- **Duración:** guiones de 52–100 palabras; fuera de 20–40 s se alarga el cierre, se acelera la voz (hasta 1,35x) o se falla con mensaje claro.
+- **Duración:** Shorts sueltos: guiones de 52–100 palabras; fuera de 20–40 s se alarga el cierre, se acelera la voz (hasta 1,35x) o se falla con mensaje claro. Video largo: se eligen historias hasta cerca de los 16:40; si queda entre 14 y 20 min se acepta, si no se alarga el cierre, se acelera levemente (hasta 1,15x) o se falla con mensaje claro.
 - **Voz y música:** una sola voz sintética fija (la de Nico) y una pista CC0 sencilla y repetitiva pensada como fondo.
 - **Nico (stickman):** el personaje es un dibujo 2D simple hecho por código; los fondos y las ilustraciones de cada idea sí varían (planetas, corazones, etc.), pero el stickman es siempre el mismo. Las imágenes 3D de Alex en `assets/alex/` no se usan en el render.
-- **Rendimiento:** render en un proceso y un núcleo (~35–60 s por video en 2 OCPU).
+- **Rendimiento:** render en un proceso y un núcleo (~35–60 s por Short; el video largo de ~16 min tiene 160 escenas y ~29 000 fotogramas: unos 15–25 min de render, por eso el workflow tiene `timeout-minutes: 120`). La música y los pintores se generan por bloques para no agotar la memoria.
 - **`batch` y estado:** no hay bloqueo dentro del pipeline (sí en `run_auto.sh` con `flock` y en Actions con `concurrency`); no lances dos `make`/`publish` manuales simultáneos sobre el mismo `state/`.
 - **LLM externo:** latencia, cuota y calidad dependen del proveedor; revisa los datos de un guion generado por LLM antes de publicar.
 

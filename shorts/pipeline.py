@@ -2,8 +2,10 @@
 from __future__ import annotations
 
 import logging
+import random
 import re
 import shutil
+from dataclasses import replace
 from pathlib import Path
 from typing import Any
 
@@ -16,7 +18,7 @@ from .render import (
     RenderError, STICKMAN_ART_MODE, STICKMAN_CHARACTER, VerificationError, art_for_render,
     render_final_video,
 )
-from .script import VideoScript, generate_script
+from .script import VideoScript, build_long_script, estimate_story_seconds, generate_script
 from .subtitles import build_cues, write_srt
 from .timeline import Timeline, build_timeline, extend_last_scene
 from .topics import Topic, TopicRotation, get_topic, load_bank, make_custom_topic
@@ -76,7 +78,7 @@ def _speed_up_timeline(
     scene_lines = []
     for scene in timeline.scenes:
         scene_lines.append(
-            type("L", (), {"kind": scene.kind, "text": scene.text, "visual": scene.visual, "label": scene.label, "key": scene.key})()
+            type("L", (), {"kind": scene.kind, "text": scene.text, "visual": scene.visual, "label": scene.label, "key": scene.key, "title": getattr(scene, "title", "")})()
         )
     paths: list[Path] = []
     durations: list[float] = []
@@ -290,6 +292,7 @@ def make_video(
             "run_id": run_id,
             "finished_at": finished,
             "mode": mode,
+            "format": "short",
             "video": {"file": video_name, "path": str(final_path), "verification": summary},
             "art": {
                 "character": STICKMAN_CHARACTER,
@@ -340,9 +343,230 @@ def make_video(
         raise PipelineError(f"No se pudo generar el video ({run_id}): {exc}") from exc
 
 
+def select_long_topics(
+    bank: list[Topic], rotation: TopicRotation, *, target_seconds: float, max_seconds: float,
+) -> list[Topic]:
+    """Elige las historias del video largo: primero las menos usadas en la rotación, en orden al azar."""
+    state = rotation.load_state()
+    used = set(state.get("used_in_cycle", []))
+    history = state.get("history", {}) if isinstance(state.get("history", {}), dict) else {}
+    rng = random.Random()
+
+    def priority(topic: Topic) -> tuple[int, int, str, float]:
+        entry = history.get(topic.id) if isinstance(history.get(topic.id), dict) else {}
+        return (
+            1 if topic.id in used else 0,
+            int(entry.get("uses", 0) or 0),
+            str(entry.get("last_used") or ""),
+            rng.random(),
+        )
+
+    chosen: list[Topic] = []
+    estimate = 0.0
+    for topic in sorted(bank, key=priority):
+        add = estimate_story_seconds(topic)
+        if chosen and estimate + add + 1.5 > max_seconds - 15.0:
+            continue
+        chosen.append(topic)
+        estimate += add
+        if estimate >= target_seconds:
+            break
+    if not chosen:
+        raise PipelineError("El banco de historias está vacío; no se puede armar el video largo.")
+    return chosen
+
+
+def make_long_video(settings: Settings, *, logger: logging.Logger | None = None) -> dict[str, Any]:
+    """Genera el video largo diario (14-20 min): un compilado de historias del banco con el stickman Nico."""
+    log = _log(settings, logger)
+    settings.ensure_dirs()
+    bank = load_bank(settings.topics_path)
+    rotation = TopicRotation(settings.topic_state_path, bank)
+    topics = select_long_topics(
+        bank, rotation, target_seconds=settings.long_target_duration, max_seconds=settings.long_max_duration,
+    )
+    script = build_long_script(topics)
+    long_settings = replace(
+        settings, min_duration=settings.long_min_duration, max_duration=settings.long_max_duration,
+        target_duration=settings.long_target_duration,
+    )
+    min_minutes, max_minutes = settings.long_min_duration / 60.0, settings.long_max_duration / 60.0
+    slug = f"compilado-{len(topics)}-historias"
+    run_dir = unique_directory(Path(settings.output_dir), f"{today_str()}_{slug}")
+    run_dir.mkdir(parents=True, exist_ok=False)
+    (run_dir / "audio").mkdir(parents=True, exist_ok=True)
+    (run_dir / "render").mkdir(parents=True, exist_ok=True)
+    run_id = run_dir.name
+    video_name = f"{run_id}.mp4"
+    final_path = run_dir / video_name
+
+    compilation_topic = Topic(
+        id="compilado-historias", category="personalizado", subject=f"{len(topics)} historias con giro final",
+        title=script.title, hook=script.hook, ideas=[], closing=script.closing, custom=True,
+        source="compilado-banco-local",
+    )
+    history = HistoryStore(settings.history_path)
+    entry = _build_entry(settings, run_id=run_id, run_dir=run_dir, mode="long", topic=compilation_topic, status="running")
+    entry["title"] = script.title
+    entry["topics"] = [t.id for t in topics]
+    history.upsert(entry)
+    log.info("=== Inicio %s | compilado de %d historias | modo: long ===", run_id, len(topics))
+
+    try:
+        script_doc = {
+            "topic": compilation_topic.to_dict(),
+            "topics": [t.to_dict() for t in topics],
+            "script": script.to_dict(),
+            "saved_at": now_iso(),
+        }
+        atomic_write_json(run_dir / "guion.json", script_doc)
+        entry.update({"script": script.to_dict(), "generator": script.generator, "title": script.title})
+        log.info("Guion: «%s» (%d palabras, %d escenas, %d historias).", script.title, script.word_count, len(script.scenes), len(topics))
+
+        # 1) Voz Piper: la misma de siempre para todas las historias -----------
+        voice = PiperVoice(settings.piper_model)
+        voice.check_available()
+        log.info("Voz: %s (%s).", voice.voice_name, voice.describe()["language"])
+        length_scale = float(settings.tts_length_scale)
+        timeline = _synthesize_timeline(settings, script, voice, run_dir, length_scale, log)
+        total = timeline.total_duration
+        log.info("Duración sintetizada: %.2f s (%.2f min).", total, total / 60.0)
+        if total < settings.long_min_duration:
+            missing = settings.long_min_duration - total
+            if missing > 30.0:
+                raise PipelineError(
+                    f"El compilado dura {total / 60.0:.2f} min y no llega al mínimo de {min_minutes:.0f} min. "
+                    "Agrega más historias al banco (shorts/data/topics.json) o baja SHORTS_LONG_MIN_DURATION."
+                )
+            timeline = extend_last_scene(timeline, settings.long_min_duration + 5.0)
+            total = timeline.total_duration
+            log.info("Escena final alargada para superar el mínimo: %.2f s.", total)
+        if total > settings.long_max_duration:
+            factor = total / (settings.long_max_duration - 10.0)
+            if factor > 1.15:
+                raise PipelineError(
+                    f"El compilado dura {total / 60.0:.2f} min y supera el máximo de {max_minutes:.0f} min."
+                )
+            timeline = _speed_up_timeline(settings, timeline, factor, run_dir, log)
+            total = timeline.total_duration
+        if not (settings.long_min_duration <= total <= settings.long_max_duration):
+            raise PipelineError(
+                f"La duración planificada ({total:.2f} s = {total / 60.0:.2f} min) queda fuera de {min_minutes:.0f}-{max_minutes:.0f} min."
+            )
+        log.info("Duración planificada: %.2f s (%.2f min, %d fotogramas).", total, total / 60.0, timeline.total_frames)
+
+        # 2) Subtítulos a partir de la duración real del audio -----------------
+        cues = build_cues(timeline.scenes)
+        if not cues:
+            raise PipelineError("No se pudieron generar subtítulos.")
+        srt_path = write_srt(cues, run_dir / "subtitles.srt")
+        entry["subtitles_path"] = _rel(settings, srt_path)
+        log.info("Subtítulos: %d frases sincronizadas (%s).", len(cues), srt_path.name)
+
+        # 3) Música libre generada por código + mezcla -------------------------
+        voice_track = build_voice_track(timeline, run_dir / "audio" / "voz_completa.wav")
+        music_wav = run_dir / "audio" / "musica.wav"
+        music_meta = retry_call(
+            lambda: generate_music(timeline.total_duration, music_wav, seed=seed_from_text("long|" + run_id)),
+            attempts=max(1, int(settings.retries)), delay=settings.retry_delay, label="Generación de música", logger=log,
+        )
+        write_music_license(music_meta, run_dir / "music_license.json")
+        entry["music_license"] = {"license": music_meta["license"], "title": music_meta["title"], "source": music_meta["source"]}
+        audio_wav = mix_audio(settings, voice_track, music_wav, run_dir / "audio" / "audio_final.wav", timeline.total_duration, logger=log)
+        log.info("Audio mezclado (música %s, volumen %.2f).", music_meta["license"], settings.music_volume)
+
+        # 4) Línea de tiempo y voz en disco -----------------------------------
+        timeline_doc = timeline.to_dict(run_dir)
+        timeline_doc["voice"] = voice.describe()
+        timeline_doc["captions"] = [c.to_dict() for c in cues]
+        timeline_doc["music"] = music_meta
+        atomic_write_json(run_dir / "timeline.json", timeline_doc)
+        entry["tts"] = voice.describe()
+
+        # 5) Render + unión + verificación ------------------------------------
+        render_result = render_final_video(
+            long_settings, timeline, script, cues, audio_wav,
+            silent_path=run_dir / "render" / "video_silencioso.mp4", final_path=final_path,
+            seed=seed_from_text("long|" + run_id), logger=log,
+        )
+        summary = dict(render_result["summary"])
+        mean_volume = _check_audio_signal(settings, final_path, log)
+        if mean_volume is not None:
+            summary["audio_mean_volume_db"] = round(mean_volume, 2)
+            log.info("Señal de audio confirmada: volumen medio %.1f dB.", mean_volume)
+        atomic_write_json(run_dir / "probe.json", render_result["probe"])
+
+        # 6) Registro de rotación e historial ---------------------------------
+        for topic in topics:
+            rotation.mark_used(topic.id)
+        finished = now_iso()
+        entry.update(
+            {
+                "status": "success", "finished_at": finished, "video_path": _rel(settings, final_path),
+                "run_dir": _rel(settings, run_dir), "title": script.title, "topic": compilation_topic.subject,
+                "duration_seconds": summary["duration_seconds"], "verification": summary, "errors": [],
+            }
+        )
+        history.upsert(entry)
+        manifest = {
+            "app_version": __version__,
+            "run_id": run_id,
+            "finished_at": finished,
+            "mode": "long",
+            "format": "long",
+            "video": {"file": video_name, "path": str(final_path), "verification": summary},
+            "art": {"character": STICKMAN_CHARACTER, "mode": STICKMAN_ART_MODE, "images": []},
+            "topic": compilation_topic.to_dict(),
+            "compilation": {"count": len(topics), "topics": [t.id for t in topics], "titles": [t.title for t in topics]},
+            "script": script.to_dict(),
+            "timeline": timeline_doc,
+            "subtitles": {"srt": "subtitles.srt", "count": len(cues), "cues": [c.to_dict() for c in cues]},
+            "audio": {
+                "voice_wav": "audio/voz_completa.wav",
+                "music_wav": "audio/musica.wav",
+                "mixed_wav": "audio/audio_final.wav",
+                "music": music_meta,
+                "tts": voice.describe(),
+            },
+            "files": {
+                "guion": "guion.json", "timeline": "timeline.json", "probe": "probe.json",
+                "music_license": "music_license.json", "subtitles": "subtitles.srt",
+                "silent_video": "render/video_silencioso.mp4",
+            },
+            "publish": {"status": "pending", "phase": 2},
+        }
+        atomic_write_json(run_dir / "manifest.json", manifest)
+        log.info(
+            "=== Éxito %s | %s | %.2f s (%.2f min) | %s ===", run_id, script.title,
+            summary["duration_seconds"], summary["duration_seconds"] / 60.0, _rel(settings, final_path),
+        )
+        return {
+            "entry": entry,
+            "summary": summary,
+            "video_path": str(final_path),
+            "run_dir": str(run_dir),
+            "title": script.title,
+            "duration": summary["duration_seconds"],
+            "topic": compilation_topic.subject,
+        }
+    except Exception as exc:
+        message = f"{type(exc).__name__}: {exc}"
+        entry.update({"status": "failed", "finished_at": now_iso(), "errors": [message]})
+        try:
+            history.upsert(entry)
+        except Exception:  # pragma: no cover - proteger el error original
+            log.exception("No se pudo actualizar el historial.")
+        log.error("Fallo en %s: %s", run_id, message)
+        if isinstance(exc, KeyboardInterrupt):
+            raise
+        if isinstance(exc, PipelineError):
+            raise
+        raise PipelineError(f"No se pudo generar el video largo ({run_id}): {exc}") from exc
+
+
 def retry_note() -> str:
     """Texto informativo para el README/CLI sobre reintentos."""
     return "Voz, música, render, mezcla y unión se reintentan según SHORTS_RETRIES (por defecto 3)."
 
 
-__all__ = ["make_video", "PipelineError", "retry_note"]
+__all__ = ["make_video", "make_long_video", "select_long_topics", "PipelineError", "retry_note"]

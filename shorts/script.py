@@ -27,6 +27,7 @@ class SceneLine:
     label: str = ""
     key: str = ""
     index: int = 0
+    title: str = ""  # título en pantalla del gancho (en compilados, el de cada historia)
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -36,6 +37,7 @@ class SceneLine:
             "visual": self.visual,
             "label": self.label,
             "key": self.key,
+            "title": self.title,
         }
 
 
@@ -153,6 +155,71 @@ def build_script(
         generator=generator,
         notes=notes,
         topic_source=topic.source,
+    )
+
+
+FOLLOW_PROMPT_RE = re.compile(r"\s*S[íi]gueme\b[^.!?]*[.!?]?\s*$", flags=re.IGNORECASE)
+
+
+def without_follow_prompt(closing: str) -> str:
+    """Quita la invitación final «Sígueme...» de un cierre para usar la historia dentro de un compilado."""
+    stripped = FOLLOW_PROMPT_RE.sub("", _clean(closing)).strip()
+    return stripped or _clean(closing)
+
+
+def estimate_story_seconds(topic: Topic, *, is_last: bool = False) -> float:
+    """Estimación de duración (s) de una historia dentro de un compilado largo (voz + márgenes)."""
+    closing = topic.closing if is_last else without_follow_prompt(topic.closing)
+    words = count_words(" ".join([topic.hook, *(str(i.get("text", "")) for i in topic.ideas), closing]))
+    scenes = len(topic.ideas) + 2
+    return 0.34 * words + 0.8 * scenes + 0.4
+
+
+def build_long_script(topics: list[Topic], *, generator: str = "compilado-banco-local") -> VideoScript:
+    """Arma un video largo con varias historias seguidas y un solo «Sígueme» al final.
+
+    Cada historia conserva su gancho (con su título en pantalla), sus ideas y su cierre como
+    escena final; las historias intermedias no repiten la invitación a seguir.
+    """
+    if not topics:
+        raise ScriptGenerationError("El compilado necesita al menos una historia.")
+    scenes: list[SceneLine] = []
+    for pos, topic in enumerate(topics):
+        is_last = pos == len(topics) - 1
+        closing = topic.closing if is_last else without_follow_prompt(topic.closing)
+        story = build_script(
+            topic, title=topic.title, hook=topic.hook, ideas=[dict(i) for i in topic.ideas],
+            closing=closing, generator=generator,
+        )
+        for scene in story.scenes:
+            index = len(scenes)
+            if scene.kind == "hook":
+                scenes.append(SceneLine(kind="hook", text=scene.text, visual="hook", title=story.title, index=index))
+            elif scene.kind == "idea":
+                scenes.append(SceneLine(kind="idea", text=scene.text, visual=scene.visual, label=scene.label, key=scene.key, index=index))
+            elif is_last:
+                scenes.append(SceneLine(kind="outro", text=scene.text, visual="outro", index=index))
+            else:
+                scenes.append(SceneLine(kind="idea", text=scene.text, visual="heart", label="El final", index=index))
+    title = _clean(f"{len(topics)} historias con giro final que te van a sorprender")
+    if len(title) > 90:
+        title = title[:87].rstrip() + "..."
+    first, last = topics[0], topics[-1]
+    return VideoScript(
+        topic_id="compilado-historias",
+        topic=f"{len(topics)} historias",
+        category="personalizado",
+        title=title,
+        hook=first.hook,
+        ideas=[i["text"] for t in topics for i in t.ideas],
+        closing=last.closing,
+        scenes=scenes,
+        full_text=" ".join(s.text for s in scenes),
+        created_at=now_iso(),
+        generator=generator,
+        notes=f"Compilado de {len(topics)} historias del banco.",
+        topic_source="compilado-banco-local",
+        extras={"topics": [t.id for t in topics]},
     )
 
 

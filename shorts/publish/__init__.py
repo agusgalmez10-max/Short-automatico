@@ -6,7 +6,7 @@ from .base import (
 from .http import HttpResponse, NetworkError, UrllibTransport
 from .metadata import (
     ALLOWED_VISIBILITIES, CATEGORY_ID, build_publish_metadata, build_youtube_title,
-    load_run_context, metadata_to_api_body, normalize_publish_at, shorts_url,
+    load_run_context, metadata_to_api_body, normalize_publish_at, shorts_url, video_url, watch_url,
 )
 from .registry import PublishedRegistry
 from .service import publish_video
@@ -21,7 +21,7 @@ __all__ = [
     "PublishTransientError", "PublishingNotConfigured",
     "HttpResponse", "NetworkError", "UrllibTransport",
     "ALLOWED_VISIBILITIES", "CATEGORY_ID", "build_publish_metadata", "build_youtube_title",
-    "load_run_context", "metadata_to_api_body", "normalize_publish_at", "shorts_url",
+    "load_run_context", "metadata_to_api_body", "normalize_publish_at", "shorts_url", "watch_url", "video_url",
     "PublishedRegistry", "publish_video",
     "OAUTH_TOKEN_URL", "REQUIRED_ENV_VARS", "YOUTUBE_API_URL", "YOUTUBE_READONLY_SCOPE",
     "YOUTUBE_UPLOAD_SCOPE", "YOUTUBE_UPLOAD_URL", "OAuthTokenError", "RetryPolicy", "UploadSessionExpired",

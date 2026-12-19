@@ -49,38 +49,29 @@ def _to_stereo(mono: np.ndarray, pan: float) -> tuple[np.ndarray, np.ndarray]:
     return mono * math.cos(angle), mono * math.sin(angle)
 
 
-def generate_music(
-    duration: float,
-    out_wav: Path | str,
-    *,
-    seed: int | str = 0,
-    bpm: int = BPM,
-    sample_rate: int = SAMPLE_RATE,
-) -> dict[str, Any]:
-    """Genera una pista estéreo WAV de `duration` segundos y devuelve sus metadatos de licencia."""
-    out_wav = Path(out_wav)
-    out_wav.parent.mkdir(parents=True, exist_ok=True)
-    if duration <= 0:
-        raise ValueError("La duración de la música debe ser positiva.")
-    numeric_seed = seed_from_text(seed) if isinstance(seed, str) else int(seed)
-    rng = np.random.default_rng(numeric_seed)
+def _render_music_bars(
+    first_bar: int, last_bar_exclusive: int, *, buffer_bars: int, bpm: int, sample_rate: int, numeric_seed: int,
+) -> tuple[np.ndarray, np.ndarray]:
+    """Renderiza las barras [first_bar, last_bar_exclusive) en un búfer de `buffer_bars` barras.
 
-    n = int(math.ceil(duration * sample_rate))
+    El búfer arranca en el instante de `first_bar`. Se usa por bloques para no reservar memoria
+    proporcional a la duración total (un video largo pasa de los quince minutos).
+    """
+    beat = 60.0 / bpm
+    bar = 4.0 * beat
+    n = int(math.ceil(buffer_bars * bar * sample_rate)) + 16
     left = np.zeros(n, dtype=np.float64)
     right = np.zeros(n, dtype=np.float64)
     arp_left = np.zeros(n, dtype=np.float64)
     arp_right = np.zeros(n, dtype=np.float64)
 
-    beat = 60.0 / bpm
-    bar = 4.0 * beat
-
     def t_axis(length: int) -> np.ndarray:
         return np.arange(length, dtype=np.float64) / sample_rate
 
-    bars = int(math.ceil(duration / bar)) + 1
-    for b in range(bars):
+    for b in range(first_bar, last_bar_exclusive):
         bass_freq, chord = PROGRESSION[b % len(PROGRESSION)]
-        bar_start = b * bar
+        bar_start = (b - first_bar) * bar
+        rng = np.random.default_rng((numeric_seed + 7919 * b) & 0xFFFFFFFF)
 
         # --- Pad: acorde suave con ataque y liberación lentos ---
         pad_len = int((bar + 0.9) * sample_rate)
@@ -155,6 +146,8 @@ def generate_music(
     # Eco espacial para el arpegio (dos repeticiones atenuadas).
     for delay_s, gain, swap in ((0.29, 0.28, True), (0.58, 0.12, False)):
         shift = int(round(delay_s * sample_rate))
+        if shift >= n:
+            continue
         if swap:
             _add(left, shift, arp_right[:-shift] * gain)
             _add(right, shift, arp_left[:-shift] * gain)
@@ -163,27 +156,88 @@ def generate_music(
             _add(right, shift, arp_right[:-shift] * gain)
     left += arp_left
     right += arp_right
+    return left, right
 
-    # Fundidos y normalización suave.
+
+def generate_music(
+    duration: float,
+    out_wav: Path | str,
+    *,
+    seed: int | str = 0,
+    bpm: int = BPM,
+    sample_rate: int = SAMPLE_RATE,
+) -> dict[str, Any]:
+    """Genera una pista estéreo WAV de `duration` segundos y devuelve sus metadatos de licencia.
+
+    Se renderiza por bloques de barras (dos pasadas): el pico global se calcula primero y
+    después se escribe el WAV normalizado. Así una pista de 20 minutos usa poca memoria.
+    """
+    out_wav = Path(out_wav)
+    out_wav.parent.mkdir(parents=True, exist_ok=True)
+    if duration <= 0:
+        raise ValueError("La duración de la música debe ser positiva.")
+    numeric_seed = seed_from_text(seed) if isinstance(seed, str) else int(seed)
+
+    beat = 60.0 / bpm
+    bar = 4.0 * beat
+    n = int(math.ceil(duration * sample_rate))
+    total_bars = int(math.ceil(duration / bar)) + 1
+    # Barras previas que se vuelven a renderizar para que las colas del pad y del eco entren bien.
+    lookback = max(1, int(math.ceil(max(bar + 0.9, 0.875 * bar + 1.4) / bar)))
+    block_bars = 12
+    blocks = [(b0, min(total_bars, b0 + block_bars)) for b0 in range(0, total_bars, block_bars)]
     fade_in = min(n, int(0.35 * sample_rate))
     fade_out = min(n, int(1.4 * sample_rate))
-    if fade_in > 0:
-        left[:fade_in] *= np.linspace(0.0, 1.0, fade_in)
-        right[:fade_in] *= np.linspace(0.0, 1.0, fade_in)
-    if fade_out > 0:
-        left[-fade_out:] *= np.linspace(1.0, 0.0, fade_out)
-        right[-fade_out:] *= np.linspace(1.0, 0.0, fade_out)
-    peak = max(float(np.max(np.abs(left))), float(np.max(np.abs(right))), 1e-9)
-    scale = 0.85 / peak
-    stereo = np.stack([np.tanh(left * scale * 1.1), np.tanh(right * scale * 1.1)], axis=1)
-    stereo = np.clip(stereo, -1.0, 1.0)
-    pcm = (stereo * 32767.0).astype("<i2")
 
+    def fade_gain(start: int, length: int) -> np.ndarray:
+        idx = np.arange(start, start + length, dtype=np.float64)
+        gain = np.ones(length, dtype=np.float64)
+        mask_in = idx < fade_in
+        if mask_in.any() and fade_in > 1:
+            gain[mask_in] *= idx[mask_in] / (fade_in - 1)
+        mask_out = idx >= n - fade_out
+        if mask_out.any() and fade_out > 1:
+            gain[mask_out] *= 1.0 - (idx[mask_out] - (n - fade_out)) / (fade_out - 1)
+        return np.clip(gain, 0.0, 1.0)
+
+    def render_block(b0: int, b1: int) -> tuple[np.ndarray, np.ndarray]:
+        rb0 = max(0, b0 - lookback)
+        first_sample = int(round(rb0 * bar * sample_rate))
+        out_start = int(round(b0 * bar * sample_rate))
+        out_end = min(n, int(round(b1 * bar * sample_rate)))
+        if out_end <= out_start:
+            return np.zeros(0), np.zeros(0)
+        left, right = _render_music_bars(
+            rb0, b1, buffer_bars=b1 - rb0, bpm=bpm, sample_rate=sample_rate, numeric_seed=numeric_seed,
+        )
+        offset = out_start - first_sample
+        length = out_end - out_start
+        gain = fade_gain(out_start, length)
+        return left[offset : offset + length] * gain, right[offset : offset + length] * gain
+
+    # Pasada 1: pico global.
+    peak = 0.0
+    for b0, b1 in blocks:
+        seg_l, seg_r = render_block(b0, b1)
+        if len(seg_l):
+            peak = max(peak, float(np.max(np.abs(seg_l))), float(np.max(np.abs(seg_r))))
+    scale = 0.85 / max(peak, 1e-9)
+
+    # Pasada 2: normalización suave y escritura del WAV por bloques.
+    written = 0
     with wave.open(str(out_wav), "wb") as wav:
         wav.setnchannels(2)
         wav.setsampwidth(2)
         wav.setframerate(sample_rate)
-        wav.writeframes(pcm.tobytes())
+        for b0, b1 in blocks:
+            seg_l, seg_r = render_block(b0, b1)
+            if not len(seg_l):
+                continue
+            stereo = np.stack([np.tanh(seg_l * scale * 1.1), np.tanh(seg_r * scale * 1.1)], axis=1)
+            stereo = np.clip(stereo, -1.0, 1.0)
+            pcm = (stereo * 32767.0).astype("<i2")
+            wav.writeframes(pcm.tobytes())
+            written += len(pcm)
 
     return {
         "title": "Fondo cósmico sintetizado",
@@ -195,7 +249,7 @@ def generate_music(
         "bpm": bpm,
         "sample_rate": sample_rate,
         "channels": 2,
-        "duration_seconds": round(n / sample_rate, 3),
+        "duration_seconds": round(written / sample_rate, 3),
         "seed": numeric_seed,
         "generator": "shorts.music",
     }

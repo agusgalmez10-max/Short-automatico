@@ -21,6 +21,7 @@ class PublishMetadata:
     default_audio_language: str = "es-419"
     notify_subscribers: bool = True
     publish_at: str | None = None
+    is_short: bool = True  # False en videos largos: sin #Shorts y con URL normal de YouTube
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)

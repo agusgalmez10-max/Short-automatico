@@ -253,8 +253,8 @@
       "id": "vacaciones-con-mi-amiga",
       "category": "amistad",
       "subject": "Las vacaciones",
-      "title": "Invit\u00e9 a mi mejor amiga de vacaciones y descubr\u00ed su plan secreto",
-      "hook": "¡Invit\u00e9 a mi mejor amiga de vacaciones y descubr\u00ed su plan secreto!",
+      "title": "Invité a mi mejor amiga de vacaciones y descubrí su plan secreto",
+      "hook": "¡Invité a mi mejor amiga de vacaciones y descubrí su plan secreto!",
       "ideas": [
         {"text": "Yo pagué los pasajes, el hotel y hasta la comida, porque sabía que ella no tenía trabajo.", "visual": "scale", "label": "Yo pagué todo", "key": "Sin trabajo"},
         {"text": "La última noche le dejé mi teléfono en la habitación y vi los mensajes que se escribía con otra amiga.", "visual": "screen", "label": "Vi sus mensajes", "key": "Con otra amiga"},
@@ -313,6 +313,110 @@
         {"text": "Era la hija de un amigo de mi tío, a quien él le había prometido cuidar antes de desaparecer.", "visual": "screen", "label": "Una promesa antigua", "key": "Su amigo"}
       ],
       "closing": "Ese día entendí que el reloj no medía el tiempo, sino una promesa. Sígueme para más historias."
+    },
+    {
+      "id": "el-error-en-la-factura",
+      "category": "trabajo",
+      "subject": "La factura del almacén",
+      "title": "Encontré un error en la factura y descubrí quién me estaba robando",
+      "hook": "¡Encontré un error en la factura del almacén y descubrí quién me estaba robando!",
+      "ideas": [
+        {"text": "Revisé el papel que me había dado mi vecino y vi un cobro repetido que nadie me explicaba.", "visual": "screen", "label": "Cobro repetido", "key": "Dos veces"},
+        {"text": "Esa misma noche comparé los papeles de la caja con las ventas del día y todo cerró perfecto.", "visual": "chip", "label": "Los papeles cerraron", "key": "Todo cuadraba"},
+        {"text": "Al día siguiente el dueño miró la cámara y vio a su sobrino guardándose el dinero del cajón.", "visual": "clock", "label": "La cámara habló", "key": "Su sobrino"}
+      ],
+      "closing": "Me pidió perdón delante de todos y me nombró encargado. Sígueme para más historias."
+    },
+    {
+      "id": "mi-novia-cambio-la-fecha",
+      "category": "amor",
+      "subject": "La fecha de la boda",
+      "title": "Mi novia cambió la fecha de nuestra boda y el motivo me dejó sin palabras",
+      "hook": "¡Mi novia cambió la fecha de nuestra boda sin decirme nada!",
+      "ideas": [
+        {"text": "Cuando abrí la invitación, la fecha era dos meses antes y pensé que había sido un error.", "visual": "screen", "label": "Dos meses antes", "key": "La fecha"},
+        {"text": "Esa noche la confronté y ella solo sonrió, sin darme ninguna explicación.", "visual": "clock", "label": "Solo sonrió", "key": "Sin palabras"},
+        {"text": "Días después encontré en su cajón una foto antigua de sus abuelos con la fecha de su boda.", "visual": "heart", "label": "La foto antigua", "key": "Sus abuelos"}
+      ],
+      "closing": "Quería casarse el mismo día que ellos. Sígueme para más historias."
+    },
+    {
+      "id": "mi-abuelo-y-la-silla-vacia",
+      "category": "familia",
+      "subject": "La silla vacía",
+      "title": "Mi abuelo compró una silla vacía para cada cumpleaños y nadie entendía por qué",
+      "hook": "¡Mi abuelo compró una silla vacía para cada cumpleaños y nadie entendía por qué!",
+      "ideas": [
+        {"text": "Cada año aparecía una silla nueva en la punta de la mesa y él no dejaba que nadie se sentara.", "visual": "screen", "label": "La silla vacía", "key": "Intocable"},
+        {"text": "Cuando le preguntábamos, decía que era una promesa vieja y cambiaba de tema.", "visual": "clock", "label": "Una promesa", "key": "Muy vieja"},
+        {"text": "El día de su cumpleaños ochenta llegó un hombre con la misma silla y le dijo: gracias por esperarme.", "visual": "heart", "label": "Llegó un hombre", "key": "Su amigo"}
+      ],
+      "closing": "Era su amigo de la infancia, que volvió después de sesenta años. Sígueme para más historias."
+    },
+    {
+      "id": "el-examen-en-blanco",
+      "category": "escuela",
+      "subject": "El examen en blanco",
+      "title": "Entregué el examen en blanco y la maestra me aplaudió frente a todos",
+      "hook": "¡Entregué el examen en blanco y la maestra me aplaudió frente a todos!",
+      "ideas": [
+        {"text": "La consigna decía que no se podía usar calculadora y yo no tenía otra forma de resolverlo.", "visual": "screen", "label": "Sin calculadora", "key": "La consigna"},
+        {"text": "En vez de inventar resultados, escribí en la hoja cómo lo resolvería paso a paso.", "visual": "chip", "label": "Escribí el método", "key": "Paso a paso"},
+        {"text": "La maestra leyó mi hoja en voz alta y dijo que era la respuesta más honesta del aula.", "visual": "heart", "label": "La leyó en voz alta", "key": "Honestidad"}
+      ],
+      "closing": "Me puso la nota más alta y me pidió ayuda para enseñar a los demás. Sígueme para más historias."
+    },
+    {
+      "id": "el-billete-roto",
+      "category": "dinero",
+      "subject": "El billete roto",
+      "title": "Me pagaron con un billete roto en la verdulería y resultó valer mucho más",
+      "hook": "¡Me pagaron con un billete roto en la verdulería y resultó valer mucho más!",
+      "ideas": [
+        {"text": "El verdulero me lo dio sin querer junto con el vuelto y me di cuenta al llegar a casa.", "visual": "screen", "label": "El vuelto", "key": "Billete raro"},
+        {"text": "Estaba prolijamente pegado con cinta y tenía un número de serie que yo no reconocí.", "visual": "chip", "label": "Pegado con cinta", "key": "Serie rara"},
+        {"text": "Lo llevé al banco y me explicaron que era un billete antiguo muy buscado por los coleccionistas.", "visual": "heart", "label": "Era de colección", "key": "Antiguo"}
+      ],
+      "closing": "Lo vendí a un museo del barrio y con ese dinero pagué mis estudios. Sígueme para más historias."
+    },
+    {
+      "id": "el-gato-de-la-vecina",
+      "category": "vecinos",
+      "subject": "El gato de la vecina",
+      "title": "El gato de mi vecina me dejaba regalos en la puerta todas las mañanas",
+      "hook": "¡El gato de mi vecina me dejaba regalos en la puerta todas las mañanas!",
+      "ideas": [
+        {"text": "Al principio eran medias viejas y tapitas, y yo los tiraba sin darle importancia.", "visual": "screen", "label": "Regalos raros", "key": "Cada mañana"},
+        {"text": "Una noche lo seguí por la escalera y lo vi entrar al departamento de la vecina, que vivía sola.", "visual": "clock", "label": "Lo seguí", "key": "Vivía sola"},
+        {"text": "Al día siguiente toqué su puerta y ella lloró: hacía tres días que no podía levantarse de la cama.", "visual": "heart", "label": "La puerta cerrada", "key": "Tres días"}
+      ],
+      "closing": "Desde entonces le llevo la comida y el gato duerme en mi ventana. Sígueme para más historias."
+    },
+    {
+      "id": "mi-mejor-amigo-y-su-bici",
+      "category": "amistad",
+      "subject": "La bicicleta de mi amigo",
+      "title": "Mi mejor amigo vendió su bicicleta y me regaló la mitad del dinero",
+      "hook": "¡Mi mejor amigo vendió su bicicleta y me regaló la mitad del dinero!",
+      "ideas": [
+        {"text": "Yo había perdido la mía en una apuesta tonta y no quería contarle nada a mi mamá.", "visual": "screen", "label": "Perdí mi bici", "key": "Sin contarle"},
+        {"text": "Él me vio triste y no dijo nada; a los dos días apareció con la mitad del dinero justo.", "visual": "chip", "label": "Sin decir nada", "key": "La mitad"},
+        {"text": "Cuando fui a su casa, su hermano me contó que esa bici era el último regalo de su papá.", "visual": "heart", "label": "La bici era un regalo", "key": "Su papá"}
+      ],
+      "closing": "Le devolví el dinero y le compré su bici de vuelta con mi primer sueldo. Sígueme para más historias."
+    },
+    {
+      "id": "el-ascensor-del-septimo",
+      "category": "misterio",
+      "subject": "El ascensor del séptimo",
+      "title": "El ascensor de mi edificio se detenía solo en el séptimo piso",
+      "hook": "¡El ascensor de mi edificio se detenía solo en el séptimo piso todas las noches!",
+      "ideas": [
+        {"text": "Vivía en el tercero, pero cada medianoche la máquina paraba en el séptimo y abría las puertas.", "visual": "screen", "label": "Paraba en el séptimo", "key": "Medianoche"},
+        {"text": "El portero juraba que ese departamento estaba vacío desde hacía muchos años.", "visual": "clock", "label": "Estaba vacío", "key": "Hacía años"},
+        {"text": "Una noche subí por fin y encontré a un anciano con un grabador viejo: grababa cuentos para su nieto.", "visual": "heart", "label": "Un cuento grabado", "key": "Su nieto"}
+      ],
+      "closing": "Me pidió que lo visitara cada semana y hoy es mi mejor amigo. Sígueme para más historias."
     }
   ]
 }

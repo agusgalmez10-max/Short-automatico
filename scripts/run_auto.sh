@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Ejecuta "python -m shorts make --auto" sin interfaz, con bloqueo para evitar solapamientos.
+# Ejecuta "python -m shorts make --auto --long" (video largo diario) sin interfaz, con bloqueo.
 # Lo usan cron y systemd; también se puede lanzar a mano.
 set -uo pipefail
 
@@ -31,8 +31,8 @@ if command -v flock >/dev/null 2>&1; then
   fi
 fi
 
-echo "=== $(date -Is) inicio make --auto (usuario $(id -un), $PY) ===" >> "$LOG"
-"$PY" -m shorts make --auto >> "$LOG" 2>&1
+echo "=== $(date -Is) inicio make --auto --long (usuario $(id -un), $PY) ===" >> "$LOG"
+"$PY" -m shorts make --auto --long >> "$LOG" 2>&1
 code=$?
 if [ "$code" -eq 0 ]; then
   echo "=== $(date -Is) fin OK ===" >> "$LOG"

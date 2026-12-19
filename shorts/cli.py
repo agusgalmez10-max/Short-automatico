@@ -53,6 +53,7 @@ def build_parser() -> argparse.ArgumentParser:
     group.add_argument("--auto", action="store_true", help="Elige el tema automáticamente con rotación sin repeticiones.")
     group.add_argument("--topic", metavar="ID_O_FRASE", help="ID del banco de temas o una frase libre (usa plantillas locales).")
     p_make.add_argument("--provider", choices=["auto", "local"], default="auto", help="Guion: 'auto' usa el LLM gratuito si está configurado; si no, plantillas locales.")
+    p_make.add_argument("--long", action="store_true", help="Genera el video largo diario (14-20 min): compilado de historias del banco con el stickman Nico.")
     p_make.add_argument("--publish", action="store_true", help="Tras generar y verificar el MP4, lo publica en YouTube.")
     p_make.add_argument("--visibility", choices=["public", "private", "unlisted"], default=None, help="Visibilidad en YouTube (por defecto SHORTS_YT_VISIBILITY o public).")
     p_make.add_argument("--publish-at", metavar="ISO8601", default=None, help="Programa la publicación (ISO 8601 con zona horaria, p. ej. 2026-12-20T15:00:00Z). Se sube como private con publishAt.")
@@ -84,11 +85,17 @@ def build_parser() -> argparse.ArgumentParser:
 def _cmd_make(args: argparse.Namespace) -> int:
     settings = Settings.from_env()
     log = setup_logging(settings, verbose=getattr(args, "verbose", False))
-    from .pipeline import make_video
+    from .pipeline import make_long_video, make_video
 
-    log.info("Comando: make %s", "--auto" if args.auto else f"--topic {args.topic!r}")
+    log.info("Comando: make %s%s", "--auto" if args.auto else f"--topic {args.topic!r}", " --long" if getattr(args, "long", False) else "")
+    if getattr(args, "long", False) and not args.auto:
+        print("ERROR: --long se usa con --auto (el compilado elige las historias del banco).", file=sys.stderr)
+        return 2
     try:
-        result = make_video(settings, auto=bool(args.auto), topic_arg=args.topic, provider=args.provider, logger=log)
+        if getattr(args, "long", False):
+            result = make_long_video(settings, logger=log)
+        else:
+            result = make_video(settings, auto=bool(args.auto), topic_arg=args.topic, provider=args.provider, logger=log)
     except KeyboardInterrupt:
         print("Interrumpido por el usuario.", file=sys.stderr)
         return 130
@@ -100,7 +107,10 @@ def _cmd_make(args: argparse.Namespace) -> int:
     print("\nVideo generado y verificado:")
     print(f"  Título:   {result['title']}")
     print(f"  Tema:     {result['topic']} ({result['entry']['topic_id']})")
-    print(f"  Duración: {s['duration_seconds']:.2f} s | {s['width']}x{s['height']} | {s['fps']:.0f} fps | {s['video_codec']} + {s['audio_codec']}")
+    if s["duration_seconds"] >= 120:
+        print(f"  Duración: {s['duration_seconds']:.2f} s ({s['duration_seconds'] / 60.0:.2f} min) | {s['width']}x{s['height']} | {s['fps']:.0f} fps | {s['video_codec']} + {s['audio_codec']}")
+    else:
+        print(f"  Duración: {s['duration_seconds']:.2f} s | {s['width']}x{s['height']} | {s['fps']:.0f} fps | {s['video_codec']} + {s['audio_codec']}")
     print(f"  Archivo:  {result['video_path']}")
     print(f"  Carpeta:  {result['run_dir']}")
     if args.publish:

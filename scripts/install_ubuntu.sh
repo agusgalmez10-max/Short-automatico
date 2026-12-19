@@ -79,10 +79,10 @@ Instalación terminada.
 
 Siguientes pasos:
   1) Revisa la configuración (marca y LLM gratuito opcional):  nano "$ROOT/.env"
-  2) Genera un video de prueba:
-       cd "$ROOT" && .venv/bin/python -m shorts make --auto
-  3) Programa 2 videos automáticos al día (hora local del servidor, formato 24 h):
-       sudo bash "$ROOT/scripts/install_systemd.sh" 08:00 20:00
-     o usa cron: copia las dos líneas de deploy/cron/shorts.cron.example en "crontab -e".
+  2) Genera un video largo de prueba (14-20 min):
+       cd "$ROOT" && .venv/bin/python -m shorts make --auto --long
+  3) Programa el video largo diario (hora local del servidor, formato 24 h; por defecto 17:00):
+       sudo bash "$ROOT/scripts/install_systemd.sh" 17:00
+     o usa cron: copia la línea de deploy/cron/shorts.cron.example en "crontab -e".
   4) Revisa los resultados en "$ROOT/output" y "$ROOT/state/history.json".
 EOF

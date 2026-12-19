@@ -23,6 +23,7 @@ class TimedScene:
     audio_end: float
     lead: float
     tail: float
+    title: str = ""
 
     @property
     def end(self) -> float:
@@ -42,6 +43,7 @@ class TimedScene:
             "visual": self.visual,
             "label": self.label,
             "key": self.key,
+            "title": self.title,
             "audio_path": audio,
             "audio_duration": round(self.audio_duration, 3),
             "duration": round(self.duration, 3),
@@ -126,6 +128,7 @@ def build_timeline(
                 visual=str(getattr(line, "visual", "screen")),
                 label=str(getattr(line, "label", "")),
                 key=str(getattr(line, "key", "")),
+                title=str(getattr(line, "title", "") or ""),
                 audio_path=Path(path),
                 audio_duration=audio_dur,
                 duration=quantized,
