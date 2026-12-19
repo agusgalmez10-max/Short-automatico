@@ -1,0 +1,31 @@
+# Secretos: nunca subas .env ni claves
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Entornos y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Binarios y modelos descargados (se recrean con scripts/setup.sh)
+.tools/
+models/
+assets/fonts/*.ttf
+
+# Artefactos de ejecución
+output/*
+!output/.gitkeep
+# state/ SÍ se versiona: guarda historial, rotación de temas y registro de publicados
+# para que GitHub Actions no repita tema ni video entre ejecuciones.
+logs/*
+!logs/.gitkeep
+*.part
+*.tmp

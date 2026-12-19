@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "description": "Plantillas editables para temas libres (--topic 'frase libre') y respaldo del generador local. Usa {tema} y {Tema} como marcadores. Cada opción es un guion completo.",
+  "custom": [
+    {
+      "title": "{Tema}: lo que debes saber",
+      "hook": "¿Alguna vez te has preguntado por {tema}? Hoy lo miramos con ojos de científico.",
+      "ideas": [
+        {"text": "Todo empieza con una buena pregunta: ¿qué sabemos sobre {tema} y cómo lo sabemos?", "visual": "telescope", "label": "Empecemos por preguntar", "key": "¿Qué sabemos?"},
+        {"text": "La ciencia avanza observando, comparando y comprobando cada explicación.", "visual": "orbit", "label": "Observar y comprobar", "key": "Método"},
+        {"text": "Y cuando entendemos cómo funciona, también entendemos por qué vale la pena cuidarlo.", "visual": "screen", "label": "Entender para valorar", "key": "Entender"}
+      ],
+      "closing": "Eso es {tema} en menos de un minuto. Sígueme para más curiosidades."
+    },
+    {
+      "title": "¿Cuánto sabes de {tema}?",
+      "hook": "{Tema} parece un tema complicado, pero hoy lo vas a entender en segundos.",
+      "ideas": [
+        {"text": "Empieza por lo básico: todo fenómeno tiene una causa y un efecto que podemos observar.", "visual": "robot", "label": "Causa y efecto", "key": "Observa"},
+        {"text": "Los científicos hacen preguntas, prueban ideas y comparan resultados con cuidado.", "visual": "scale", "label": "Probar y comparar", "key": "Prueba"},
+        {"text": "Así, poco a poco, lo que parecía un misterio se convierte en conocimiento útil.", "visual": "rocket", "label": "Del misterio al saber", "key": "Conocimiento"}
+      ],
+      "closing": "Sigue explorando: {tema} guarda más de lo que parece. Sígueme para más."
+    },
+    {
+      "title": "{Tema} en menos de un minuto",
+      "hook": "Hay algo sobre {tema} que casi nadie te cuenta. Te lo explico rápido.",
+      "ideas": [
+        {"text": "Primero, aleja las ideas falsas: una buena explicación se apoya en pruebas.", "visual": "blackhole", "label": "Adiós a los mitos", "key": "Pruebas"},
+        {"text": "Segundo, mira el contexto: nada ocurre aislado, todo forma parte de un sistema.", "visual": "satellite", "label": "Todo está conectado", "key": "Contexto"},
+        {"text": "Tercero, pregúntate cómo lo sabemos y qué falta todavía por descubrir.", "visual": "telescope", "label": "Sigue preguntando", "key": "¿Cómo lo sabemos?"}
+      ],
+      "closing": "Eso es {tema} en pocas palabras. Sígueme para más curiosidades."
+    }
+  ]
+}

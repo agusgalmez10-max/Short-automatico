@@ -1,0 +1,286 @@
+"""Metadatos de YouTube: título con #Shorts, descripción, tags, programación y cuerpo de la API."""
+from __future__ import annotations
+
+import re
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any
+
+from .base import PublishConfigError, PublishMetadata
+
+CATEGORY_ID = "28"  # Science & Technology
+YOUTUBE_TITLE_MAX = 100
+YOUTUBE_DESCRIPTION_MAX = 5000
+YOUTUBE_TAGS_MAX_CHARS = 500
+DEFAULT_VISIBILITY = "public"
+ALLOWED_VISIBILITIES = ("public", "private", "unlisted")
+
+CATEGORY_NAMES = {
+    "astronomia": "Astronomía",
+    "ciencia": "Ciencia",
+    "tecnologia": "Tecnología",
+    "curiosidades": "Curiosidades",
+    "personalizado": "Ciencia",
+}
+
+HASHTAGS_BY_CATEGORY: dict[str, list[str]] = {
+    "astronomia": ["#Shorts", "#Astronomía", "#Espacio", "#Ciencia"],
+    "ciencia": ["#Shorts", "#Ciencia", "#Curiosidades", "#CienciaEnEspañol"],
+    "tecnologia": ["#Shorts", "#Tecnología", "#Ciencia", "#Innovación"],
+    "curiosidades": ["#Shorts", "#Curiosidades", "#Ciencia", "#DatosCuriosos"],
+    "personalizado": ["#Shorts", "#Ciencia", "#Curiosidades", "#AprendeEnCorto"],
+}
+
+BASE_TAGS = ["Shorts", "ciencia", "educación", "español latino", "aprende en corto"]
+
+TAGS_BY_CATEGORY: dict[str, list[str]] = {
+    "astronomia": ["astronomía", "espacio", "universo", "planetas"],
+    "ciencia": ["ciencia", "curiosidades científicas", "divulgación"],
+    "tecnologia": ["tecnología", "innovación", "divulgación tecnológica"],
+    "curiosidades": ["curiosidades", "datos curiosos", "sabías que"],
+    "personalizado": ["divulgación", "curiosidades"],
+}
+
+
+def _clean_text(value: Any) -> str:
+    return re.sub(r"\s+", " ", str(value or "")).strip()
+
+
+def build_youtube_title(raw_title: Any, *, max_length: int = YOUTUBE_TITLE_MAX, hashtag: str = "#Shorts") -> str:
+    """Crea un título <= 100 caracteres que termina con #Shorts (sin duplicar el hashtag)."""
+    title = _clean_text(raw_title).replace("<", "").replace(">", "").strip("\"'")
+    if not title:
+        title = "Short de ciencia"
+    hashtag = hashtag if hashtag.startswith("#") else f"#{hashtag}"
+    match = re.search(r"#shorts\b", title, flags=re.IGNORECASE)
+    if match:
+        # Ya tiene #Shorts: si sobra longitud, recorta solo la parte anterior.
+        before = title[: match.start()].rstrip(" -–—,;:")
+        after = title[match.end() :].strip()
+        core = f"{before} {hashtag}" + (f" {after}" if after else "")
+        if len(core) <= max_length:
+            return core.strip()
+        room = max_length - len(hashtag) - 1
+        return f"{before[:room].rstrip(' -–—,;:')} {hashtag}".strip()
+    suffix = f" {hashtag}"
+    room = max_length - len(suffix)
+    if len(title) > room:
+        cut = title[:room].rstrip()
+        if " " in cut:
+            candidate = cut.rsplit(" ", 1)[0].rstrip(" -–—,;:")
+            if len(candidate) >= room * 0.6:
+                cut = candidate
+        title = cut.rstrip(" -–—,;:")
+    return f"{title}{suffix}".strip()[:max_length]
+
+
+def normalize_publish_at(value: str | None, *, now: datetime | None = None) -> str | None:
+    """Valida una hora ISO 8601 con zona horaria, futura, y la normaliza a UTC (Z)."""
+    if value is None:
+        return None
+    text = str(value).strip()
+    if not text:
+        return None
+    iso = text[:-1] + "+00:00" if text[-1] in ("Z", "z") else text
+    try:
+        parsed = datetime.fromisoformat(iso)
+    except ValueError as exc:
+        raise PublishConfigError(
+            f"publish_at inválido ('{text}'). Usa ISO 8601 con zona horaria, por ejemplo 2026-12-20T15:00:00Z o 2026-12-20T09:00:00-06:00."
+        ) from exc
+    if parsed.tzinfo is None or parsed.utcoffset() is None:
+        raise PublishConfigError(
+            f"publish_at ('{text}') debe incluir zona horaria (Z o -06:00), por ejemplo 2026-12-20T15:00:00Z."
+        )
+    current = now or datetime.now(timezone.utc)
+    if current.tzinfo is None:
+        current = current.replace(tzinfo=timezone.utc)
+    utc = parsed.astimezone(timezone.utc)
+    if utc <= current + timedelta(seconds=60):
+        raise PublishConfigError(
+            f"publish_at ('{text}') debe ser una hora futura. Ahora (UTC): {current.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}."
+        )
+    return utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def shorts_url(video_id: str) -> str:
+    return f"https://youtube.com/shorts/{video_id}"
+
+
+def _sanitize_tags(candidates: list[str]) -> list[str]:
+    seen: set[str] = set()
+    tags: list[str] = []
+    total = 0
+    for raw in candidates:
+        tag = _clean_text(raw).replace(",", " ").replace('"', "").strip()
+        if not tag:
+            continue
+        key = tag.casefold()
+        if key in seen:
+            continue
+        extra = len(tag) + (1 if tags else 0)
+        if total + extra > YOUTUBE_TAGS_MAX_CHARS - 5 or len(tags) >= 15:
+            break
+        seen.add(key)
+        tags.append(tag[:100])
+        total += extra
+    return tags
+
+
+def build_publish_metadata(
+    script: dict[str, Any],
+    topic: dict[str, Any] | None,
+    *,
+    visibility: str = DEFAULT_VISIBILITY,
+    publish_at: str | None = None,
+    brand: str = "Bit Curioso",
+    now: datetime | None = None,
+) -> PublishMetadata:
+    """Construye los metadatos de YouTube a partir del guion y el tema."""
+    topic = topic or {}
+    visibility = (visibility or DEFAULT_VISIBILITY).strip().lower()
+    if visibility not in ALLOWED_VISIBILITIES:
+        raise PublishConfigError(
+            f"Visibilidad inválida: '{visibility}'. Valores permitidos: {', '.join(ALLOWED_VISIBILITIES)}."
+        )
+    publish_at_utc = normalize_publish_at(publish_at, now=now)
+    # YouTube exige privacyStatus=private cuando se programa publishAt.
+    effective_privacy = "private" if publish_at_utc else visibility
+
+    category = str(script.get("category") or topic.get("category") or "personalizado")
+    category_label = CATEGORY_NAMES.get(category, category.title())
+    base_title = script.get("title") or topic.get("title") or topic.get("subject") or "Short de ciencia"
+    title = build_youtube_title(base_title)
+
+    hashtags = list(HASHTAGS_BY_CATEGORY.get(category, HASHTAGS_BY_CATEGORY["personalizado"]))
+    if "#Shorts" not in hashtags:
+        hashtags.insert(0, "#Shorts")
+
+    summary = _clean_text(script.get("full_text"))
+    if not summary:
+        ideas = script.get("ideas") or []
+        idea_texts = [i.get("text", "") if isinstance(i, dict) else str(i) for i in ideas]
+        summary = _clean_text(" ".join([script.get("hook", ""), *idea_texts, script.get("closing", "")]))
+
+    topic_title = _clean_text(topic.get("title") or script.get("topic") or title)
+    description_parts: list[str] = []
+    if summary:
+        description_parts.append(summary)
+        description_parts.append("")
+    description_parts.append(f"Tema: {topic_title}")
+    description_parts.append("Voz: Piper TTS en español latino (es-419). Música: CC0 1.0, sintetizada por código.")
+    description_parts.append("")
+    description_parts.append(" ".join(hashtags))
+    description = "\n".join(description_parts).strip()[:YOUTUBE_DESCRIPTION_MAX]
+
+    subject = _clean_text(topic.get("subject"))
+    candidates = [*hashtags, *BASE_TAGS, brand, subject, category_label, *TAGS_BY_CATEGORY.get(category, [])]
+    # Quita el '#' de los hashtags para usarlos como tags normales.
+    candidates = [c.lstrip("#") if c.startswith("#") else c for c in candidates]
+    tags = _sanitize_tags(candidates)
+
+    return PublishMetadata(
+        title=title,
+        description=description,
+        tags=tags,
+        category_id=CATEGORY_ID,
+        privacy_status=effective_privacy,
+        made_for_kids=False,
+        language="es-419",
+        default_audio_language="es-419",
+        notify_subscribers=True,
+        publish_at=publish_at_utc,
+    )
+
+
+def metadata_to_api_body(metadata: PublishMetadata) -> dict[str, Any]:
+    """Cuerpo JSON de videos.insert (part=snippet,status)."""
+    status: dict[str, Any] = {
+        "privacyStatus": metadata.privacy_status,
+        "selfDeclaredMadeForKids": bool(metadata.made_for_kids),
+    }
+    if metadata.publish_at:
+        status["publishAt"] = metadata.publish_at
+    return {
+        "snippet": {
+            "title": metadata.title,
+            "description": metadata.description,
+            "tags": list(metadata.tags),
+            "categoryId": metadata.category_id,
+            "defaultLanguage": metadata.language,
+            "defaultAudioLanguage": metadata.default_audio_language,
+        },
+        "status": status,
+    }
+
+
+def load_run_context(video_path: Path | str) -> dict[str, Any]:
+    """Busca guion/tema/manifiesto junto al MP4. Si no existen, deriva metadatos mínimos del nombre."""
+    path = Path(video_path).expanduser().resolve()
+    parent = path.parent
+    manifest: dict[str, Any] | None = None
+    script_doc: dict[str, Any] | None = None
+    for name in ("manifest.json", "guion.json"):
+        candidate = parent / name
+        if candidate.is_file():
+            try:
+                import json
+
+                data = json.loads(candidate.read_text(encoding="utf-8"))
+            except Exception:
+                data = None
+            if isinstance(data, dict):
+                if name == "manifest.json":
+                    manifest = data
+                else:
+                    script_doc = data
+    script: dict[str, Any] | None = None
+    topic: dict[str, Any] = {}
+    run_id: str | None = None
+    if manifest:
+        if isinstance(manifest.get("script"), dict):
+            script = manifest["script"]
+        if isinstance(manifest.get("topic"), dict):
+            topic = manifest["topic"]
+        run_id = manifest.get("run_id")
+    if script is None and script_doc:
+        if isinstance(script_doc.get("script"), dict):
+            script = script_doc["script"]
+        if not topic and isinstance(script_doc.get("topic"), dict):
+            topic = script_doc["topic"]
+    if script is None:
+        from ..utils import slugify
+
+        stem = re.sub(r"^\d{4}-\d{2}-\d{2}[_-]", "", path.stem)
+        readable = re.sub(r"[-_]+", " ", stem).strip().title() or "Short de ciencia"
+        script = {
+            "topic_id": topic.get("id") or f"video-{slugify(stem)}",
+            "title": readable,
+            "category": topic.get("category") or "personalizado",
+            "hook": "",
+            "ideas": [],
+            "closing": "",
+            "full_text": "",
+        }
+    if not topic:
+        topic = {
+            "id": script.get("topic_id") or f"video-{path.stem}",
+            "title": script.get("topic") or script.get("title") or path.stem,
+            "subject": script.get("topic") or script.get("title") or path.stem,
+            "category": script.get("category") or "personalizado",
+        }
+    return {
+        "video_path": str(path),
+        "run_dir": str(parent),
+        "run_id": run_id or parent.name or path.stem,
+        "script": script,
+        "topic": topic,
+        "manifest": manifest,
+    }
+
+
+__all__ = [
+    "CATEGORY_ID", "ALLOWED_VISIBILITIES", "HASHTAGS_BY_CATEGORY", "YOUTUBE_TITLE_MAX",
+    "build_youtube_title", "normalize_publish_at", "shorts_url", "build_publish_metadata",
+    "metadata_to_api_body", "load_run_context",
+]

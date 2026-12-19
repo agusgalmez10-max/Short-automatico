@@ -1,0 +1,7 @@
+# FASE 1: todas las dependencias son gratuitas y de código abierto.
+# FFmpeg/ffprobe NO se instalan con pip: usa scripts/setup.sh o apt (ver README).
+pillow>=10.0
+numpy>=1.26
+piper-tts>=1.2.0
+# Solo para ejecutar las pruebas:
+pytest>=8.0

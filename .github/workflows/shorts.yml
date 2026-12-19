@@ -1,0 +1,111 @@
+name: Shorts automaticos (generar y publicar)
+
+# Horas configurables: edita el cron (UTC) o programa desde la pestana Actions con "Run workflow".
+# Por defecto: todos los dias a las 11:00 y 23:00 UTC.
+on:
+  schedule:
+    - cron: "0 11,23 * * *"
+  workflow_dispatch:
+    inputs:
+      visibility:
+        description: "Visibilidad en YouTube (vacio = variable SHORTS_YT_VISIBILITY del repo o public)"
+        required: false
+        default: ""
+        type: choice
+        options:
+          - ""
+          - public
+          - private
+          - unlisted
+      publish_at:
+        description: "Hora programada ISO 8601 con zona horaria (vacio = sin programar; p. ej. 2026-12-20T15:00:00Z)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shorts-automaticos
+  cancel-in-progress: false
+
+jobs:
+  short:
+    name: Generar y publicar Short
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    env:
+      PYTHONUNBUFFERED: "1"
+      SHORTS_BRAND: ${{ vars.SHORTS_BRAND || 'Bit Curioso' }}
+      SHORTS_YT_VISIBILITY: ${{ inputs.visibility || vars.SHORTS_YT_VISIBILITY || 'public' }}
+      SHORTS_YT_PUBLISH_AT: ${{ inputs.publish_at || vars.SHORTS_YT_PUBLISH_AT || '' }}
+      GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+      GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Instalar Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Instalar FFmpeg del sistema
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg
+
+      - name: Instalar dependencias de Python
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Cachear la voz Piper
+        uses: actions/cache@v4
+        with:
+          path: models/piper
+          key: piper-es_MX-claude-high-v1
+
+      - name: Descargar voz Piper y fuentes OFL
+        run: bash scripts/setup.sh
+
+      - name: Diagnostico del entorno
+        run: python -m shorts doctor
+
+      - name: Generar y publicar el Short
+        run: python -m shorts make --auto --publish
+
+      - name: Guardar el MP4 como artefacto (1 dia)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: short-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            output/**/*.mp4
+            output/**/manifest.json
+            output/**/guion.json
+            output/**/subtitles.srt
+          retention-days: 1
+          if-no-files-found: ignore
+
+      - name: Persistir state/ en el repositorio (historial, temas, publicados)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A state/
+          if git diff --cached --quiet; then
+            echo "state/ no tiene cambios que guardar."
+            exit 0
+          fi
+          git commit -m "chore: actualizar estado de Shorts [skip ci]"
+          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,12 @@
+[Unit]
+Description=Genera un Short de Bit Curioso a las __TIME__ (hora local)
+
+[Timer]
+# Hora local del servidor. Cambiala ejecutando de nuevo scripts/install_systemd.sh HH:MM HH:MM.
+OnCalendar=*-*-* __TIME__:00
+Persistent=true
+RandomizedDelaySec=90
+Unit=shorts-make.service
+
+[Install]
+WantedBy=timers.target

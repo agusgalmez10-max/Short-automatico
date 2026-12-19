@@ -1,0 +1,318 @@
+{
+  "version": 1,
+  "description": "Banco local de temas. Edita los textos libremente; cada idea necesita text, visual, label y key. Los números se escriben con letras para que la voz los pronuncie bien.",
+  "topics": [
+    {
+      "id": "venus-dia-largo",
+      "category": "astronomia",
+      "subject": "Venus",
+      "title": "Venus: ¡un día dura más que un año!",
+      "hook": "¿Sabías que en Venus un día dura más que un año?",
+      "ideas": [
+        {"text": "Venus gira muy despacio sobre sí mismo: tarda doscientos cuarenta y tres días terrestres en dar una vuelta.", "visual": "orbit", "label": "Gira muy despacio", "key": "243 días"},
+        {"text": "En cambio, alrededor del Sol se mueve más rápido: completa su órbita en doscientos veinticinco días.", "visual": "planets", "label": "Una órbita más corta", "key": "225 días"},
+        {"text": "Además, es el planeta más caliente: su atmósfera atrapa el calor como un invernadero.", "visual": "scale", "label": "El planeta más caliente", "key": "464 °C"}
+      ],
+      "closing": "Un lugar fascinante, ¿no crees? Sígueme para más curiosidades del universo."
+    },
+    {
+      "id": "luna-se-aleja",
+      "category": "astronomia",
+      "subject": "La Luna",
+      "title": "La Luna se aleja de nosotros",
+      "hook": "¿Sabías que la Luna se aleja de la Tierra cada año?",
+      "ideas": [
+        {"text": "Cada año, la Luna se aleja unos tres coma ocho centímetros de nuestro planeta.", "visual": "telescope", "label": "Se aleja muy despacio", "key": "3,8 cm al año"},
+        {"text": "Es tan lento que no se nota durante una vida humana, pero se puede medir con láseres.", "visual": "scale", "label": "Casi imperceptible", "key": "Cada año"},
+        {"text": "La causa está en las mareas: el océano se abulta y empuja a la Luna poco a poco.", "visual": "orbit", "label": "Culpa de las mareas", "key": "Mareas"}
+      ],
+      "closing": "Increíble, ¿verdad? Sígueme para seguir mirando el cielo."
+    },
+    {
+      "id": "agujero-negro",
+      "category": "astronomia",
+      "subject": "Los agujeros negros",
+      "title": "¿Qué hay dentro de un agujero negro?",
+      "hook": "¿Qué pasaría si te acercaras demasiado a un agujero negro?",
+      "ideas": [
+        {"text": "Un agujero negro es una región donde la gravedad es tan intensa que ni la luz puede escapar.", "visual": "blackhole", "label": "Ni la luz se escapa", "key": "Gravedad extrema"},
+        {"text": "Su borde se llama horizonte de eventos: allí el tiempo parece frenarse visto desde fuera.", "visual": "clock", "label": "El tiempo se frena", "key": "Horizonte"},
+        {"text": "No son aspiradoras cósmicas: solo atraen con fuerza lo que pasa muy cerca.", "visual": "orbit", "label": "No son aspiradoras", "key": "Muy cerca"}
+      ],
+      "closing": "Impresionante, ¿no? Sígueme para más misterios del universo."
+    },
+    {
+      "id": "ano-luz",
+      "category": "astronomia",
+      "subject": "El año luz",
+      "title": "Un año luz no mide tiempo",
+      "hook": "¿Cuánto mide un año luz? ¡No es tiempo, es distancia!",
+      "ideas": [
+        {"text": "Un año luz es lo que recorre la luz en un año: unos nueve billones y medio de kilómetros.", "visual": "rocket", "label": "Una distancia enorme", "key": "9,5 billones km"},
+        {"text": "La luz del Sol tarda unos ocho minutos en llegar a la Tierra.", "visual": "scale", "label": "Del Sol a la Tierra", "key": "8 minutos"},
+        {"text": "La estrella más cercana, Próxima Centauri, está a poco más de cuatro años luz.", "visual": "telescope", "label": "Nuestra vecina más cercana", "key": "4,2 años luz"}
+      ],
+      "closing": "Mirar el cielo es mirar el pasado. Sígueme para más curiosidades."
+    },
+    {
+      "id": "saturno-flota",
+      "category": "astronomia",
+      "subject": "Saturno",
+      "title": "Saturno flotaría en una bañera",
+      "hook": "¿Sabías que Saturno podría flotar en una bañera gigante?",
+      "ideas": [
+        {"text": "Saturno es el planeta menos denso del Sistema Solar: pesa menos que un volumen igual de agua.", "visual": "scale", "label": "Menos denso que el agua", "key": "0,69 g/cm³"},
+        {"text": "Por eso, si existiera una bañera lo bastante grande, Saturno flotaría.", "visual": "float", "label": "Flotaría como un corcho", "key": "Flota"},
+        {"text": "Sus anillos no son sólidos: son miles de millones de fragmentos de hielo y roca.", "visual": "planets", "label": "Anillos de hielo y roca", "key": "Miles de millones"}
+      ],
+      "closing": "El Sistema Solar nunca deja de sorprendernos. Sígueme para más datos."
+    },
+    {
+      "id": "via-lactea",
+      "category": "astronomia",
+      "subject": "La Vía Láctea",
+      "title": "Nuestra galaxia en números",
+      "hook": "¿Sabes cuántas estrellas tiene nuestra galaxia?",
+      "ideas": [
+        {"text": "La Vía Láctea es una enorme espiral de estrellas, gas y polvo.", "visual": "orbit", "label": "Nuestra galaxia espiral", "key": "Vía Láctea"},
+        {"text": "Los astrónomos estiman que contiene entre cien mil y cuatrocientos mil millones de estrellas.", "visual": "scale", "label": "Un número gigantesco", "key": "100 a 400 mil millones"},
+        {"text": "El Sol es solo una de ellas y tarda unos doscientos treinta millones de años en dar una vuelta.", "visual": "clock", "label": "Una vuelta muy lenta", "key": "230 millones de años"}
+      ],
+      "closing": "Y todo eso gira en silencio sobre nosotros. Sígueme para más astronomía."
+    },
+    {
+      "id": "pulpos-tres-corazones",
+      "category": "ciencia",
+      "subject": "Los pulpos",
+      "title": "Los pulpos tienen tres corazones",
+      "hook": "¿Sabías que los pulpos tienen tres corazones?",
+      "ideas": [
+        {"text": "Dos corazones envían sangre a las branquias y el tercero la reparte por el resto del cuerpo.", "visual": "heart", "label": "Tres corazones", "key": "3 corazones"},
+        {"text": "Su sangre es azul porque usa hemocianina, una proteína con cobre en lugar de hierro.", "visual": "screen", "label": "Sangre azul", "key": "Cobre"},
+        {"text": "Además, cambian de color y textura en segundos para esconderse de sus depredadores.", "visual": "wave", "label": "Camuflaje instantáneo", "key": "Segundos"}
+      ],
+      "closing": "La naturaleza es más rara de lo que imaginas. Sígueme para más ciencia."
+    },
+    {
+      "id": "efecto-mpemba",
+      "category": "ciencia",
+      "subject": "El efecto Mpemba",
+      "title": "¿Agua caliente que se congela antes?",
+      "hook": "¿Sabías que el agua caliente puede congelarse antes que la fría?",
+      "ideas": [
+        {"text": "En ciertas condiciones, el agua caliente se congela antes. Es el efecto Mpemba.", "visual": "screen", "label": "El efecto Mpemba", "key": "Mpemba"},
+        {"text": "No ocurre siempre: depende del recipiente, de las impurezas y de cómo se enfría.", "visual": "clock", "label": "Depende de muchos factores", "key": "¿Siempre?"},
+        {"text": "Los científicos siguen estudiando por qué sucede y todavía no hay una explicación aceptada por todos.", "visual": "scale", "label": "Un misterio abierto", "key": "En estudio"}
+      ],
+      "closing": "La ciencia también se hace con preguntas sin respuesta. Sígueme para más."
+    },
+    {
+      "id": "bacterias-cuerpo",
+      "category": "ciencia",
+      "subject": "Las bacterias del cuerpo",
+      "title": "¿Más bacterias que células propias?",
+      "hook": "¿Sabías que compartes tu cuerpo con billones de bacterias?",
+      "ideas": [
+        {"text": "En tu cuerpo viven unas treinta y ocho billones de bacterias, entre ellas muchas beneficiosas.", "visual": "scale", "label": "Inquilinas invisibles", "key": "38 billones"},
+        {"text": "Su número es parecido al de tus células humanas, aunque cada bacteria es mucho más pequeña.", "visual": "screen", "label": "Un número parecido", "key": "1 a 1"},
+        {"text": "Muchas te ayudan a digerir alimentos, producir vitaminas y defenderte de microbios dañinos.", "visual": "heart", "label": "Te ayudan a vivir", "key": "Aliadas"}
+      ],
+      "closing": "No estás solo: eres todo un ecosistema. Sígueme para más curiosidades."
+    },
+    {
+      "id": "electricidad-cuerpo",
+      "category": "ciencia",
+      "subject": "La electricidad del cuerpo",
+      "title": "Tu cuerpo produce electricidad",
+      "hook": "¿Sabías que tu cuerpo produce electricidad todo el tiempo?",
+      "ideas": [
+        {"text": "Cada una de tus células mueve pequeñas cargas eléctricas a través de su membrana.", "visual": "battery", "label": "Células con carga", "key": "Electricidad"},
+        {"text": "Tus nervios y músculos usan esos impulsos para enviar señales y moverte.", "visual": "chip", "label": "Señales por todo el cuerpo", "key": "Impulsos"},
+        {"text": "Tu cerebro genera electricidad suficiente para encender un foco led de bajo consumo.", "visual": "screen", "label": "Un cerebro que ilumina", "key": "Foco LED"}
+      ],
+      "closing": "La electricidad no solo está en los enchufes. Sígueme para más ciencia."
+    },
+    {
+      "id": "sonido-espacio",
+      "category": "ciencia",
+      "subject": "El sonido en el espacio",
+      "title": "¿Se oye algo en el espacio?",
+      "hook": "En el espacio nadie puede oírte gritar. ¿Pero por qué?",
+      "ideas": [
+        {"text": "El sonido necesita un medio material, como el aire o el agua, para viajar.", "visual": "wave", "label": "Sin medio, no hay sonido", "key": "Ondas"},
+        {"text": "En el vacío del espacio casi no hay partículas capaces de vibrar y transmitir esa vibración.", "visual": "screen", "label": "Casi vacío absoluto", "key": "Vacío"},
+        {"text": "Por eso, las ondas sonoras no se propagan por el espacio: no hay quién las transporte.", "visual": "satellite", "label": "Silencio cósmico", "key": "Sin sonido"}
+      ],
+      "closing": "Las naves usan radios, porque las ondas de radio sí viajan. Sígueme para más."
+    },
+    {
+      "id": "hielo-flota",
+      "category": "ciencia",
+      "subject": "El hielo",
+      "title": "¿Por qué flota el hielo?",
+      "hook": "¿Por qué el hielo flota en un vaso de agua?",
+      "ideas": [
+        {"text": "Cuando el agua se congela, sus moléculas se ordenan formando una red con pequeños huecos.", "visual": "screen", "label": "Moléculas en orden", "key": "Cristal"},
+        {"text": "Esa red ocupa más espacio, por eso el hielo es menos denso que el agua líquida.", "visual": "scale", "label": "Ocupa más espacio", "key": "Menos denso"},
+        {"text": "El hielo flota y forma una capa que protege del frío a los seres vivos del agua.", "visual": "float", "label": "Una capa protectora", "key": "Flota"}
+      ],
+      "closing": "Un detalle simple que hace posible la vida en lagos helados. Sígueme para más."
+    },
+    {
+      "id": "internet-submarino",
+      "category": "tecnologia",
+      "subject": "Internet bajo el mar",
+      "title": "Internet viaja por el fondo del mar",
+      "hook": "¿Sabías que casi todo internet viaja por el fondo del mar?",
+      "ideas": [
+        {"text": "Cerca del noventa y nueve por ciento de los datos entre continentes viaja por cables submarinos.", "visual": "cable", "label": "Cables bajo el océano", "key": "99 %"},
+        {"text": "Son cables de fibra óptica, parecidos a una manguera gruesa, tendidos en el fondo marino.", "visual": "wave", "label": "Fibra óptica", "key": "Luz"},
+        {"text": "La fibra óptica transmite datos como pulsos de luz que viajan a gran velocidad.", "visual": "satellite", "label": "Datos como luz", "key": "Pulsos de luz"}
+      ],
+      "closing": "Cada mensaje que envías cruza océanos. Sígueme para más tecnología."
+    },
+    {
+      "id": "wifi-ondas",
+      "category": "tecnologia",
+      "subject": "El wifi",
+      "title": "El wifi son ondas invisibles",
+      "hook": "¿Sabes qué ocurre cuando tu teléfono se conecta al wifi?",
+      "ideas": [
+        {"text": "Tu módem convierte los datos en ondas de radio y las envía por el aire.", "visual": "wave", "label": "Datos convertidos en ondas", "key": "Ondas de radio"},
+        {"text": "Tu teléfono capta esas ondas y las vuelve a convertir en información.", "visual": "screen", "label": "Viaje de ida y vuelta", "key": "Módem y móvil"},
+        {"text": "Funciona en bandas que se pueden usar sin licencia, por eso es tan común en casa.", "visual": "robot", "label": "Disponible para todos", "key": "Sin licencia"}
+      ],
+      "closing": "La próxima vez que uses wifi, mira lo que no se ve. Sígueme para más tecnología."
+    },
+    {
+      "id": "ia-aprende",
+      "category": "tecnologia",
+      "subject": "La inteligencia artificial",
+      "title": "¿Cómo aprende una inteligencia artificial?",
+      "hook": "¿Cómo aprende una inteligencia artificial sin que nadie le enseñe reglas?",
+      "ideas": [
+        {"text": "Estos sistemas aprenden a partir de grandes cantidades de ejemplos, no de reglas escritas a mano.", "visual": "robot", "label": "Aprende con ejemplos", "key": "Datos"},
+        {"text": "Durante el entrenamiento ajustan millones de valores internos para reducir sus errores.", "visual": "chip", "label": "Ajusta y corrige", "key": "Entrenamiento"},
+        {"text": "No piensan como nosotros: encuentran patrones en los datos y los usan para predecir.", "visual": "screen", "label": "Patrones, no conciencia", "key": "Patrones"}
+      ],
+      "closing": "Entender cómo funcionan te ayuda a usarlas mejor. Sígueme para más tecnología."
+    },
+    {
+      "id": "gps-einstein",
+      "category": "tecnologia",
+      "subject": "El GPS y Einstein",
+      "title": "Tu GPS le debe todo a Einstein",
+      "hook": "¿Sabías que tu GPS no funcionaría sin la teoría de la relatividad?",
+      "ideas": [
+        {"text": "Los satélites del GPS llevan a bordo relojes atómicos extraordinariamente precisos.", "visual": "satellite", "label": "Relojes en órbita", "key": "Reloj atómico"},
+        {"text": "Sus relojes avanzan de forma distinta que los nuestros por la gravedad y la velocidad.", "visual": "clock", "label": "El tiempo no es igual en todos lados", "key": "Relojes distintos"},
+        {"text": "Sin corregir esa diferencia, tu posición se desviaría varios kilómetros cada día.", "visual": "screen", "label": "Un error de kilómetros", "key": "Corrección"}
+      ],
+      "closing": "La relatividad de Einstein está más cerca de lo que crees. Sígueme para más ciencia."
+    },
+    {
+      "id": "baterias-litio",
+      "category": "tecnologia",
+      "subject": "Las baterías de litio",
+      "title": "¿Por qué envejecen las baterías de litio?",
+      "hook": "¿Por qué tu batería dura cada vez menos con los años?",
+      "ideas": [
+        {"text": "Las baterías de litio guardan energía moviendo iones de litio entre dos electrodos.", "visual": "battery", "label": "Iones que van y vienen", "key": "Iones de litio"},
+        {"text": "Con cada carga y descarga, algunos materiales se desgastan poco a poco y pierden eficiencia.", "visual": "chip", "label": "Desgaste invisible", "key": "Ciclos"},
+        {"text": "Por eso pierden capacidad con el tiempo, aunque las cuidemos bien.", "visual": "scale", "label": "Menos capacidad", "key": "Con los años"}
+      ],
+      "closing": "Cuidar la batería empieza por entender cómo funciona. Sígueme para más tecnología."
+    },
+    {
+      "id": "pantallas-oled",
+      "category": "tecnologia",
+      "subject": "Las pantallas OLED",
+      "title": "¿Por qué las pantallas OLED son tan delgadas?",
+      "hook": "¿Sabes por qué las pantallas OLED pueden ser tan delgadas?",
+      "ideas": [
+        {"text": "En una pantalla OLED, cada píxel produce su propia luz.", "visual": "screen", "label": "Cada píxel brilla solo", "key": "OLED"},
+        {"text": "Como no necesita una lámpara detrás, la pantalla puede ser muy delgada y flexible.", "visual": "scale", "label": "Sin lámpara detrás", "key": "Muy delgada"},
+        {"text": "Además, cada píxel puede apagarse por completo y los negros se ven más profundos.", "visual": "chip", "label": "Negros de verdad", "key": "Se apaga"}
+      ],
+      "closing": "La tecnología que usas cada día esconde mucha ciencia. Sígueme para más."
+    },
+    {
+      "id": "risa-contagiosa",
+      "category": "curiosidades",
+      "subject": "La risa",
+      "title": "La risa sí es contagiosa",
+      "hook": "¿Por qué a veces reímos solo porque otra persona ríe?",
+      "ideas": [
+        {"text": "Cuando oímos una risa, nuestro cerebro activa zonas relacionadas con el movimiento y las emociones.", "visual": "wave", "label": "El cerebro imita", "key": "Neuronas"},
+        {"text": "Por eso muchas veces sonreímos o reímos sin darnos cuenta.", "visual": "screen", "label": "Sin darnos cuenta", "key": "Contagio"},
+        {"text": "Y reír con otras personas fortalece los lazos sociales y nos hace sentir mejor.", "visual": "heart", "label": "Reír nos une", "key": "Lazos"}
+      ],
+      "closing": "Así que compartir una risa también es cuidar a los demás. Sígueme para más curiosidades."
+    },
+    {
+      "id": "bostezos-contagiosos",
+      "category": "curiosidades",
+      "subject": "Los bostezos",
+      "title": "¿Por qué se contagian los bostezos?",
+      "hook": "¿Sabías que los bostezos también se contagian?",
+      "ideas": [
+        {"text": "Los bostezos son contagiosos sobre todo entre personas cercanas y con las que convivimos.", "visual": "heart", "label": "Cerca de quien aprecias", "key": "Empatía"},
+        {"text": "Una explicación habla de empatía: nuestro cerebro imita gestos de quienes nos rodean.", "visual": "robot", "label": "El cerebro imita", "key": "Imitación"},
+        {"text": "Otra idea es que ayudan a estirar los músculos de la mandíbula y a regular la temperatura del cerebro.", "visual": "clock", "label": "Estirar y refrescar", "key": "Temperatura"}
+      ],
+      "closing": "Si tienes ganas de bostezar ahora, ya sabes por qué. Sígueme para más curiosidades."
+    },
+    {
+      "id": "dedos-arrugados",
+      "category": "curiosidades",
+      "subject": "Los dedos arrugados",
+      "title": "¿Por qué se arrugan los dedos en el agua?",
+      "hook": "¿Por qué se arrugan tus dedos cuando pasas mucho tiempo en el agua?",
+      "ideas": [
+        {"text": "No es solo por absorber líquido: es una reacción del sistema nervioso.", "visual": "chip", "label": "Una orden del cerebro", "key": "Nervios"},
+        {"text": "Las arrugas aparecen porque los vasos sanguíneos se estrechan bajo la piel.", "visual": "wave", "label": "Vasos que se estrechan", "key": "Arrugas"},
+        {"text": "Una idea es que mejoran el agarre en superficies mojadas, como los surcos de una llanta.", "visual": "scale", "label": "Mejor agarre en mojado", "key": "Agarre"}
+      ],
+      "closing": "Tu cuerpo tiene respuestas sorprendentes hasta en los detalles pequeños. Sígueme para más."
+    },
+    {
+      "id": "hipo",
+      "category": "curiosidades",
+      "subject": "El hipo",
+      "title": "¿Para qué sirve el hipo?",
+      "hook": "¿Alguna vez te has preguntado para qué sirve el hipo?",
+      "ideas": [
+        {"text": "El hipo ocurre cuando el diafragma se contrae de golpe y las cuerdas vocales se cierran.", "visual": "wave", "label": "Un tirón del diafragma", "key": "Contracción"},
+        {"text": "Casi siempre desaparece solo en pocos minutos y no deja ninguna consecuencia.", "visual": "clock", "label": "Suele irse pronto", "key": "Minutos"},
+        {"text": "Los científicos aún debaten su función; una idea es que ayuda a expulsar aire del estómago.", "visual": "screen", "label": "Un misterio pequeño", "key": "En debate"}
+      ],
+      "closing": "La ciencia también estudia las cosas más cotidianas. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-sonamos",
+      "category": "curiosidades",
+      "subject": "Los sueños",
+      "title": "¿Por qué soñamos mientras dormimos?",
+      "hook": "¿Por qué soñamos cuando dormimos?",
+      "ideas": [
+        {"text": "Soñamos sobre todo durante una fase del sueño llamada REM, cuando los ojos se mueven rápido.", "visual": "clock", "label": "La fase REM", "key": "Sueño REM"},
+        {"text": "En esa fase el cerebro está muy activo, casi como si estuviera despierto, mientras el cuerpo apenas se mueve.", "visual": "screen", "label": "Un cerebro despierto", "key": "Muy activo"},
+        {"text": "Una idea es que los sueños ayudan a procesar recuerdos y emociones.", "visual": "heart", "label": "Ordenar lo vivido", "key": "Recuerdos"}
+      ],
+      "closing": "Aunque aún quedan misterios, dormir bien sigue siendo clave para el cerebro. Sígueme para más curiosidades."
+    },
+    {
+      "id": "huellas-dactilares",
+      "category": "curiosidades",
+      "subject": "Las huellas dactilares",
+      "title": "Tus huellas son únicas en el mundo",
+      "hook": "¿Sabías que tus huellas dactilares son únicas?",
+      "ideas": [
+        {"text": "Tus huellas dactilares se forman antes de nacer y te acompañan durante toda la vida.", "visual": "screen", "label": "Antes de nacer", "key": "Únicas"},
+        {"text": "Incluso los gemelos idénticos, que comparten casi todo, tienen huellas dactilares distintas.", "visual": "dna", "label": "Ni los gemelos coinciden", "key": "Gemelos"},
+        {"text": "Los científicos creen que ayudan a aumentar la sensibilidad al tacto y a sujetar mejor los objetos.", "visual": "scale", "label": "Más tacto y agarre", "key": "Tacto"}
+      ],
+      "closing": "Llevas contigo tu propia firma en las manos. Sígueme para más curiosidades."
+    }
+  ]
+}
