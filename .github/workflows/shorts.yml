@@ -70,7 +70,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: models/piper
-          key: piper-es_MX-claude-high-v1
+          key: piper-es_MX-ald-medium-v1
 
       - name: Descargar voz Piper y fuentes OFL
         run: bash scripts/setup.sh

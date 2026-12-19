@@ -7,7 +7,7 @@ import shutil
 from pathlib import Path
 from typing import Any
 
-from . import __version__
+from . import __version__, alex
 from .audio import build_voice_track, mix_audio
 from .config import Settings
 from .history import HistoryStore
@@ -281,12 +281,18 @@ def make_video(
             }
         )
         history.upsert(entry)
+        art_images = alex.scene_images(settings, topic.id, len(timeline.scenes))
         manifest = {
             "app_version": __version__,
             "run_id": run_id,
             "finished_at": finished,
             "mode": mode,
             "video": {"file": video_name, "path": str(final_path), "verification": summary},
+            "art": {
+                "character": alex.NARRATOR,
+                "mode": "alex" if art_images else "2d",
+                "images": [_rel(settings, path) for path in art_images.values()],
+            },
             "topic": topic.to_dict(),
             "script": script.to_dict(),
             "timeline": timeline_doc,

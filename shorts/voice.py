@@ -33,7 +33,7 @@ def wav_params(path: Path | str) -> tuple[int, int, int]:
 
 
 class PiperVoice:
-    """Envoltorio delgado sobre `python -m piper` con la voz es_MX-claude-high (es-419)."""
+    """Envoltorio delgado sobre `python -m piper` con una voz Piper fija en es-419 (por defecto la de Alex: es_MX-ald-medium)."""
 
     engine = "piper-tts"
 
@@ -117,7 +117,7 @@ class PiperVoice:
             "model": str(self.model_path),
             "voice": self.voice_name,
             "language": "es-MX (es-419)",
-            "license": "Piper TTS (GPL-3.0-or-later); modelo es_MX-claude-high (dataset 'claude', licencia Apache-2.0 según MODEL_CARD)",
+            "license": f"Piper TTS (GPL-3.0-or-later); modelo {self.voice_name} (voz fija; ver MODEL_CARD en models/piper)",
         }
 
 

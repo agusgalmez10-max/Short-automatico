@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "cycle": 1,
+  "used_in_cycle": [
+    "jefe-no-sabia-quien-era",
+    "mi-novia-y-mi-auto-viejo"
+  ],
+  "history": {
+    "jefe-no-sabia-quien-era": {
+      "uses": 2,
+      "last_used": "2026-12-19T08:26:23+00:00",
+      "cycle": 1
+    },
+    "mi-novia-y-mi-auto-viejo": {
+      "uses": 1,
+      "last_used": "2026-12-19T08:27:40+00:00",
+      "cycle": 1
+    }
+  }
+}

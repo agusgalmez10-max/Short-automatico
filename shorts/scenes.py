@@ -23,6 +23,16 @@ FONT_NAMES = {
 }
 
 
+def _cover(img: Image.Image, target_w: int, target_h: int) -> Image.Image:
+    """Escala y recorta la imagen para cubrir exactamente target_w x target_h sin deformarla."""
+    scale = max(target_w / img.width, target_h / img.height)
+    new_w = max(target_w, int(round(img.width * scale)))
+    new_h = max(target_h, int(round(img.height * scale)))
+    resized = img.resize((new_w, new_h), Image.Resampling.LANCZOS)
+    left, top = (new_w - target_w) // 2, (new_h - target_h) // 2
+    return resized.crop((left, top, left + target_w, top + target_h))
+
+
 def _seg(d: ImageDraw.ImageDraw, p1: tuple[float, float], p2: tuple[float, float], width: float, color: Any, edge: int = 7) -> None:
     """Segmento grueso con contorno oscuro y extremos redondeados."""
     if edge:
@@ -107,6 +117,7 @@ class ScenePainter:
         total_scenes: int,
         seed: int = 0,
         is_custom_idea_index: int = 0,
+        image_path: Path | str | None = None,
     ) -> None:
         self.scene = scene
         self.title = title
@@ -128,8 +139,8 @@ class ScenePainter:
         self.title_lines: list[str] = []
         if scene.kind == "hook":
             self.title_font, self.title_lines = fit_lines(
-                title, self.fonts_dir / FONT_NAMES["display"], max_width=960, max_lines=3,
-                sizes=[142, 130, 118, 108, 98, 90, 82, 74], max_chars=68,
+                title, self.fonts_dir / FONT_NAMES["display"], max_width=960, max_lines=4,
+                sizes=[142, 130, 118, 108, 98, 90, 82, 74, 68, 62], max_chars=96,
             )
         self.heading_font = None
         self.heading_lines: list[str] = []
@@ -138,6 +149,12 @@ class ScenePainter:
                 str(scene.label or title), self.fonts_dir / FONT_NAMES["black"], max_width=940, max_lines=2,
                 sizes=[74, 68, 62, 56, 50, 45, 40], max_chars=64,
             )
+
+        # Arte de Alex: si hay imagen para esta escena, se usa a pantalla completa.
+        self.image: Image.Image | None = None
+        if image_path is not None and Path(image_path).is_file():
+            with Image.open(image_path) as src:
+                self.image = _cover(src.convert("RGB"), int(round(W * 1.12)), int(round(H * 1.12)))
 
     def font(self, kind: str, size: int) -> Any:
         key = (kind, int(size))
@@ -149,6 +166,10 @@ class ScenePainter:
     # Composición
     # ------------------------------------------------------------------ #
     def render(self, t: float) -> Image.Image:
+        if self.image is not None:
+            frame = self._render_image(t)
+            self._draw_chrome(ImageDraw.Draw(frame))
+            return frame
         frame = self.background.copy()
         d = ImageDraw.Draw(frame)
         draw_twinkle_stars(d, self.stars, t, self.theme)
@@ -160,6 +181,50 @@ class ScenePainter:
             self._draw_idea(d, frame, t)
         self._draw_chrome(d)
         return frame
+
+    def _render_image(self, t: float) -> Image.Image:
+        """Escena con Alex: imagen a pantalla completa con zoom y paneo suave (estilo Ken Burns)."""
+        base = self.image
+        assert base is not None
+        p = clamp(t / max(self.dur, 0.1))
+        zoom = 1.0 + 0.08 * ease_in_out(p)
+        vw, vh = base.width / zoom, base.height / zoom
+        direction = 1.0 if self.scene.index % 2 == 0 else -1.0
+        cx = base.width / 2.0 + direction * (p - 0.5) * (base.width - vw) * 0.9
+        cy = base.height / 2.0 + (p - 0.5) * (base.height - vh) * 0.3
+        left = max(0.0, min(base.width - vw, cx - vw / 2.0))
+        top = max(0.0, min(base.height - vh, cy - vh / 2.0))
+        frame = base.crop((left, top, left + vw, top + vh)).resize((W, H), Image.Resampling.BILINEAR)
+        d = ImageDraw.Draw(frame)
+        if self.scene.kind == "hook":
+            self._draw_overlay_title(d, t)
+        elif self.scene.kind == "outro":
+            self._draw_overlay_outro(d, t)
+        return frame
+
+    def _draw_overlay_title(self, d: ImageDraw.ImageDraw, t: float) -> None:
+        progress = ease_out_cubic(t / 0.45)
+        top = 170 - (1 - progress) * 70
+        fill = mix(self.theme["top"], self.accent, 0.25 + 0.75 * progress)
+        draw_text_lines(
+            d, self.title_lines, self.title_font, cx=W / 2, top=top,
+            line_height=self.title_font.size * 1.02, fill=fill, stroke_width=11, shadow=(6, 9),
+        )
+
+    def _draw_overlay_outro(self, d: ImageDraw.ImageDraw, t: float) -> None:
+        title_font = self.font("display", 176)
+        draw_text_lines(
+            d, ["¡SÍGUEME!"], title_font, cx=W / 2, top=150, line_height=158,
+            fill=self.accent, stroke_width=13, shadow=(7, 10),
+        )
+        draw_pill(
+            d, W / 2, 392, "MÁS HISTORIAS CADA DÍA", self.font("black", 41), fill=self.accent2, fg=INK,
+            pad_x=32, pad_y=13, outline=INK, outline_width=4,
+        )
+        for i in range(5):
+            sx = 250 + i * 142 + 30 * math.sin(t * 1.3 + i * 1.9)
+            sy = 540 + 36 * math.sin(t * 1.7 + i * 2.3)
+            draw_star_at(d, sx, sy, 12 + 4 * pulse(t * 2.4 + i), mix(self.accent2, WHITE, 0.35))
 
     def _draw_chrome(self, d: ImageDraw.ImageDraw) -> None:
         brand_text = self.brand.upper()
@@ -298,7 +363,7 @@ class ScenePainter:
         )
         sub_font = self.font("black", 41)
         draw_pill(
-            d, W / 2, 405, "MÁS CURIOSIDADES CADA DÍA", sub_font, fill=th["accent2"], fg=INK,
+            d, W / 2, 405, "MÁS HISTORIAS CADA DÍA", sub_font, fill=th["accent2"], fg=INK,
             pad_x=32, pad_y=13, outline=INK, outline_width=4,
         )
 

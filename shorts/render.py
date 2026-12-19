@@ -11,6 +11,7 @@ from typing import Any, Sequence
 
 from PIL import Image, ImageDraw
 
+from . import alex
 from .art import H, IDEA_THEME_ORDER, INK, THEMES, W, WHITE, ease_in_out, fit_lines, load_font, mix
 from .scenes import FONT_NAMES, ScenePainter
 from .subtitles import active_cue
@@ -125,6 +126,7 @@ class VideoRenderer:
         title: str,
         cues: Sequence[Any],
         *,
+        art_images: dict[int, Path] | None = None,
         seed: int = 0,
         logger: logging.Logger | None = None,
     ) -> None:
@@ -143,6 +145,7 @@ class VideoRenderer:
                 ScenePainter(
                     scene, title=title, brand=settings.brand, fonts_dir=settings.fonts_dir,
                     theme_name=theme, total_scenes=len(timeline.scenes), seed=seed,
+                    image_path=(art_images or {}).get(scene.index),
                 )
             )
         self.caption = CaptionPainter(settings.fonts_dir, accent=THEMES["cosmos"]["accent"])
@@ -360,7 +363,14 @@ def render_final_video(
 ) -> dict[str, Any]:
     """Renderiza, mezcla, une y verifica el MP4. Reintenta el render si algo falla."""
     log = logger or logging.getLogger("shorts.render")
-    renderer = VideoRenderer(settings, timeline, script.title, cues, seed=seed, logger=log)
+    art_images = alex.scene_images(settings, getattr(script, "topic_id", ""), len(timeline.scenes))
+    if art_images:
+        log.info("Arte: Alex en %d escenas de assets/alex/%s.", len(art_images), script.topic_id)
+    else:
+        log.info("Arte: ilustraciones 2D (no hay imágenes de Alex para esta historia).")
+    renderer = VideoRenderer(
+        settings, timeline, script.title, cues, art_images=art_images, seed=seed, logger=log
+    )
     attempts = max(1, int(settings.retries))
     retry_call(
         lambda: renderer.render_silent(silent_path), attempts=attempts, delay=settings.retry_delay,

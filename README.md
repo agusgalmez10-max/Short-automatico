@@ -1,6 +1,6 @@
 # Bit Curioso Shorts — FASE 1 + FASE 2
 
-Sistema automático que crea Shorts verticales en español latino (`es-419`) con **historias adictivas en primera persona al estilo de «La Historia de Él»**: alguien común cuenta lo que le pasó, con un giro final que sorprende. Hay de todo: trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio. Los **publica de verdad en YouTube** con OAuth 2.0 y la YouTube Data API v3. Incluye un workflow de GitHub Actions para generar y publicar solo, con `schedule` y `workflow_dispatch`.
+Sistema automático que crea Shorts verticales en español latino (`es-419`) con **historias adictivas en primera persona al estilo de «La Historia de Él»**: alguien común cuenta lo que le pasó, con un giro final que sorprende. Hay de todo: trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio. El protagonista fijo es **Alex**, un chico de pelo morocho con rulos que siempre tiene la misma cara, el mismo cuerpo (remera blanca lisa) y la misma voz, pero vive una historia distinta en cada video. Los **publica de verdad en YouTube** con OAuth 2.0 y la YouTube Data API v3. Incluye un workflow de GitHub Actions para generar y publicar solo, con `schedule` y `workflow_dispatch`.
 
 - Formato de salida: **MP4 vertical 1080x1920, 30 fps, H.264 (yuv420p) + AAC estéreo 48 kHz**, de **20 a 40 segundos**. El formato vertical ya cumple para Shorts.
 - Sin APIs de pago ni créditos de prueba. La generación funciona sin conexión una vez instalados los recursos; la publicación solo necesita las credenciales OAuth.
@@ -12,13 +12,13 @@ Sistema automático que crea Shorts verticales en español latino (`es-419`) con
 |---|---|
 | Historia automática con banco local y rotación sin repeticiones (24 historias en 8 categorías) | Hecho (`shorts/data/topics.json`, estado en `state/topics.json`) |
 | Guion original de 20–40 s en primera persona (gancho, 3–4 ideas, giro final) | Hecho: banco de historias + plantillas locales editables + LLM gratuito opcional por `.env` |
-| Animaciones 2D por código con stickman, voz Piper `es_MX-claude-high`, subtítulos quemados, música CC0 y render verificado | Hecho (FASE 1) |
+| Personaje fijo **Alex** en estilo animado 3D (imágenes en `assets/alex/`), voz Piper `es_MX-ald-medium` (masculina, es-419), subtítulos quemados, música CC0 y render verificado | Hecho (FASE 1); las historias sin imágenes de Alex usan las animaciones 2D por código con stickman |
 | **Publicación real en YouTube** (OAuth 2.0 + Data API v3, REST propio sin SDK de Google) | Hecho: `shorts/publish/`; comando `python -m shorts publish --video ...` y `make --auto --publish` |
 | Dedupe por hash SHA-256 del MP4 y por tema/ID ya publicado; reintentos sin volver a subir | Hecho: `state/published.json`, `state/publish_inflight.json` y `state/history.json` |
 | Reintentos con backoff (5xx, 429, cuota, red) y mensajes claros si faltan variables | Hecho |
 | Verificación con `videos.list` (procesando / privado / oculto / publicado / fallido) | Hecho y registrado en el historial |
 | Workflow de GitHub Actions (`schedule` + `workflow_dispatch`, artefacto 1 día, `state/` persistente) | Hecho: `.github/workflows/shorts.yml` |
-| Pruebas | `pytest`: **64 pasan, 2 omitidas** (end-to-end lento y prueba real de YouTube, ambas opcionales) |
+| Pruebas | `pytest`: **67 pasan, 2 omitidas** (end-to-end lento y prueba real de YouTube, ambas opcionales) |
 
 ## 2. Estructura del proyecto
 
@@ -36,6 +36,7 @@ Sistema automático que crea Shorts verticales en español latino (`es-419`) con
 │   ├── doctor.py                # diagnóstico del entorno y de la configuración de publicación
 │   ├── topics.py, script.py, voice.py, subtitles.py, timeline.py
 │   ├── music.py, audio.py, art.py, scenes.py, render.py
+│   ├── alex.py                  # personaje Alex: aspecto fijo y búsqueda de sus imágenes por historia
 │   ├── history.py               # state/history.json
 │   ├── pipeline.py              # orquestador de generación
 │   ├── publish/
@@ -54,7 +55,9 @@ Sistema automático que crea Shorts verticales en español latino (`es-419`) con
 ├── deploy/systemd/, deploy/cron/
 ├── tests/                       # unitarias + end-to-end y publicación real opcionales
 ├── assets/fonts/                # Bangers y Lato (OFL); se descargan con setup.sh
-├── models/piper/                # voz es_MX-claude-high.onnx (+ .json y MODEL_CARD)
+├── assets/alex/                 # Alex: alex_base.png, character.json y una carpeta por historia
+│   └── <topic_id>/escena_01.png, escena_02.png, ...  # gancho, ideas y cierre en orden
+├── models/piper/                # voz es_MX-ald-medium.onnx (+ .json y MODEL_CARD); no se versiona
 ├── state/                       # SÍ se versiona: history.json, topics.json, published.json, publish_inflight.json
 ├── output/                      # videos generados (ignorado por git)
 ├── logs/                        # shorts.log (ignorado por git)
@@ -81,9 +84,17 @@ cp .env.example .env
 python -m shorts doctor
 ```
 
-`scripts/setup.sh` descarga las fuentes OFL (Google Fonts), la voz `es_MX-claude-high` (Piper, `es-419`, desde Hugging Face) y, solo si no hay FFmpeg del sistema, un FFmpeg estático para `x86_64`/`aarch64`. En GitHub Actions el job instala FFmpeg con `apt-get` e invoca `bash scripts/setup.sh` después de cachear `models/piper`.
+`scripts/setup.sh` descarga las fuentes OFL (Google Fonts), la voz `es_MX-ald-medium` (Piper, `es-419`, desde Hugging Face) y, solo si no hay FFmpeg del sistema, un FFmpeg estático para `x86_64`/`aarch64`. En GitHub Actions el job instala FFmpeg con `apt-get` e invoca `bash scripts/setup.sh` después de cachear `models/piper`.
 
-**Voz:** Piper TTS (`piper-tts`, GPL-3.0-or-later) con el modelo libre `es_MX-claude-high` (Apache-2.0 según su `MODEL_CARD`). No se usa `edge-tts` ni servicios externos de voz. Si la voz falla, el pipeline falla de forma clara y no genera audio falso.
+**Voz:** Piper TTS (`piper-tts`, GPL-3.0-or-later) con el modelo libre `es_MX-ald-medium` (voz masculina joven, dataset `Aldo`, licencia Unlicense según su `MODEL_CARD`). Es siempre la misma voz para Alex. No se usa `edge-tts` ni servicios externos de voz. Si la voz falla, el pipeline falla de forma clara y no genera audio falso.
+
+### Personaje Alex (arte de las historias)
+
+- `assets/alex/alex_base.png` es la referencia del personaje (pelo morocho con rulos, cara, cuerpo y remera blanca) y `assets/alex/character.json` guarda su descripción fija.
+- Cada historia puede tener su arte en `assets/alex/<topic_id>/`: `escena_01.png` (gancho), `escena_02.png` ... (una por idea) y la última (cierre), siempre en 9:16 y con la misma cara, pelo y remera de la referencia.
+- Si están todas las imágenes de la historia, el render las usa a pantalla completa con zoom y paneo suave, el título arriba en el gancho y «¡SÍGUEME!» en el cierre; los subtítulos y la voz son los mismos de siempre.
+- Si la historia no tiene imágenes (por ejemplo un tema libre o una historia nueva del banco), el render usa las ilustraciones 2D por código sin fallar.
+- Historias con arte de Alex listo: `jefe-no-sabia-quien-era` y `mi-novia-y-mi-auto-viejo` (cada una con 5 escenas).
 
 ## 4. Uso de la CLI
 
@@ -279,8 +290,13 @@ output/AAAA-MM-DD_slug/
 ## 10. Video de muestra (FASE 1)
 
 ```text
-output/2026-12-19_hipo/2026-12-19_hipo.mp4
+output/2026-12-19_jefe-no-sabia-quien-era/2026-12-19_jefe-no-sabia-quien-era.mp4
+output/2026-12-19_mi-novia-y-mi-auto-viejo/2026-12-19_mi-novia-y-mi-auto-viejo.mp4
 ```
+
+Muestras nuevas con **Alex** (arte 3D del personaje, voz `es_MX-ald-medium`): `jefe-no-sabia-quien-era` — «Mi jefe me despidió frente a todos, pero no sabía quién era mi abuela»: **33.50 s**, 1080x1920, 30 fps, H.264 + AAC, imagen de Alex en las 5 escenas; `mi-novia-y-mi-auto-viejo` — «Mi novia se burló de mi auto viejo frente a todos sus amigos»: **32.87 s**, igual formato y arte. Los MP4 locales no se versionan (los crea el pipeline o el workflow).
+
+Muestra anterior (datos curiosos, arte 2D):
 
 Muestras de la versión anterior (datos curiosos): tema `hipo` — «¿Para qué sirve el hipo?»: **29.87 s**, **1080x1920**, **30 fps**, H.264 High/yuv420p + AAC LC estéreo 48 kHz, 3.94 MB, volumen medio **-14.8 dB**, 21 subtítulos. También se generaron `output/2026-12-19_venus-dia-largo/` (32.53 s) y `output/2026-12-19_la-fotosintesis/` (30.67 s). Esos MP4 locales no se versionan (los crea el pipeline o el workflow).
 
@@ -295,7 +311,8 @@ Muestras de la versión anterior (datos curiosos): tema `hipo` — «¿Para qué
 - **Estilo de las historias:** el banco tiene 24 relatos originales en primera persona con giro final, de 8 categorías (trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio). No se copian guiones ni personajes de otros canales. Si activas el LLM, revisa que el guion mantenga la primera persona, el giro y la invitación a seguir.
 - **Temas libres:** las plantillas de historia son genéricas; para relatos más ricos hace falta el LLM opcional.
 - **Duración:** guiones de 52–100 palabras; fuera de 20–40 s se alarga el cierre, se acelera la voz (hasta 1,35x) o se falla con mensaje claro.
-- **Voz y música:** una sola voz sintética y una pista CC0 sencilla y repetitiva pensada como fondo.
+- **Voz y música:** una sola voz sintética fija (la de Alex) y una pista CC0 sencilla y repetitiva pensada como fondo.
+- **Alex:** las imágenes son de estilo animado 3D y se generaron con IA para este proyecto; el personaje mantiene cara, pelo, remera y voz, pero el arte de cada historia se prepara una vez y no se dibuja solo. Las historias nuevas del banco o los temas libres usan el arte 2D hasta que se les agregue su carpeta en `assets/alex/`. La ropa de Alex es siempre la misma remera blanca (solo cambia el escenario y la expresión).
 - **Rendimiento:** render en un proceso y un núcleo (~35–60 s por video en 2 OCPU).
 - **`batch` y estado:** no hay bloqueo dentro del pipeline (sí en `run_auto.sh` con `flock` y en Actions con `concurrency`); no lances dos `make`/`publish` manuales simultáneos sobre el mismo `state/`.
 - **LLM externo:** latencia, cuota y calidad dependen del proveedor; revisa los datos de un guion generado por LLM antes de publicar.
@@ -321,7 +338,8 @@ Muestras de la versión anterior (datos curiosos): tema `hipo` — «¿Para qué
 
 - Código del proyecto: creado para esta entrega.
 - Fuentes **Bangers** y **Lato**: SIL Open Font License 1.1.
-- **Piper TTS**: GPL-3.0-or-later; modelo `es_MX-claude-high`: Apache-2.0 según su `MODEL_CARD`.
+- **Piper TTS**: GPL-3.0-or-later; modelo `es_MX-ald-medium`: Unlicense según su `MODEL_CARD`.
+- **Imágenes de Alex** (`assets/alex/`): generadas con IA para este proyecto; detalle en `MUSIC_LICENSES.md`.
 - **FFmpeg**: software libre (paquete de Ubuntu o compilación estática GPL).
 - **Música**: CC0 1.0, generada por código; detalle en `MUSIC_LICENSES.md`.
 - **YouTube Data API v3 / OAuth 2.0**: se usan según sus términos; las credenciales son del dueño del canal y no se guardan en el repositorio.

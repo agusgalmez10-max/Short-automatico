@@ -188,7 +188,8 @@ class OpenAICompatibleGenerator:
     def _prompt(self, topic: Topic) -> tuple[str, str]:
         system = (
             "Eres guionista de Shorts de historias en primera persona al estilo de 'La Historia de Él': relatos "
-            "adictivos, cotidianos, con un giro final que sorprende. Escribes en español latino (es-419), claro y directo. "
+            "adictivos, cotidianos, con un giro final que sorprende. El narrador se llama Alex, un chico de pelo "
+            "morocho y rulos, y cuenta sus propias vivencias. Escribes en español latino (es-419), claro y directo. "
             "Escribes guiones ORIGINALES, sin copiar frases ni personajes de otros canales. "
             "Responde SOLO con un objeto JSON válido, sin markdown."
         )
@@ -196,7 +197,8 @@ class OpenAICompatibleGenerator:
             f"Idea base: {topic.title}\nAsunto: {topic.subject}\nCategoría: {topic.category}\n"
             f"Puntos de apoyo que puedes usar: {topic.hook} {' '.join(i['text'] for i in topic.ideas)} {topic.closing}\n\n"
             "Escribe una historia ORIGINAL en PRIMERA PERSONA de 25 a 35 segundos para un Short vertical, en español latino (es-419).\n"
-            "Estilo: alguien común cuenta en primera persona algo que le pasó, con un conflicto claro y un giro final "
+            "El protagonista y narrador es Alex, un chico común de pelo morocho y rulos; todas las escenas lo muestran a él.\n"
+            "Estilo: Alex cuenta en primera persona algo que le pasó, con un conflicto claro y un giro final "
             "(venganza justa, revelación o emoción) que deje al espectador con ganas de más.\n"
             "Estructura: un gancho inicial que atrape (exclamación o pregunta en primera persona), exactamente 3 ideas "
             "que avancen la historia y un cierre con el giro final y la invitación a seguir (incluye 'Sígueme').\n"

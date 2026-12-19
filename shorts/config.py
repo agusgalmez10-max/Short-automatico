@@ -82,7 +82,7 @@ class Settings:
     ffmpeg: str | None = None
     ffprobe: str | None = None
     piper_model: Path | None = None
-    piper_voice: str = "es_MX-claude-high"
+    piper_voice: str = "es_MX-ald-medium"
     tts_length_scale: float = 1.0
     brand: str = "Bit Curioso"
     width: int = 1080
@@ -144,7 +144,7 @@ class Settings:
             return candidate if candidate.is_absolute() else (base / candidate)
 
         model_value = _env("SHORTS_PIPER_MODEL")
-        model_path = rel(model_value, base / "models" / "piper" / f"{_env('SHORTS_PIPER_VOICE', 'es_MX-claude-high')}.onnx")
+        model_path = rel(model_value, base / "models" / "piper" / f"{_env('SHORTS_PIPER_VOICE', 'es_MX-ald-medium')}.onnx")
         return cls(
             root=base,
             output_dir=rel(_env("SHORTS_OUTPUT_DIR"), base / "output"),
