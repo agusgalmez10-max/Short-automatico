@@ -281,7 +281,7 @@ def make_video(
             }
         )
         history.upsert(entry)
-        art_images = alex.scene_images(settings, topic.id, len(timeline.scenes))
+        art_images, art_mode = alex.images_for_scenes(settings, topic.id, timeline.scenes)
         manifest = {
             "app_version": __version__,
             "run_id": run_id,
@@ -290,7 +290,7 @@ def make_video(
             "video": {"file": video_name, "path": str(final_path), "verification": summary},
             "art": {
                 "character": alex.NARRATOR,
-                "mode": "alex" if art_images else "2d",
+                "mode": art_mode,
                 "images": [_rel(settings, path) for path in art_images.values()],
             },
             "topic": topic.to_dict(),

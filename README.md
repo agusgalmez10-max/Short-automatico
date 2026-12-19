@@ -93,8 +93,8 @@ python -m shorts doctor
 - `assets/alex/alex_base.png` es la referencia del personaje (pelo morocho con rulos, cara, cuerpo y remera blanca) y `assets/alex/character.json` guarda su descripción fija.
 - Cada historia puede tener su arte en `assets/alex/<topic_id>/`: `escena_01.png` (gancho), `escena_02.png` ... (una por idea) y la última (cierre), siempre en 9:16 y con la misma cara, pelo y remera de la referencia.
 - Si están todas las imágenes de la historia, el render las usa a pantalla completa con zoom y paneo suave, el título arriba en el gancho y «¡SÍGUEME!» en el cierre; los subtítulos y la voz son los mismos de siempre.
-- Si la historia no tiene imágenes (por ejemplo un tema libre o una historia nueva del banco), el render usa las ilustraciones 2D por código sin fallar.
-- Historias con arte de Alex listo: `jefe-no-sabia-quien-era` y `mi-novia-y-mi-auto-viejo` (cada una con 5 escenas).
+- **Todos los videos muestran a Alex.** Si una historia o un tema libre no tiene su propia carpeta, se usa el set genérico de Alex en `assets/alex/generico/` (`gancho.png`, `idea_01.png`, `idea_02.png`, `idea_03.png` y `cierre.png`), asignado según el tipo de escena. El dibujo 2D anterior solo quedaría como último respaldo si faltara ese set.
+- Historias con arte propio de Alex listo: `jefe-no-sabia-quien-era` y `mi-novia-y-mi-auto-viejo` (cada una con 5 escenas). Las demás del banco usan el set genérico hasta que se les agregue su carpeta.
 
 ## 4. Uso de la CLI
 
@@ -312,7 +312,7 @@ Muestras de la versión anterior (datos curiosos): tema `hipo` — «¿Para qué
 - **Temas libres:** las plantillas de historia son genéricas; para relatos más ricos hace falta el LLM opcional.
 - **Duración:** guiones de 52–100 palabras; fuera de 20–40 s se alarga el cierre, se acelera la voz (hasta 1,35x) o se falla con mensaje claro.
 - **Voz y música:** una sola voz sintética fija (la de Alex) y una pista CC0 sencilla y repetitiva pensada como fondo.
-- **Alex:** las imágenes son de estilo animado 3D y se generaron con IA para este proyecto; el personaje mantiene cara, pelo, remera y voz, pero el arte de cada historia se prepara una vez y no se dibuja solo. Las historias nuevas del banco o los temas libres usan el arte 2D hasta que se les agregue su carpeta en `assets/alex/`. La ropa de Alex es siempre la misma remera blanca (solo cambia el escenario y la expresión).
+- **Alex:** las imágenes son de estilo animado 3D y se generaron con IA para este proyecto; el personaje mantiene cara, pelo, remera y voz en todos los videos. Las historias sin carpeta propia usan el set genérico de Alex (misma cara y remera, fondo neutro), así que el escenario no coincide con el relato hasta que se les agregue su arte en `assets/alex/<topic_id>/`. La ropa de Alex es siempre la misma remera blanca (solo cambia el escenario y la expresión).
 - **Rendimiento:** render en un proceso y un núcleo (~35–60 s por video en 2 OCPU).
 - **`batch` y estado:** no hay bloqueo dentro del pipeline (sí en `run_auto.sh` con `flock` y en Actions con `concurrency`); no lances dos `make`/`publish` manuales simultáneos sobre el mismo `state/`.
 - **LLM externo:** latencia, cuota y calidad dependen del proveedor; revisa los datos de un guion generado por LLM antes de publicar.

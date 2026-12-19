@@ -4,6 +4,7 @@ from __future__ import annotations
 from pathlib import Path
 from types import SimpleNamespace
 
+import pytest
 from PIL import Image
 
 from shorts import alex
@@ -53,11 +54,34 @@ def test_painter_renders_alex_image_with_motion(tmp_path, settings):
     assert frame_a.tobytes() != frame_b.tobytes()
 
 
+def _scenes(kind_count: int, idea_count: int) -> list[SimpleNamespace]:
+    scenes = [_scene("hook", 0)]
+    scenes += [_scene("idea", i) for i in range(1, idea_count + 1)]
+    scenes.append(_scene("outro", len(scenes)))
+    return scenes[: kind_count]
+
+
 def test_alex_voice_and_bank_art(settings):
     assert settings.piper_voice == "es_MX-ald-medium"
     assert alex.has_character(settings)
     bank = load_bank(settings.topics_path)
-    with_art = [t for t in bank if alex.scene_images(settings, t.id, len(t.ideas) + 2)]
-    assert with_art, "Al menos una historia del banco debe tener sus imágenes de Alex."
-    for topic in with_art:
+    with_own_art = [t for t in bank if alex.scene_images(settings, t.id, len(t.ideas) + 2)]
+    assert with_own_art, "Al menos una historia del banco debe tener sus imágenes propias de Alex."
+    for topic in with_own_art:
         assert len(alex.scene_images(settings, topic.id, len(topic.ideas) + 2)) == len(topic.ideas) + 2
+    # Todas las historias del banco muestran a Alex: arte propio o set genérico.
+    for topic in bank:
+        images, mode = alex.images_for_scenes(settings, topic.id, _scenes(len(topic.ideas) + 2, len(topic.ideas)))
+        assert mode in ("historia", "alex-generico"), topic.id
+        assert set(images) == set(range(len(topic.ideas) + 2)), topic.id
+        assert all(path.is_file() for path in images.values()), topic.id
+
+
+def test_generic_alex_set_covers_any_scene_list(settings):
+    images, mode = alex.images_for_scenes(settings, "historia-sin-arte", _scenes(6, 4))
+    assert mode == "alex-generico"
+    names = [path.name for path in images.values()]
+    assert names[0] == "gancho.png" and names[-1] == "cierre.png"
+    assert names[1:5] == ["idea_01.png", "idea_02.png", "idea_03.png", "idea_01.png"]
+    with pytest.raises(KeyError):
+        images[6]

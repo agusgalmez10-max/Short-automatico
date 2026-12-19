@@ -14,5 +14,6 @@
   ],
   "reference_image": "alex_base.png",
   "scenes_layout": "assets/alex/<topic_id>/escena_01.png (gancho), escena_02.png ... (ideas), ultima escena (cierre). Formato vertical 9:16.",
+  "generic_set": "assets/alex/generico/: gancho.png, idea_01.png, idea_02.png, idea_03.png y cierre.png. Se usa en toda historia o tema libre que no tenga su propia carpeta, para que todos los videos muestren a Alex.",
   "image_prompt_template": "Alex, chico latino de 17 años, pelo morocho con rulos cerrados, ojos marrones grandes, remera blanca lisa, estilo película animada 3D (CGI tipo Pixar), encuadre vertical 9:16, misma cara y mismo cuerpo que la imagen de referencia. Escena: {escena}."
 }

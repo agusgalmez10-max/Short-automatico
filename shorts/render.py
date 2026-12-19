@@ -363,11 +363,13 @@ def render_final_video(
 ) -> dict[str, Any]:
     """Renderiza, mezcla, une y verifica el MP4. Reintenta el render si algo falla."""
     log = logger or logging.getLogger("shorts.render")
-    art_images = alex.scene_images(settings, getattr(script, "topic_id", ""), len(timeline.scenes))
-    if art_images:
+    art_images, art_mode = alex.images_for_scenes(settings, getattr(script, "topic_id", ""), timeline.scenes)
+    if art_mode == "historia":
         log.info("Arte: Alex en %d escenas de assets/alex/%s.", len(art_images), script.topic_id)
+    elif art_mode == "alex-generico":
+        log.info("Arte: Alex con el set genérico en %d escenas (la historia no tiene arte propio).", len(art_images))
     else:
-        log.info("Arte: ilustraciones 2D (no hay imágenes de Alex para esta historia).")
+        log.info("Arte: ilustraciones 2D (faltan las imágenes de Alex).")
     renderer = VideoRenderer(
         settings, timeline, script.title, cues, art_images=art_images, seed=seed, logger=log
     )

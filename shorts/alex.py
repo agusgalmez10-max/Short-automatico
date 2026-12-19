@@ -2,7 +2,8 @@
 
 Cada historia puede tener sus propias imágenes de Alex en `assets/alex/<topic_id>/escena_01.png`,
 `escena_02.png`, ... en el mismo orden que las escenas del guion (gancho, ideas, cierre).
-Si faltan, el render usa las ilustraciones 2D de siempre.
+Si una historia no tiene imágenes propias, se usa el set genérico de Alex (`assets/alex/generico/`):
+`gancho.png`, `idea_01.png` a `idea_03.png` y `cierre.png`. Así todos los videos muestran a Alex.
 """
 from __future__ import annotations
 
@@ -12,6 +13,10 @@ from typing import Any
 NARRATOR = "Alex"
 CHARACTER_SHEET = "alex_base.png"
 SCENE_PREFIX = "escena_"
+GENERIC_DIR = "generico"
+GENERIC_GANCHO = "gancho.png"
+GENERIC_CIERRE = "cierre.png"
+GENERIC_IDEAS = ("idea_01.png", "idea_02.png", "idea_03.png")
 
 # Descripción fija del personaje: se usa para generar todas las imágenes con el mismo aspecto.
 APPEARANCE = (
@@ -55,12 +60,53 @@ def scene_images(settings: Any, topic_id: str, count: int) -> dict[int, Path]:
     return images
 
 
+def generic_dir(settings: Any) -> Path:
+    """Carpeta del set genérico de Alex (se usa cuando la historia no tiene arte propio)."""
+    return alex_root(settings) / GENERIC_DIR
+
+
+def generic_images(settings: Any, scenes: list[Any]) -> dict[int, Path]:
+    """Asigna el set genérico de Alex a cada escena según su tipo (gancho, idea, cierre)."""
+    folder = generic_dir(settings)
+    images: dict[int, Path] = {}
+    idea_number = 0
+    for position, scene in enumerate(scenes):
+        kind = scene.get("kind") if isinstance(scene, dict) else getattr(scene, "kind", "idea")
+        if kind == "hook":
+            path = folder / GENERIC_GANCHO
+        elif kind == "outro":
+            path = folder / GENERIC_CIERRE
+        else:
+            path = folder / GENERIC_IDEAS[idea_number % len(GENERIC_IDEAS)]
+            idea_number += 1
+        if not path.is_file():
+            return {}
+        images[position] = path
+    return images
+
+
+def images_for_scenes(settings: Any, topic_id: str, scenes: list[Any]) -> tuple[dict[int, Path], str]:
+    """Imágenes de Alex para todas las escenas: arte propio de la historia o set genérico.
+
+    Devuelve (mapa índice -> ruta, modo), con modo 'historia', 'alex-generico' o '2d' si no hay arte.
+    """
+    count = len(scenes)
+    specific = scene_images(settings, topic_id, count)
+    if specific:
+        return specific, "historia"
+    generic = generic_images(settings, scenes)
+    if generic:
+        return generic, "alex-generico"
+    return {}, "2d"
+
+
 def has_character(settings: Any) -> bool:
     """True si está la hoja del personaje de Alex en assets/alex."""
     return character_sheet(settings).is_file()
 
 
 __all__ = [
-    "NARRATOR", "APPEARANCE", "CHARACTER_SHEET", "alex_root", "character_sheet",
-    "topic_dir", "scene_file", "scene_images", "has_character",
+    "NARRATOR", "APPEARANCE", "CHARACTER_SHEET", "GENERIC_DIR", "alex_root", "character_sheet",
+    "topic_dir", "scene_file", "scene_images", "generic_dir", "generic_images",
+    "images_for_scenes", "has_character",
 ]

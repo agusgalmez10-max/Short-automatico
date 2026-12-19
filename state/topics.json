@@ -3,7 +3,8 @@
   "cycle": 1,
   "used_in_cycle": [
     "jefe-no-sabia-quien-era",
-    "mi-novia-y-mi-auto-viejo"
+    "mi-novia-y-mi-auto-viejo",
+    "propina-por-error"
   ],
   "history": {
     "jefe-no-sabia-quien-era": {
@@ -14,6 +15,11 @@
     "mi-novia-y-mi-auto-viejo": {
       "uses": 1,
       "last_used": "2026-12-19T08:27:40+00:00",
+      "cycle": 1
+    },
+    "propina-por-error": {
+      "uses": 1,
+      "last_used": "2026-12-19T09:02:15+00:00",
       "cycle": 1
     }
   }
