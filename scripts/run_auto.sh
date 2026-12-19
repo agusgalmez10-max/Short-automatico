@@ -1,7 +1,15 @@
 #!/usr/bin/env bash
-# Ejecuta "python -m shorts make --auto --long" (video largo diario) sin interfaz, con bloqueo.
-# Lo usan cron y systemd; también se puede lanzar a mano.
+# Ejecuta "python -m shorts make --auto" (Short) o "--auto --long" (video largo) sin interfaz,
+# con bloqueo para evitar solapamientos. Lo usan cron y systemd; también se puede lanzar a mano.
+# Uso: scripts/run_auto.sh [short|long]   (por defecto: long)
 set -uo pipefail
+
+MODE="${1:-long}"
+case "$MODE" in
+  short) ARGS="--auto"; WHAT="Short" ;;
+  long)  ARGS="--auto --long"; WHAT="video largo" ;;
+  *) echo "Uso: $0 [short|long]" >&2; exit 2 ;;
+esac
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
@@ -26,17 +34,18 @@ LOCK="$ROOT/logs/run_auto.lock"
 exec 9>"$LOCK"
 if command -v flock >/dev/null 2>&1; then
   if ! flock -n 9; then
-    echo "=== $(date -Is) ya hay otra ejecución en curso; se omite esta ===" >> "$LOG"
+    echo "=== $(date -Is) ya hay otra ejecución en curso; se omite esta ($WHAT) ===" >> "$LOG"
     exit 0
   fi
 fi
 
-echo "=== $(date -Is) inicio make --auto --long (usuario $(id -un), $PY) ===" >> "$LOG"
-"$PY" -m shorts make --auto --long >> "$LOG" 2>&1
+echo "=== $(date -Is) inicio make $ARGS ($WHAT) (usuario $(id -un), $PY) ===" >> "$LOG"
+# shellcheck disable=SC2086  # ARGS se parte a propósito en dos o tres argumentos.
+"$PY" -m shorts make $ARGS >> "$LOG" 2>&1
 code=$?
 if [ "$code" -eq 0 ]; then
-  echo "=== $(date -Is) fin OK ===" >> "$LOG"
+  echo "=== $(date -Is) fin OK ($WHAT) ===" >> "$LOG"
 else
-  echo "=== $(date -Is) fin con ERROR (código $code) ===" >> "$LOG"
+  echo "=== $(date -Is) fin con ERROR (código $code, $WHAT) ===" >> "$LOG"
 fi
 exit "$code"
