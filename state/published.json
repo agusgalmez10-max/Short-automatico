@@ -64,6 +64,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-20T16:52:04+00:00",
       "uploaded_at": "2026-12-20T16:52:04+00:00"
+    },
+    "cb65b2c75acbd1901d3868ba82942ea424b39bf69c70ea2bad77634b08637934": {
+      "sha256": "cb65b2c75acbd1901d3868ba82942ea424b39bf69c70ea2bad77634b08637934",
+      "video_id": "XjN-gto9Q6M",
+      "url": "https://youtube.com/shorts/XjN-gto9Q6M",
+      "topic_id": "nadie-me-invito-a-la-fiesta",
+      "run_id": "2026-12-20_nadie-me-invito-a-la-fiesta",
+      "title": "Nadie me invitó a la fiesta de graduación y me encontraron llorando en el baño #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-20T23:34:25+00:00",
+      "uploaded_at": "2026-12-20T23:34:25+00:00"
     }
   },
   "topics": {
@@ -130,6 +146,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-20T16:52:04+00:00",
       "uploaded_at": "2026-12-20T16:52:04+00:00"
+    },
+    "nadie-me-invito-a-la-fiesta": {
+      "sha256": "cb65b2c75acbd1901d3868ba82942ea424b39bf69c70ea2bad77634b08637934",
+      "video_id": "XjN-gto9Q6M",
+      "url": "https://youtube.com/shorts/XjN-gto9Q6M",
+      "topic_id": "nadie-me-invito-a-la-fiesta",
+      "run_id": "2026-12-20_nadie-me-invito-a-la-fiesta",
+      "title": "Nadie me invitó a la fiesta de graduación y me encontraron llorando en el baño #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-20T23:34:25+00:00",
+      "uploaded_at": "2026-12-20T23:34:25+00:00"
     }
   }
 }

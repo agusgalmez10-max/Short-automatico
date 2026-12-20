@@ -7,7 +7,8 @@
     "mi-mejor-amigo-y-su-bici",
     "mi-amigo-de-la-infancia",
     "jefe-no-sabia-quien-era",
-    "mi-novia-y-mi-auto-viejo"
+    "mi-novia-y-mi-auto-viejo",
+    "nadie-me-invito-a-la-fiesta"
   ],
   "history": {
     "jefe-no-sabia-quien-era": {
@@ -146,9 +147,9 @@
       "cycle": 2
     },
     "nadie-me-invito-a-la-fiesta": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-20T23:34:16+00:00",
+      "cycle": 3
     },
     "mi-abuelo-y-la-silla-vacia": {
       "uses": 2,
