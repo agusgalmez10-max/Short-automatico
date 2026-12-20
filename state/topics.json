@@ -6,7 +6,8 @@
     "jefe-no-sabia-quien-era",
     "mi-novia-y-mi-auto-viejo",
     "el-ascensor-del-septimo",
-    "mi-mejor-amigo-y-su-bici"
+    "mi-mejor-amigo-y-su-bici",
+    "mi-amigo-de-la-infancia"
   ],
   "history": {
     "jefe-no-sabia-quien-era": {
@@ -105,9 +106,9 @@
       "cycle": 1
     },
     "mi-amigo-de-la-infancia": {
-      "uses": 1,
-      "last_used": "2026-12-19T20:49:14+00:00",
-      "cycle": 1
+      "uses": 2,
+      "last_used": "2026-12-20T16:51:55+00:00",
+      "cycle": 2
     },
     "renuncie-por-orgullo": {
       "uses": 1,

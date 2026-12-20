@@ -48,6 +48,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-20T04:27:47+00:00",
       "uploaded_at": "2026-12-20T04:27:47+00:00"
+    },
+    "e5d1cf89eff002f0a36714dcdd15a8fa865dad69de23bdd257ceeba1a11ae44e": {
+      "sha256": "e5d1cf89eff002f0a36714dcdd15a8fa865dad69de23bdd257ceeba1a11ae44e",
+      "video_id": "ygDVi4tt8Yc",
+      "url": "https://youtube.com/shorts/ygDVi4tt8Yc",
+      "topic_id": "mi-amigo-de-la-infancia",
+      "run_id": "2026-12-20_mi-amigo-de-la-infancia",
+      "title": "Mi amigo de la infancia reapareció después de diez años para pedirme dinero #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-20T16:52:04+00:00",
+      "uploaded_at": "2026-12-20T16:52:04+00:00"
     }
   },
   "topics": {
@@ -98,6 +114,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-20T04:27:47+00:00",
       "uploaded_at": "2026-12-20T04:27:47+00:00"
+    },
+    "mi-amigo-de-la-infancia": {
+      "sha256": "e5d1cf89eff002f0a36714dcdd15a8fa865dad69de23bdd257ceeba1a11ae44e",
+      "video_id": "ygDVi4tt8Yc",
+      "url": "https://youtube.com/shorts/ygDVi4tt8Yc",
+      "topic_id": "mi-amigo-de-la-infancia",
+      "run_id": "2026-12-20_mi-amigo-de-la-infancia",
+      "title": "Mi amigo de la infancia reapareció después de diez años para pedirme dinero #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-20T16:52:04+00:00",
+      "uploaded_at": "2026-12-20T16:52:04+00:00"
     }
   }
 }
