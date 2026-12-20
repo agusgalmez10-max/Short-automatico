@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "videos": {
+    "e22786d3a33eb2d240ee131d0fe63723a8b49c2f6fcc9d5158af7cf2242baa3d": {
+      "sha256": "e22786d3a33eb2d240ee131d0fe63723a8b49c2f6fcc9d5158af7cf2242baa3d",
+      "video_id": "aJsXkzE5N-k",
+      "url": "https://youtube.com/shorts/aJsXkzE5N-k",
+      "topic_id": "el-ascensor-del-septimo",
+      "run_id": "2026-12-19_el-ascensor-del-septimo",
+      "title": "El ascensor de mi edificio se detenía solo en el séptimo piso #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-20T04:27:16+00:00",
+      "uploaded_at": "2026-12-20T04:27:16+00:00"
+    },
+    "ca6f225422da591886910ca15fa2a46924050aa9c829b833f0fc30066181fd60": {
+      "sha256": "ca6f225422da591886910ca15fa2a46924050aa9c829b833f0fc30066181fd60",
+      "video_id": "u3MWZOnJDR8",
+      "url": "https://youtube.com/shorts/u3MWZOnJDR8",
+      "topic_id": "mi-mejor-amigo-y-su-bici",
+      "run_id": "2026-12-19_mi-mejor-amigo-y-su-bici",
+      "title": "Mi mejor amigo vendió su bicicleta y me regaló la mitad del dinero #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-20T04:27:38+00:00",
+      "uploaded_at": "2026-12-20T04:27:38+00:00"
+    },
+    "d61eeb2474dda9d49d8304825483e0cb49dde5d9b0eb139e5ff142ed50b234fa": {
+      "sha256": "d61eeb2474dda9d49d8304825483e0cb49dde5d9b0eb139e5ff142ed50b234fa",
+      "video_id": "-fuOwbA-oFA",
+      "url": "https://www.youtube.com/watch?v=-fuOwbA-oFA",
+      "topic_id": "compilado-historias",
+      "run_id": "2026-12-19_compilado-32-historias-2",
+      "title": "32 historias con giro final que te van a sorprender",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-20T04:27:47+00:00",
+      "uploaded_at": "2026-12-20T04:27:47+00:00"
+    }
+  },
+  "topics": {
+    "el-ascensor-del-septimo": {
+      "sha256": "e22786d3a33eb2d240ee131d0fe63723a8b49c2f6fcc9d5158af7cf2242baa3d",
+      "video_id": "aJsXkzE5N-k",
+      "url": "https://youtube.com/shorts/aJsXkzE5N-k",
+      "topic_id": "el-ascensor-del-septimo",
+      "run_id": "2026-12-19_el-ascensor-del-septimo",
+      "title": "El ascensor de mi edificio se detenía solo en el séptimo piso #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-20T04:27:16+00:00",
+      "uploaded_at": "2026-12-20T04:27:16+00:00"
+    },
+    "mi-mejor-amigo-y-su-bici": {
+      "sha256": "ca6f225422da591886910ca15fa2a46924050aa9c829b833f0fc30066181fd60",
+      "video_id": "u3MWZOnJDR8",
+      "url": "https://youtube.com/shorts/u3MWZOnJDR8",
+      "topic_id": "mi-mejor-amigo-y-su-bici",
+      "run_id": "2026-12-19_mi-mejor-amigo-y-su-bici",
+      "title": "Mi mejor amigo vendió su bicicleta y me regaló la mitad del dinero #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-20T04:27:38+00:00",
+      "uploaded_at": "2026-12-20T04:27:38+00:00"
+    },
+    "compilado-historias": {
+      "sha256": "d61eeb2474dda9d49d8304825483e0cb49dde5d9b0eb139e5ff142ed50b234fa",
+      "video_id": "-fuOwbA-oFA",
+      "url": "https://www.youtube.com/watch?v=-fuOwbA-oFA",
+      "topic_id": "compilado-historias",
+      "run_id": "2026-12-19_compilado-32-historias-2",
+      "title": "32 historias con giro final que te van a sorprender",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-20T04:27:47+00:00",
+      "uploaded_at": "2026-12-20T04:27:47+00:00"
+    }
+  }
+}
