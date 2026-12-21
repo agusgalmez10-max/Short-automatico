@@ -1,15 +1,12 @@
 {
   "version": 1,
-  "cycle": 3,
+  "cycle": 4,
   "used_in_cycle": [
+    "mi-amigo-de-la-infancia",
     "propina-por-error",
     "el-ascensor-del-septimo",
     "mi-mejor-amigo-y-su-bici",
-    "mi-amigo-de-la-infancia",
-    "jefe-no-sabia-quien-era",
-    "mi-novia-y-mi-auto-viejo",
-    "nadie-me-invito-a-la-fiesta",
-    "el-perro-filosofo"
+    "nadie-me-invito-a-la-fiesta"
   ],
   "history": {
     "jefe-no-sabia-quien-era": {
@@ -23,158 +20,173 @@
       "cycle": 3
     },
     "propina-por-error": {
-      "uses": 3,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 3
+      "uses": 4,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 4
     },
     "mi-hermano-y-la-operacion": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "mi-mejor-amigo-y-mi-proyecto": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "luz-en-la-ventana": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "el-error-en-la-factura": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "el-reloj-heredado": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "mi-suegra-me-humillo": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "practicante-era-el-hijo": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "maestra-me-acuso": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "el-ascensor-del-septimo": {
-      "uses": 3,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 3
+      "uses": 4,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 4
     },
     "el-gato-de-la-vecina": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "mi-mejor-amigo-y-su-bici": {
-      "uses": 3,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 3
+      "uses": 4,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 4
     },
     "vecino-llamo-a-la-policia": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "entradas-falsas-de-mi-papa": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "el-paquete-equivocado": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "vacaciones-con-mi-amiga": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "el-examen-en-blanco": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "mi-amigo-de-la-infancia": {
-      "uses": 3,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 3
+      "uses": 4,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 4
     },
     "renuncie-por-orgullo": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
-    },
-    "carta-escondida-de-mi-abuela": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
-    },
-    "sobre-con-dinero": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
-    },
-    "el-perro-y-la-vecina": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
-    },
-    "mensaje-equivocado": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
-    },
-    "el-billete-roto": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
-    },
-    "me-acusaron-de-copiar": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
-    },
-    "nadie-me-invito-a-la-fiesta": {
       "uses": 3,
-      "last_used": "2026-12-20T23:34:16+00:00",
+      "last_used": "2026-12-21T20:25:43+00:00",
       "cycle": 3
     },
+    "carta-escondida-de-mi-abuela": {
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
+    },
+    "sobre-con-dinero": {
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
+    },
+    "el-perro-y-la-vecina": {
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
+    },
+    "mensaje-equivocado": {
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
+    },
+    "el-billete-roto": {
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
+    },
+    "me-acusaron-de-copiar": {
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
+    },
+    "nadie-me-invito-a-la-fiesta": {
+      "uses": 4,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 4
+    },
     "mi-abuelo-y-la-silla-vacia": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "mi-novia-cambio-la-fecha": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "mi-inquilino-no-pagaba": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "llamada-de-mi-propio-numero": {
-      "uses": 2,
-      "last_used": "2026-12-20T20:52:13+00:00",
-      "cycle": 2
+      "uses": 3,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
     },
     "el-perro-filosofo": {
       "uses": 1,
       "last_used": "2026-12-21T16:34:05+00:00",
+      "cycle": 3
+    },
+    "la-receta-de-mi-abuela": {
+      "uses": 1,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
+    },
+    "fiesta-del-chico-rico": {
+      "uses": 1,
+      "last_used": "2026-12-21T20:25:43+00:00",
+      "cycle": 3
+    },
+    "video-mio-durmiendo": {
+      "uses": 1,
+      "last_used": "2026-12-21T20:25:43+00:00",
       "cycle": 3
     }
   }
