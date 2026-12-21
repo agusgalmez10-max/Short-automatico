@@ -182,6 +182,16 @@ class ScenePainter:
         self._draw_chrome(d)
         return frame
 
+    def render_overlay(self, frame: Image.Image, t: float) -> Image.Image:
+        """Dibuja títulos y marca sobre un fotograma de clip animado ya renderizado."""
+        d = ImageDraw.Draw(frame)
+        if self.scene.kind == "hook":
+            self._draw_overlay_title(d, t)
+        elif self.scene.kind == "outro":
+            self._draw_overlay_outro(d, t)
+        self._draw_chrome(d)
+        return frame
+
     def _render_image(self, t: float) -> Image.Image:
         """Escena con Alex: imagen a pantalla completa con zoom y paneo suave (estilo Ken Burns)."""
         base = self.image

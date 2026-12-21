@@ -15,7 +15,7 @@ from .config import Settings
 from .history import HistoryStore
 from .music import generate_music, seed_from_text, write_music_license
 from .render import (
-    ART_CHARACTER_3D, ART_MODE_3D, RenderError, STICKMAN_ART_MODE, STICKMAN_CHARACTER, VerificationError,
+    ART_CHARACTER_3D, RenderError, STICKMAN_ART_MODE, STICKMAN_CHARACTER, VerificationError,
     art_for_render, render_final_video,
 )
 from .script import VideoScript, build_long_script, estimate_story_seconds, generate_script
@@ -287,7 +287,7 @@ def make_video(
         )
         history.upsert(entry)
         art_images, art_mode = art_for_render(settings, script, timeline.scenes)
-        art_character = ART_CHARACTER_3D if art_mode == ART_MODE_3D else STICKMAN_CHARACTER
+        art_character = ART_CHARACTER_3D if art_mode != STICKMAN_ART_MODE else STICKMAN_CHARACTER
         manifest = {
             "app_version": __version__,
             "run_id": run_id,
@@ -378,7 +378,7 @@ def select_long_topics(
 
 
 def make_long_video(settings: Settings, *, logger: logging.Logger | None = None) -> dict[str, Any]:
-    """Genera el video largo diario (14-20 min): un compilado de historias del banco con el stickman Nico."""
+    """Genera el video largo diario (14-20 min): un compilado de historias del banco con Nico en 3D animado."""
     log = _log(settings, logger)
     settings.ensure_dirs()
     bank = load_bank(settings.topics_path)
@@ -510,7 +510,7 @@ def make_long_video(settings: Settings, *, logger: logging.Logger | None = None)
         )
         history.upsert(entry)
         art_images, art_mode = art_for_render(settings, script, timeline.scenes)
-        art_character = ART_CHARACTER_3D if art_mode == ART_MODE_3D else STICKMAN_CHARACTER
+        art_character = ART_CHARACTER_3D if art_mode != STICKMAN_ART_MODE else STICKMAN_CHARACTER
         manifest = {
             "app_version": __version__,
             "run_id": run_id,

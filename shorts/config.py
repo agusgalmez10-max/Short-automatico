@@ -87,6 +87,12 @@ class Settings:
     tts_engine: str = "edge"
     edge_voice: str = "es-MX-JorgeNeural"
     tts_length_scale: float = 1.0
+    # Clips animados 3D con IA (PixVerse): convierten cada imagen de Nico en un video corto con movimiento.
+    # Sin clave, los videos usan las imágenes 3D de assets/nico (sin animación).
+    pixverse_api_key: str = field(default="", repr=False)
+    ai_video_model: str = "v4.5"
+    ai_video_quality: str = "540p"
+    ai_video_duration: int = 5
     brand: str = "Bit Curioso"
     width: int = 1080
     height: int = 1920
@@ -163,6 +169,10 @@ class Settings:
             tts_engine=(_env("SHORTS_TTS_ENGINE", "edge") or "edge").lower(),
             edge_voice=_env("SHORTS_EDGE_VOICE", "es-MX-JorgeNeural") or "es-MX-JorgeNeural",
             tts_length_scale=float(_env("SHORTS_TTS_LENGTH_SCALE", "1.0") or 1.0),
+            pixverse_api_key=_env("PIXVERSE_API_KEY"),
+            ai_video_model=_env("SHORTS_AI_VIDEO_MODEL", "v4.5") or "v4.5",
+            ai_video_quality=_env("SHORTS_AI_VIDEO_QUALITY", "540p") or "540p",
+            ai_video_duration=int(_env("SHORTS_AI_VIDEO_DURATION", "5") or 5),
             long_min_duration=float(_env("SHORTS_LONG_MIN_DURATION", "840") or 840.0),
             long_max_duration=float(_env("SHORTS_LONG_MAX_DURATION", "1200") or 1200.0),
             long_target_duration=float(_env("SHORTS_LONG_TARGET_DURATION", "1000") or 1000.0),

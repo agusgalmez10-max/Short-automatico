@@ -53,7 +53,7 @@ def build_parser() -> argparse.ArgumentParser:
     group.add_argument("--auto", action="store_true", help="Elige el tema automáticamente con rotación sin repeticiones.")
     group.add_argument("--topic", metavar="ID_O_FRASE", help="ID del banco de temas o una frase libre (usa plantillas locales).")
     p_make.add_argument("--provider", choices=["auto", "local"], default="auto", help="Guion: 'auto' usa el LLM gratuito si está configurado; si no, plantillas locales.")
-    p_make.add_argument("--long", action="store_true", help="Genera el video largo diario (14-20 min): compilado de historias del banco con el stickman Nico.")
+    p_make.add_argument("--long", action="store_true", help="Genera el video largo diario (14-20 min): compilado de historias del banco con Nico en 3D animado.")
     p_make.add_argument("--publish", action="store_true", help="Tras generar y verificar el MP4, lo publica en YouTube.")
     p_make.add_argument("--visibility", choices=["public", "private", "unlisted"], default=None, help="Visibilidad en YouTube (por defecto SHORTS_YT_VISIBILITY o public).")
     p_make.add_argument("--publish-at", metavar="ISO8601", default=None, help="Programa la publicación (ISO 8601 con zona horaria, p. ej. 2026-12-20T15:00:00Z). Se sube como private con publishAt.")
@@ -77,6 +77,12 @@ def build_parser() -> argparse.ArgumentParser:
     p_batch.add_argument("--provider", choices=["auto", "local"], default="auto")
     p_batch.add_argument("--stop-on-error", action="store_true", help="Detente en el primer fallo (por defecto continúa).")
     p_batch.add_argument("-v", "--verbose", action="store_true")
+
+    p_clips = sub.add_parser("clips", help="Genera con IA (PixVerse) los clips animados 3D que faltan a partir de las imágenes de assets/nico.")
+    p_clips.add_argument("--topic", metavar="ID", default="", help="Genera solo los clips de esta historia (usa 'generico' para el set genérico).")
+    p_clips.add_argument("--all", action="store_true", help="Genera los clips de todas las historias del banco y del set genérico.")
+    p_clips.add_argument("--force", action="store_true", help="Regenera los clips aunque ya existan.")
+    p_clips.add_argument("-v", "--verbose", action="store_true")
 
     sub.add_parser("doctor", help="Comprueba FFmpeg, ffprobe, paquetes, fuentes, voz, temas y carpetas.")
     return parser
@@ -244,6 +250,33 @@ def _cmd_history(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_clips(args: argparse.Namespace) -> int:
+    settings = Settings.from_env()
+    log = setup_logging(settings, verbose=getattr(args, "verbose", False))
+    from . import alex
+    from .ai_video import generate_missing_clips
+
+    topic = str(getattr(args, "topic", "") or "").strip()
+    include_generic = bool(getattr(args, "all", False)) or topic == alex.GENERIC_DIR
+    if not getattr(args, "all", False) and not topic:
+        print("ERROR: indica --topic ID (o 'generico') o --all.", file=sys.stderr)
+        return 2
+    topic_ids = None if getattr(args, "all", False) else ([] if topic == alex.GENERIC_DIR else [topic])
+    log.info("Comando: clips %s", "--all" if getattr(args, "all", False) else f"--topic {topic!r}")
+    try:
+        created = generate_missing_clips(
+            settings, topic_ids=topic_ids, include_generic=include_generic,
+            force=bool(getattr(args, "force", False)), logger=log,
+        )
+    except Exception as exc:
+        print(f"\nERROR: {exc}", file=sys.stderr)
+        return 1
+    print(f"Clips animados generados: {len(created)}")
+    for path in created:
+        print(f"  {path}")
+    return 0
+
+
 def _cmd_doctor(_args: argparse.Namespace) -> int:
     from .doctor import format_doctor, run_doctor
 
@@ -262,6 +295,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         "batch": _cmd_batch,
         "topics": _cmd_topics,
         "history": _cmd_history,
+        "clips": _cmd_clips,
         "doctor": _cmd_doctor,
     }
     try:

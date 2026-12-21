@@ -1,0 +1,21 @@
+{
+  "name": "Nico",
+  "role": "Narrador y protagonista fijo de todas las historias. Joven 3D de película animada (estilo Pixar / La Historia de Él).",
+  "appearance": "Nico, joven de veintidós años en estilo de película animada 3D: pelo corto castaño oscuro peinado hacia arriba, ojos grandes y expresivos color marrón, piel clara, remera azul lisa, jeans oscuros. Personaje humano 3D con volumen, iluminación y sombras suaves.",
+  "must_keep": [
+    "Mismo personaje humano 3D en todas las historias (no stickman).",
+    "Misma cara, mismo pelo castaño y misma remera azul.",
+    "Escenas en video animado 3D (clips hechos con IA a partir de la imagen de cada escena), no imágenes fijas.",
+    "Misma voz: Edge es-MX-JorgeNeural (hombre joven, narrador en español latino), con respaldo Piper es_MX-ald-medium."
+  ],
+  "can_change": [
+    "La ropa o accesorios que pida la escena, sin tapar la cara ni cambiar el cuerpo.",
+    "El escenario, la pose, la expresión y la emoción de cada historia.",
+    "Los demás personajes son personas 3D con el mismo estilo de película animada."
+  ],
+  "reference_image": "nico_base.png",
+  "scenes_layout": "assets/nico/<topic_id>/escena_01.png (gancho), escena_02.png ... (ideas), ultima escena (cierre), y sus clips animados escena_01.mp4 ... Formato vertical 9:16 (752x1392).",
+  "generic_set": "assets/nico/generico/: gancho, idea_01, idea_02, idea_03 y cierre (en .png y .mp4). Se usa en toda historia o tema libre al que le falte su propio arte, para que todos los videos muestren a Nico en 3D animado.",
+  "image_prompt_template": "Nico, joven de veintidós años en estilo de película animada 3D (tipo Pixar): pelo corto castaño oscuro peinado hacia arriba, ojos grandes marrón, piel clara, remera azul lisa, jeans oscuros, mismo personaje que la imagen de referencia. Escena: {escena}. Vertical 9:16, render 3D, luz cinematográfica, sin texto.",
+  "clip_prompt": "Animación 3D estilo película: el personaje se mueve de forma natural y fluida, respira, parpadea, mueve la cabeza, los brazos y las manos como si hablara y gesticulara; la cámara hace un leve acercamiento con movimiento suave; luz estable, sin cortes, sin texto y sin marcas de agua; mismo personaje y mismo estilo 3D."
+}

@@ -24,27 +24,32 @@ CAPTION_TOP_LIMIT = 1420
 STICKMAN_CHARACTER = "Nico"
 STICKMAN_ART_MODE = "stickman"
 ART_CHARACTER_3D = "Nico"
-ART_MODE_3D = "stickman-3d"
+ART_MODE_VIDEO = "video-ia"
+ART_MODE_IMAGES = "imagenes-3d"
+CLIP_SUFFIXES = (".mp4", ".mov", ".webm")
 
 
-def _generic_scene_path(settings: Any, local: int, count: int) -> Path | None:
-    """Imagen 3D genérica de Alex para una escena local de una historia (gancho, idea o cierre)."""
-    folder = alex.generic_dir(settings)
+def _kind_for_local(local: int, count: int) -> str:
     if local == 0:
-        name = alex.GENERIC_GANCHO
-    elif local >= count - 1:
-        name = alex.GENERIC_CIERRE
-    else:
-        name = alex.GENERIC_IDEAS[(local - 1) % len(alex.GENERIC_IDEAS)]
-    path = folder / name
-    return path if path.is_file() else None
+        return "hook"
+    if local >= count - 1:
+        return "outro"
+    return "idea"
+
+
+def _mode_for_paths(paths: dict[int, Path]) -> str:
+    """Modo de arte resultante: 'video-ia' si todas las escenas son clips; si no, 'imagenes-3d'."""
+    if paths and all(Path(p).suffix.lower() in CLIP_SUFFIXES for p in paths.values()):
+        return ART_MODE_VIDEO
+    return ART_MODE_IMAGES
 
 
 def art_for_render(settings: Any, script: Any, scenes: Sequence[Any]) -> tuple[dict[int, Path], str]:
-    """Arte 3D de Nico (stickman 3D) para todas las escenas; si no hay imágenes, cae al stickman 2D.
+    """Arte de Nico 3D para todas las escenas: clips animados (video IA) o, si faltan, imágenes 3D.
 
-    En un Short usa el arte propio de la historia o el set genérico de Alex. En un compilado
-    usa el arte propio de cada historia y, para las que no tienen, el set genérico.
+    En un Short usa el arte propio de la historia completado con el set genérico. En un compilado
+    usa el arte propio de cada historia y, para lo que falta, el set genérico. Si no hay arte 3D,
+    devuelve ({}, 'stickman') y el render cae al dibujo 2D por código.
     """
     scenes_list = list(scenes)
     extras = getattr(script, "extras", {}) or {}
@@ -54,30 +59,27 @@ def art_for_render(settings: Any, script: Any, scenes: Sequence[Any]) -> tuple[d
             by_id = {t.id: t for t in load_bank(settings.topics_path)}
         except Exception:
             by_id = {}
-        images: dict[int, Path] = {}
+        art: dict[int, Path] = {}
         cursor = 0
         for tid in topic_ids:
             topic = by_id.get(str(tid))
             count = (len(topic.ideas) + 2) if topic is not None else 5
-            specific = alex.scene_images(settings, str(tid), count) if topic is not None else {}
+            local_scenes = [{"kind": _kind_for_local(local, count)} for local in range(count)]
+            specific, _ = alex.art_for_scenes(settings, str(tid), local_scenes)
+            if not specific:
+                return {}, STICKMAN_ART_MODE
             for local in range(count):
                 index = cursor + local
                 if index >= len(scenes_list):
                     break
-                if specific:
-                    images[index] = specific[local]
-                else:
-                    path = _generic_scene_path(settings, local, count)
-                    if path is None:
-                        return {}, STICKMAN_ART_MODE
-                    images[index] = path
+                art[index] = specific[local]
             cursor += count
-        if images and len(images) == len(scenes_list):
-            return images, ART_MODE_3D
+        if art and len(art) == len(scenes_list):
+            return art, _mode_for_paths(art)
         return {}, STICKMAN_ART_MODE
-    images, mode = alex.images_for_scenes(settings, str(getattr(script, "topic_id", "") or ""), scenes_list)
-    if images and mode in ("historia", "stickman-generico"):
-        return images, ART_MODE_3D
+    art, mode = alex.art_for_scenes(settings, str(getattr(script, "topic_id", "") or ""), scenes_list)
+    if art and mode != alex.MODE_NONE:
+        return art, _mode_for_paths(art)
     return {}, STICKMAN_ART_MODE
 
 
@@ -175,6 +177,95 @@ def _wipe(frame: Image.Image, cover: float, accent: str, accent2: str, ink: str 
                 d.polygon(pts, fill=ink)
 
 
+class ClipPlayer:
+    """Entrega los fotogramas de un clip animado 3D ya escalados a 1080x1920 a 30 fps, en bucle.
+
+    Lee el clip con FFmpeg por tubería (rawvideo rgb24) y lo repite si la escena dura más que el clip.
+    """
+
+    def __init__(self, path: Path | str, ffmpeg: str, fps: int, width: int, height: int) -> None:
+        self.path = Path(path)
+        self.ffmpeg = ffmpeg
+        self.fps = int(fps)
+        self.width = int(width)
+        self.height = int(height)
+        self._frame_bytes = self.width * self.height * 3
+        self._proc: subprocess.Popen | None = None
+        self._next = 0
+        self._loop_len = 0  # fotogramas del clip, se aprende al llegar al final
+
+    def _start(self) -> None:
+        self._close()
+        cmd = [
+            self.ffmpeg, "-v", "error", "-nostdin", "-i", str(self.path), "-an",
+            "-vf", f"scale={self.width}:{self.height}:force_original_aspect_ratio=increase,crop={self.width}:{self.height},fps={self.fps}",
+            "-f", "rawvideo", "-pix_fmt", "rgb24", "-",
+        ]
+        self._proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, bufsize=self._frame_bytes * 2)
+        self._next = 0
+
+    def _read_frame(self) -> bytes | None:
+        proc = self._proc
+        if proc is None or proc.stdout is None:
+            return None
+        buf = b""
+        while len(buf) < self._frame_bytes:
+            chunk = proc.stdout.read(self._frame_bytes - len(buf))
+            if not chunk:
+                break
+            buf += chunk
+        return buf if len(buf) == self._frame_bytes else None
+
+    def frame(self, index: int) -> Image.Image | None:
+        """Fotograma `index` del clip (0 = primero). Devuelve None si el clip no se puede leer."""
+        index = int(index)
+        if self._loop_len:
+            index %= self._loop_len
+        if self._proc is None or index != self._next:
+            self._start()
+        empty_restarts = 0
+        while self._next <= index:
+            data = self._read_frame()
+            if data is None:
+                # Fin del clip: se aprende su largo y se repite desde el principio.
+                if self._next == 0:
+                    empty_restarts += 1
+                    if empty_restarts > 1:
+                        return None
+                else:
+                    self._loop_len = self._next
+                self._start()
+                if self._loop_len:
+                    index %= self._loop_len
+                continue
+            self._next += 1
+            if self._next - 1 == index:
+                return Image.frombytes("RGB", (self.width, self.height), data)
+        return None
+
+    def _close(self) -> None:
+        proc = self._proc
+        self._proc = None
+        if proc is None:
+            return
+        try:
+            if proc.stdout is not None:
+                proc.stdout.close()
+        except OSError:
+            pass
+        try:
+            proc.kill()
+        except OSError:
+            pass
+        try:
+            proc.wait(timeout=5)
+        except Exception:
+            pass
+
+    def close(self) -> None:
+        self._close()
+
+
 class VideoRenderer:
     """Genera el video silencioso fotograma a fotograma y lo envía a FFmpeg por tubería."""
 
@@ -204,6 +295,7 @@ class VideoRenderer:
         # largos (más de 100 escenas) así no se acumulan fondos en memoria.
         self._painters: dict[int, ScenePainter] = {}
         self._painter_order: list[int] = []
+        self._clips: dict[int, ClipPlayer] = {}
         self.caption = CaptionPainter(settings.fonts_dir, accent=THEMES["cosmos"]["accent"])
 
     def _painter_for(self, index: int) -> ScenePainter:
@@ -212,17 +304,39 @@ class VideoRenderer:
             return painter
         scene = self.timeline.scenes[index]
         theme = pick_theme(scene.kind, scene.index if scene.kind == "idea" else 1)
+        art = self._art_images.get(scene.index)
+        image_path = art if art is not None and Path(art).suffix.lower() not in CLIP_SUFFIXES else None
         painter = ScenePainter(
             scene, title=str(getattr(scene, "title", "") or "") or self.title, brand=self.settings.brand,
             fonts_dir=self.settings.fonts_dir, theme_name=theme, total_scenes=len(self.timeline.scenes),
-            seed=self._seed, image_path=self._art_images.get(scene.index),
+            seed=self._seed, image_path=image_path,
         )
         self._painters[index] = painter
         self._painter_order.append(index)
         while len(self._painter_order) > 2:
             old = self._painter_order.pop(0)
             self._painters.pop(old, None)
+            old_clip = self._clips.pop(old, None)
+            if old_clip is not None:
+                old_clip.close()
         return painter
+
+    def _clip_for(self, scene_index: int) -> ClipPlayer | None:
+        """Clip animado 3D de la escena (si el arte es un video), creado bajo demanda."""
+        clip = self._clips.get(scene_index)
+        if clip is not None:
+            return clip
+        art = self._art_images.get(scene_index)
+        if art is None or Path(art).suffix.lower() not in CLIP_SUFFIXES:
+            return None
+        clip = ClipPlayer(art, self.settings.require_ffmpeg(), self.fps, self.width, self.height)
+        self._clips[scene_index] = clip
+        return clip
+
+    def close_clips(self) -> None:
+        for clip in self._clips.values():
+            clip.close()
+        self._clips.clear()
 
     def _draw_caption(self, frame: Image.Image, cue: Any | None) -> None:
         if cue is None:
@@ -234,28 +348,37 @@ class VideoRenderer:
         cue_index = 0
         cues = self.cues
         n_scenes = len(self.timeline.scenes)
-        for i, scene in enumerate(self.timeline.scenes):
-            painter = self._painter_for(i)
-            accent = THEMES[painter.theme_name]["accent"]
-            accent2 = THEMES[painter.theme_name]["accent2"]
-            for f in range(scene.frames):
-                t_local = f / self.fps
-                t_global = (scene.start * self.fps + f) / self.fps
-                frame = painter.render(t_local)
-                while cue_index < len(cues) and cues[cue_index].end <= t_global:
-                    cue_index += 1
-                cue = active_cue(cues, t_global)
-                self._draw_caption(frame, cue)
-                # Transición de entrada (barrido que se retira).
-                if i > 0 and t_local < transition:
-                    p = ease_in_out(t_local / transition)
-                    _wipe(frame, (1.0 - p) * (W + 320), accent, accent2)
-                # Transición de salida (barrido que entra desde la derecha).
-                remaining = scene.duration - t_local
-                if i < n_scenes - 1 and remaining <= transition:
-                    p = ease_in_out(clamp01(1.0 - remaining / transition))
-                    _wipe(frame, p * (W + 320), accent, accent2)
-                yield frame
+        try:
+            for i, scene in enumerate(self.timeline.scenes):
+                painter = self._painter_for(i)
+                clip = self._clip_for(scene.index)
+                accent = THEMES[painter.theme_name]["accent"]
+                accent2 = THEMES[painter.theme_name]["accent2"]
+                for f in range(scene.frames):
+                    t_local = f / self.fps
+                    t_global = (scene.start * self.fps + f) / self.fps
+                    frame = clip.frame(f) if clip is not None else None
+                    if frame is not None:
+                        frame = painter.render_overlay(frame, t_local)
+                    else:
+                        clip = None
+                        frame = painter.render(t_local)
+                    while cue_index < len(cues) and cues[cue_index].end <= t_global:
+                        cue_index += 1
+                    cue = active_cue(cues, t_global)
+                    self._draw_caption(frame, cue)
+                    # Transición de entrada (barrido que se retira).
+                    if i > 0 and t_local < transition:
+                        p = ease_in_out(t_local / transition)
+                        _wipe(frame, (1.0 - p) * (W + 320), accent, accent2)
+                    # Transición de salida (barrido que entra desde la derecha).
+                    remaining = scene.duration - t_local
+                    if i < n_scenes - 1 and remaining <= transition:
+                        p = ease_in_out(clamp01(1.0 - remaining / transition))
+                        _wipe(frame, p * (W + 320), accent, accent2)
+                    yield frame
+        finally:
+            self.close_clips()
 
     def render_silent(self, out_path: Path | str) -> Path:
         ffmpeg = self.settings.require_ffmpeg()
@@ -438,10 +561,14 @@ def render_final_video(
     """Renderiza, mezcla, une y verifica el MP4. Reintenta el render si algo falla."""
     log = logger or logging.getLogger("shorts.render")
     art_images, art_mode = art_for_render(settings, script, timeline.scenes)
-    if art_mode == ART_MODE_3D:
-        log.info("Arte: 3D de %s en las %d escenas.", ART_CHARACTER_3D, len(timeline.scenes))
+    n_scenes = len(timeline.scenes)
+    n_clips = sum(1 for path in art_images.values() if Path(path).suffix.lower() in CLIP_SUFFIXES)
+    if art_mode == ART_MODE_VIDEO:
+        log.info("Arte: %s 3D animado (video IA) en las %d escenas.", ART_CHARACTER_3D, n_scenes)
+    elif art_mode == ART_MODE_IMAGES:
+        log.info("Arte: %s 3D en imágenes fijas (%d/%d escenas con clip animado).", ART_CHARACTER_3D, n_clips, n_scenes)
     else:
-        log.info("Arte: stickman %s (2D por código) en las %d escenas.", STICKMAN_CHARACTER, len(timeline.scenes))
+        log.info("Arte: dibujo 2D por código en las %d escenas.", n_scenes)
     renderer = VideoRenderer(
         settings, timeline, script.title, cues, art_images=art_images, seed=seed, logger=log
     )
@@ -467,5 +594,6 @@ def render_final_video(
 __all__ = [
     "CaptionPainter", "VideoRenderer", "RenderError", "VerificationError", "pick_theme", "check_fonts",
     "mux_audio", "probe_media", "verify_video", "render_final_video", "TRANSITION_SECONDS",
-    "STICKMAN_CHARACTER", "STICKMAN_ART_MODE", "ART_CHARACTER_3D", "ART_MODE_3D", "art_for_render",
+    "ClipPlayer", "STICKMAN_CHARACTER", "STICKMAN_ART_MODE", "ART_CHARACTER_3D", "ART_MODE_VIDEO",
+    "ART_MODE_IMAGES", "CLIP_SUFFIXES", "art_for_render",
 ]

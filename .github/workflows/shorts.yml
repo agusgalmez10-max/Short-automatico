@@ -5,7 +5,7 @@ name: Videos automaticos (generar y publicar)
 #   13:00 -> 16:00 UTC -> Short (20-40 s)
 #   17:00 -> 20:00 UTC -> video largo (14-20 min, compilado de historias)
 #   20:00 -> 23:00 UTC -> Short (20-40 s)
-# Todos usan el stickman Nico y la misma voz. El cron de las 20:00 UTC genera el video largo.
+# Todos usan a Nico en 3D animado (clips de assets/nico) y la misma voz. El cron de las 20:00 UTC genera el video largo.
 on:
   schedule:
     - cron: "0 16 * * *"
@@ -58,6 +58,8 @@ jobs:
       GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
       GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
       YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      # Opcional: solo hace falta para generar clips animados nuevos con 'python -m shorts clips'.
+      PIXVERSE_API_KEY: ${{ secrets.PIXVERSE_API_KEY }}
 
     steps:
       - name: Descargar el repositorio

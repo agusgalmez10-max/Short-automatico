@@ -131,6 +131,18 @@ def run_doctor(settings: Settings) -> list[Check]:
     checks.append(Check("Carpetas de escritura", dirs_ok, "; ".join(detail_parts)))
 
     # Extras opcionales.
+    if str(getattr(settings, "pixverse_api_key", "") or "").strip():
+        checks.append(Check(
+            "Clips animados IA (PixVerse)", True,
+            f"clave presente; modelo {settings.ai_video_model}, {settings.ai_video_quality}, {settings.ai_video_duration} s",
+            required=False,
+        ))
+    else:
+        checks.append(Check(
+            "Clips animados IA (PixVerse)", True,
+            "sin PIXVERSE_API_KEY: se usan las imágenes 3D de assets/nico (sin animación)",
+            required=False,
+        ))
     if settings.llm_configured:
         checks.append(Check("LLM gratuito opcional", True, f"configurado: {settings.llm_model} en {settings.llm_base_url}", required=False))
     else:
