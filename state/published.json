@@ -80,6 +80,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-20T23:34:25+00:00",
       "uploaded_at": "2026-12-20T23:34:25+00:00"
+    },
+    "b312d925779293f3dac9faf50722813f3beb63b55efd7fb4f00eb60ef413cc86": {
+      "sha256": "b312d925779293f3dac9faf50722813f3beb63b55efd7fb4f00eb60ef413cc86",
+      "video_id": "kDAiUzDgFxU",
+      "url": "https://youtube.com/shorts/kDAiUzDgFxU",
+      "topic_id": "el-perro-filosofo",
+      "run_id": "2026-12-21_el-perro-filosofo",
+      "title": "Mi perro se comió mi tarea y después me reclamó la mitad de la nota #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-21T16:34:13+00:00",
+      "uploaded_at": "2026-12-21T16:34:13+00:00"
     }
   },
   "topics": {
@@ -162,6 +178,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-20T23:34:25+00:00",
       "uploaded_at": "2026-12-20T23:34:25+00:00"
+    },
+    "el-perro-filosofo": {
+      "sha256": "b312d925779293f3dac9faf50722813f3beb63b55efd7fb4f00eb60ef413cc86",
+      "video_id": "kDAiUzDgFxU",
+      "url": "https://youtube.com/shorts/kDAiUzDgFxU",
+      "topic_id": "el-perro-filosofo",
+      "run_id": "2026-12-21_el-perro-filosofo",
+      "title": "Mi perro se comió mi tarea y después me reclamó la mitad de la nota #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-21T16:34:13+00:00",
+      "uploaded_at": "2026-12-21T16:34:13+00:00"
     }
   }
 }

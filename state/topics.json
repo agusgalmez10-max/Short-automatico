@@ -8,7 +8,8 @@
     "mi-amigo-de-la-infancia",
     "jefe-no-sabia-quien-era",
     "mi-novia-y-mi-auto-viejo",
-    "nadie-me-invito-a-la-fiesta"
+    "nadie-me-invito-a-la-fiesta",
+    "el-perro-filosofo"
   ],
   "history": {
     "jefe-no-sabia-quien-era": {
@@ -170,6 +171,11 @@
       "uses": 2,
       "last_used": "2026-12-20T20:52:13+00:00",
       "cycle": 2
+    },
+    "el-perro-filosofo": {
+      "uses": 1,
+      "last_used": "2026-12-21T16:34:05+00:00",
+      "cycle": 3
     }
   }
 }
