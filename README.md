@@ -1,6 +1,6 @@
 # Bit Curioso — Videos automáticos (FASE 1 + FASE 2)
 
-Sistema automático que crea videos verticales en español latino (`es-419`) con **historias adictivas en primera persona al estilo de «La Historia de Él»**: alguien común cuenta lo que le pasó, con un giro final que sorprende. Hay de todo: trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio. Todos los días (hora de Argentina) hace **tres publicaciones**: un **Short** a las **13:00**, un **video largo de 14 a 20 minutos** a las **17:00** (compilado de historias del banco, 32 historias) y otro **Short** a las **20:00**. Todo lo protagoniza **Nico**, un stickman dibujado por código que se ve igual en todas las historias y escenas (cuerpo blanco, cabeza crema y guantes y botas del color de acento), con la misma voz (`es_MX-ald-medium`) en todos los videos. Los **publica de verdad en YouTube** con OAuth 2.0 y la YouTube Data API v3. Incluye un workflow de GitHub Actions para generar y publicar solo, con `schedule` y `workflow_dispatch`.
+Sistema automático que crea videos verticales en español latino (`es-419`) con **historias adictivas en primera persona al estilo de «La Historia de Él»**: alguien común cuenta lo que le pasó, con un giro final que sorprende. Hay de todo: trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio. Todos los días (hora de Argentina) hace **tres publicaciones**: un **Short** a las **13:00**, un **video largo de 14 a 20 minutos** a las **17:00** (compilado de historias del banco, 33 historias) y otro **Short** a las **20:00**. Todo lo protagoniza **Nico**, un **stickman en 3D** que se ve igual en todas las historias y escenas (cuerpo negro con brillo, cabeza blanca, guantes y zapatillas naranjas), con la misma voz neural (`es-MX-JorgeNeural`) en todos los videos. Los **publica de verdad en YouTube** con OAuth 2.0 y la YouTube Data API v3. Incluye un workflow de GitHub Actions para generar y publicar solo, con `schedule` y `workflow_dispatch`.
 
 - Formato de salida: **MP4 vertical 1080x1920, 30 fps, H.264 (yuv420p) + AAC estéreo 48 kHz**, de **14 a 20 minutos** en el video largo diario (y de **20 a 40 segundos** si se genera un Short suelto).
 - Sin APIs de pago ni créditos de prueba. La generación funciona sin conexión una vez instalados los recursos; la publicación solo necesita las credenciales OAuth.
@@ -13,7 +13,7 @@ Sistema automático que crea videos verticales en español latino (`es-419`) con
 | Historia automática con banco local y rotación sin repeticiones (32 historias en 8 categorías) | Hecho (`shorts/data/topics.json`, estado en `state/topics.json`) |
 | **Tres videos por día** (hora de Argentina): Short a las 13:00, video largo de 14–20 min a las 17:00 y Short a las 20:00, todos con Nico y la misma voz | Hecho: crons `0 16 * * *`, `0 20 * * *` y `0 23 * * *` en Actions; `python -m shorts make --auto --publish` (Short) y `make --auto --long --publish` (largo) |
 | Guion original de 20–40 s en primera persona (gancho, 3–4 ideas, giro final) | Hecho: banco de historias + plantillas locales editables + LLM gratuito opcional por `.env` |
-| Personaje fijo: el mismo stickman **Nico** dibujado 2D por código en todas las escenas de todos los videos, voz Piper `es_MX-ald-medium` (masculina, es-419), subtítulos quemados, música CC0 y render verificado | Hecho |
+| Personaje fijo: **Nico**, stickman 3D con imágenes propias o set genérico (`assets/stickman/`), voz neural Edge `es-MX-JorgeNeural` (masculina, es-419; respaldo automático Piper `es_MX-ald-medium`), subtítulos quemados, música CC0 y render verificado | Hecho |
 | **Publicación real en YouTube** (OAuth 2.0 + Data API v3, REST propio sin SDK de Google) | Hecho: `shorts/publish/`; comando `python -m shorts publish --video ...` y `make --auto --long --publish` |
 | Dedupe por hash SHA-256 del MP4 y por tema/ID ya publicado; reintentos sin volver a subir | Hecho: `state/published.json`, `state/publish_inflight.json` y `state/history.json` |
 | Reintentos con backoff (5xx, 429, cuota, red) y mensajes claros si faltan variables | Hecho |
@@ -87,14 +87,14 @@ python -m shorts doctor
 
 `scripts/setup.sh` descarga las fuentes OFL (Google Fonts), la voz `es_MX-ald-medium` (Piper, `es-419`, desde Hugging Face) y, solo si no hay FFmpeg del sistema, un FFmpeg estático para `x86_64`/`aarch64`. En GitHub Actions el job instala FFmpeg con `apt-get` e invoca `bash scripts/setup.sh` después de cachear `models/piper`.
 
-**Voz:** Piper TTS (`piper-tts`, GPL-3.0-or-later) con el modelo libre `es_MX-ald-medium` (voz masculina joven, dataset `Aldo`, licencia Unlicense según su `MODEL_CARD`). Es siempre la misma voz para el personaje. No se usa `edge-tts` ni servicios externos de voz. Si la voz falla, el pipeline falla de forma clara y no genera audio falso.
+**Voz:** Edge TTS (`edge-tts`, gratuito y en línea) con la voz neuronal `es-MX-JorgeNeural`: voz masculina de narrador en español latino (`es-419`), más humana que la anterior. Si Edge falla, el pipeline usa como respaldo la voz local Piper `es_MX-ald-medium` (`piper-tts`, GPL-3.0-or-later) en la misma escena. Se elige con `SHORTS_TTS_ENGINE` (`edge` por defecto, o `piper`) y `SHORTS_EDGE_VOICE`. Si ninguna voz funciona, el pipeline falla de forma clara y no genera audio falso.
 
-### Personaje fijo: Nico, el stickman
+### Personaje fijo: Nico, el stickman 3D
 
-- **Todos los videos y Shorts usan el mismo stickman**, Nico, dibujado por código en `shorts/art.py` (`draw_stickman`): cuerpo blanco, cabeza color crema, ojos negros, sonrisa y guantes y botas del color de acento de la escena. No se usan imágenes externas ni arte generado por IA.
-- El stickman aparece en las tres partes de cada video: en el gancho entra caminando, señala y salta; en cada idea hace el mismo recorrido de poses; en el cierre saluda y salta de alegría. Las poses son `walk`, `point`, `jump`, `wave` y `cheer`.
-- `shorts/render.py` (`art_for_render`) devuelve siempre el modo `stickman` (sin imágenes), así que cualquier historia del banco o tema libre se ve igual. El manifiesto lo registra como `"art": {"character": "Nico", "mode": "stickman", "images": []}`.
-- El **video largo diario** (`make --auto --long`) arma un solo guion con varias historias del banco y un solo render: cada historia muestra su título en el gancho, el stickman Nico aparece en todas las escenas y la voz es la misma. Los cierres intermedios no repiten «Sígueme»: solo el final del video invita a seguir. El manifiesto lo registra con `"format": "long"` y la lista `compilation.topics`.
+- **Todos los videos y Shorts usan el mismo stickman 3D**, Nico: cuerpo delgado de palitos negro mate con brillo suave, cabeza redonda blanca, ojos grandes de dibujo animado y guantes y zapatillas naranjas, con iluminación y volumen de película animada 3D. Las imágenes están en `assets/stickman/`.
+- Cada historia puede tener sus propias 5 imágenes en `assets/stickman/<topic_id>/escena_01.png` ... `escena_05.png` (gancho, ideas y cierre). Si no las tiene, se usa el set genérico de Nico (`assets/stickman/generico/`: `gancho.png`, `idea_01.png` a `idea_03.png` y `cierre.png`).
+- `shorts/render.py` (`art_for_render`) usa esas imágenes con zoom y paneo suave; solo si no hay ninguna imagen cae al stickman 2D dibujado por código (`shorts/art.py`, modo `stickman`). El manifiesto registra `"art": {"character": "Nico", "mode": "stickman-3d", "images": [...]}`.
+- El **video largo diario** (`make --auto --long`) arma un solo guion con varias historias del banco y un solo render: cada historia muestra su título en el gancho, Nico 3D aparece en todas las escenas y la voz es la misma. Los cierres intermedios no repiten «Sígueme»: solo el final del video invita a seguir. El manifiesto lo registra con `"format": "long"` y la lista `compilation.topics`.
 - Las imágenes 3D de Alex que había antes en `assets/alex/` siguen en el repo como referencia, pero el render ya no las usa.
 
 ## 4. Uso de la CLI
@@ -358,6 +358,7 @@ Muestras de la versión anterior (datos curiosos): tema `hipo` — «¿Para qué
 - Código del proyecto: creado para esta entrega.
 - Fuentes **Bangers** y **Lato**: SIL Open Font License 1.1.
 - **Piper TTS**: GPL-3.0-or-later; modelo `es_MX-ald-medium`: Unlicense según su `MODEL_CARD`.
+- **Edge TTS (`edge-tts`)**: voz neuronal gratuita de Microsoft Edge; se usa en línea solo para la narración.
 - **Imágenes de Alex** (`assets/alex/`): generadas con IA para este proyecto; detalle en `MUSIC_LICENSES.md`.
 - **FFmpeg**: software libre (paquete de Ubuntu o compilación estática GPL).
 - **Música**: CC0 1.0, generada por código; detalle en `MUSIC_LICENSES.md`.

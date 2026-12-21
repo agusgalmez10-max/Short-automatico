@@ -1,17 +1,18 @@
-"""Alex: el chico fijo de las historias. Misma cara, mismo pelo morocho con rulos, mismo cuerpo y misma voz.
+"""Nico: el stickman 3D fijo de las historias. Mismo cuerpo negro brillante, misma cabeza blanca y mismos guantes naranjas.
 
-Cada historia puede tener sus propias imágenes de Alex en `assets/alex/<topic_id>/escena_01.png`,
+Cada historia puede tener sus propias imágenes de Nico en `assets/stickman/<topic_id>/escena_01.png`,
 `escena_02.png`, ... en el mismo orden que las escenas del guion (gancho, ideas, cierre).
-Si una historia no tiene imágenes propias, se usa el set genérico de Alex (`assets/alex/generico/`):
-`gancho.png`, `idea_01.png` a `idea_03.png` y `cierre.png`. Así todos los videos muestran a Alex.
+Si una historia no tiene imágenes propias, se usa el set genérico de Nico 3D (`assets/stickman/generico/`):
+`gancho.png`, `idea_01.png` a `idea_03.png` y `cierre.png`. Así todos los videos muestran a Nico.
 """
 from __future__ import annotations
 
 from pathlib import Path
 from typing import Any
 
-NARRATOR = "Alex"
-CHARACTER_SHEET = "alex_base.png"
+NARRATOR = "Nico"
+ART_DIR = "stickman"
+CHARACTER_SHEET = "nico_base.png"
 SCENE_PREFIX = "escena_"
 GENERIC_DIR = "generico"
 GENERIC_GANCHO = "gancho.png"
@@ -20,15 +21,16 @@ GENERIC_IDEAS = ("idea_01.png", "idea_02.png", "idea_03.png")
 
 # Descripción fija del personaje: se usa para generar todas las imágenes con el mismo aspecto.
 APPEARANCE = (
-    "Alex, chico latino de 17 años, pelo morocho (marrón oscuro) con rulos cerrados arriba y los costados "
-    "más cortos, ojos marrones grandes y expresivos, cejas gruesas, piel trigueña clara, remera blanca lisa, "
-    "cuerpo delgado y juvenil. Estilo de película animada 3D (CGI tipo Pixar), encuadre vertical 9:16."
+    "Nico, stickman 3D: cuerpo delgado de palitos negro mate con brillo suave y extremidades cilíndricas "
+    "redondeadas, cabeza grande y redonda de color blanco, ojos grandes y expresivos de dibujo animado con "
+    "pupilas negras, cejas y boca pequeñas, guantes y zapatillas naranjas. Estilo de película animada 3D "
+    "(iluminación tipo Pixar, sombras suaves), encuadre vertical 9:16."
 )
 
 
 def alex_root(settings: Any) -> Path:
-    """Carpeta base del arte de Alex: assets/alex."""
-    return Path(settings.root) / "assets" / "alex"
+    """Carpeta base del arte de Nico (stickman 3D): assets/stickman."""
+    return Path(settings.root) / "assets" / ART_DIR
 
 
 def character_sheet(settings: Any) -> Path:
@@ -86,9 +88,9 @@ def generic_images(settings: Any, scenes: list[Any]) -> dict[int, Path]:
 
 
 def images_for_scenes(settings: Any, topic_id: str, scenes: list[Any]) -> tuple[dict[int, Path], str]:
-    """Imágenes de Alex para todas las escenas: arte propio de la historia o set genérico.
+    """Imágenes de Nico 3D para todas las escenas: arte propio de la historia o set genérico.
 
-    Devuelve (mapa índice -> ruta, modo), con modo 'historia', 'alex-generico' o '2d' si no hay arte.
+    Devuelve (mapa índice -> ruta, modo), con modo 'historia', 'stickman-generico' o '2d' si no hay arte.
     """
     count = len(scenes)
     specific = scene_images(settings, topic_id, count)
@@ -96,7 +98,7 @@ def images_for_scenes(settings: Any, topic_id: str, scenes: list[Any]) -> tuple[
         return specific, "historia"
     generic = generic_images(settings, scenes)
     if generic:
-        return generic, "alex-generico"
+        return generic, "stickman-generico"
     return {}, "2d"
 
 

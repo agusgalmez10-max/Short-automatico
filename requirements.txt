@@ -3,5 +3,7 @@
 pillow>=10.0
 numpy>=1.26
 piper-tts>=1.2.0
+# Voz neural más humana (se usa en línea; si falla, el pipeline cae a Piper).
+edge-tts>=6.1.0
 # Solo para ejecutar las pruebas:
 pytest>=8.0

@@ -1,0 +1,20 @@
+{
+  "name": "Nico",
+  "role": "Narrador y protagonista fijo de todas las historias. Stickman en 3D.",
+  "appearance": "Stickman 3D: cuerpo delgado de palitos negro mate con brillo suave y extremidades cilíndricas redondeadas, cabeza grande y redonda blanca, ojos grandes y expresivos de dibujo animado con pupilas negras, cejas y boca pequeñas, guantes y zapatillas naranjas. Estilo de película animada 3D (iluminación tipo Pixar).",
+  "must_keep": [
+    "Mismo cuerpo de stickman negro brillante en todas las historias.",
+    "Misma cabeza redonda blanca y mismos ojos grandes.",
+    "Guantes y zapatillas naranjas.",
+    "Misma voz: Edge es-MX-JorgeNeural (hombre joven, narrador en español latino), con respaldo Piper es_MX-ald-medium."
+  ],
+  "can_change": [
+    "La ropa o accesorios que pida la escena (delantal, campera, capucha), sin tapar la cara ni cambiar el cuerpo de stickman.",
+    "El escenario, la pose, la expresión y la emoción de cada historia.",
+    "Los demás personajes son stickmen 3D con el mismo estilo (sus guantes y zapatillas cambian de color)."
+  ],
+  "reference_image": "nico_base.png",
+  "scenes_layout": "assets/stickman/<topic_id>/escena_01.png (gancho), escena_02.png ... (ideas), ultima escena (cierre). Formato vertical 9:16.",
+  "generic_set": "assets/stickman/generico/: gancho.png, idea_01.png, idea_02.png, idea_03.png y cierre.png. Se usa en toda historia o tema libre que no tenga su propia carpeta, para que todos los videos muestren a Nico.",
+  "image_prompt_template": "Nico, stickman 3D: cuerpo de palitos negro mate con brillo suave, cabeza redonda blanca, ojos grandes de dibujo animado, guantes y zapatillas naranjas, estilo película animada 3D (iluminación tipo Pixar), encuadre vertical 9:16, mismo personaje que la imagen de referencia. Escena: {escena}."
+}

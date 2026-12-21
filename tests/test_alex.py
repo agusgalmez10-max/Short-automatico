@@ -64,27 +64,29 @@ def _scenes(kind_count: int, idea_count: int) -> list[SimpleNamespace]:
 
 def test_alex_voice_and_bank_art(settings):
     assert settings.piper_voice == "es_MX-ald-medium"
+    assert settings.tts_engine == "edge"
+    assert settings.edge_voice == "es-MX-JorgeNeural"
     assert alex.has_character(settings)
     bank = load_bank(settings.topics_path)
     with_own_art = [t for t in bank if alex.scene_images(settings, t.id, len(t.ideas) + 2)]
     assert with_own_art, "Al menos una historia del banco debe tener sus imágenes propias de Alex."
     for topic in with_own_art:
         assert len(alex.scene_images(settings, topic.id, len(topic.ideas) + 2)) == len(topic.ideas) + 2
-    # Todas las historias del banco muestran a Alex: arte propio o set genérico.
+    # Todas las historias del banco muestran a Nico (stickman 3D): arte propio o set genérico.
     for topic in bank:
         images, mode = alex.images_for_scenes(settings, topic.id, _scenes(len(topic.ideas) + 2, len(topic.ideas)))
-        assert mode in ("historia", "alex-generico"), topic.id
+        assert mode in ("historia", "stickman-generico"), topic.id
         assert set(images) == set(range(len(topic.ideas) + 2)), topic.id
         assert all(path.is_file() for path in images.values()), topic.id
 
 
 def test_all_videos_use_alex_3d_art(settings):
-    assert render.ART_CHARACTER_3D == "Alex"
+    assert render.ART_CHARACTER_3D == "Nico"
     bank = load_bank(settings.topics_path)
     for topic in bank:
         scenes = _scenes(len(topic.ideas) + 2, len(topic.ideas))
         images, mode = render.art_for_render(settings, SimpleNamespace(topic_id=topic.id, extras={}), scenes)
-        assert mode == render.ART_MODE_3D == "alex-3d", topic.id
+        assert mode == render.ART_MODE_3D == "stickman-3d", topic.id
         assert set(images) == set(range(len(scenes))), topic.id
         assert all(path.is_file() for path in images.values()), topic.id
 
@@ -109,7 +111,7 @@ def test_long_compilation_uses_3d_art_per_story(settings):
 
 def test_generic_alex_set_covers_any_scene_list(settings):
     images, mode = alex.images_for_scenes(settings, "historia-sin-arte", _scenes(6, 4))
-    assert mode == "alex-generico"
+    assert mode == "stickman-generico"
     names = [path.name for path in images.values()]
     assert names[0] == "gancho.png" and names[-1] == "cierre.png"
     assert names[1:5] == ["idea_01.png", "idea_02.png", "idea_03.png", "idea_01.png"]

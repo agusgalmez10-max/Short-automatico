@@ -23,8 +23,8 @@ CAPTION_BOTTOM = 1684
 CAPTION_TOP_LIMIT = 1420
 STICKMAN_CHARACTER = "Nico"
 STICKMAN_ART_MODE = "stickman"
-ART_CHARACTER_3D = "Alex"
-ART_MODE_3D = "alex-3d"
+ART_CHARACTER_3D = "Nico"
+ART_MODE_3D = "stickman-3d"
 
 
 def _generic_scene_path(settings: Any, local: int, count: int) -> Path | None:
@@ -41,7 +41,7 @@ def _generic_scene_path(settings: Any, local: int, count: int) -> Path | None:
 
 
 def art_for_render(settings: Any, script: Any, scenes: Sequence[Any]) -> tuple[dict[int, Path], str]:
-    """Arte 3D de Alex para todas las escenas; si no hay imágenes, cae al stickman 2D.
+    """Arte 3D de Nico (stickman 3D) para todas las escenas; si no hay imágenes, cae al stickman 2D.
 
     En un Short usa el arte propio de la historia o el set genérico de Alex. En un compilado
     usa el arte propio de cada historia y, para las que no tienen, el set genérico.
@@ -76,7 +76,7 @@ def art_for_render(settings: Any, script: Any, scenes: Sequence[Any]) -> tuple[d
             return images, ART_MODE_3D
         return {}, STICKMAN_ART_MODE
     images, mode = alex.images_for_scenes(settings, str(getattr(script, "topic_id", "") or ""), scenes_list)
-    if images and mode in ("historia", "alex-generico"):
+    if images and mode in ("historia", "stickman-generico"):
         return images, ART_MODE_3D
     return {}, STICKMAN_ART_MODE
 

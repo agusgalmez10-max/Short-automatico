@@ -9,9 +9,24 @@
       "title": "Mi jefe me despidió frente a todos, pero no sabía quién era mi abuela",
       "hook": "¡Mi jefe me despidió frente a todos por un error que no cometí!",
       "ideas": [
-        {"text": "Esa mañana, el gerente me culpó de perder a un cliente importante delante de toda la oficina.", "visual": "screen", "label": "Me culpó frente a todos", "key": "Sin pruebas"},
-        {"text": "Yo bajé la mirada y guardé mis cosas sin discutir, aunque sabía quién había borrado el archivo.", "visual": "chip", "label": "Guardé mis cosas", "key": "Sin discutir"},
-        {"text": "Dos días después, descubrí que el mayor cliente de la empresa era mi abuela, que quería cerrar el contrato conmigo.", "visual": "heart", "label": "El cliente era mi abuela", "key": "Contrato enorme"}
+        {
+          "text": "Esa mañana, el gerente me culpó de perder a un cliente importante delante de toda la oficina.",
+          "visual": "screen",
+          "label": "Me culpó frente a todos",
+          "key": "Sin pruebas"
+        },
+        {
+          "text": "Yo bajé la mirada y guardé mis cosas sin discutir, aunque sabía quién había borrado el archivo.",
+          "visual": "chip",
+          "label": "Guardé mis cosas",
+          "key": "Sin discutir"
+        },
+        {
+          "text": "Dos días después, descubrí que el mayor cliente de la empresa era mi abuela, que quería cerrar el contrato conmigo.",
+          "visual": "heart",
+          "label": "El cliente era mi abuela",
+          "key": "Contrato enorme"
+        }
       ],
       "closing": "Al lunes siguiente, mi jefe me pidió disculpas de rodillas. Sígueme para más historias."
     },
@@ -22,9 +37,24 @@
       "title": "Me burlé del practicante nuevo toda la semana, hasta que supe quién era",
       "hook": "¡Me burlé del practicante nuevo frente a todos, hasta que supe quién era!",
       "ideas": [
-        {"text": "Llegó con ropa vieja y una mochila rota, y el equipo entero le hacía bromas por no saber usar la fotocopiadora.", "visual": "screen", "label": "Todos se reían de él", "key": "Mochila rota"},
-        {"text": "Yo me reí con ellos y le dejé el trabajo más pesado de la semana, sin siquiera mirarlo a la cara.", "visual": "clock", "label": "Le dejé lo peor", "key": "Sin mirarlo"},
-        {"text": "El viernes, el dueño de la empresa reunió a todos para presentar a su hijo, que había pasado un mes como practicante.", "visual": "scale", "label": "El dueño lo presentó", "key": "Su hijo"}
+        {
+          "text": "Llegó con ropa vieja y una mochila rota, y el equipo entero le hacía bromas por no saber usar la fotocopiadora.",
+          "visual": "screen",
+          "label": "Todos se reían de él",
+          "key": "Mochila rota"
+        },
+        {
+          "text": "Yo me reí con ellos y le dejé el trabajo más pesado de la semana, sin siquiera mirarlo a la cara.",
+          "visual": "clock",
+          "label": "Le dejé lo peor",
+          "key": "Sin mirarlo"
+        },
+        {
+          "text": "El viernes, el dueño de la empresa reunió a todos para presentar a su hijo, que había pasado un mes como practicante.",
+          "visual": "scale",
+          "label": "El dueño lo presentó",
+          "key": "Su hijo"
+        }
       ],
       "closing": "Mi ascenso dependía de su firma. Sígueme para más historias."
     },
@@ -35,9 +65,24 @@
       "title": "Renuncié por orgullo y el mismo día me enteré de algo increíble",
       "hook": "¡Renuncié a mi trabajo por orgullo, justo el día que iban a ascenderme!",
       "ideas": [
-        {"text": "Mi supervisor se llevaba todo el crédito de mis ideas y yo estaba harto de callar.", "visual": "clock", "label": "Se llevaba mi crédito", "key": "Hartazgo"},
-        {"text": "Escribí una carta furiosa, la dejé en su escritorio y salí dando un portazo, sin escuchar a nadie.", "visual": "screen", "label": "Carta y portazo", "key": "Sin escuchar"},
-        {"text": "A los diez minutos, el gerente general me llamó: quería ofrecerme la dirección de mi área.", "visual": "chip", "label": "Me llamó el gerente", "key": "Dirección de área"}
+        {
+          "text": "Mi supervisor se llevaba todo el crédito de mis ideas y yo estaba harto de callar.",
+          "visual": "clock",
+          "label": "Se llevaba mi crédito",
+          "key": "Hartazgo"
+        },
+        {
+          "text": "Escribí una carta furiosa, la dejé en su escritorio y salí dando un portazo, sin escuchar a nadie.",
+          "visual": "screen",
+          "label": "Carta y portazo",
+          "key": "Sin escuchar"
+        },
+        {
+          "text": "A los diez minutos, el gerente general me llamó: quería ofrecerme la dirección de mi área.",
+          "visual": "chip",
+          "label": "Me llamó el gerente",
+          "key": "Dirección de área"
+        }
       ],
       "closing": "Volví a tiempo, con mi jefe anterior ahora trabajando para mí. Sígueme para más historias."
     },
@@ -48,9 +93,24 @@
       "title": "Mi novia se burló de mi auto viejo frente a todos sus amigos",
       "hook": "¡Mi novia se burló de mi auto viejo frente a todos sus amigos!",
       "ideas": [
-        {"text": "Lo hice para no presumir, pero ella no lo sabía y hacía chistes sobre lo mal que sonaba el motor.", "visual": "screen", "label": "Chistes de mi auto", "key": "Sonido raro"},
-        {"text": "Esa noche, cuando llegamos al restaurante, un hombre con traje me abrazó y le agradeció por salvar a su hijo.", "visual": "heart", "label": "Un hombre me abrazó", "key": "Gracias"},
-        {"text": "Ella me miró sin entender: ese hombre era el dueño del lugar y yo había pagado su operación sin contarlo.", "visual": "scale", "label": "El dueño del lugar", "key": "Una operación"}
+        {
+          "text": "Lo hice para no presumir, pero ella no lo sabía y hacía chistes sobre lo mal que sonaba el motor.",
+          "visual": "screen",
+          "label": "Chistes de mi auto",
+          "key": "Sonido raro"
+        },
+        {
+          "text": "Esa noche, cuando llegamos al restaurante, un hombre con traje me abrazó y le agradeció por salvar a su hijo.",
+          "visual": "heart",
+          "label": "Un hombre me abrazó",
+          "key": "Gracias"
+        },
+        {
+          "text": "Ella me miró sin entender: ese hombre era el dueño del lugar y yo había pagado su operación sin contarlo.",
+          "visual": "scale",
+          "label": "El dueño del lugar",
+          "key": "Una operación"
+        }
       ],
       "closing": "Ella lloró, entendió todo y jamás volvió a burlarse de nadie. Sígueme para más historias."
     },
@@ -61,9 +121,24 @@
       "title": "Le escribí a mi novia por error y descubrí que me estaba engañando",
       "hook": "¡Le escribí a mi novia por error y descubrí que me estaba engañando!",
       "ideas": [
-        {"text": "Quería mandarle una foto de la sorpresa que le preparaba a mi mejor amigo por su cumpleaños.", "visual": "screen", "label": "Una foto por error", "key": "Cumpleaños"},
-        {"text": "Pero elegí el chat equivocado, y del otro lado ella respondió con un mensaje para su amante.", "visual": "chip", "label": "El chat equivocado", "key": "Su amante"},
-        {"text": "Me quedé helado leyendo cómo se burlaban de mí, así que guardé captura y fui directo a su casa.", "visual": "clock", "label": "Guardé la captura", "key": "Sin palabras"}
+        {
+          "text": "Quería mandarle una foto de la sorpresa que le preparaba a mi mejor amigo por su cumpleaños.",
+          "visual": "screen",
+          "label": "Una foto por error",
+          "key": "Cumpleaños"
+        },
+        {
+          "text": "Pero elegí el chat equivocado, y del otro lado ella respondió con un mensaje para su amante.",
+          "visual": "chip",
+          "label": "El chat equivocado",
+          "key": "Su amante"
+        },
+        {
+          "text": "Me quedé helado leyendo cómo se burlaban de mí, así que guardé captura y fui directo a su casa.",
+          "visual": "clock",
+          "label": "Guardé la captura",
+          "key": "Sin palabras"
+        }
       ],
       "closing": "Esa noche la dejé con sus maletas y su amante, que resultó ser mi jefe. Sígueme para más historias."
     },
@@ -74,9 +149,24 @@
       "title": "Mi suegra me humilló por ser pobre, sin saber que yo pagaba su casa",
       "hook": "¡Mi suegra me humilló por ser pobre, sin saber que yo pagaba su casa!",
       "ideas": [
-        {"text": "En la cena familiar, ella dijo en voz alta que su hija merecía alguien con más futuro que yo.", "visual": "heart", "label": "Me humilló en la cena", "key": "Más futuro"},
-        {"text": "Yo no dije nada y solo miré el sobre que había llevado para su cumpleaños.", "visual": "screen", "label": "Miré el sobre", "key": "Su regalo"},
-        {"text": "Cuando lo abrió, encontró las escrituras de su casa, que llevaba tres años a punto de perder.", "visual": "scale", "label": "Las escrituras", "key": "Tres años"}
+        {
+          "text": "En la cena familiar, ella dijo en voz alta que su hija merecía alguien con más futuro que yo.",
+          "visual": "heart",
+          "label": "Me humilló en la cena",
+          "key": "Más futuro"
+        },
+        {
+          "text": "Yo no dije nada y solo miré el sobre que había llevado para su cumpleaños.",
+          "visual": "screen",
+          "label": "Miré el sobre",
+          "key": "Su regalo"
+        },
+        {
+          "text": "Cuando lo abrió, encontró las escrituras de su casa, que llevaba tres años a punto de perder.",
+          "visual": "scale",
+          "label": "Las escrituras",
+          "key": "Tres años"
+        }
       ],
       "closing": "No me pidió perdón, pero nunca más volvió a hablarme de dinero. Sígueme para más historias."
     },
@@ -87,9 +177,24 @@
       "title": "Mi hermano desapareció con mis ahorros, pero no sabía para qué los usaba yo",
       "hook": "¡Mi hermano desapareció con mis ahorros y pensé que me había traicionado!",
       "ideas": [
-        {"text": "Eran cinco años de trabajo guardados para la operación de nuestra madre, que esperaba en la lista.", "visual": "clock", "label": "Cinco años de ahorro", "key": "Para mamá"},
-        {"text": "Lo busqué furioso por toda la ciudad y lo encontré en el hospital, con la camisa llena de sangre.", "visual": "heart", "label": "Lo encontré en el hospital", "key": "Camisa manchada"},
-        {"text": "Había vendido su moto y su reloj para completar el dinero y pagar la operación antes que yo.", "visual": "scale", "label": "Vendió todo lo suyo", "key": "Su moto y reloj"}
+        {
+          "text": "Eran cinco años de trabajo guardados para la operación de nuestra madre, que esperaba en la lista.",
+          "visual": "clock",
+          "label": "Cinco años de ahorro",
+          "key": "Para mamá"
+        },
+        {
+          "text": "Lo busqué furioso por toda la ciudad y lo encontré en el hospital, con la camisa llena de sangre.",
+          "visual": "heart",
+          "label": "Lo encontré en el hospital",
+          "key": "Camisa manchada"
+        },
+        {
+          "text": "Había vendido su moto y su reloj para completar el dinero y pagar la operación antes que yo.",
+          "visual": "scale",
+          "label": "Vendió todo lo suyo",
+          "key": "Su moto y reloj"
+        }
       ],
       "closing": "Mamá salió bien y yo nunca me sentí tan mal por juzgarlo. Sígueme para más historias."
     },
@@ -100,9 +205,24 @@
       "title": "Encontré una carta escondida de mi abuela y cambió todo lo que creía saber",
       "hook": "¡Encontré una carta escondida de mi abuela y cambió todo lo que creía saber!",
       "ideas": [
-        {"text": "Estaba dentro de una caja de galletas que guardaba desde antes de que yo naciera.", "visual": "clock", "label": "Una caja de galletas", "key": "Muy vieja"},
-        {"text": "En la carta le pedía perdón a mi madre por haberla obligado a dejar sus estudios.", "visual": "heart", "label": "Le pedía perdón", "key": "Sus estudios"},
-        {"text": "Y contaba que el dinero que nos daba cada mes no era de una herencia, sino de su trabajo limpiando casas.", "visual": "scale", "label": "No era una herencia", "key": "Limpiando casas"}
+        {
+          "text": "Estaba dentro de una caja de galletas que guardaba desde antes de que yo naciera.",
+          "visual": "clock",
+          "label": "Una caja de galletas",
+          "key": "Muy vieja"
+        },
+        {
+          "text": "En la carta le pedía perdón a mi madre por haberla obligado a dejar sus estudios.",
+          "visual": "heart",
+          "label": "Le pedía perdón",
+          "key": "Sus estudios"
+        },
+        {
+          "text": "Y contaba que el dinero que nos daba cada mes no era de una herencia, sino de su trabajo limpiando casas.",
+          "visual": "scale",
+          "label": "No era una herencia",
+          "key": "Limpiando casas"
+        }
       ],
       "closing": "Nunca le dije que la leí, pero desde ese día la abrazo más fuerte. Sígueme para más historias."
     },
@@ -113,9 +233,24 @@
       "title": "Mi papá me llevó a mi primer partido con entradas que resultaron falsas",
       "hook": "¡Mi papá me llevó a mi primer partido con entradas que resultaron falsas!",
       "ideas": [
-        {"text": "Había ahorrado durante meses para llevarme a ver a mi equipo favorito en la final.", "visual": "clock", "label": "Meses de ahorro", "key": "La final"},
-        {"text": "Cuando el guardia nos rechazó en la puerta, vi cómo se le rompía el alma sin decir una palabra.", "visual": "heart", "label": "Nos rechazaron", "key": "Sin palabras"},
-        {"text": "Un jugador nos vio llorar, habló con el encargado y nos pasó al estadio con cámaras y todo.", "visual": "screen", "label": "Un jugador nos ayudó", "key": "Al estadio"}
+        {
+          "text": "Había ahorrado durante meses para llevarme a ver a mi equipo favorito en la final.",
+          "visual": "clock",
+          "label": "Meses de ahorro",
+          "key": "La final"
+        },
+        {
+          "text": "Cuando el guardia nos rechazó en la puerta, vi cómo se le rompía el alma sin decir una palabra.",
+          "visual": "heart",
+          "label": "Nos rechazaron",
+          "key": "Sin palabras"
+        },
+        {
+          "text": "Un jugador nos vio llorar, habló con el encargado y nos pasó al estadio con cámaras y todo.",
+          "visual": "screen",
+          "label": "Un jugador nos ayudó",
+          "key": "Al estadio"
+        }
       ],
       "closing": "Hoy mi papá cuenta esa historia riéndose; yo sigo guardando la entrada rota. Sígueme para más historias."
     },
@@ -126,9 +261,24 @@
       "title": "Mi maestra me gritó por no hacer la tarea y no sabía lo que vivía en casa",
       "hook": "¡Mi maestra me gritó por no hacer la tarea delante de toda la clase!",
       "ideas": [
-        {"text": "Me acusó de vago y me mandó al pasillo mientras los demás se reían de mí.", "visual": "screen", "label": "Me mandó al pasillo", "key": "Todos reían"},
-        {"text": "Esa noche tuve que llevar a mi mamá enferma a urgencias y hacer la comida para mis hermanos.", "visual": "heart", "label": "Mamá en urgencias", "key": "Cocinar y cuidar"},
-        {"text": "A la mañana siguiente, la directora la llamó: mi madre había enviado un correo contando todo.", "visual": "clock", "label": "La directora la llamó", "key": "Un correo"}
+        {
+          "text": "Me acusó de vago y me mandó al pasillo mientras los demás se reían de mí.",
+          "visual": "screen",
+          "label": "Me mandó al pasillo",
+          "key": "Todos reían"
+        },
+        {
+          "text": "Esa noche tuve que llevar a mi mamá enferma a urgencias y hacer la comida para mis hermanos.",
+          "visual": "heart",
+          "label": "Mamá en urgencias",
+          "key": "Cocinar y cuidar"
+        },
+        {
+          "text": "A la mañana siguiente, la directora la llamó: mi madre había enviado un correo contando todo.",
+          "visual": "clock",
+          "label": "La directora la llamó",
+          "key": "Un correo"
+        }
       ],
       "closing": "La maestra me pidió perdón delante de todos y me dio una segunda oportunidad. Sígueme para más historias."
     },
@@ -139,9 +289,24 @@
       "title": "Me acusaron de copiar en el examen y la verdad era mucho peor para ellos",
       "hook": "¡Me acusaron de copiar el examen y el profesor quería expulsarme!",
       "ideas": [
-        {"text": "Encontró las mismas respuestas en mi prueba y en la de mi compañero de al lado.", "visual": "screen", "label": "Respuestas repetidas", "key": "Mi compañero"},
-        {"text": "Yo le expliqué que habíamos estudiado juntos, pero él no quiso escucharme.", "visual": "clock", "label": "No quiso escucharme", "key": "Sin defensa"},
-        {"text": "Entonces mostré las pruebas: el que había copiado era su propio sobrino, que le había sacado fotos al examen.", "visual": "chip", "label": "Era su propio sobrino", "key": "Fotos del examen"}
+        {
+          "text": "Encontró las mismas respuestas en mi prueba y en la de mi compañero de al lado.",
+          "visual": "screen",
+          "label": "Respuestas repetidas",
+          "key": "Mi compañero"
+        },
+        {
+          "text": "Yo le expliqué que habíamos estudiado juntos, pero él no quiso escucharme.",
+          "visual": "clock",
+          "label": "No quiso escucharme",
+          "key": "Sin defensa"
+        },
+        {
+          "text": "Entonces mostré las pruebas: el que había copiado era su propio sobrino, que le había sacado fotos al examen.",
+          "visual": "chip",
+          "label": "Era su propio sobrino",
+          "key": "Fotos del examen"
+        }
       ],
       "closing": "El profesor quedó en ridículo y yo aprobé con honores. Sígueme para más historias."
     },
@@ -152,9 +317,24 @@
       "title": "Nadie me invitó a la fiesta de graduación y me encontraron llorando en el baño",
       "hook": "¡Nadie me invitó a la fiesta de graduación y me encerré a llorar en el baño!",
       "ideas": [
-        {"text": "Pasé la primera hora escondida, escuchando la música y los aplausos desde el pasillo.", "visual": "wave", "label": "Solo en el pasillo", "key": "Música y aplausos"},
-        {"text": "Entonces alguien golpeó la puerta: era el chico más popular, que también se había quedado afuera.", "visual": "heart", "label": "Alguien golpeó la puerta", "key": "El más popular"},
-        {"text": "Me confesó que la fiesta era una trampa de sus amigos para burlarse de él, y que quería salir de ahí.", "visual": "screen", "label": "Una trampa de sus amigos", "key": "Quería irse"}
+        {
+          "text": "Pasé la primera hora escondida, escuchando la música y los aplausos desde el pasillo.",
+          "visual": "wave",
+          "label": "Solo en el pasillo",
+          "key": "Música y aplausos"
+        },
+        {
+          "text": "Entonces alguien golpeó la puerta: era el chico más popular, que también se había quedado afuera.",
+          "visual": "heart",
+          "label": "Alguien golpeó la puerta",
+          "key": "El más popular"
+        },
+        {
+          "text": "Me confesó que la fiesta era una trampa de sus amigos para burlarse de él, y que quería salir de ahí.",
+          "visual": "screen",
+          "label": "Una trampa de sus amigos",
+          "key": "Quería irse"
+        }
       ],
       "closing": "Terminamos los dos comiendo helado en la plaza y hoy somos mejores amigos. Sígueme para más historias."
     },
@@ -165,9 +345,24 @@
       "title": "Encontré un sobre con mucho dinero en la calle y lo devolví sin dudar",
       "hook": "¡Encontré un sobre con mucho dinero en la calle y yo lo devolví sin dudar!",
       "ideas": [
-        {"text": "Eran billetes que parecían la venta de todo el día de alguien, y en el sobre había un nombre.", "visual": "scale", "label": "Un sobre con nombre", "key": "Mucho dinero"},
-        {"text": "Lo busqué por el barrio hasta que llegué a una panadería y se lo entregué a su dueño.", "visual": "clock", "label": "Llegué a la panadería", "key": "Su dueño"},
-        {"text": "El hombre lloró y me contó que ese dinero era para pagar el tratamiento de su hija.", "visual": "heart", "label": "El hombre lloró", "key": "Su hija"}
+        {
+          "text": "Eran billetes que parecían la venta de todo el día de alguien, y en el sobre había un nombre.",
+          "visual": "scale",
+          "label": "Un sobre con nombre",
+          "key": "Mucho dinero"
+        },
+        {
+          "text": "Lo busqué por el barrio hasta que llegué a una panadería y se lo entregué a su dueño.",
+          "visual": "clock",
+          "label": "Llegué a la panadería",
+          "key": "Su dueño"
+        },
+        {
+          "text": "El hombre lloró y me contó que ese dinero era para pagar el tratamiento de su hija.",
+          "visual": "heart",
+          "label": "El hombre lloró",
+          "key": "Su hija"
+        }
       ],
       "closing": "Un año después me ofreció la sociedad de su negocio. Sígueme para más historias."
     },
@@ -178,9 +373,24 @@
       "title": "Mi inquilino no pagaba el alquiler y descubrí algo que me dolió",
       "hook": "¡Mi inquilino llevaba tres meses sin pagarme el alquiler y fui a reclamarle!",
       "ideas": [
-        {"text": "Llegué decidido a echarlo y encontré el departamento lleno de cajas y un bebé durmiendo en una cuna.", "visual": "heart", "label": "Un bebé en una cuna", "key": "Cajas por todos lados"},
-        {"text": "Me contó que había perdido el trabajo y que su esposa estaba internada, pero le daba vergüenza decírmelo.", "visual": "clock", "label": "Le daba vergüenza", "key": "Sin trabajo"},
-        {"text": "Le propuse un trato: no pagaba nada por seis meses si me ayudaba a pintar y arreglar todo el edificio.", "visual": "chip", "label": "Le propuse un trato", "key": "Seis meses"}
+        {
+          "text": "Llegué decidido a echarlo y encontré el departamento lleno de cajas y un bebé durmiendo en una cuna.",
+          "visual": "heart",
+          "label": "Un bebé en una cuna",
+          "key": "Cajas por todos lados"
+        },
+        {
+          "text": "Me contó que había perdido el trabajo y que su esposa estaba internada, pero le daba vergüenza decírmelo.",
+          "visual": "clock",
+          "label": "Le daba vergüenza",
+          "key": "Sin trabajo"
+        },
+        {
+          "text": "Le propuse un trato: no pagaba nada por seis meses si me ayudaba a pintar y arreglar todo el edificio.",
+          "visual": "chip",
+          "label": "Le propuse un trato",
+          "key": "Seis meses"
+        }
       ],
       "closing": "Hoy es el mejor inquilino que tengo y el negocio creció con su ayuda. Sígueme para más historias."
     },
@@ -191,9 +401,24 @@
       "title": "Dejé una propina enorme por error y el mesero corrió detrás de mí",
       "hook": "¡Dejé una propina enorme por error y el mesero corrió detrás de mí!",
       "ideas": [
-        {"text": "Era mi primer día en la ciudad y apenas tenía dinero para pagar el alquiler.", "visual": "scale", "label": "Mi primer día", "key": "Sin dinero"},
-        {"text": "Al revisar el bolsillo, me di cuenta de que había dejado el sobre con todo el efectivo en el mostrador.", "visual": "screen", "label": "Dejé el sobre", "key": "Todo el efectivo"},
-        {"text": "El mesero corrió seis cuadras bajo la lluvia para devolvérmelo.", "visual": "wave", "label": "Corrió bajo la lluvia", "key": "Seis cuadras"}
+        {
+          "text": "Era mi primer día en la ciudad y apenas tenía dinero para pagar el alquiler.",
+          "visual": "scale",
+          "label": "Mi primer día",
+          "key": "Sin dinero"
+        },
+        {
+          "text": "Al revisar el bolsillo, me di cuenta de que había dejado el sobre con todo el efectivo en el mostrador.",
+          "visual": "screen",
+          "label": "Dejé el sobre",
+          "key": "Todo el efectivo"
+        },
+        {
+          "text": "El mesero corrió seis cuadras bajo la lluvia para devolvérmelo.",
+          "visual": "wave",
+          "label": "Corrió bajo la lluvia",
+          "key": "Seis cuadras"
+        }
       ],
       "closing": "Era el dueño del lugar, y me ofreció trabajo esa misma noche. Sígueme para más historias."
     },
@@ -204,9 +429,24 @@
       "title": "Mi vecino llamó a la policía por ruido justo en mi cumpleaños",
       "hook": "¡Mi vecino llamó a la policía por ruido justo en mi cumpleaños!",
       "ideas": [
-        {"text": "Apagamos la música y todos se fueron incómodos por culpa de su queja.", "visual": "wave", "label": "Apagamos la música", "key": "Todos se fueron"},
-        {"text": "Una semana después, su auto se incendió en plena madrugada y el humo llenó mi casa.", "visual": "screen", "label": "Su auto se incendió", "key": "De madrugada"},
-        {"text": "No lo dudé: lo ayudé a sacar a su perro y sus cosas, y le presté mi cocina por un mes.", "visual": "heart", "label": "Lo ayudé a salvar todo", "key": "Su perro"}
+        {
+          "text": "Apagamos la música y todos se fueron incómodos por culpa de su queja.",
+          "visual": "wave",
+          "label": "Apagamos la música",
+          "key": "Todos se fueron"
+        },
+        {
+          "text": "Una semana después, su auto se incendió en plena madrugada y el humo llenó mi casa.",
+          "visual": "screen",
+          "label": "Su auto se incendió",
+          "key": "De madrugada"
+        },
+        {
+          "text": "No lo dudé: lo ayudé a sacar a su perro y sus cosas, y le presté mi cocina por un mes.",
+          "visual": "heart",
+          "label": "Lo ayudé a salvar todo",
+          "key": "Su perro"
+        }
       ],
       "closing": "Hoy me deja subir la música hasta tarde cada cumpleaños. Sígueme para más historias."
     },
@@ -217,9 +457,24 @@
       "title": "Mi perro desapareció y lo encontré en la casa más extraña del barrio",
       "hook": "¡Mi perro desapareció y lo encontré en la casa más extraña del barrio!",
       "ideas": [
-        {"text": "La vecina de la esquina vivía sola y nunca abría la puerta, ni siquiera para los repartidores.", "visual": "screen", "label": "Nunca abría la puerta", "key": "Vivía sola"},
-        {"text": "Seguí el ladrido hasta su ventana y me encontré al perro durmiendo en una cama limpia con mantita.", "visual": "heart", "label": "Dormía con mantita", "key": "Cama limpia"},
-        {"text": "La señora salió llorando: lo había cuidado todo el día y no sabía a quién avisar.", "visual": "clock", "label": "Salió llorando", "key": "Lo había cuidado"}
+        {
+          "text": "La vecina de la esquina vivía sola y nunca abría la puerta, ni siquiera para los repartidores.",
+          "visual": "screen",
+          "label": "Nunca abría la puerta",
+          "key": "Vivía sola"
+        },
+        {
+          "text": "Seguí el ladrido hasta su ventana y me encontré al perro durmiendo en una cama limpia con mantita.",
+          "visual": "heart",
+          "label": "Dormía con mantita",
+          "key": "Cama limpia"
+        },
+        {
+          "text": "La señora salió llorando: lo había cuidado todo el día y no sabía a quién avisar.",
+          "visual": "clock",
+          "label": "Salió llorando",
+          "key": "Lo había cuidado"
+        }
       ],
       "closing": "Ahora mi perro tiene dos casas y yo tengo una amiga nueva. Sígueme para más historias."
     },
@@ -230,9 +485,24 @@
       "title": "Recibí un paquete a mi nombre que nunca había pedido y descubrí un secreto",
       "hook": "¡Recibí un paquete a mi nombre que yo nunca había pedido!",
       "ideas": [
-        {"text": "Adentro había una foto antigua de mi calle y un anillo que reconocí al instante: era de mi mamá.", "visual": "clock", "label": "Una foto y un anillo", "key": "Era de mamá"},
-        {"text": "La nota decía que lo había encontrado el nuevo vecino mientras arreglaba el sótano del edificio.", "visual": "screen", "label": "Lo encontró el vecino", "key": "En el sótano"},
-        {"text": "Resultó que mi mamá había vivido ahí de chica y había perdido el anillo hacía más de cuarenta años.", "visual": "heart", "label": "Mamá vivió ahí", "key": "Cuarenta años"}
+        {
+          "text": "Adentro había una foto antigua de mi calle y un anillo que reconocí al instante: era de mi mamá.",
+          "visual": "clock",
+          "label": "Una foto y un anillo",
+          "key": "Era de mamá"
+        },
+        {
+          "text": "La nota decía que lo había encontrado el nuevo vecino mientras arreglaba el sótano del edificio.",
+          "visual": "screen",
+          "label": "Lo encontró el vecino",
+          "key": "En el sótano"
+        },
+        {
+          "text": "Resultó que mi mamá había vivido ahí de chica y había perdido el anillo hacía más de cuarenta años.",
+          "visual": "heart",
+          "label": "Mamá vivió ahí",
+          "key": "Cuarenta años"
+        }
       ],
       "closing": "Ella lo abrió llorando y yo entendí por qué nunca quiso mudarse. Sígueme para más historias."
     },
@@ -243,9 +513,24 @@
       "title": "Mi mejor amigo presentó mi proyecto como suyo frente a todos",
       "hook": "¡Mi mejor amigo presentó mi proyecto como suyo frente a todos!",
       "ideas": [
-        {"text": "Yo le había mostrado la idea la noche anterior, confiando en él como siempre.", "visual": "screen", "label": "Le mostré la idea", "key": "Confianza"},
-        {"text": "Lo aplaudieron durante minutos y él ni siquiera me miró, aunque estaba a dos metros.", "visual": "heart", "label": "Ni siquiera me miró", "key": "Aplausos"},
-        {"text": "Cuando el profesor preguntó por los cálculos, saqué mi cuaderno con los borradores y las fechas.", "visual": "clock", "label": "Saqué mi cuaderno", "key": "Borradores y fechas"}
+        {
+          "text": "Yo le había mostrado la idea la noche anterior, confiando en él como siempre.",
+          "visual": "screen",
+          "label": "Le mostré la idea",
+          "key": "Confianza"
+        },
+        {
+          "text": "Lo aplaudieron durante minutos y él ni siquiera me miró, aunque estaba a dos metros.",
+          "visual": "heart",
+          "label": "Ni siquiera me miró",
+          "key": "Aplausos"
+        },
+        {
+          "text": "Cuando el profesor preguntó por los cálculos, saqué mi cuaderno con los borradores y las fechas.",
+          "visual": "clock",
+          "label": "Saqué mi cuaderno",
+          "key": "Borradores y fechas"
+        }
       ],
       "closing": "Me dieron a mí el premio y él nunca más me dirigió la palabra. Sígueme para más historias."
     },
@@ -256,9 +541,24 @@
       "title": "Invité a mi mejor amiga de vacaciones y descubrí su plan secreto",
       "hook": "¡Invité a mi mejor amiga de vacaciones y descubrí su plan secreto!",
       "ideas": [
-        {"text": "Yo pagué los pasajes, el hotel y hasta la comida, porque sabía que ella no tenía trabajo.", "visual": "scale", "label": "Yo pagué todo", "key": "Sin trabajo"},
-        {"text": "La última noche le dejé mi teléfono en la habitación y vi los mensajes que se escribía con otra amiga.", "visual": "screen", "label": "Vi sus mensajes", "key": "Con otra amiga"},
-        {"text": "Se reía de mí y decía que pronto iba a convencerme de pagarle también un celular nuevo.", "visual": "chip", "label": "Se reía de mí", "key": "Un celular nuevo"}
+        {
+          "text": "Yo pagué los pasajes, el hotel y hasta la comida, porque sabía que ella no tenía trabajo.",
+          "visual": "scale",
+          "label": "Yo pagué todo",
+          "key": "Sin trabajo"
+        },
+        {
+          "text": "La última noche le dejé mi teléfono en la habitación y vi los mensajes que se escribía con otra amiga.",
+          "visual": "screen",
+          "label": "Vi sus mensajes",
+          "key": "Con otra amiga"
+        },
+        {
+          "text": "Se reía de mí y decía que pronto iba a convencerme de pagarle también un celular nuevo.",
+          "visual": "chip",
+          "label": "Se reía de mí",
+          "key": "Un celular nuevo"
+        }
       ],
       "closing": "Volví sola, le dejé la cuenta de la habitación y la bloqueé para siempre. Sígueme para más historias."
     },
@@ -269,9 +569,24 @@
       "title": "Mi amigo de la infancia reapareció después de diez años para pedirme dinero",
       "hook": "¡Mi amigo de la infancia reapareció después de diez años para pedirme dinero!",
       "ideas": [
-        {"text": "Me contó una historia larga sobre una deuda y me prometió pagarme en dos semanas.", "visual": "clock", "label": "Me prometió pagarme", "key": "Dos semanas"},
-        {"text": "Le presté lo que tenía y a los días vi fotos de una fiesta enorme en su casa.", "visual": "screen", "label": "Vi fotos de una fiesta", "key": "Fiesta enorme"},
-        {"text": "Fui a reclamarle y su hermana me mostró que había vendido todo para pagar la operación de su padre.", "visual": "heart", "label": "Había vendido todo", "key": "Su padre"}
+        {
+          "text": "Me contó una historia larga sobre una deuda y me prometió pagarme en dos semanas.",
+          "visual": "clock",
+          "label": "Me prometió pagarme",
+          "key": "Dos semanas"
+        },
+        {
+          "text": "Le presté lo que tenía y a los días vi fotos de una fiesta enorme en su casa.",
+          "visual": "screen",
+          "label": "Vi fotos de una fiesta",
+          "key": "Fiesta enorme"
+        },
+        {
+          "text": "Fui a reclamarle y su hermana me mostró que había vendido todo para pagar la operación de su padre.",
+          "visual": "heart",
+          "label": "Había vendido todo",
+          "key": "Su padre"
+        }
       ],
       "closing": "La fiesta era un agradecimiento. Le devolví el préstamo como regalo. Sígueme para más historias."
     },
@@ -282,9 +597,24 @@
       "title": "Me llamaron desde mi propio número y la voz era la de mi abuelo",
       "hook": "¡Me llamaron desde mi propio número y la voz era la de mi abuelo!",
       "ideas": [
-        {"text": "Atendí temblando y escuché un mensaje grabado que él me había dejado antes de morir.", "visual": "wave", "label": "Un mensaje grabado", "key": "Su voz"},
-        {"text": "Alguien había puesto mi chip en un teléfono viejo para hacerme una broma cruel.", "visual": "chip", "label": "Mi chip en otro teléfono", "key": "Una broma cruel"},
-        {"text": "Seguí el rastro hasta mi primo, que quería que le firmara los papeles de la casa.", "visual": "screen", "label": "Llegué hasta mi primo", "key": "Los papeles"}
+        {
+          "text": "Atendí temblando y escuché un mensaje grabado que él me había dejado antes de morir.",
+          "visual": "wave",
+          "label": "Un mensaje grabado",
+          "key": "Su voz"
+        },
+        {
+          "text": "Alguien había puesto mi chip en un teléfono viejo para hacerme una broma cruel.",
+          "visual": "chip",
+          "label": "Mi chip en otro teléfono",
+          "key": "Una broma cruel"
+        },
+        {
+          "text": "Seguí el rastro hasta mi primo, que quería que le firmara los papeles de la casa.",
+          "visual": "screen",
+          "label": "Llegué hasta mi primo",
+          "key": "Los papeles"
+        }
       ],
       "closing": "Lo descubrí todo y conservé la grabación, que ahora es mi mayor tesoro. Sígueme para más historias."
     },
@@ -295,9 +625,24 @@
       "title": "Cada noche veía una luz encendida en el departamento vacío de enfrente",
       "hook": "¡Cada noche yo veía una luz encendida en el departamento vacío de enfrente!",
       "ideas": [
-        {"text": "Todos en el edificio decían que nadie vivía ahí desde hacía años.", "visual": "screen", "label": "Nadie vivía ahí", "key": "Hacía años"},
-        {"text": "Una noche me armé de valor, subí y toqué la puerta hasta que alguien abrió.", "visual": "clock", "label": "Toqué la puerta", "key": "Me armé de valor"},
-        {"text": "Era un hombre mayor que se escondía porque sus propios hijos le habían robado la herencia.", "visual": "heart", "label": "Un hombre mayor", "key": "Su herencia"}
+        {
+          "text": "Todos en el edificio decían que nadie vivía ahí desde hacía años.",
+          "visual": "screen",
+          "label": "Nadie vivía ahí",
+          "key": "Hacía años"
+        },
+        {
+          "text": "Una noche me armé de valor, subí y toqué la puerta hasta que alguien abrió.",
+          "visual": "clock",
+          "label": "Toqué la puerta",
+          "key": "Me armé de valor"
+        },
+        {
+          "text": "Era un hombre mayor que se escondía porque sus propios hijos le habían robado la herencia.",
+          "visual": "heart",
+          "label": "Un hombre mayor",
+          "key": "Su herencia"
+        }
       ],
       "closing": "Lo ayudé a reclamar lo suyo y ahora sus nietos me llaman tío. Sígueme para más historias."
     },
@@ -308,9 +653,24 @@
       "title": "Heredé el viejo reloj de mi tío y descubrí un mensaje escondido adentro",
       "hook": "¡Heredé el viejo reloj de mi tío y descubrí un mensaje escondido adentro!",
       "ideas": [
-        {"text": "Al abrirlo para limpiarlo, encontré un papel doblado con una dirección escrita a mano.", "visual": "clock", "label": "Un papel doblado", "key": "Una dirección"},
-        {"text": "Fui hasta esa casa y me atendió una mujer que lloró al ver el reloj.", "visual": "heart", "label": "Una mujer lloró", "key": "Al ver el reloj"},
-        {"text": "Era la hija de un amigo de mi tío, a quien él le había prometido cuidar antes de desaparecer.", "visual": "screen", "label": "Una promesa antigua", "key": "Su amigo"}
+        {
+          "text": "Al abrirlo para limpiarlo, encontré un papel doblado con una dirección escrita a mano.",
+          "visual": "clock",
+          "label": "Un papel doblado",
+          "key": "Una dirección"
+        },
+        {
+          "text": "Fui hasta esa casa y me atendió una mujer que lloró al ver el reloj.",
+          "visual": "heart",
+          "label": "Una mujer lloró",
+          "key": "Al ver el reloj"
+        },
+        {
+          "text": "Era la hija de un amigo de mi tío, a quien él le había prometido cuidar antes de desaparecer.",
+          "visual": "screen",
+          "label": "Una promesa antigua",
+          "key": "Su amigo"
+        }
       ],
       "closing": "Ese día entendí que el reloj no medía el tiempo, sino una promesa. Sígueme para más historias."
     },
@@ -321,9 +681,24 @@
       "title": "Encontré un error en la factura y descubrí quién me estaba robando",
       "hook": "¡Encontré un error en la factura del almacén y descubrí quién me estaba robando!",
       "ideas": [
-        {"text": "Revisé el papel que me había dado mi vecino y vi un cobro repetido que nadie me explicaba.", "visual": "screen", "label": "Cobro repetido", "key": "Dos veces"},
-        {"text": "Esa misma noche comparé los papeles de la caja con las ventas del día y todo cerró perfecto.", "visual": "chip", "label": "Los papeles cerraron", "key": "Todo cuadraba"},
-        {"text": "Al día siguiente el dueño miró la cámara y vio a su sobrino guardándose el dinero del cajón.", "visual": "clock", "label": "La cámara habló", "key": "Su sobrino"}
+        {
+          "text": "Revisé el papel que me había dado mi vecino y vi un cobro repetido que nadie me explicaba.",
+          "visual": "screen",
+          "label": "Cobro repetido",
+          "key": "Dos veces"
+        },
+        {
+          "text": "Esa misma noche comparé los papeles de la caja con las ventas del día y todo cerró perfecto.",
+          "visual": "chip",
+          "label": "Los papeles cerraron",
+          "key": "Todo cuadraba"
+        },
+        {
+          "text": "Al día siguiente el dueño miró la cámara y vio a su sobrino guardándose el dinero del cajón.",
+          "visual": "clock",
+          "label": "La cámara habló",
+          "key": "Su sobrino"
+        }
       ],
       "closing": "Me pidió perdón delante de todos y me nombró encargado. Sígueme para más historias."
     },
@@ -334,9 +709,24 @@
       "title": "Mi novia cambió la fecha de nuestra boda y el motivo me dejó sin palabras",
       "hook": "¡Mi novia cambió la fecha de nuestra boda sin decirme nada!",
       "ideas": [
-        {"text": "Cuando abrí la invitación, la fecha era dos meses antes y pensé que había sido un error.", "visual": "screen", "label": "Dos meses antes", "key": "La fecha"},
-        {"text": "Esa noche la confronté y ella solo sonrió, sin darme ninguna explicación.", "visual": "clock", "label": "Solo sonrió", "key": "Sin palabras"},
-        {"text": "Días después encontré en su cajón una foto antigua de sus abuelos con la fecha de su boda.", "visual": "heart", "label": "La foto antigua", "key": "Sus abuelos"}
+        {
+          "text": "Cuando abrí la invitación, la fecha era dos meses antes y pensé que había sido un error.",
+          "visual": "screen",
+          "label": "Dos meses antes",
+          "key": "La fecha"
+        },
+        {
+          "text": "Esa noche la confronté y ella solo sonrió, sin darme ninguna explicación.",
+          "visual": "clock",
+          "label": "Solo sonrió",
+          "key": "Sin palabras"
+        },
+        {
+          "text": "Días después encontré en su cajón una foto antigua de sus abuelos con la fecha de su boda.",
+          "visual": "heart",
+          "label": "La foto antigua",
+          "key": "Sus abuelos"
+        }
       ],
       "closing": "Quería casarse el mismo día que ellos. Sígueme para más historias."
     },
@@ -347,9 +737,24 @@
       "title": "Mi abuelo compró una silla vacía para cada cumpleaños y nadie entendía por qué",
       "hook": "¡Mi abuelo compró una silla vacía para cada cumpleaños y nadie entendía por qué!",
       "ideas": [
-        {"text": "Cada año aparecía una silla nueva en la punta de la mesa y él no dejaba que nadie se sentara.", "visual": "screen", "label": "La silla vacía", "key": "Intocable"},
-        {"text": "Cuando le preguntábamos, decía que era una promesa vieja y cambiaba de tema.", "visual": "clock", "label": "Una promesa", "key": "Muy vieja"},
-        {"text": "El día de su cumpleaños ochenta llegó un hombre con la misma silla y le dijo: gracias por esperarme.", "visual": "heart", "label": "Llegó un hombre", "key": "Su amigo"}
+        {
+          "text": "Cada año aparecía una silla nueva en la punta de la mesa y él no dejaba que nadie se sentara.",
+          "visual": "screen",
+          "label": "La silla vacía",
+          "key": "Intocable"
+        },
+        {
+          "text": "Cuando le preguntábamos, decía que era una promesa vieja y cambiaba de tema.",
+          "visual": "clock",
+          "label": "Una promesa",
+          "key": "Muy vieja"
+        },
+        {
+          "text": "El día de su cumpleaños ochenta llegó un hombre con la misma silla y le dijo: gracias por esperarme.",
+          "visual": "heart",
+          "label": "Llegó un hombre",
+          "key": "Su amigo"
+        }
       ],
       "closing": "Era su amigo de la infancia, que volvió después de sesenta años. Sígueme para más historias."
     },
@@ -360,9 +765,24 @@
       "title": "Entregué el examen en blanco y la maestra me aplaudió frente a todos",
       "hook": "¡Entregué el examen en blanco y la maestra me aplaudió frente a todos!",
       "ideas": [
-        {"text": "La consigna decía que no se podía usar calculadora y yo no tenía otra forma de resolverlo.", "visual": "screen", "label": "Sin calculadora", "key": "La consigna"},
-        {"text": "En vez de inventar resultados, escribí en la hoja cómo lo resolvería paso a paso.", "visual": "chip", "label": "Escribí el método", "key": "Paso a paso"},
-        {"text": "La maestra leyó mi hoja en voz alta y dijo que era la respuesta más honesta del aula.", "visual": "heart", "label": "La leyó en voz alta", "key": "Honestidad"}
+        {
+          "text": "La consigna decía que no se podía usar calculadora y yo no tenía otra forma de resolverlo.",
+          "visual": "screen",
+          "label": "Sin calculadora",
+          "key": "La consigna"
+        },
+        {
+          "text": "En vez de inventar resultados, escribí en la hoja cómo lo resolvería paso a paso.",
+          "visual": "chip",
+          "label": "Escribí el método",
+          "key": "Paso a paso"
+        },
+        {
+          "text": "La maestra leyó mi hoja en voz alta y dijo que era la respuesta más honesta del aula.",
+          "visual": "heart",
+          "label": "La leyó en voz alta",
+          "key": "Honestidad"
+        }
       ],
       "closing": "Me puso la nota más alta y me pidió ayuda para enseñar a los demás. Sígueme para más historias."
     },
@@ -373,9 +793,24 @@
       "title": "Me pagaron con un billete roto en la verdulería y resultó valer mucho más",
       "hook": "¡Me pagaron con un billete roto en la verdulería y resultó valer mucho más!",
       "ideas": [
-        {"text": "El verdulero me lo dio sin querer junto con el vuelto y me di cuenta al llegar a casa.", "visual": "screen", "label": "El vuelto", "key": "Billete raro"},
-        {"text": "Estaba prolijamente pegado con cinta y tenía un número de serie que yo no reconocí.", "visual": "chip", "label": "Pegado con cinta", "key": "Serie rara"},
-        {"text": "Lo llevé al banco y me explicaron que era un billete antiguo muy buscado por los coleccionistas.", "visual": "heart", "label": "Era de colección", "key": "Antiguo"}
+        {
+          "text": "El verdulero me lo dio sin querer junto con el vuelto y me di cuenta al llegar a casa.",
+          "visual": "screen",
+          "label": "El vuelto",
+          "key": "Billete raro"
+        },
+        {
+          "text": "Estaba prolijamente pegado con cinta y tenía un número de serie que yo no reconocí.",
+          "visual": "chip",
+          "label": "Pegado con cinta",
+          "key": "Serie rara"
+        },
+        {
+          "text": "Lo llevé al banco y me explicaron que era un billete antiguo muy buscado por los coleccionistas.",
+          "visual": "heart",
+          "label": "Era de colección",
+          "key": "Antiguo"
+        }
       ],
       "closing": "Lo vendí a un museo del barrio y con ese dinero pagué mis estudios. Sígueme para más historias."
     },
@@ -386,9 +821,24 @@
       "title": "El gato de mi vecina me dejaba regalos en la puerta todas las mañanas",
       "hook": "¡El gato de mi vecina me dejaba regalos en la puerta todas las mañanas!",
       "ideas": [
-        {"text": "Al principio eran medias viejas y tapitas, y yo los tiraba sin darle importancia.", "visual": "screen", "label": "Regalos raros", "key": "Cada mañana"},
-        {"text": "Una noche lo seguí por la escalera y lo vi entrar al departamento de la vecina, que vivía sola.", "visual": "clock", "label": "Lo seguí", "key": "Vivía sola"},
-        {"text": "Al día siguiente toqué su puerta y ella lloró: hacía tres días que no podía levantarse de la cama.", "visual": "heart", "label": "La puerta cerrada", "key": "Tres días"}
+        {
+          "text": "Al principio eran medias viejas y tapitas, y yo los tiraba sin darle importancia.",
+          "visual": "screen",
+          "label": "Regalos raros",
+          "key": "Cada mañana"
+        },
+        {
+          "text": "Una noche lo seguí por la escalera y lo vi entrar al departamento de la vecina, que vivía sola.",
+          "visual": "clock",
+          "label": "Lo seguí",
+          "key": "Vivía sola"
+        },
+        {
+          "text": "Al día siguiente toqué su puerta y ella lloró: hacía tres días que no podía levantarse de la cama.",
+          "visual": "heart",
+          "label": "La puerta cerrada",
+          "key": "Tres días"
+        }
       ],
       "closing": "Desde entonces le llevo la comida y el gato duerme en mi ventana. Sígueme para más historias."
     },
@@ -399,9 +849,24 @@
       "title": "Mi mejor amigo vendió su bicicleta y me regaló la mitad del dinero",
       "hook": "¡Mi mejor amigo vendió su bicicleta y me regaló la mitad del dinero!",
       "ideas": [
-        {"text": "Yo había perdido la mía en una apuesta tonta y no quería contarle nada a mi mamá.", "visual": "screen", "label": "Perdí mi bici", "key": "Sin contarle"},
-        {"text": "Él me vio triste y no dijo nada; a los dos días apareció con la mitad del dinero justo.", "visual": "chip", "label": "Sin decir nada", "key": "La mitad"},
-        {"text": "Cuando fui a su casa, su hermano me contó que esa bici era el último regalo de su papá.", "visual": "heart", "label": "La bici era un regalo", "key": "Su papá"}
+        {
+          "text": "Yo había perdido la mía en una apuesta tonta y no quería contarle nada a mi mamá.",
+          "visual": "screen",
+          "label": "Perdí mi bici",
+          "key": "Sin contarle"
+        },
+        {
+          "text": "Él me vio triste y no dijo nada; a los dos días apareció con la mitad del dinero justo.",
+          "visual": "chip",
+          "label": "Sin decir nada",
+          "key": "La mitad"
+        },
+        {
+          "text": "Cuando fui a su casa, su hermano me contó que esa bici era el último regalo de su papá.",
+          "visual": "heart",
+          "label": "La bici era un regalo",
+          "key": "Su papá"
+        }
       ],
       "closing": "Le devolví el dinero y le compré su bici de vuelta con mi primer sueldo. Sígueme para más historias."
     },
@@ -412,50 +877,110 @@
       "title": "El ascensor de mi edificio se detenía solo en el séptimo piso",
       "hook": "¡El ascensor de mi edificio se detenía solo en el séptimo piso todas las noches!",
       "ideas": [
-        {"text": "Vivía en el tercero, pero cada medianoche la máquina paraba en el séptimo y abría las puertas.", "visual": "screen", "label": "Paraba en el séptimo", "key": "Medianoche"},
-        {"text": "El portero juraba que ese departamento estaba vacío desde hacía muchos años.", "visual": "clock", "label": "Estaba vacío", "key": "Hacía años"},
-        {"text": "Una noche subí por fin y encontré a un anciano con un grabador viejo: grababa cuentos para su nieto.", "visual": "heart", "label": "Un cuento grabado", "key": "Su nieto"}
+        {
+          "text": "Vivía en el tercero, pero cada medianoche la máquina paraba en el séptimo y abría las puertas.",
+          "visual": "screen",
+          "label": "Paraba en el séptimo",
+          "key": "Medianoche"
+        },
+        {
+          "text": "El portero juraba que ese departamento estaba vacío desde hacía muchos años.",
+          "visual": "clock",
+          "label": "Estaba vacío",
+          "key": "Hacía años"
+        },
+        {
+          "text": "Una noche subí por fin y encontré a un anciano con un grabador viejo: grababa cuentos para su nieto.",
+          "visual": "heart",
+          "label": "Un cuento grabado",
+          "key": "Su nieto"
+        }
       ],
       "closing": "Me pidió que lo visitara cada semana y hoy es mi mejor amigo. Sígueme para más historias."
     },
     {
-      "id": "el-perro-filosofo",
-      "category": "humor",
-      "subject": "Mi perro en el examen",
-      "title": "Mi perro se comió mi tarea y después me reclamó la mitad de la nota",
-      "hook": "¡Mi perro se comió mi tarea y después me reclamó la mitad de la nota!",
+      "id": "fiesta-del-chico-rico",
+      "category": "escuela",
+      "subject": "La fiesta del chico más rico",
+      "title": "Me invitaron a la fiesta del chico más rico del colegio y era una trampa",
+      "hook": "¡Me invitaron a la fiesta del chico más rico del colegio y casi no salgo de ahí!",
       "ideas": [
-        {"text": "Entré al aula y vi a mi perro sentado en mi banca, con mis lentes puestos, respondiendo el examen con la patita.", "visual": "screen", "label": "Mi perro en el examen", "key": "Con mis lentes"},
-        {"text": "El profesor ni se sorprendió: dijo que era el alumno más aplicado y le puso un diez enorme.", "visual": "scale", "label": "Un diez enorme", "key": "El más aplicado"},
-        {"text": "En casa, el muy caradura me pidió la mitad de los puntos porque había ido él a clases.", "visual": "heart", "label": "Me pidió la mitad", "key": "La mitad"}
+        {
+          "text": "Llegué con mi mejor remera y todos se rieron de mí. El dueño dijo que yo no pertenecía a ese lugar.",
+          "visual": "screen",
+          "label": "No pertenezco",
+          "key": "Me humillaron"
+        },
+        {
+          "text": "Un chico flaco que nadie miraba me pasó un vaso y me susurró que no tomara nada de la mesa.",
+          "visual": "heart",
+          "label": "Un aliado",
+          "key": "No tomes nada"
+        },
+        {
+          "text": "A la media hora el chico rico brindó con la bebida rara y terminó tirado en la pileta. El flaco me guiñó el ojo.",
+          "visual": "wave",
+          "label": "Brindó y cayó",
+          "key": "Era la trampa"
+        }
       ],
-      "closing": "Le di cinco y me hizo firmar un contrato con la huella. Sígueme para más historias."
+      "closing": "Resulta que era el hermano del dueño y me salvó de la broma. Sígueme para más historias."
     },
     {
-      "id": "mi-abuela-boxeadora",
-      "category": "humor",
-      "subject": "Mi abuela boxeadora",
-      "title": "Mi abuela de ochenta años ganó el torneo de boxeo del barrio y ahora me cobra alquiler",
-      "hook": "¡Mi abuela de ochenta años ganó el torneo de boxeo del barrio y ahora me cobra alquiler!",
+      "id": "video-mio-durmiendo",
+      "category": "misterio",
+      "subject": "El video que llegó a mi celular",
+      "title": "Me llegó un video mío durmiendo y yo vivo solo",
+      "hook": "¡Me llegó un video mío durmiendo en mi celular y yo vivo solo!",
       "ideas": [
-        {"text": "Volví del trabajo y la encontré con guantes rosas firmando autógrafos, rodeada de trofeos.", "visual": "scale", "label": "Firmando autógrafos", "key": "Guantes rosas"},
-        {"text": "Me contó que su entrenador era un gato gordo y que la jubilación la usaba para comprarle atún.", "visual": "robot", "label": "Su entrenador", "key": "Un gato gordo"},
-        {"text": "Esa noche me desperté porque el gato me miraba fijo y al lado había un contrato con mi nombre.", "visual": "clock", "label": "El contrato", "key": "Con mi nombre"}
+        {
+          "text": "Pensé que era una broma, hasta que noté que la cámara estaba en el techo de mi propia pieza.",
+          "visual": "screen",
+          "label": "Estaba en mi pieza",
+          "key": "Desde mi techo"
+        },
+        {
+          "text": "Esa noche dejé el celular grabando y vi a mi ex mejor amigo entrando con la copia de la llave que nunca me devolvió.",
+          "visual": "clock",
+          "label": "Era mi mejor amigo",
+          "key": "La copia de la llave"
+        },
+        {
+          "text": "Lo esperé despierto y le mostré el video en la cara. Me confesó que me vigilaba porque creía que le había escondido algo de su papá.",
+          "visual": "heart",
+          "label": "Lo encaré",
+          "key": "Me confesó todo"
+        }
       ],
-      "closing": "Ahora le pago la renta a mi abuela y el gato me cobra los intereses. Sígueme para más historias."
+      "closing": "Cambié la cerradura y ahora reviso el techo antes de dormir. Sígueme para más historias."
     },
     {
-      "id": "el-microondas-sabio",
-      "category": "humor",
-      "subject": "Mi microondas",
-      "title": "Mi microondas cobró vida y se niega a calentar nada que no sea pizza",
-      "hook": "¡Mi microondas cobró vida y se niega a calentar nada que no sea pizza!",
+      "id": "la-receta-de-mi-abuela",
+      "category": "familia",
+      "subject": "Las recetas de mi abuela",
+      "title": "Mi abuela me obligaba a cocinar todas las noches y descubrí el motivo real",
+      "hook": "¡Mi abuela me obligaba a cocinar todas las noches y descubrí el motivo real!",
       "ideas": [
-        {"text": "Una mañana le puse café y me contestó, ofendido, que él no era un empleado cualquiera.", "visual": "robot", "label": "No es un empleado", "key": "Café rechazado"},
-        {"text": "Desde entonces solo acepta pizza y me cobra propina en monedas que desaparecen del frasco de mi papá.", "visual": "screen", "label": "Solo calienta pizza", "key": "Propina en monedas"},
-        {"text": "Cuando dije que lo iba a cambiar, me amenazó con calentar mi celular hasta convertirlo en sopa.", "visual": "screen", "label": "Me amenazó", "key": "Sopa de celular"}
+        {
+          "text": "Yo creía que era porque quería que yo me hiciera útil, hasta que la vi probar la sal con el dedo y fallar otra vez.",
+          "visual": "heart",
+          "label": "Algo raro pasaba",
+          "key": "Fallaba la sal"
+        },
+        {
+          "text": "Esa semana la acompañé al médico sin que ella supiera y escuché que le quedaba muy poco tiempo para ver.",
+          "visual": "clock",
+          "label": "Escuché al médico",
+          "key": "Muy poco tiempo"
+        },
+        {
+          "text": "Al día siguiente cociné su receta favorita, se la serví sin decir nada, y ella me abrazó llorando como cuando era chico.",
+          "visual": "scale",
+          "label": "Cociné su receta",
+          "key": "Me abrazó llorando"
+        }
       ],
-      "closing": "Ahora cenamos pizza todas las noches y el microondas es el jefe de la casa. Sígueme para más historias."
+      "closing": "Ahora cocino yo todas las noches y ella me felicita desde la mesa. Sígueme para más historias."
     }
   ]
 }

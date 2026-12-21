@@ -26,7 +26,7 @@ from .utils import (
     ShortsError, atomic_write_json, now_iso, read_json, retry_call, run_command, slugify, today_str,
     unique_directory,
 )
-from .voice import PiperVoice, TTSUnavailableError, wav_duration, wav_params
+from .voice import TTSUnavailableError, make_voice, wav_duration, wav_params
 
 
 class PipelineError(ShortsError):
@@ -49,7 +49,7 @@ def _log(settings: Settings, logger: logging.Logger | None) -> logging.Logger:
 def _synthesize_timeline(
     settings: Settings,
     script: VideoScript,
-    voice: PiperVoice,
+    voice: Any,
     run_dir: Path,
     scale: float,
     log: logging.Logger,
@@ -191,8 +191,8 @@ def make_video(
         entry.update({"script": script.to_dict(), "generator": script.generator, "title": script.title})
         log.info("Guion: «%s» (%d palabras, %d escenas, generador=%s).", script.title, script.word_count, len(script.scenes), script.generator)
 
-        # 2) Voz Piper (falla de forma clara si no está disponible) ----------
-        voice = PiperVoice(settings.piper_model)
+        # 2) Voz de narración (Edge neural con respaldo Piper; falla si ninguna está) --
+        voice = make_voice(settings, logger=log)
         voice.check_available()
         log.info("Voz: %s (%s).", voice.voice_name, voice.describe()["language"])
         length_scale = float(settings.tts_length_scale)
@@ -424,8 +424,8 @@ def make_long_video(settings: Settings, *, logger: logging.Logger | None = None)
         entry.update({"script": script.to_dict(), "generator": script.generator, "title": script.title})
         log.info("Guion: «%s» (%d palabras, %d escenas, %d historias).", script.title, script.word_count, len(script.scenes), len(topics))
 
-        # 1) Voz Piper: la misma de siempre para todas las historias -----------
-        voice = PiperVoice(settings.piper_model)
+        # 1) Voz de narración: la misma para todas las historias ---------------
+        voice = make_voice(settings, logger=log)
         voice.check_available()
         log.info("Voz: %s (%s).", voice.voice_name, voice.describe()["language"])
         length_scale = float(settings.tts_length_scale)

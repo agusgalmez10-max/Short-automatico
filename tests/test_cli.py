@@ -72,7 +72,7 @@ def test_history_empty_and_after_manual_record(tmp_path, capsys, monkeypatch):
 def test_topics_text_output(tmp_path):
     proc = _run_cli(["topics"], tmp_path)
     assert proc.returncode == 0, proc.stderr
-    assert "Banco local: 32 temas" in proc.stdout
+    assert "Banco local: 35 temas" in proc.stdout
     assert "jefe-no-sabia-quien-era" in proc.stdout
 
 
