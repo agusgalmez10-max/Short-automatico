@@ -4,7 +4,8 @@
   "used_in_cycle": [
     "nadie-me-invito-a-la-fiesta",
     "mi-mejor-amigo-y-su-bici",
-    "mi-amigo-de-la-infancia"
+    "mi-amigo-de-la-infancia",
+    "la-receta-de-mi-abuela"
   ],
   "history": {
     "jefe-no-sabia-quien-era": {
@@ -173,9 +174,9 @@
       "cycle": 3
     },
     "la-receta-de-mi-abuela": {
-      "uses": 2,
-      "last_used": "2026-12-21T20:58:19+00:00",
-      "cycle": 4
+      "uses": 3,
+      "last_used": "2026-12-21T23:29:50+00:00",
+      "cycle": 5
     },
     "fiesta-del-chico-rico": {
       "uses": 2,

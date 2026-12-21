@@ -112,6 +112,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-21T20:58:29+00:00",
       "uploaded_at": "2026-12-21T20:58:29+00:00"
+    },
+    "4fc9cadd45398dd4063e48d4bf3112c17e1d7659225b0c2d1c4fb9899df15628": {
+      "sha256": "4fc9cadd45398dd4063e48d4bf3112c17e1d7659225b0c2d1c4fb9899df15628",
+      "video_id": "bDwppknIx6A",
+      "url": "https://youtube.com/shorts/bDwppknIx6A",
+      "topic_id": "la-receta-de-mi-abuela",
+      "run_id": "2026-12-21_la-receta-de-mi-abuela",
+      "title": "Mi abuela me obligaba a cocinar todas las noches y descubrí el motivo real #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-21T23:29:58+00:00",
+      "uploaded_at": "2026-12-21T23:29:58+00:00"
     }
   },
   "topics": {
@@ -226,6 +242,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-21T20:58:29+00:00",
       "uploaded_at": "2026-12-21T20:58:29+00:00"
+    },
+    "la-receta-de-mi-abuela": {
+      "sha256": "4fc9cadd45398dd4063e48d4bf3112c17e1d7659225b0c2d1c4fb9899df15628",
+      "video_id": "bDwppknIx6A",
+      "url": "https://youtube.com/shorts/bDwppknIx6A",
+      "topic_id": "la-receta-de-mi-abuela",
+      "run_id": "2026-12-21_la-receta-de-mi-abuela",
+      "title": "Mi abuela me obligaba a cocinar todas las noches y descubrí el motivo real #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-21T23:29:58+00:00",
+      "uploaded_at": "2026-12-21T23:29:58+00:00"
     }
   }
 }
