@@ -78,6 +78,8 @@ class Settings:
     logs_dir: Path | None = None
     fonts_dir: Path | None = None
     topics_path: Path | None = None
+    long_stories_path: Path | None = None
+    long_state_path: Path | None = None
     templates_path: Path | None = None
     ffmpeg: str | None = None
     ffprobe: str | None = None
@@ -100,7 +102,7 @@ class Settings:
     min_duration: float = 20.0
     max_duration: float = 40.0
     target_duration: float = 29.5
-    # Video largo diario (compilado de historias): 14 a 20 minutos.
+    # Video largo diario (una historia completa de un solo tema): 14 a 20 minutos.
     long_min_duration: float = 840.0
     long_max_duration: float = 1200.0
     long_target_duration: float = 1000.0
@@ -132,6 +134,14 @@ class Settings:
         self.logs_dir = Path(self.logs_dir).expanduser().resolve() if self.logs_dir else self.root / "logs"
         self.fonts_dir = Path(self.fonts_dir).expanduser().resolve() if self.fonts_dir else self.root / "assets" / "fonts"
         self.topics_path = Path(self.topics_path).expanduser().resolve() if self.topics_path else self.root / "shorts" / "data" / "topics.json"
+        self.long_stories_path = (
+            Path(self.long_stories_path).expanduser().resolve()
+            if self.long_stories_path else self.root / "shorts" / "data" / "long_stories.json"
+        )
+        self.long_state_path = (
+            Path(self.long_state_path).expanduser().resolve()
+            if self.long_state_path else self.state_dir / "long_stories.json"
+        )
         self.templates_path = (
             Path(self.templates_path).expanduser().resolve() if self.templates_path else self.root / "shorts" / "data" / "templates.json"
         )

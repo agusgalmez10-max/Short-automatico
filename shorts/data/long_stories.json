@@ -1,0 +1,291 @@
+{
+  "version": 1,
+  "description": "Banco de historias largas de UN SOLO TEMA para el video largo diario (14-20 min). Cada historia es un relato completo en primera persona (Nico) con gancho, capítulos y cierre; el video largo muestra una sola historia (por ejemplo 'Apocalipsis zombi'). Los números se escriben con letras para que la voz los pronuncie bien. Para agregar una historia nueva, copia el formato.",
+  "stories": [
+    {
+      "id": "apocalipsis-zombi",
+      "category": "suspenso",
+      "subject": "Apocalipsis zombi",
+      "title": "Sobreviví al apocalipsis zombi con mi perro y una radio vieja",
+      "hook": "¡El mundo se terminó un martes a la tarde y yo estaba comprando fideos!",
+      "chapters": [
+        {
+          "title": "El martes que todo cambió",
+          "visual": "screen",
+          "text": "Estaba en la fila de la caja del supermercado cuando la cajera se quedó quieta y empezó a temblar. Pensé que era un desmayo, hasta que mordió el hombro del guardia de seguridad. La gente empezó a gritar y a correr entre las góndolas. Una mujer empujó a mi abuela del carrito y a mí se me cayó el pan al piso. En menos de dos minutos, el supermercado parecía una película de terror. Los que estaban en el piso se levantaban raro, con los ojos blancos y la boca abierta. Caminaban despacio, pero si hacías ruido corrían. Lo aprendí cuando tiré una lata y tres de ellos giraron la cabeza al mismo tiempo. Corrí hacia atrás, hacia el depósito, y me encerré en la cámara frigorífica. Ahí adentro hacía un frío terrible, pero estaba a salvo. Por primera vez en mi vida agradecí no tener señal en el celular: no quería ver las noticias."
+        },
+        {
+          "title": "Encerrado en el súper",
+          "visual": "clock",
+          "text": "Pasé la primera noche temblando de frío y de miedo. A la mañana siguiente escuché un ruido raro del otro lado de la puerta: no era un zombi, era un perro. Un perro marrón, flaco, que había quedado atrapado en el depósito como yo. Le di una milanesa del freezer y desde entonces no se separó de mí. Lo llamé Oso, porque parecía un osito de peluche sucio. Con Oso aprendí que los zombis escuchan el ruido, pero no huelen. Mientras caminábamos agachados y sin hablar, nos ignoraban. Revisé el súper con cuidado y encontré de todo: agua, latas, barras de cereal y hasta un botiquín. También encontré una radio vieja, de esas con manivela, en el depósito de los empleados. Esa radio iba a cambiarlo todo."
+        },
+        {
+          "title": "Los días del súper",
+          "visual": "clock",
+          "text": "Los primeros días fueron los más difíciles. Marcaba cada mañana con una rayita en la pared del depósito y me obligaba a comer algo aunque no tuviera hambre. Oso aprendió a avisarme cuando se acercaba una horda: levantaba una oreja y se quedaba quieto como una estatua. Yo me escondía detrás de las cajas de gaseosas hasta que el ruido se iba. En la oficina del gerente encontré un mapa del barrio con las calles marcadas y un manojo de llaves de la camioneta del reparto. Pensé mil veces en usarla, pero hacer ruido con un motor era como prender un cartel gigante que dijera «acá estoy». Así que guardé las llaves en el bolsillo y seguí a pie. A la noche escuchaba la radio con el volumen apenas audible. La voz de la mujer del Refugio Siete se repetía igual, sin faltar nunca. Era lo único que me hacía sentir que el mundo todavía existía."
+        },
+        {
+          "title": "La radio vieja",
+          "visual": "satellite",
+          "text": "Esa noche, mientras Oso dormía con la panza para arriba, giré la manivela de la radio. Al principio solo había estática. Después escuché una voz de mujer que repetía un mensaje una y otra vez: «Refugio Siete, colegio Rivadavia, todos los días a medianoche. Traigan agua y un generador». Pensé que era una grabación vieja, pero la mujer leía la fecha del día. Alguien más estaba vivo. Anoté el mensaje con un marcador en la pared del depósito. El colegio Rivadavia quedaba a veinte cuadras, en el centro. Veinte cuadras con zombis en cada esquina. Oso me miró como si entendiera todo. Le puse la correa, guardé latas en una mochila y decidí que saldría al amanecer. No sabía que esa decisión me iba a llevar directo hacia mi hermana."
+        },
+        {
+          "title": "Mi hermana",
+          "visual": "heart",
+          "text": "Mi hermana Vale estudiaba en la facultad que estaba justo frente al colegio Rivadavia. Cuando empezó el caos, ella me escribió un mensaje que nunca llegó a enviarse: «Nico, estoy bien, en la facultad. No salgas». Desde entonces no sabía nada de ella. Mis papás vivían en otra provincia, y cada vez que pensaba en ellos me faltaba el aire. Pero Vale estaba acá, tal vez a veinte cuadras. Si el Refugio Siete estaba en su misma calle, tenía que llegar como fuera. Esa noche casi no dormí. Le mostré la radio a Oso y le hablé bajito, como si me pudiera contestar. Le dije que si encontrábamos a Vale, todo iba a estar bien. Él movió la cola dos veces y lamió mi mano. Para un chico que se quedó solo en el fin del mundo, ese perro era mi familia entera."
+        },
+        {
+          "title": "La regla de los zombis",
+          "visual": "float",
+          "text": "Salimos cuando apenas clareaba. La calle estaba llena de autos abandonados y de papeles volando, pero no había ni un alma. Ni viva ni zombi. Aprendí rápido a caminar por los costados, pegando la espalda a las paredes, y a cruzar las avenidas solo cuando estaba limpio. Oso caminaba a mi lado sin ladrar, como si hubiéramos practicado mil veces. En la esquina de mi casa vi a mis vecinos parados en círculo, mirando al piso. No me vieron. Solo cuando pateé una botella, uno de ellos levantó la cabeza. Fue como si le hubieran prendido un interruptor. Aprendí la regla más importante de todas: ellos no te ven, te escuchan. Si haces ruido, vienen. Así que dejé de respirar fuerte, guardé las llaves en el bolsillo y caminé como un gato. A la vuelta de la esquina, una camioneta vieja arrancó de golpe y me salvó de una docena."
+        },
+        {
+          "title": "La casa de mis viejos",
+          "visual": "heart",
+          "text": "Antes de seguir, subí hasta mi departamento. La puerta estaba abierta y el living era un desastre: los sillones dados vuelta y la heladera abierta. En mi pieza, sobre la mesa de luz, seguía la foto de mis papás en la playa. La guardé en el bolsillo de la campera como si fuera un amuleto. En el placard encontré la mochila vieja de mi papá, una linterna que todavía funcionaba y un abrelatas. Me quedé un rato sentado en mi cama, escuchando el silencio del edificio. En el departamento de al lado alguien golpeaba la pared muy despacio, tres veces seguidas. No me animé a contestar. Cuando salí, Oso miraba hacia la escalera con las orejas paradas. Bajé corriendo y no volví la vista atrás. Esa noche entendí que no podía quedarme a esperar que todo pasara. Tenía que moverme, aunque el miedo me apretara el pecho."
+        },
+        {
+          "title": "Doña Rosa y Toto",
+          "visual": "orbit",
+          "text": "La camioneta frenó a mi lado y una señora de pelo blanco y anteojos me gritó que subiera. Detrás manejaba un chico de unos diez años con una remera de fútbol enorme. Se llamaba Toto, y la señora era su abuela, Doña Rosa. Me contaron que llevaban tres días encerrados en el almacén de ella y que el mensaje de la radio era la única esperanza que les quedaba. Doña Rosa manejaba como si nada y Toto llevaba un mapa dibujado a mano con las calles cortadas. Cuando les conté de Vale, Doña Rosa no dudó ni un segundo. «Vamos a buscar a tu hermana», me dijo. Oso se subió a la caja y puso las orejas al viento. Por un momento, arriba de esa camioneta destartalada, sentí algo que hacía días no sentía: que no estaba solo."
+        },
+        {
+          "title": "El puente cortado",
+          "visual": "wave",
+          "text": "El problema llegó en el puente del arroyo. El camino estaba cortado por un choque de autos y el ruido había atraído a cientos de zombis. Doña Rosa frenó y todos nos quedamos en silencio. La única forma de cruzar era por la vereda, pasando uno por uno entre los autos. Empezamos a caminar agachados. Toto iba adelante con el mapa, yo llevaba a Oso en brazos para que no hiciera ruido, y Doña Rosa cerraba el grupo con su bolso. Faltando diez metros, una lata cayó de un auto y retumbó en el puente. Todos los zombis giraron a la vez. Oso se soltó de mis brazos y salió corriendo hacia el otro lado, ladrando para que lo siguieran. Se llevó a la mitad de la horda detrás de él. Aprovechamos para cruzar corriendo. Cuando lo volví a ver, estaba escondido bajo una camioneta, temblando. Lo abracé tan fuerte que le crujieron las costillas."
+        },
+        {
+          "title": "Refugio Siete",
+          "visual": "scale",
+          "text": "El colegio Rivadavia era un edificio de ladrillos rojos con las ventanas tapadas con maderas. Nos recibió un chico un poco mayor que yo, con un chaleco naranja y una linterna. Afuera había una fila de gente con los brazos marcados con cinta roja, como si estuvieran en un club. Adentro había decenas de personas: chicos, familias, una maestra con un bebé. En el aula grande brillaba una radio transmisora y un generador que temblaba en un rincón. Y ahí, al lado del pizarrón, dándole agua a un nene, estaba Vale. Mi hermana. Nos abrazamos sin decir nada durante un minuto entero. Ella me contó que llegó a la facultad y que el profesor la ayudó a cruzar la calle hasta el colegio. Esa noche comí fideos calientes por primera vez en una semana. Por primera vez, el mundo parecía tener arreglo."
+        },
+        {
+          "title": "La cinta roja",
+          "visual": "screen",
+          "text": "Los primeros días en el refugio fueron casi normales. Ayudaba a repartir la comida, cuidaba a los chicos con Vale y hasta me animé a reírme un poco. Pero había algo que no me cerraba. Cada tanto, el jefe del chaleco naranja llamaba a dos o tres personas y les ataba una cinta roja en el brazo. Esas personas juntaban sus cosas y desaparecían detrás de la puerta del gimnasio. Nadie preguntaba nada. Cuando le pregunté a Vale, ella me tapó la boca con la mano y me llevó hasta el pasillo. «El que pregunta mucho se va», me dijo bajito. Esa noche no pude dormir. Me quedé mirando el techo del aula, escuchando el generador y los ronquidos de los nenes. Pensé en mi abuela, en mis papás y en todo lo que habíamos pasado para llegar hasta ahí. Algo me decía que el Refugio Siete no era el lugar seguro que parecía."
+        },
+        {
+          "title": "La verdad",
+          "visual": "chip",
+          "text": "Pero algo no cerraba. El chico del chaleco naranja, que se hacía llamar el jefe del refugio, no dejaba que nadie tocara la radio ni el generador. Y a los que llegaban los mandaba a dormir en el gimnasio, con las puertas atadas con cadenas. Una noche me escapé al laboratorio de la maestra y encontré la respuesta. En un cuaderno, la profesora había escrito que la enfermedad venía de un camión que había volcado un químico en la ruta. No era un virus. La gente no estaba muerta: el gas les nublaba la cabeza y los dejaba sensibles al ruido, como si vivieran con dolor de cabeza permanente. El cuaderno decía que el silencio y la oscuridad los calmaban, y que había una frecuencia de sonido, la de la campana del colegio, que los ayudaba a despertar. El jefe lo sabía. Y lo escondía para ser el único que decidía quién entraba y quién no."
+        },
+        {
+          "title": "El jefe",
+          "visual": "chip",
+          "text": "Al día siguiente fui a encarar al jefe yo solo. Le mostré el cuaderno y le pregunté por qué nadie podía escuchar la campana. Se quedó callado un segundo y después sonrió. «Porque si despiertan todos, ¿quién nos cuida?», me dijo. Ahí nomás llamó a dos ayudantes y me encerraron en el gimnasio con los de la cinta roja. Adentro no había monstruos: había gente común que había discutido con él y que ahora cosía mantas para los chicos. Una señora me dio agua y me contó que el jefe llevaba semanas guardando latas y medicina en el depósito de la dirección. Cuando escuché eso, golpeé la puerta con todas mis fuerzas. A los minutos aparecieron Vale, Doña Rosa y Toto con la maestra. Habían visto todo desde la ventana del aula. Y esta vez no estábamos solos: detrás de ellos venía media escuela con ganas de terminar con esa historia."
+        },
+        {
+          "title": "La frecuencia",
+          "visual": "robot",
+          "text": "Fui a contarle todo a Doña Rosa, a Toto y a Vale. Al principio no me creyeron, hasta que les mostré el cuaderno. La maestra nos prestó la campana del recreo y Toto encontró un parlante viejo en el taller. A medianoche, mientras el jefe dormía, conectamos todo al generador y lo apuntamos hacia la calle. Sonó una nota larga, como una canción de cuna, que rebotó en todas las paredes del barrio. Afuera, los zombis se quedaron quietos. Primero uno, después diez, después todos, se sentaron en el piso y cerraron los ojos. Al rato, una señora se levantó y preguntó dónde estaba su casa. No era un monstruo. Era mi vecina del tercero. El jefe apareció corriendo, furioso, y lo encaramos entre todos. Esa noche lo dejamos encerrado en la dirección, con un colchón, y pusimos la radio a transmitir el sonido toda la madrugada."
+        },
+        {
+          "title": "El nuevo comienzo",
+          "visual": "planets",
+          "text": "Hoy, tres semanas después, el barrio es otro. El químico se fue con la lluvia y la gente despertó despacio, mucho más rápido donde sonaba la campana. Pusimos parlantes en las plazas y en las escuelas, y todas las noches transmitimos la frecuencia. Mis papás lograron llegar a la ciudad y Doña Rosa nos cocina a todos en la casa de Vale. Toto se hizo cargo de la radio, como si fuera su juguete favorito. Oso duerme conmigo en la cama y ya no se asusta de nada. A veces salgo a la vereda y miro el cielo, que está más limpio que nunca. Aprendí que el mundo no se terminó ese martes. Solo se quedó callado un rato. Y que a veces, para salvar a todos, alcanza con hacer un poquito de ruido en el momento justo."
+        },
+        {
+          "title": "Los que despertaron",
+          "visual": "planets",
+          "text": "La campana sonó toda la noche y siguió sonando los días siguientes. Al principio los zombis solo se sentaban en el piso. Después empezaron a mirarse entre ellos, como si salieran de un sueño larguísimo. El primero en hablar fue un chico de mi edad que pidió perdón porque me había empujado en la calle. Nadie lo culpó. La gente despertaba cansada, con hambre y con muchas ganas de abrazar a alguien. Armamos cuadrillas para repartir agua y comida en las casas. Doña Rosa organizó una olla popular en la plaza y Toto se encargaba de que la radio nunca se quedara sin batería. Los bomberos aparecieron el cuarto día con camiones y medicinas, y con ellos llegó un camión lleno de familias que venían de la ruta. Entre esas familias estaban mis papás, que habían manejado dos días enteros para buscarnos."
+        }
+      ],
+      "closing": "Sígueme para más historias."
+    },
+    {
+      "id": "invasion-alienigena",
+      "category": "ciencia-ficcion",
+      "subject": "Invasión alienígena",
+      "title": "Los alienígenas invadieron la Tierra y mi abuelo ya sabía cómo detenerlos",
+      "hook": "¡Los alienígenas apagaron todas las luces de la ciudad y mi abuelo dijo que eso ya había pasado una vez!",
+      "chapters": [
+        {
+          "title": "La noche que se apagó todo",
+          "visual": "planets",
+          "text": "Era un jueves de enero y yo estaba en la terraza con mi abuelo Ernesto, tomando mate y mirando las estrellas. De golpe, todas las luces de la ciudad se apagaron al mismo tiempo. No se apagaron como cuando hay un corte: se apagaron como si alguien hubiera soplado una vela gigante. Los celulares dejaron de andar, los autos se quedaron quietos en la avenida y el cielo se llenó de unas luces azules que bajaban despacio, sin hacer ni un ruido. Mi abuelo dejó el mate en el piso y me agarró del brazo. «Otra vez», dijo con la voz temblando. Yo lo miré sin entender. Nunca lo había visto asustado así. Y la verdad es que recién estábamos al principio de la peor noche de nuestras vidas."
+        },
+        {
+          "title": "Los grises",
+          "visual": "robot",
+          "text": "Bajamos a la calle a ver qué pasaba y lo primero que vimos fue a la vecina de enfrente, quieta como una estatua, con los ojos abiertos y sin moverse. Un rayo de luz azul salía de un aparato del tamaño de un auto y la tenía atrapada. A unos metros había una criatura altísima y flaca, de piel gris y ojos negros enormes, que la miraba sin parpadear. No caminaba: flotaba un poquito del piso. Cuando apunté mi linterna sin querer hacia ella, la criatura se tapó los ojos y soltó un chillido que me dejó sordo por un rato. Ahí entendí algo importante: esos seres ven en la oscuridad, pero la luz fuerte les hace mal. Lo que no sabía era que mi abuelo ya había averiguado eso hacía cincuenta años."
+        },
+        {
+          "title": "El garaje de mi abuelo",
+          "visual": "cable",
+          "text": "Volvimos a casa corriendo y mi abuelo me llevó al garaje, donde tenía un taller lleno de cables y de aparatos viejos. En el fondo había una radio enorme, con perillas y agujas, que él mismo había armado de joven. La encendió con una batería y empezó a mover la perilla muy despacio. Entre la estática apareció una voz metálica que repetía una y otra vez las mismas palabras, como un disco rayado: «Unidad tres, búsqueda en curso. Cinco cero años». Mi abuelo se sentó en el banco del taller y se pasó la mano por la cara. «Nico, esto es mi culpa», me dijo. Yo no entendía nada. Él tenía ochenta años y nunca en su vida había visto un marciano, o eso creía yo. Pero antes de que le preguntara nada, se levantó y abrió una caja de madera que estaba enterrada detrás de las herramientas."
+        },
+        {
+          "title": "Lo que pasó en el setenta y siete",
+          "visual": "clock",
+          "text": "Adentro de la caja había una placa de metal brillante, del tamaño de un plato, con unas líneas que se movían solas. Mi abuelo me contó que en el setenta y siete, cuando él era un chico de mi edad, cayó algo en el campo de su pueblo. Él fue a ver y encontró una cápsula chiquita, como una boya de mar, con esta placa adentro. Se la llevó a su casa y la escondió, asustado. Pensó que si la mostraba lo iban a tratar de loco. «Era un faro», me explicó. «Las naves grandes necesitan encontrar sus unidades chicas. Y yo le saqué el faro y lo guardé acá, en el fondo de esta caja». Afuera, el cielo se iluminaba cada tanto con los rayos azules. Yo sentí que el estómago se me daba vuelta. Todo eso estaba pasando porque mi abuelo, de chico, se había llevado un recuerdo que no era suyo."
+        },
+        {
+          "title": "Sin luz",
+          "visual": "battery",
+          "text": "Pasamos la noche a oscuras, con las ventanas tapadas con frazadas. Mi abuelo me enseñó a moverme por la casa sin encender nada y a usar la radio con baterías. Aprendí que los grises no entraban a las casas si no había luz ni ruido. Como los zombis, pensé, pero sin zombis. Cada tanto escuchábamos pasos flotando en el pasillo del edificio, y mi abuelo me hacía una seña para que no respirara fuerte. A la madrugada, el agua de la canilla dejó de salir. En la heladera quedaban dos gaseosas, medio pan y un pedazo de queso. Yo miraba la placa de metal sobre la mesa y sentía que me quemaba los ojos. «¿Y si la devolvemos?», le pregunté. Mi abuelo negó con la cabeza. «Ellos creen que la tenemos nosotros, pero desde acá no hay forma de avisarles dónde está. Solo hay una manera». Y me contó que hacía falta una antena muy alta."
+        },
+        {
+          "title": "La chica de la biblioteca",
+          "visual": "orbit",
+          "text": "Al día siguiente salimos a buscar baterías y comida. Mi abuelo caminaba encorvado con su linterna apuntando al piso, y yo llevaba un bate de béisbol que encontré en la ferretería. A la vuelta de la plaza vimos una puerta entreabierta: la biblioteca del barrio. Adentro había velas encendidas y una chica de mi edad sentada frente a una computadora portátil, conectada a una radio chiquita. Nos apuntó con una linterna y nos preguntó qué queríamos. Se llamaba Lola y llevaba dos días escondida ahí con una antena de televisión vieja en la mochila. Cuando mi abuelo le contó lo de la placa, Lola abrió los ojos como platos. «Yo estoy traduciendo su señal», nos dijo. «Y no vienen a invadirnos. Vienen a buscar algo que perdieron». Por primera vez en toda la noche, alguien dijo algo que tenía sentido."
+        },
+        {
+          "title": "El idioma de los grises",
+          "visual": "chip",
+          "text": "Lola nos mostró la pantalla. La voz metálica de la radio era en realidad una melodía que se repetía con cambios muy chiquitos, como un código. Ella había grabado la señal con el celular de su hermano y la había pasado por un programa que bajó de internet antes de que se cayera la red. Según sus cálculos, las naves grandes estaban dando vueltas pidiendo una respuesta. Los rayos azules no lastimaban a la gente: la congelaban por unos minutos para que no se asustara mientras revisaban las casas. «Nos están buscando como quien busca las llaves de casa con una linterna», explicó Lola. Y mi abuelo, con la placa en la mano, tenía esas llaves desde hacía cincuenta años. En la esquina del mapa que Lola había impreso estaba marcada una torre de televisión, la más alta de la ciudad."
+        },
+        {
+          "title": "La torre",
+          "visual": "satellite",
+          "text": "El plan era simple y terrible al mismo tiempo. Había que subir a la torre, conectar la placa a la antena y transmitir la señal para que las naves la encontraran. Lola tenía los cables y la computadora; mi abuelo tenía la placa y la radio; yo tenía las piernas más jóvenes. Salimos antes del amanecer, pegados a las paredes, esquivando haces de luz azul. La ciudad estaba rarísima: toda gris, sin un solo auto andando y con la gente quieta en las esquinas como estatuas de sal. En una plaza vimos a una mamá con su bebé en brazos, los dos congelados por un rayo. Mi abuelo quiso taparlos con una frazada. Lola le dijo que no se acercara, que se iban a descongelar solos cuando terminara la búsqueda. Yo apreté los dientes y seguí caminando. Cada cuadra que pasaba pensaba en algo: ojalá todo esto termine bien."
+        },
+        {
+          "title": "La emboscada",
+          "visual": "screen",
+          "text": "Faltando tres cuadras para la torre, una luz azul nos cortó el paso. De la esquina salieron dos grises altísimos, flotando a medio metro del piso. Mi abuelo me empujó detrás de un auto estacionado y le gritó a Lola que corriera. Yo prendí la linterna con toda mi fuerza y les apunté a la cara. Los grises chillaron y se taparon los ojos, pero detrás venían otros cuatro. Lola tropezó con su mochila y se cayó. Mi abuelo se quedó a ayudarla y los rayos azules los congelaron a los dos, a ella con la compu en los brazos y a él con la placa apretada en el pecho. Me quedé solo, escondido detrás de ese auto, escuchando cómo los grises se acercaban. Por un segundo pensé en salir corriendo. Pero si me iba, mi abuelo y Lola se quedaban ahí para siempre."
+        },
+        {
+          "title": "La carrera",
+          "visual": "float",
+          "text": "Me quedé pegado al auto mientras los grises se llevaban a mi abuelo y a Lola flotando entre los dos, como si pesaran nada. Cuando doblaron la esquina, salí corriendo en la otra dirección con la mochila de Lola a la espalda. Corrí diez cuadras sin mirar atrás, esquivando haces de luz azul que se cruzaban en el aire como reflectores de una fiesta. En una parada de colectivos me metí adentro de un ómnibus vacío y me tiré al piso entre los asientos. Escuché pasos flotando por la vereda, muy cerca. Apreté la mochila contra el pecho y me di cuenta de que la computadora de Lola seguía encendida. La batería marcaba cuatro por ciento. Guardé todo en mi campera, salí por la puerta de atrás y seguí corriendo hacia la torre. Iba pensando en una sola cosa: que el abuelo me había enseñado a no rendirme cuando era chico, y que esta era mi oportunidad de devolverle el favor."
+        },
+        {
+          "title": "El silencio de la torre",
+          "visual": "blackhole",
+          "text": "Esperé a que los grises se fueran con los demás y después corrí hacia el edificio de la torre. La puerta estaba abierta y el ascensor no andaba, así que empecé a subir por la escalera, piso por piso, alumbrando con la linterna. En el piso diez encontré la oficina técnica con una antena transmisora grande y una consola llena de botones. Yo no tenía idea de tecnología, pero mi abuelo me había enseñado algo en el garaje: a reconocer los cables por el color. Conecté el rojo al rojo y el negro al negro, como me había mostrado. Después abrí la caja que me había dado. La placa brillaba más fuerte que nunca. La apreté contra el aparato de la antena y la consola se encendió sola. Faltaba la melodía de Lola. Estaba en la computadora de mi mochila, pero la batería estaba casi vacía."
+        },
+        {
+          "title": "La llamada",
+          "visual": "cable",
+          "text": "Puse la computadora al lado de la consola y apreté el botón de reproducir con las manos temblando. La batería marcaba dos por ciento. La melodía empezó a sonar por la antena: unas notas suaves, que subían y bajaban, como una canción de cuna. En el cielo, las luces azules se quedaron quietas. Después una de las naves grandes giró despacio y apuntó hacia el campo, lejos de la ciudad. La placa empezó a vibrar en mi mano. Yo la dejé apoyada ahí, siguiendo el impulso, sin saber si estaba haciendo bien. La melodía sonó tres veces y después la pantalla se apagó. Afuera todo quedó en silencio. Corrí hasta la ventana y vi que los rayos azules se apagaban uno por uno, como si alguien desenchufara los enchufes de la ciudad. Entonces bajé la escalera de diez en diez escalones."
+        },
+        {
+          "title": "Los que volvieron",
+          "visual": "heart",
+          "text": "La plaza estaba llena de gente que se despertaba despacio, mirándose las manos como si acabaran de nacer. Lola y mi abuelo seguían en la esquina, sentados en el piso, parpadeando. Cuando me vieron, Lola me abrazó y mi abuelo se rió con una carcajada que hacía años no le escuchaba. La placa ya no estaba en su caja. En el cielo, las luces azules se fueron apagando una por una hasta que solo quedaron las estrellas. Nos quedamos todos mirando para arriba, en silencio, hasta que alguien aplaudió y todos aplaudimos también. A la mañana siguiente volvió la luz, volvió el agua y volvió internet. En las noticias decían que había sido un apagón mundial. Nadie sabía la verdad, y nosotros tres decidimos guardarla para siempre."
+        },
+        {
+          "title": "El campo",
+          "visual": "telescope",
+          "text": "Dos días después fuimos en la camioneta de un vecino hasta el campo del pueblo de mi abuelo. Todo el camino él fue callado, mirando por la ventanilla los árboles que pasaban. En medio del pasto, donde antes había habido una cápsula, ahora había un círculo perfecto aplastado, como si alguien hubiera apoyado un plato gigante. En el centro brillaba la placa otra vez, entera, con las líneas quietas. Mi abuelo la levantó con las dos manos y la guardó en la caja de madera. «Ellos me la devolvieron», dijo. «Ahora sí la voy a cuidar como corresponde». Lola caminó alrededor del círculo midiendo los pasos y dijo que no era una marca de aterrizaje: era un dibujo, un mensaje. Ahí adentro había sembradas unas semillas que nadie conocía, y en la tierra se veían más verdes que el resto del campo."
+        },
+        {
+          "title": "El mensaje del cielo",
+          "visual": "telescope",
+          "text": "Una semana después, mi abuelo recibió algo raro en el garaje. La radio vieja se encendió sola y sonó la misma melodía de Lola, pero más suave. Después una voz que no era metálica dijo una sola frase en un español perfecto: «Gracias, guardián. Unidad recuperada». Después silencio. Mi abuelo se sacó los anteojos y los limpió con la camisa, como hacía siempre que no quería que lo vieras llorar. En la mesa del taller había quedado un dibujo que nadie había hecho: un círculo con tres líneas adentro, el símbolo de la placa. Todavía no sabemos si era un agradecimiento o una promesa. Lo que sí sabemos es que esa noche las estrellas se veían más brillantes que nunca, y que Lola y yo nos quedamos hasta tarde en la terraza, tomando mate y mirando el cielo."
+        },
+        {
+          "title": "La radio del barrio",
+          "visual": "orbit",
+          "text": "Una semana después, la biblioteca volvió a abrir y Lola instaló su antena en el techo. Ahora transmite todos los días a la tarde, música y mensajes para el barrio, y los chicos del colegio van a aprender radio con ella. Yo ayudé a mi abuelo a armar una radio nueva con luces y perillas grandes, para que la puedan usar los chicos del comedor. El primer día que salió al aire, mi abuelo contó la historia del faro y de la placa, pero cambió los nombres y dijo que era un cuento. Los chicos se quedaron callados un rato largo y después empezaron a preguntar si era verdad. Él se rió y les contestó que las historias verdaderas se cuentan así, despacio, para que no se pierdan. Desde la ventana de la biblioteca se ve la torre de televisión, que ahora tiene una luz roja que parpadea todas las noches."
+        },
+        {
+          "title": "El cielo otra vez",
+          "visual": "rocket",
+          "text": "Hoy la ciudad funciona otra vez y nadie habla del tema. Mi abuelo sigue arreglando radios en el garaje y dice que el ruido de la estática le recuerda que el mundo es más grande de lo que parece. Lola viene a comer los domingos y trae su computadora para grabar sonidos raros del cielo. Yo aprendí que las cosas más importantes no siempre se resuelven con fuerza: a veces se resuelven entendiendo al otro y devolviendo lo que no es tuyo. Del rayo azul no quedó nada, solo algunas personas que se despertaron con un recuerdo raro de estar soñando. Y de la placa, solo el dibujo en la pared del taller, que a veces brilla un poquito cuando se apagan las luces de la calle."
+        }
+      ],
+      "closing": "Sígueme para más historias."
+    },
+    {
+      "id": "la-isla-desierta",
+      "category": "aventura",
+      "subject": "La isla desierta",
+      "title": "Naufragué en una isla desierta y encontré a alguien que llevaba veinte años escondido",
+      "hook": "¡Naufragué en una isla que no salía en ningún mapa y encontré una radio que hablaba de mí!",
+      "chapters": [
+        {
+          "title": "La tormenta",
+          "visual": "wave",
+          "text": "Era mi primer viaje de pesca con mi tío y la tormenta nos agarró a mitad de camino. El cielo se puso negro en cuestión de minutos y el mar se levantó como una pared. Yo estaba agarrado de la baranda del bote, gritándole a mi tío que volviéramos, cuando una ola enorme nos dio de costado. Lo último que escuché fue el crujido de la madera y el motor apagándose. Después todo fue agua salada, ruido y oscuridad. No recuerdo cuánto tiempo floté agarrado de un pedazo del bote. Me desperté tirado en una playa de arena blanca, con el sol pegándome en la cara y el cuerpo entero dolorido. A mi lado había una caja de plástico con una botella de agua y nada más. Y no se veía ni un alma en ningún lado."
+        },
+        {
+          "title": "Solo en la arena",
+          "visual": "planets",
+          "text": "Lo primero que hice fue gritar el nombre de mi tío hasta quedarme sin voz. Nadie contestó. Caminé por la playa en las dos direcciones y solo encontré troncos, algas y pedazos de la red de pesca. El bote había desaparecido. Del otro lado de la arena había una pared de árboles altísimos y, más lejos, una montaña con la punta blanca. Pensé que era una isla chica y que iba a ver pasar algún barco. Me senté en la arena y lloré un rato largo, de rabia y de miedo. Después me limpié la cara con la remera y me dije que si me quedaba quieto no iba a salir nunca. Abrí la caja, conté mis cosas y empecé a caminar hacia los árboles buscando agua. No sabía que esa isla me iba a cambiar la vida entera."
+        },
+        {
+          "title": "Los primeros días",
+          "visual": "clock",
+          "text": "Los primeros días fueron una escuela de golpes. Aprendí a abrir cocos con una piedra, a hacer fuego con dos palitos secos y a juntar agua de lluvia con hojas grandes. Armé una cama de ramas debajo de una roca y marqué cada día con una conchita en la arena. En la playa escribí un «SOS» gigante con piedras blancas, por si pasaba un avión. Cada mañana subía a la loma más cercana a mirar el horizonte y cada tarde volvía sin novedades. Al quinto día encontré huellas de animal y pensé que había jabalíes. Al séptimo me di cuenta de que esas huellas no eran de un animal: eran de una persona. Las seguí durante un buen rato, con el corazón en la boca, hasta que llegaron a una zona de árboles tan tupida que no se veía nada. Ahí decidí volver otro día."
+        },
+        {
+          "title": "La cabaña",
+          "visual": "screen",
+          "text": "Al día siguiente seguí las huellas con una lanza de palo que me había armado y llegué a un claro. En el medio había una cabaña de madera, con el techo tapado con chapas y una puerta hecha con tablas desparejas. Tenía una ventana chica y un caño de estufa oxidado. Me asomé con cuidado y vi una cama con una manta, una olla colgada de un clavo y una silla de madera. Sobre una mesa había un cuaderno lleno de letras apretadas y un lápiz gastado. En la primera página decía: «Tomás, año dos mil cinco». Me quedé helado. ¿Alguien vivía ahí? ¿Hacía cuánto tiempo? Afuera, entre los árboles, una rama se quebró y sentí que alguien me miraba. Me di la vuelta despacio, con la lanza levantada, y no había nadie. Pero juro que algo se movió entre las hojas."
+        },
+        {
+          "title": "El dueño de la cabaña",
+          "visual": "float",
+          "text": "Esa noche, cuando volví a la playa, encendí mi fogata como siempre. De la nada apareció un hombre viejo, flaco, con la barba larga y blanca y una camisa que había sido azul hace mucho tiempo. Me asusté tanto que casi me caigo para atrás. Él levantó las manos y me dijo que no me iba a hacer nada. Se llamaba Tomás, como el cuaderno, y vivía en la isla desde hacía muchísimo tiempo. Le conté que me había naufragado con mi tío. Él escuchó todo sin moverse y después me miró la fogata con cara seria. «No prendas fuego de noche», me dijo. «Nunca. Si te ven, no te van a venir a buscar». Le pregunté quién me iba a ver y él contestó: «Los barcos no. Otras cosas». Después se dio la vuelta y se fue por la playa a oscuras."
+        },
+        {
+          "title": "Las reglas de Tomás",
+          "visual": "scale",
+          "text": "Al día siguiente fui a la cabaña a buscarlo. Tomás me recibió con una taza de algo caliente hecho con raíces y me puso tres reglas. La primera: nada de fuego de noche. La segunda: no ir nunca al acantilado del norte, que era peligroso. Y la tercera: no tocar la radio que él tenía en una caja. Me pareció rarísimo. Si tenía una radio, ¿por qué no pedía ayuda? Cuando se lo pregunté, se puso nervioso y cambió de tema. Me ofreció quedarme en la cabaña, en un catre que tenía afuera, y prometió enseñarme a pescar y a buscar frutas. Yo le dije que sí, porque algo me decía que ese hombre no era malo. Pero también me prometí a mí mismo averiguar qué estaba escondiendo."
+        },
+        {
+          "title": "La pesca",
+          "visual": "orbit",
+          "text": "Los días con Tomás eran tranquilos. Me enseñó a pescar con una red que él mismo había tejido, a encender el fuego sin que saliera humo y a distinguir las frutas que se podían comer de las que te daban dolor de panza. A la tarde nos sentábamos en el catre y me contaba cosas de cuando era joven, de barcos y de puertos con nombres raros. De su familia no hablaba nunca. Cuando yo le preguntaba, se quedaba callado y miraba el mar. Una vez le pregunté por qué no había vuelto a su casa después del naufragio y él me contestó que el mar te cambia. «Algunos vuelven distintos», dijo. «Yo no estaba seguro de haber vuelto yo». Después se levantó y se fue a revisar las trampas. Yo me quedé pensando en esa frase durante horas, mirando cómo el sol se caía detrás de la montaña."
+        },
+        {
+          "title": "La cueva de las cajas",
+          "visual": "battery",
+          "text": "Una tarde, mientras Tomás juntaba leña, lo seguí sin que me viera y lo vi entrar en una cueva detrás de una cascada chica. Esperé un rato y entré. Adentro había cajas de madera apiladas, un farol, herramientas oxidadas y una radio grande con micrófono, de esas que usan los barcos. También había una foto pegada a la pared: Tomás joven, con uniforme de marinero, abrazado a una mujer y a una nena chiquita. Cuando me di vuelta, Tomás estaba en la entrada de la cueva mirándome. No gritó ni se enojó. Solo se sentó en una de las cajas, suspiró y me dijo: «Ya era hora de que alguien lo supiera». Yo me senté enfrente, sin decir nada, y él empezó a hablar."
+        },
+        {
+          "title": "La verdad de Tomás",
+          "visual": "blackhole",
+          "text": "Tomás me contó que era marinero de un barco de investigación que había naufragado cerca de esa isla hacía veinte años. Él era el encargado del mapa y de la ruta. Esa noche leyó mal las coordenadas y el barco se fue contra las rocas. Él se salvó agarrado de una tabla, pero los demás no. Nunca se perdonó. Cuando la marea trajo los restos, él ya no quiso irse. Se convenció de que su familia iba a estar mejor sin un padre que había hundido un barco. «Preferí desaparecer», me dijo. «Si nadie me encuentra, nadie tiene que perdonarme». Yo me quedé en silencio un buen rato. Entonces saqué la foto de la pared, se la puse en las manos y le dije que la nena de la foto no era culpable de nada. Tomás se tapó la cara con las manos y lloró como un chico."
+        },
+        {
+          "title": "El diario",
+          "visual": "heart",
+          "text": "Esa noche leí el cuaderno de Tomás mientras él dormía. En las últimas páginas había cartas escritas para su hija. Le contaba que pensaba en ella todos los días, que había visto un pájaro con su mismo nombre y que la isla era más linda de lo que parecía. En una página había pegado un dibujo de la montaña y abajo decía: «Si algún día alguien llega a esta isla, que le diga a mi hija que estoy bien». Nunca las había enviado. Guardé el cuaderno en mi mochila y al día siguiente se lo mostré. «Tomás, esto hay que mandarlo», le dije. «Por lo menos una vez». Él miró la radio de la cueva, después me miró a mí y asintió despacio. «Hace falta una antena alta», dijo. Y yo ya sabía dónde encontrarla: en el acantilado del norte que él me prohibió."
+        },
+        {
+          "title": "La promesa",
+          "visual": "heart",
+          "text": "Esa noche, cuando Tomás se quedó dormido, me quedé sentado junto al fuego pensando en Valentina. Me imaginé que era chica y que esperaba a su papá en la puerta de una casa, como yo esperaba a mi tío en el puerto. Al día siguiente se lo conté a Tomás y le pedí que me enseñara a usar la radio. Él me miró un largo rato sin decir nada, como si estuviera midiendo si yo era capaz de guardar un secreto. Después metió la mano en el bolsillo y me dio una brújula vieja y oxidada: «Era de mi barco», me dijo. «Tómala como promesa. Si logramos que nos escuchen, quiero que esta brújula vuelva a navegar». Yo apreté la brújula en el puño y le dije que sí. Esa noche dormí con ella en la mano, mirando el techo de la cabaña y escuchando el mar."
+        },
+        {
+          "title": "La antena",
+          "visual": "satellite",
+          "text": "Pasamos una semana arreglando la radio. Con cables de la cueva y piezas de la red de pesca armamos una antena de casi cinco metros, con una parte de metal que sacamos de una caja. Tomás explicó que desde abajo de los árboles no había señal suficiente y que había que subir al acantilado. Yo le recordé que él mismo lo había prohibido. «Porque es peligroso», contestó. «Pero ya no tengo miedo de lo que haya arriba. Tengo miedo de lo que digo cuando me escuchen». Lo convencí de que subiéramos juntos. Cargamos la antena y la radio entre los dos, escalando despacio, con cuerdas hechas de lianas. Cuando llegamos a la punta, el viento era tan fuerte que apenas podíamos mantenernos de pie. Abajo se veía toda la isla: el verde de los árboles y el azul del mar hasta donde llegaba la vista."
+        },
+        {
+          "title": "La señal",
+          "visual": "cable",
+          "text": "Tomás conectó la radio y la antena, y yo me puse a mover la perilla, como me había enseñado. Estuvimos una hora larga escuchando estática. De golpe, una voz cortó el ruido: «Aquí guardacostas Santa Clara, ¿quién habla?». Tomás se quedó paralizado. Yo le puse el micrófono en la mano. Él respiró hondo y dijo su nombre, el de su barco y el año del naufragio. Del otro lado hubo un silencio largo. Después la voz preguntó si había alguien más con él. Yo me identifiqué y dije el nombre de mi tío. La voz nos pidió que no nos moviéramos de la isla y nos dijo que iban a mandar un barco desde la costa. Tomás se sentó en una piedra y miró el horizonte con los ojos llenos de agua. «Veinte años», repetía bajito. «Veinte años para apretar un botón»."
+        },
+        {
+          "title": "La tormenta",
+          "visual": "wave",
+          "text": "Pero el barco no llegó esa noche. Llegó la tormenta. El cielo se puso negro y el viento empezó a tirar ramas por todos lados. Bajamos del acantilado y cuando quisimos cruzar el arroyo, el agua ya había crecido y me llevó de costado. Tomás me agarró del brazo y me arrastró hasta la orilla, con el agua hasta la cintura. Nos quedamos en la cabaña tres días, tapando las goteras con lo que teníamos. Tomás me hablaba de su hija, de su casa, del barco y de las cosas que iba a hacer cuando saliera de la isla. «Ella va a estar enojada conmigo», decía. «Y con razón». Yo le contesté que estar enojado es mejor que estar sin saber nada. Cuando paró la lluvia, salimos y volvimos a encender la radio. El barco ya estaba cerca."
+        },
+        {
+          "title": "El barco",
+          "visual": "rocket",
+          "text": "El guardacostas apareció al amanecer, blanco y enorme, echando humo por la chimenea. Tomás se quedó quieto en la playa mirándolo. Yo corrí y le hice señas con los brazos hasta que me vieron. Del bote que bajaron se apeó una mujer de unos treinta y pico años, con una campera amarilla. Caminó despacio por la arena, mirando a Tomás como si no lo pudiera creer. Él la miró a ella y se puso a temblar. «Valentina», dijo. Ella se le colgó del cuello y lloró tanto que se le mojó toda la campera. A mí se me hizo un nudo en la garganta. La radio del barco había llamado a su familia cuando escuchó el nombre. Valentina había viajado toda la noche para subir al guardacostas. Tomás la abrazaba y le pedía perdón una y otra vez. Ella no le contestaba nada, solo lo apretaba fuerte."
+        },
+        {
+          "title": "De vuelta a casa",
+          "visual": "orbit",
+          "text": "Antes de subir al barco, Tomás fue a la cabaña y cerró la puerta con cuidado. Se llevó el cuaderno y la foto. Valentina nos contó que su mamá había muerto unos años antes y que ella siempre le decía que su papá no se había ido por decisión propia. Tomás escuchaba con la cabeza baja. Cuando el barco se alejaba de la isla, nos quedamos los tres en la cubierta mirando cómo se hacía chiquita. Valentina le preguntó a su papá por qué nunca había mandado una señal. Él se quedó un rato pensando y contestó: «Porque estaba más enojado conmigo de lo que estaba asustado». Yo miré la isla hasta que desapareció en el horizonte y sentí que iba a extrañar ese lugar aunque me hubiera hecho pasar los peores días de mi vida."
+        },
+        {
+          "title": "El faro",
+          "visual": "telescope",
+          "text": "En el puerto nos esperaban mi tío y mis papás. Mi tío había sido rescatado por un pesquero dos días después de la tormenta y también pensaba que yo no estaba vivo. Nos abrazamos durante un montón de tiempo. Unos meses después, Tomás y Valentina me invitaron a comer a su casa y me mostraron una carta del gobierno: iban a instalar un faro y una radio en la isla, para que no vuelva a pasar lo mismo. Tomás iba a ser el encargado de cuidarlo, porque conocía cada rincón. Cuando le pregunté si estaba seguro, me miró y se rió por primera vez desde que lo conocí. «Nico, esa isla me escondió veinte años», dijo. «La verdad: me salvó la vida. Ahora me toca cuidarla a ella»."
+        },
+        {
+          "title": "Lo que aprendí",
+          "visual": "planets",
+          "text": "Hoy pienso en la isla casi todas las semanas. Aprendí que el mar te puede sacar todo en una tarde y devolverte algo distinto en otra. Aprendí que un hombre que parece un viejo loco puede ser solo alguien que carga con culpa desde hace mucho tiempo. Y aprendí que las reglas de Tomás, esas que me parecían tan raras, también me salvaron más de una noche. En mi pieza tengo una concha de la playa, la primera que usé para contar los días. A veces la miro y me acuerdo del fuego prohibido, de la cueva de las cajas y de la voz del guardacostas. Esa isla no salía en ningún mapa. Ahora, en los mapas nuevos, se llama Isla Tomás. Y tengo la suerte de haber estado ahí."
+        }
+      ],
+      "closing": "Sígueme para más historias."
+    }
+  ]
+}

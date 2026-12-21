@@ -1,6 +1,6 @@
 # Bit Curioso — Videos automáticos (FASE 1 + FASE 2)
 
-Sistema automático que crea videos verticales en español latino (`es-419`) con **historias adictivas en primera persona al estilo de «La Historia de Él»**: alguien común cuenta lo que le pasó, con un giro final que sorprende. Hay de todo: trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio. Todos los días (hora de Argentina) hace **tres publicaciones**: un **Short** a las **13:00**, un **video largo de 14 a 20 minutos** a las **17:00** (compilado de historias del banco, 33 historias) y otro **Short** a las **20:00**. Todo lo protagoniza **Nico**, un **joven 3D estilo película animada** (cara, pelo castaño, remera azul; no es stickman), que se ve igual en todas las historias y escenas, con la misma voz neural (`es-MX-JorgeNeural`) en todos los videos. Las escenas son **clips de video animado 3D** (movimiento real: el personaje respira, parpadea, mueve la cabeza y las manos) generados con IA a partir de las imágenes de Nico y guardados en `assets/nico/`. Los **publica de verdad en YouTube** con OAuth 2.0 y la YouTube Data API v3. Incluye un workflow de GitHub Actions para generar y publicar solo, con `schedule` y `workflow_dispatch`.
+Sistema automático que crea videos verticales en español latino (`es-419`) con **historias adictivas en primera persona al estilo de «La Historia de Él»**: alguien común cuenta lo que le pasó, con un giro final que sorprende. Hay de todo: trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio. Todos los días (hora de Argentina) hace **tres publicaciones**: un **Short** a las **13:00**, un **video largo de 14 a 20 minutos** a las **17:00** (una **historia completa de un solo tema**, en capítulos, por ejemplo «Apocalipsis zombi») y otro **Short** a las **20:00**. Todo lo protagoniza **Nico**, un **joven 3D estilo película animada** (cara, pelo castaño, remera azul; no es stickman), que se ve igual en todas las historias y escenas, con la misma voz neural (`es-MX-JorgeNeural`) en todos los videos. Las escenas son **clips de video animado 3D** (movimiento real: el personaje respira, parpadea, mueve la cabeza y las manos) generados con IA a partir de las imágenes de Nico y guardados en `assets/nico/`. Los **publica de verdad en YouTube** con OAuth 2.0 y la YouTube Data API v3. Incluye un workflow de GitHub Actions para generar y publicar solo, con `schedule` y `workflow_dispatch`.
 
 - Formato de salida: **MP4 vertical 1080x1920, 30 fps, H.264 (yuv420p) + AAC estéreo 48 kHz**, de **14 a 20 minutos** en el video largo diario (y de **20 a 40 segundos** si se genera un Short suelto).
 - La generación de videos no necesita APIs de pago: los clips animados 3D se generan una sola vez con PixVerse (clave `PIXVERSE_API_KEY` opcional, con créditos) y quedan versionados en `assets/nico/`. Si falta un clip, el render usa la imagen 3D de esa escena. La publicación solo necesita las credenciales OAuth.
@@ -11,6 +11,7 @@ Sistema automático que crea videos verticales en español latino (`es-419`) con
 | Requisito | Estado |
 |---|---|
 | Historia automática con banco local y rotación sin repeticiones (32 historias en 8 categorías) | Hecho (`shorts/data/topics.json`, estado en `state/topics.json`) |
+| Video largo de **un solo tema**: una historia completa en capítulos (14-20 min) con rotación | Hecho (`shorts/data/long_stories.json`, `shorts/longform.py`, estado en `state/long_stories.json`) |
 | **Tres videos por día** (hora de Argentina): Short a las 13:00, video largo de 14–20 min a las 17:00 y Short a las 20:00, todos con Nico y la misma voz | Hecho: crons `0 16 * * *`, `0 20 * * *` y `0 23 * * *` en Actions; `python -m shorts make --auto --publish` (Short) y `make --auto --long --publish` (largo) |
 | Guion original de 20–40 s en primera persona (gancho, 3–4 ideas, giro final) | Hecho: banco de historias + plantillas locales editables + LLM gratuito opcional por `.env` |
 | Personaje fijo: **Nico**, joven 3D estilo película animada con clips de video animado 3D por escena o set genérico (`assets/nico/`), voz neural Edge `es-MX-JorgeNeural` (masculina, es-419; respaldo automático Piper `es_MX-ald-medium`), subtítulos quemados, música CC0 y render verificado | Hecho |
@@ -101,7 +102,7 @@ python -m shorts doctor
 ## 4. Uso de la CLI
 
 ```bash
-# Generar el video largo diario (14-20 min, compilado de historias) y publicarlo en YouTube:
+# Generar el video largo diario (14-20 min, una historia completa de un solo tema) y publicarlo en YouTube:
 python -m shorts make --auto --long --publish
 
 # Generar solo el video largo (sin publicar):
@@ -285,7 +286,7 @@ sudo bash scripts/install_systemd.sh 17:00   # o usa deploy/cron/shorts.cron.exa
 ## 9. Qué produce cada ejecución
 
 ```text
-output/AAAA-MM-DD_slug/       # en el video largo: AAAA-MM-DD_compilado-32-historias
+output/AAAA-MM-DD_slug/       # en el video largo: AAAA-MM-DD_apocalipsis-zombi (id de la historia larga)
 ├── AAAA-MM-DD_slug.mp4      # video final H.264 + AAC
 ├── guion.json               # tema, guion, generador (en el largo: tema, historias y guion)
 ├── timeline.json            # escenas, audio real, subtítulos, voz y música
@@ -297,7 +298,7 @@ output/AAAA-MM-DD_slug/       # en el video largo: AAAA-MM-DD_compilado-32-histo
 └── render/                  # video silencioso y log de FFmpeg
 ```
 
-- `manifest.json` del video largo lleva `"format": "long"`, `"compilation": {"count", "topics", "titles"}` y el `"art"` de Nico; el video se publica sin `#Shorts` y con URL `https://www.youtube.com/watch?v=<id>`.
+- `manifest.json` del video largo lleva `"format": "long"`, `"story": {"id", "subject", "chapters", "chapter_titles"}` y el `"art"` de Nico; el video se publica sin `#Shorts` y con URL `https://www.youtube.com/watch?v=<id>`.
 - `state/history.json`: ejecuciones (más reciente primero) con `run_id`, tema, título, guion, ruta del video, duración, verificación, estado de generación (`running`/`success`/`failed`), errores y `youtube` (`status`, `video_id`, `url`, `state`, `verification`, `error`...). En el video largo la entrada guarda además `"mode": "long"` y la lista `topics` de las historias usadas.
 - `state/topics.json`: ciclo y temas usados (se marca usado solo si el video termina bien).
 - `state/published.json` y `state/publish_inflight.json`: registro de publicados y subidas en curso.
@@ -324,10 +325,10 @@ Muestras de la versión anterior (datos curiosos): tema `hipo` — «¿Para qué
 - **Visibilidad pública:** depende de la auditoría de la API de YouTube para tu proyecto de Google Cloud; sin ella las subidas pueden quedar privadas aunque pidas `public`.
 - **Cuota:** 1 600 unidades por subida, 10 000 al día por defecto (≈6/día). Un fallo de cuota se reintenta con backoff y, si persiste, queda registrado como `failed`.
 - **Refresh token en modo *Testing*:** caduca a los 7 días.
-- **Dedupe por tema:** un tema del banco publicado una vez no se vuelve a subir automáticamente (para repetirlo con otro video habría que quitarlo de `state/published.json` y del historial). Los temas libres usan `video-<slug>` como id. El video largo se registra con el id `compilado-historias`; los Shorts usan los ids de cada historia, así que un Short se considera distinto del compilado aunque la historia ya haya salido dentro del video largo.
+- **Dedupe por tema:** un tema del banco publicado una vez no se vuelve a subir automáticamente (para repetirlo con otro video habría que quitarlo de `state/published.json` y del historial). Los temas libres usan `video-<slug>` como id. El video largo usa el id de su historia larga más la corrida (`<story_id>-<run_id>`), así que cada día es un video nuevo aunque se repita la historia.
 - **Subtítulos:** sincronía proporcional por frase (puede haber < 0,2–0,3 s de desfase dentro de una frase); no hay alineación por palabra.
 - **Estilo de las historias:** el banco tiene 32 relatos originales en primera persona con giro final, de 8 categorías (trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio). No se copian guiones ni personajes de otros canales. Si activas el LLM, revisa que el guion mantenga la primera persona, el giro y la invitación a seguir.
-- **Video largo diario y repetición:** con 32 historias de ~30 s cada una, el compilado diario de ~16–17 min usa casi todo el banco, así que la mayoría de las historias se repite al día siguiente (cambia el orden). Cada historia nueva que agregues a `shorts/data/topics.json` suma unos 30 s de contenido nuevo. El compilado siempre usa historias del banco (el LLM opcional no se usa en `--long`).
+- **Video largo diario (un solo tema):** cada video largo es una historia completa de 14–20 min sobre **un solo tema** (por ejemplo «Apocalipsis zombi»), en primera persona y en capítulos, desde `shorts/data/long_stories.json`. La rotación (`state/long_stories.json`) elige la historia menos usada y no repite hasta agotar el banco. Para agregar un tema nuevo, copia el formato de una historia (gancho, 14–16 capítulos de ~150 palabras y cierre con «Sígueme»). Los Shorts siguen usando `shorts/data/topics.json`.
 - **Límite de 15 minutos de YouTube:** las cuentas sin verificar por teléfono no pueden subir videos de más de 15 minutos. Si el canal está verificado, los 14–20 min funcionan; si no, verifícalo o baja `SHORTS_LONG_TARGET_DURATION` (p. ej. `870` = 14:30) para quedar por debajo de 15 min.
 - **Temas libres:** las plantillas de historia son genéricas; para relatos más ricos hace falta el LLM opcional.
 - **Duración:** Shorts sueltos: guiones de 52–100 palabras; fuera de 20–40 s se alarga el cierre, se acelera la voz (hasta 1,35x) o se falla con mensaje claro. Video largo: se eligen historias hasta cerca de los 16:40; si queda entre 14 y 20 min se acepta, si no se alarga el cierre, se acelera levemente (hasta 1,15x) o se falla con mensaje claro.

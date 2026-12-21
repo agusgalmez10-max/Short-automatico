@@ -24,6 +24,9 @@ CATEGORY_NAMES = {
     "vecinos": "Vecinos",
     "amistad": "Amistad",
     "misterio": "Misterio",
+    "suspenso": "Suspenso",
+    "aventura": "Aventura",
+    "ciencia-ficcion": "Ciencia ficción",
     "personalizado": "Historia",
 }
 
@@ -36,6 +39,9 @@ HASHTAGS_BY_CATEGORY: dict[str, list[str]] = {
     "vecinos": ["#Shorts", "#Historia", "#Vecinos", "#HistoriasReales"],
     "amistad": ["#Shorts", "#Historia", "#Amistad", "#HistoriasReales"],
     "misterio": ["#Shorts", "#Historia", "#Misterio", "#HistoriasReales"],
+    "suspenso": ["#Shorts", "#Historia", "#Suspenso", "#HistoriasReales"],
+    "aventura": ["#Shorts", "#Historia", "#Aventura", "#HistoriasReales"],
+    "ciencia-ficcion": ["#Shorts", "#Historia", "#CienciaFiccion", "#HistoriasReales"],
     "personalizado": ["#Shorts", "#Historia", "#HistoriasReales"],
 }
 
@@ -50,6 +56,9 @@ TAGS_BY_CATEGORY: dict[str, list[str]] = {
     "vecinos": ["vecinos", "barrio", "misterio", "historia de vida"],
     "amistad": ["amistad", "amigos", "traición", "historia de vida"],
     "misterio": ["misterio", "historia", "secreto", "historia de vida"],
+    "suspenso": ["suspenso", "historia", "sobrevivir", "apocalipsis"],
+    "aventura": ["aventura", "historia", "supervivencia", "isla"],
+    "ciencia-ficcion": ["ciencia ficcion", "historia", "alienigenas", "invasión"],
     "personalizado": ["historia", "relato", "historias en español"],
 }
 

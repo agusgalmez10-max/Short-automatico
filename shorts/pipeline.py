@@ -13,6 +13,7 @@ from . import __version__
 from .audio import build_voice_track, mix_audio
 from .config import Settings
 from .history import HistoryStore
+from .longform import LongStoryRotation, build_story_script, load_long_stories
 from .music import generate_music, seed_from_text, write_music_license
 from .render import (
     ART_CHARACTER_3D, RenderError, STICKMAN_ART_MODE, STICKMAN_CHARACTER, VerificationError,
@@ -378,21 +379,19 @@ def select_long_topics(
 
 
 def make_long_video(settings: Settings, *, logger: logging.Logger | None = None) -> dict[str, Any]:
-    """Genera el video largo diario (14-20 min): un compilado de historias del banco con Nico en 3D animado."""
+    """Genera el video largo diario (14-20 min): una historia completa de un solo tema (con Nico 3D)."""
     log = _log(settings, logger)
     settings.ensure_dirs()
-    bank = load_bank(settings.topics_path)
-    rotation = TopicRotation(settings.topic_state_path, bank)
-    topics = select_long_topics(
-        bank, rotation, target_seconds=settings.long_target_duration, max_seconds=settings.long_max_duration,
-    )
-    script = build_long_script(topics)
+    stories = load_long_stories(settings.long_stories_path)
+    rotation = LongStoryRotation(settings.long_state_path, stories)
+    story = rotation.choose()
+    script = build_story_script(story)
     long_settings = replace(
         settings, min_duration=settings.long_min_duration, max_duration=settings.long_max_duration,
         target_duration=settings.long_target_duration,
     )
     min_minutes, max_minutes = settings.long_min_duration / 60.0, settings.long_max_duration / 60.0
-    slug = f"compilado-{len(topics)}-historias"
+    slug = slugify(story.id, 44)
     run_dir = unique_directory(Path(settings.output_dir), f"{today_str()}_{slug}")
     run_dir.mkdir(parents=True, exist_ok=False)
     (run_dir / "audio").mkdir(parents=True, exist_ok=True)
@@ -401,30 +400,35 @@ def make_long_video(settings: Settings, *, logger: logging.Logger | None = None)
     video_name = f"{run_id}.mp4"
     final_path = run_dir / video_name
 
-    compilation_topic = Topic(
-        id="compilado-historias", category="personalizado", subject=f"{len(topics)} historias con giro final",
-        title=script.title, hook=script.hook, ideas=[], closing=script.closing, custom=True,
-        source="compilado-banco-local",
+    story_topic = Topic(
+        id=story.id, category=story.category, subject=story.subject, title=script.title,
+        hook=story.hook, ideas=[], closing=story.closing, custom=True, source=story.source,
     )
     history = HistoryStore(settings.history_path)
-    entry = _build_entry(settings, run_id=run_id, run_dir=run_dir, mode="long", topic=compilation_topic, status="running")
+    entry = _build_entry(settings, run_id=run_id, run_dir=run_dir, mode="long", topic=story_topic, status="running")
     entry["title"] = script.title
-    entry["topics"] = [t.id for t in topics]
+    entry["story"] = {"id": story.id, "chapters": len(story.chapters)}
     history.upsert(entry)
-    log.info("=== Inicio %s | compilado de %d historias | modo: long ===", run_id, len(topics))
+    log.info(
+        "=== Inicio %s | historia larga: %s (%s, %d capítulos, %d palabras) | modo: long ===",
+        run_id, story.subject, story.id, len(story.chapters), script.word_count,
+    )
 
     try:
         script_doc = {
-            "topic": compilation_topic.to_dict(),
-            "topics": [t.to_dict() for t in topics],
+            "topic": story_topic.to_dict(),
+            "story": story.to_dict(),
             "script": script.to_dict(),
             "saved_at": now_iso(),
         }
         atomic_write_json(run_dir / "guion.json", script_doc)
         entry.update({"script": script.to_dict(), "generator": script.generator, "title": script.title})
-        log.info("Guion: «%s» (%d palabras, %d escenas, %d historias).", script.title, script.word_count, len(script.scenes), len(topics))
+        log.info(
+            "Guion: «%s» (%d palabras, %d escenas, %d capítulos).",
+            script.title, script.word_count, len(script.scenes), len(story.chapters),
+        )
 
-        # 1) Voz de narración: la misma para todas las historias ---------------
+        # 1) Voz de narración: una sola voz para toda la historia -------------
         voice = make_voice(settings, logger=log)
         voice.check_available()
         log.info("Voz: %s (%s).", voice.voice_name, voice.describe()["language"])
@@ -436,8 +440,8 @@ def make_long_video(settings: Settings, *, logger: logging.Logger | None = None)
             missing = settings.long_min_duration - total
             if missing > 30.0:
                 raise PipelineError(
-                    f"El compilado dura {total / 60.0:.2f} min y no llega al mínimo de {min_minutes:.0f} min. "
-                    "Agrega más historias al banco (shorts/data/topics.json) o baja SHORTS_LONG_MIN_DURATION."
+                    f"La historia dura {total / 60.0:.2f} min y no llega al mínimo de {min_minutes:.0f} min. "
+                    "Agrega capítulos a la historia en shorts/data/long_stories.json o baja SHORTS_LONG_MIN_DURATION."
                 )
             timeline = extend_last_scene(timeline, settings.long_min_duration + 5.0)
             total = timeline.total_duration
@@ -446,7 +450,8 @@ def make_long_video(settings: Settings, *, logger: logging.Logger | None = None)
             factor = total / (settings.long_max_duration - 10.0)
             if factor > 1.15:
                 raise PipelineError(
-                    f"El compilado dura {total / 60.0:.2f} min y supera el máximo de {max_minutes:.0f} min."
+                    f"La historia dura {total / 60.0:.2f} min y supera el máximo de {max_minutes:.0f} min. "
+                    "Acorta los capítulos en shorts/data/long_stories.json o sube SHORTS_LONG_MAX_DURATION."
                 )
             timeline = _speed_up_timeline(settings, timeline, factor, run_dir, log)
             total = timeline.total_duration
@@ -468,7 +473,7 @@ def make_long_video(settings: Settings, *, logger: logging.Logger | None = None)
         voice_track = build_voice_track(timeline, run_dir / "audio" / "voz_completa.wav")
         music_wav = run_dir / "audio" / "musica.wav"
         music_meta = retry_call(
-            lambda: generate_music(timeline.total_duration, music_wav, seed=seed_from_text("long|" + run_id)),
+            lambda: generate_music(timeline.total_duration, music_wav, seed=seed_from_text("long|" + story.id)),
             attempts=max(1, int(settings.retries)), delay=settings.retry_delay, label="Generación de música", logger=log,
         )
         write_music_license(music_meta, run_dir / "music_license.json")
@@ -498,24 +503,23 @@ def make_long_video(settings: Settings, *, logger: logging.Logger | None = None)
         atomic_write_json(run_dir / "probe.json", render_result["probe"])
 
         # 6) Registro de rotación e historial ---------------------------------
-        for topic in topics:
-            rotation.mark_used(topic.id)
+        rotation.mark_used(story.id)
         finished = now_iso()
         entry.update(
             {
                 "status": "success", "finished_at": finished, "video_path": _rel(settings, final_path),
-                "run_dir": _rel(settings, run_dir), "title": script.title, "topic": compilation_topic.subject,
+                "run_dir": _rel(settings, run_dir), "title": script.title, "topic": story.subject,
                 "duration_seconds": summary["duration_seconds"], "verification": summary, "errors": [],
             }
         )
         history.upsert(entry)
-        # Miniatura personalizada del video largo: Nico 3D + título en grande (más clics).
+        # Miniatura personalizada del video largo: Nico 3D + tema en grande (más clics).
         thumb_name = "thumbnail.jpg"
         try:
             from .thumbnail import make_thumbnail
 
             make_thumbnail(
-                settings, title=compilation_topic.subject, subtitle=script.title,
+                settings, title=story.subject, subtitle=script.title,
                 out_path=run_dir / thumb_name,
             )
             log.info("Miniatura lista: %s.", thumb_name)
@@ -536,8 +540,11 @@ def make_long_video(settings: Settings, *, logger: logging.Logger | None = None)
                 "mode": art_mode,
                 "images": [_rel(settings, path) for path in art_images.values()],
             },
-            "topic": compilation_topic.to_dict(),
-            "compilation": {"count": len(topics), "topics": [t.id for t in topics], "titles": [t.title for t in topics]},
+            "topic": story_topic.to_dict(),
+            "story": {
+                "id": story.id, "subject": story.subject, "chapters": len(story.chapters),
+                "chapter_titles": [c.get("title", "") for c in story.chapters],
+            },
             "script": script.to_dict(),
             "timeline": timeline_doc,
             "subtitles": {"srt": "subtitles.srt", "count": len(cues), "cues": [c.to_dict() for c in cues]},
@@ -568,7 +575,7 @@ def make_long_video(settings: Settings, *, logger: logging.Logger | None = None)
             "run_dir": str(run_dir),
             "title": script.title,
             "duration": summary["duration_seconds"],
-            "topic": compilation_topic.subject,
+            "topic": story.subject,
         }
     except Exception as exc:
         message = f"{type(exc).__name__}: {exc}"

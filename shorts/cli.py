@@ -53,7 +53,7 @@ def build_parser() -> argparse.ArgumentParser:
     group.add_argument("--auto", action="store_true", help="Elige el tema automáticamente con rotación sin repeticiones.")
     group.add_argument("--topic", metavar="ID_O_FRASE", help="ID del banco de temas o una frase libre (usa plantillas locales).")
     p_make.add_argument("--provider", choices=["auto", "local"], default="auto", help="Guion: 'auto' usa el LLM gratuito si está configurado; si no, plantillas locales.")
-    p_make.add_argument("--long", action="store_true", help="Genera el video largo diario (14-20 min): compilado de historias del banco con Nico en 3D animado.")
+    p_make.add_argument("--long", action="store_true", help="Genera el video largo diario (14-20 min): una historia completa de un solo tema (shorts/data/long_stories.json) con Nico en 3D animado.")
     p_make.add_argument("--publish", action="store_true", help="Tras generar y verificar el MP4, lo publica en YouTube.")
     p_make.add_argument("--visibility", choices=["public", "private", "unlisted"], default=None, help="Visibilidad en YouTube (por defecto SHORTS_YT_VISIBILITY o public).")
     p_make.add_argument("--publish-at", metavar="ISO8601", default=None, help="Programa la publicación (ISO 8601 con zona horaria, p. ej. 2026-12-20T15:00:00Z). Se sube como private con publishAt.")
@@ -95,7 +95,7 @@ def _cmd_make(args: argparse.Namespace) -> int:
 
     log.info("Comando: make %s%s", "--auto" if args.auto else f"--topic {args.topic!r}", " --long" if getattr(args, "long", False) else "")
     if getattr(args, "long", False) and not args.auto:
-        print("ERROR: --long se usa con --auto (el compilado elige las historias del banco).", file=sys.stderr)
+        print("ERROR: --long se usa con --auto (la rotación elige la historia larga del banco).", file=sys.stderr)
         return 2
     try:
         if getattr(args, "long", False):

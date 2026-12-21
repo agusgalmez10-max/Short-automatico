@@ -22,6 +22,9 @@ CATEGORY_LABELS = {
     "amistad": "Amistad",
     "misterio": "Misterio",
     "humor": "Humor absurdo",
+    "suspenso": "Suspenso",
+    "aventura": "Aventura",
+    "ciencia-ficcion": "Ciencia ficción",
     "personalizado": "Tema libre",
 }
 
