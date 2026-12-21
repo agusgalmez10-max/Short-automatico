@@ -104,6 +104,8 @@ class FakeTransport:
             return "init"
         if method == "PUT" and url.startswith("https://upload.example/"):
             return "upload"
+        if method == "POST" and "/upload/youtube/v3/thumbnails/set" in url:
+            return "thumbnail"
         if method == "GET" and url.startswith(API_BASE):
             return "status"
         return "other"
@@ -128,6 +130,8 @@ class FakeTransport:
             return jresp(200, {}, headers={"location": SESSION_URL})
         if stage == "upload":
             return self._upload_default(url, hdrs, data or b"")
+        if stage == "thumbnail":
+            return jresp(200, {"kind": "youtube#thumbnailSetResponse", "items": [{"default": {"url": "https://i.ytimg.com/vi/x/hqdefault.jpg"}}]})
         if stage == "status":
             items = self.items
             if items is None:
@@ -250,6 +254,38 @@ def test_long_video_metadata_has_no_shorts_and_uses_watch_url(settings):
     assert result["url"] == "https://www.youtube.com/watch?v=VID123"
     body = json.loads(fake.stage_calls("init")[0]["data"].decode("utf-8"))
     assert "#Shorts" not in body["snippet"]["title"]
+
+
+def test_long_video_uploads_thumbnail_and_shorts_do_not(settings):
+    configure(settings)
+    video, run_dir = make_run(settings, run_name="2026-12-21_compilado-33-historias")
+    manifest = json.loads((run_dir / "manifest.json").read_text(encoding="utf-8"))
+    manifest["format"] = "long"
+    (run_dir / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False), encoding="utf-8")
+    thumb = run_dir / "thumbnail.jpg"
+    thumb.write_bytes(b"\xff\xd8\xff\xe0" + b"miniatura" * 200)
+
+    fake = FakeTransport()
+    result = publish_video(settings, video, transport=fake, sleep=lambda s: None)
+    assert result["status"] == "uploaded"
+    calls = fake.stage_calls("thumbnail")
+    assert len(calls) == 1
+    assert calls[0]["method"] == "POST" and "videoId=VID123" in calls[0]["url"]
+    assert calls[0]["headers"]["content-type"] == "image/jpeg"
+    assert calls[0]["data"] == thumb.read_bytes()
+    assert result["verification"]["thumbnail"] == "uploaded"
+
+    # En un Short la miniatura personalizada no se usa: no se sube.
+    short_video, short_dir = make_run(
+        settings, topic_id="hipo-corto", run_name="2026-12-21_hipo-corto",
+        data=b"\x00\x00\x00\x18ftypmp42" + b"otro-video-de-prueba-" * 200,
+    )
+    (short_dir / "thumbnail.jpg").write_bytes(thumb.read_bytes())
+    fake_short = FakeTransport(video_id="VID124")
+    short_result = publish_video(settings, short_video, transport=fake_short, sleep=lambda s: None)
+    assert short_result["status"] == "uploaded"
+    assert fake_short.stage_calls("thumbnail") == []
+    assert "thumbnail" not in short_result["verification"]
 
 
 def test_title_is_limited_to_100_chars_and_keeps_shorts():

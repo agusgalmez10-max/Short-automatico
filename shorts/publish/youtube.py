@@ -41,6 +41,7 @@ from .registry import PublishedRegistry
 # Endpoints oficiales de Google (referencia REST de YouTube Data API v3, diciembre de 2026).
 OAUTH_TOKEN_URL = "https://oauth2.googleapis.com/token"
 YOUTUBE_UPLOAD_URL = "https://youtube.googleapis.com/upload/youtube/v3/videos"
+YOUTUBE_THUMBNAIL_URL = "https://www.googleapis.com/upload/youtube/v3/thumbnails/set"
 YOUTUBE_API_URL = "https://youtube.googleapis.com/youtube/v3/videos"
 YOUTUBE_UPLOAD_SCOPE = "https://www.googleapis.com/auth/youtube.upload"
 YOUTUBE_READONLY_SCOPE = "https://www.googleapis.com/auth/youtube.readonly"
@@ -522,6 +523,20 @@ class YouTubeApi:
             )
         return summarize_video_resource(items[0])
 
+    def set_thumbnail(self, video_id: str, image_path: Path | str) -> None:
+        """Sube la miniatura personalizada de un video (thumbnails.set, JPEG o PNG de hasta 2 MB)."""
+        path = Path(image_path)
+        if not path.is_file():
+            raise PublishError(f"No existe la imagen de la miniatura: {path}")
+        data = path.read_bytes()
+        mime = "image/png" if path.suffix.lower() == ".png" else "image/jpeg"
+        params = urlencode({"videoId": video_id})
+        context = "thumbnails.set (miniatura)"
+        headers = {"Content-Type": mime, "Content-Length": str(len(data))}
+        resp = self._authed_request("POST", f"{YOUTUBE_THUMBNAIL_URL}?{params}", headers=headers, data=data, context=context)
+        if resp.status not in (200, 201):
+            raise _api_error_from_response(resp, context)
+
     def verify_upload(self, video_id: str, *, attempts: int = 3, interval: float = 3.0, is_short: bool = True) -> dict[str, Any]:
         """Consulta videos.list hasta que el video deje de estar 'processing' o se agoten los intentos."""
         polls = max(1, int(attempts))
@@ -720,10 +735,12 @@ class YouTubePublisher(Publisher):
                 exc.video_id = exc.video_id or video_id
                 exc.url = exc.url or url
                 raise
-            return self._finalize_upload(
+            result = self._finalize_upload(
                 {"id": video_id, "reused_inflight": True}, info, metadata, sha256, topic_id, run_id,
                 attempts=1 + max(0, self.api.retry_count), reused=True,
             )
+            self._apply_thumbnail(result, metadata, ctx.get("thumbnail_path"))
+            return result
 
         # 3) Subida nueva. Si la sesión resumible caduca, se abre otra (máximo 2 sesiones).
         video: dict[str, Any] | None = None
@@ -770,7 +787,27 @@ class YouTubePublisher(Publisher):
             exc.url = url
             raise
         attempts = 1 + max(0, self.api.retry_count - start_retries)
-        return self._finalize_upload(video, info, metadata, sha256, topic_id, run_id, attempts=attempts, reused=False)
+        result = self._finalize_upload(video, info, metadata, sha256, topic_id, run_id, attempts=attempts, reused=False)
+        self._apply_thumbnail(result, metadata, ctx.get("thumbnail_path"))
+        return result
+
+    def _apply_thumbnail(self, result: PublishResult, metadata: PublishMetadata, thumbnail_path: Any) -> None:
+        """Sube la miniatura personalizada si corresponde. Nunca hace fallar la publicación."""
+        if result.status != "uploaded" or metadata.is_short or not thumbnail_path:
+            return
+        path = Path(str(thumbnail_path))
+        if not path.is_file():
+            return
+        try:
+            self.api.set_thumbnail(str(result.video_id), path)
+        except Exception as exc:  # miniatura opcional: se avisa y el video queda publicado igual
+            result.verification = {**(result.verification or {}), "thumbnail": f"error: {exc}"}
+            self.log.warning(
+                "No se pudo subir la miniatura de %s: %s. El video quedó publicado igual.", result.video_id, exc,
+            )
+            return
+        result.verification = {**(result.verification or {}), "thumbnail": "uploaded"}
+        self.log.info("Miniatura personalizada subida para el video %s (%s).", result.video_id, path.name)
 
     def _finalize_upload(
         self, video: Mapping[str, Any], info: Mapping[str, Any], metadata: PublishMetadata,
@@ -837,7 +874,7 @@ class YouTubePublisher(Publisher):
 
 
 __all__ = [
-    "OAUTH_TOKEN_URL", "YOUTUBE_UPLOAD_URL", "YOUTUBE_API_URL", "YOUTUBE_UPLOAD_SCOPE",
+    "OAUTH_TOKEN_URL", "YOUTUBE_UPLOAD_URL", "YOUTUBE_API_URL", "YOUTUBE_THUMBNAIL_URL", "YOUTUBE_UPLOAD_SCOPE",
     "YOUTUBE_READONLY_SCOPE", "REQUIRED_ENV_VARS", "RetryPolicy", "OAuthTokenError", "YouTubeApiError",
     "UploadSessionExpired", "YouTubeApi", "YouTubePublisher", "upload_state", "summarize_video_resource",
     "sha256_file", "sha256_bytes",

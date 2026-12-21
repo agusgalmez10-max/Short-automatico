@@ -124,6 +124,7 @@ jobs:
             output/**/manifest.json
             output/**/guion.json
             output/**/subtitles.srt
+            output/**/thumbnail.jpg
           retention-days: 1
           if-no-files-found: ignore
 

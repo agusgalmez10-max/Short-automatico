@@ -11,7 +11,7 @@ from .metadata import (
 from .registry import PublishedRegistry
 from .service import publish_video
 from .youtube import (
-    OAUTH_TOKEN_URL, REQUIRED_ENV_VARS, YOUTUBE_API_URL, YOUTUBE_READONLY_SCOPE,
+    OAUTH_TOKEN_URL, REQUIRED_ENV_VARS, YOUTUBE_API_URL, YOUTUBE_READONLY_SCOPE, YOUTUBE_THUMBNAIL_URL,
     YOUTUBE_UPLOAD_SCOPE, YOUTUBE_UPLOAD_URL, OAuthTokenError, RetryPolicy, UploadSessionExpired,
     YouTubeApi, YouTubeApiError, YouTubePublisher, sha256_file,
 )
@@ -23,7 +23,7 @@ __all__ = [
     "ALLOWED_VISIBILITIES", "CATEGORY_ID", "build_publish_metadata", "build_youtube_title",
     "load_run_context", "metadata_to_api_body", "normalize_publish_at", "shorts_url", "watch_url", "video_url",
     "PublishedRegistry", "publish_video",
-    "OAUTH_TOKEN_URL", "REQUIRED_ENV_VARS", "YOUTUBE_API_URL", "YOUTUBE_READONLY_SCOPE",
+    "OAUTH_TOKEN_URL", "REQUIRED_ENV_VARS", "YOUTUBE_API_URL", "YOUTUBE_READONLY_SCOPE", "YOUTUBE_THUMBNAIL_URL",
     "YOUTUBE_UPLOAD_SCOPE", "YOUTUBE_UPLOAD_URL", "OAuthTokenError", "RetryPolicy", "UploadSessionExpired",
     "YouTubeApi", "YouTubeApiError", "YouTubePublisher", "sha256_file",
 ]

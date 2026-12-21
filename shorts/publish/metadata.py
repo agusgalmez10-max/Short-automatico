@@ -211,7 +211,7 @@ def build_publish_metadata(
         description_parts.append(summary)
         description_parts.append("")
     description_parts.append(f"Historia: {topic_title}")
-    description_parts.append("Voz: Piper TTS en español latino (es-419). Música: CC0 1.0, sintetizada por código.")
+    description_parts.append("Voz: narración neural en español latino (es-419). Música: CC0 1.0, sintetizada por código.")
     description_parts.append("")
     description_parts.append(" ".join(hashtags))
     description = "\n".join(description_parts).strip()[:YOUTUBE_DESCRIPTION_MAX]

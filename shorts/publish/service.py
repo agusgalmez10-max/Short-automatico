@@ -183,9 +183,13 @@ def publish_video(
         publisher = YouTubePublisher(
             settings, transport=transport, sleep=sleep, logger=log, history=history, now=now,
         )
+        thumbnail = run_dir / "thumbnail.jpg"
         result = publisher.publish(
             path, metadata,
-            context={"topic_id": topic_id, "run_id": entry.get("run_id") or run_id, "title": script.get("title")},
+            context={
+                "topic_id": topic_id, "run_id": entry.get("run_id") or run_id, "title": script.get("title"),
+                "thumbnail_path": str(thumbnail) if thumbnail.is_file() else None,
+            },
         )
     except Exception as exc:
         wrapped: PublishError

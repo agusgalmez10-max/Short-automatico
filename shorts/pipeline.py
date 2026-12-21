@@ -509,6 +509,19 @@ def make_long_video(settings: Settings, *, logger: logging.Logger | None = None)
             }
         )
         history.upsert(entry)
+        # Miniatura personalizada del video largo: Nico 3D + título en grande (más clics).
+        thumb_name = "thumbnail.jpg"
+        try:
+            from .thumbnail import make_thumbnail
+
+            make_thumbnail(
+                settings, title=compilation_topic.subject, subtitle=script.title,
+                out_path=run_dir / thumb_name,
+            )
+            log.info("Miniatura lista: %s.", thumb_name)
+        except Exception as exc:  # la miniatura es opcional: no frena la publicación
+            log.warning("No se pudo crear la miniatura: %s.", exc)
+            thumb_name = ""
         art_images, art_mode = art_for_render(settings, script, timeline.scenes)
         art_character = ART_CHARACTER_3D if art_mode != STICKMAN_ART_MODE else STICKMAN_CHARACTER
         manifest = {
@@ -539,6 +552,7 @@ def make_long_video(settings: Settings, *, logger: logging.Logger | None = None)
                 "guion": "guion.json", "timeline": "timeline.json", "probe": "probe.json",
                 "music_license": "music_license.json", "subtitles": "subtitles.srt",
                 "silent_video": "render/video_silencioso.mp4",
+                **({"thumbnail": thumb_name} if thumb_name else {}),
             },
             "publish": {"status": "pending", "phase": 2},
         }
