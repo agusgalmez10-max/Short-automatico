@@ -143,6 +143,11 @@ def publish_video(
     current_time = now() if callable(now) else now
     manifest = context.get("manifest")
     is_short = not (isinstance(manifest, dict) and str(manifest.get("format") or "").lower() == "long")
+    # Las compilaciones diarias comparten el id fijo "compilado-historias": cada día es un video nuevo.
+    # Se usa una clave única por corrida para que el dedupe por tema no bloquee las de otros días
+    # (el mismo MP4 se sigue deduplicando por sha256 y por subida en curso).
+    if topic_id == "compilado-historias" or not is_short:
+        topic_id = f"{topic_id or 'compilado-historias'}-{slugify(run_id)}"
     metadata = build_publish_metadata(
         script, topic, visibility=effective_visibility, publish_at=effective_publish_at, brand=settings.brand,
         now=current_time, shorts=is_short,

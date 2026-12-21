@@ -512,6 +512,28 @@ def test_missing_credentials_fail_clearly_and_record_failure(settings):
 # --------------------------------------------------------------------------- #
 # Dedupe y reintentos sin resubir
 # --------------------------------------------------------------------------- #
+def test_daily_long_compilations_with_same_topic_id_are_not_blocked(settings):
+    """Cada compilacion diaria comparte el id "compilado-historias": la de otro dia no debe quedar como duplicada."""
+    configure(settings)
+
+    def make_long(run_name: str, data: bytes):
+        video, run_dir = make_run(settings, "compilado-historias", data=data, run_name=run_name, title="32 historias con giro final")
+        manifest = json.loads((run_dir / "manifest.json").read_text(encoding="utf-8"))
+        manifest["format"] = "long"
+        (run_dir / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False), encoding="utf-8")
+        return video
+
+    day1 = make_long("2026-12-20_compilado-32-historias", b"compilado-dia-uno" * 100)
+    day2 = make_long("2026-12-21_compilado-33-historias", b"compilado-dia-dos" * 100)
+    first = publish_video(settings, day1, transport=FakeTransport(), sleep=lambda s: None)
+    assert first["status"] == "uploaded" and first["duplicate"] is False
+    second = publish_video(settings, day2, transport=FakeTransport(), sleep=lambda s: None)
+    assert second["status"] == "uploaded" and second["duplicate"] is False
+    # El mismo MP4 del mismo dia sigue deduplicado por hash (no se resube).
+    again = publish_video(settings, day2, transport=FakeTransport(), sleep=lambda s: None)
+    assert again["status"] == "duplicate" and again["matched_by"] == "sha256"
+
+
 def test_dedupe_by_hash_and_topic_never_uploads_twice(settings):
     configure(settings)
     video, _ = make_run(settings, "hipo")
