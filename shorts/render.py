@@ -11,9 +11,11 @@ from typing import Any, Sequence
 
 from PIL import Image, ImageDraw
 
+from . import alex
 from .art import H, IDEA_THEME_ORDER, INK, THEMES, W, WHITE, ease_in_out, fit_lines, load_font, mix
 from .scenes import FONT_NAMES, ScenePainter
 from .subtitles import active_cue
+from .topics import load_bank
 from .utils import ExternalCommandError, ToolMissingError, retry_call, run_command
 
 TRANSITION_SECONDS = 0.28
@@ -21,13 +23,61 @@ CAPTION_BOTTOM = 1684
 CAPTION_TOP_LIMIT = 1420
 STICKMAN_CHARACTER = "Nico"
 STICKMAN_ART_MODE = "stickman"
+ART_CHARACTER_3D = "Alex"
+ART_MODE_3D = "alex-3d"
+
+
+def _generic_scene_path(settings: Any, local: int, count: int) -> Path | None:
+    """Imagen 3D genérica de Alex para una escena local de una historia (gancho, idea o cierre)."""
+    folder = alex.generic_dir(settings)
+    if local == 0:
+        name = alex.GENERIC_GANCHO
+    elif local >= count - 1:
+        name = alex.GENERIC_CIERRE
+    else:
+        name = alex.GENERIC_IDEAS[(local - 1) % len(alex.GENERIC_IDEAS)]
+    path = folder / name
+    return path if path.is_file() else None
 
 
 def art_for_render(settings: Any, script: Any, scenes: Sequence[Any]) -> tuple[dict[int, Path], str]:
-    """Arte de todas las escenas: siempre el mismo stickman (Nico, dibujado 2D por código).
+    """Arte 3D de Alex para todas las escenas; si no hay imágenes, cae al stickman 2D.
 
-    No se usan imágenes externas: así todos los videos tienen el mismo personaje.
+    En un Short usa el arte propio de la historia o el set genérico de Alex. En un compilado
+    usa el arte propio de cada historia y, para las que no tienen, el set genérico.
     """
+    scenes_list = list(scenes)
+    extras = getattr(script, "extras", {}) or {}
+    topic_ids = extras.get("topics") if isinstance(extras, dict) else None
+    if topic_ids:
+        try:
+            by_id = {t.id: t for t in load_bank(settings.topics_path)}
+        except Exception:
+            by_id = {}
+        images: dict[int, Path] = {}
+        cursor = 0
+        for tid in topic_ids:
+            topic = by_id.get(str(tid))
+            count = (len(topic.ideas) + 2) if topic is not None else 5
+            specific = alex.scene_images(settings, str(tid), count) if topic is not None else {}
+            for local in range(count):
+                index = cursor + local
+                if index >= len(scenes_list):
+                    break
+                if specific:
+                    images[index] = specific[local]
+                else:
+                    path = _generic_scene_path(settings, local, count)
+                    if path is None:
+                        return {}, STICKMAN_ART_MODE
+                    images[index] = path
+            cursor += count
+        if images and len(images) == len(scenes_list):
+            return images, ART_MODE_3D
+        return {}, STICKMAN_ART_MODE
+    images, mode = alex.images_for_scenes(settings, str(getattr(script, "topic_id", "") or ""), scenes_list)
+    if images and mode in ("historia", "alex-generico"):
+        return images, ART_MODE_3D
     return {}, STICKMAN_ART_MODE
 
 
@@ -387,8 +437,11 @@ def render_final_video(
 ) -> dict[str, Any]:
     """Renderiza, mezcla, une y verifica el MP4. Reintenta el render si algo falla."""
     log = logger or logging.getLogger("shorts.render")
-    art_images, _art_mode = art_for_render(settings, script, timeline.scenes)
-    log.info("Arte: stickman %s (2D por código) en las %d escenas.", STICKMAN_CHARACTER, len(timeline.scenes))
+    art_images, art_mode = art_for_render(settings, script, timeline.scenes)
+    if art_mode == ART_MODE_3D:
+        log.info("Arte: 3D de %s en las %d escenas.", ART_CHARACTER_3D, len(timeline.scenes))
+    else:
+        log.info("Arte: stickman %s (2D por código) en las %d escenas.", STICKMAN_CHARACTER, len(timeline.scenes))
     renderer = VideoRenderer(
         settings, timeline, script.title, cues, art_images=art_images, seed=seed, logger=log
     )
@@ -414,5 +467,5 @@ def render_final_video(
 __all__ = [
     "CaptionPainter", "VideoRenderer", "RenderError", "VerificationError", "pick_theme", "check_fonts",
     "mux_audio", "probe_media", "verify_video", "render_final_video", "TRANSITION_SECONDS",
-    "STICKMAN_CHARACTER", "STICKMAN_ART_MODE", "art_for_render",
+    "STICKMAN_CHARACTER", "STICKMAN_ART_MODE", "ART_CHARACTER_3D", "ART_MODE_3D", "art_for_render",
 ]

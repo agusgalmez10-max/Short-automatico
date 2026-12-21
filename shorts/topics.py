@@ -21,6 +21,7 @@ CATEGORY_LABELS = {
     "vecinos": "Vecinos",
     "amistad": "Amistad",
     "misterio": "Misterio",
+    "humor": "Humor absurdo",
     "personalizado": "Tema libre",
 }
 

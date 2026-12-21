@@ -15,8 +15,8 @@ from .config import Settings
 from .history import HistoryStore
 from .music import generate_music, seed_from_text, write_music_license
 from .render import (
-    RenderError, STICKMAN_ART_MODE, STICKMAN_CHARACTER, VerificationError, art_for_render,
-    render_final_video,
+    ART_CHARACTER_3D, ART_MODE_3D, RenderError, STICKMAN_ART_MODE, STICKMAN_CHARACTER, VerificationError,
+    art_for_render, render_final_video,
 )
 from .script import VideoScript, build_long_script, estimate_story_seconds, generate_script
 from .subtitles import build_cues, write_srt
@@ -287,6 +287,7 @@ def make_video(
         )
         history.upsert(entry)
         art_images, art_mode = art_for_render(settings, script, timeline.scenes)
+        art_character = ART_CHARACTER_3D if art_mode == ART_MODE_3D else STICKMAN_CHARACTER
         manifest = {
             "app_version": __version__,
             "run_id": run_id,
@@ -295,8 +296,8 @@ def make_video(
             "format": "short",
             "video": {"file": video_name, "path": str(final_path), "verification": summary},
             "art": {
-                "character": STICKMAN_CHARACTER,
-                "mode": STICKMAN_ART_MODE,
+                "character": art_character,
+                "mode": art_mode,
                 "images": [_rel(settings, path) for path in art_images.values()],
             },
             "topic": topic.to_dict(),
@@ -508,6 +509,8 @@ def make_long_video(settings: Settings, *, logger: logging.Logger | None = None)
             }
         )
         history.upsert(entry)
+        art_images, art_mode = art_for_render(settings, script, timeline.scenes)
+        art_character = ART_CHARACTER_3D if art_mode == ART_MODE_3D else STICKMAN_CHARACTER
         manifest = {
             "app_version": __version__,
             "run_id": run_id,
@@ -515,7 +518,11 @@ def make_long_video(settings: Settings, *, logger: logging.Logger | None = None)
             "mode": "long",
             "format": "long",
             "video": {"file": video_name, "path": str(final_path), "verification": summary},
-            "art": {"character": STICKMAN_CHARACTER, "mode": STICKMAN_ART_MODE, "images": []},
+            "art": {
+                "character": art_character,
+                "mode": art_mode,
+                "images": [_rel(settings, path) for path in art_images.values()],
+            },
             "topic": compilation_topic.to_dict(),
             "compilation": {"count": len(topics), "topics": [t.id for t in topics], "titles": [t.title for t in topics]},
             "script": script.to_dict(),

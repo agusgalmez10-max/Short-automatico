@@ -417,6 +417,45 @@
         {"text": "Una noche subí por fin y encontré a un anciano con un grabador viejo: grababa cuentos para su nieto.", "visual": "heart", "label": "Un cuento grabado", "key": "Su nieto"}
       ],
       "closing": "Me pidió que lo visitara cada semana y hoy es mi mejor amigo. Sígueme para más historias."
+    },
+    {
+      "id": "el-perro-filosofo",
+      "category": "humor",
+      "subject": "Mi perro en el examen",
+      "title": "Mi perro se comió mi tarea y después me reclamó la mitad de la nota",
+      "hook": "¡Mi perro se comió mi tarea y después me reclamó la mitad de la nota!",
+      "ideas": [
+        {"text": "Entré al aula y vi a mi perro sentado en mi banca, con mis lentes puestos, respondiendo el examen con la patita.", "visual": "screen", "label": "Mi perro en el examen", "key": "Con mis lentes"},
+        {"text": "El profesor ni se sorprendió: dijo que era el alumno más aplicado y le puso un diez enorme.", "visual": "scale", "label": "Un diez enorme", "key": "El más aplicado"},
+        {"text": "En casa, el muy caradura me pidió la mitad de los puntos porque había ido él a clases.", "visual": "heart", "label": "Me pidió la mitad", "key": "La mitad"}
+      ],
+      "closing": "Le di cinco y me hizo firmar un contrato con la huella. Sígueme para más historias."
+    },
+    {
+      "id": "mi-abuela-boxeadora",
+      "category": "humor",
+      "subject": "Mi abuela boxeadora",
+      "title": "Mi abuela de ochenta años ganó el torneo de boxeo del barrio y ahora me cobra alquiler",
+      "hook": "¡Mi abuela de ochenta años ganó el torneo de boxeo del barrio y ahora me cobra alquiler!",
+      "ideas": [
+        {"text": "Volví del trabajo y la encontré con guantes rosas firmando autógrafos, rodeada de trofeos.", "visual": "scale", "label": "Firmando autógrafos", "key": "Guantes rosas"},
+        {"text": "Me contó que su entrenador era un gato gordo y que la jubilación la usaba para comprarle atún.", "visual": "robot", "label": "Su entrenador", "key": "Un gato gordo"},
+        {"text": "Esa noche me desperté porque el gato me miraba fijo y al lado había un contrato con mi nombre.", "visual": "clock", "label": "El contrato", "key": "Con mi nombre"}
+      ],
+      "closing": "Ahora le pago la renta a mi abuela y el gato me cobra los intereses. Sígueme para más historias."
+    },
+    {
+      "id": "el-microondas-sabio",
+      "category": "humor",
+      "subject": "Mi microondas",
+      "title": "Mi microondas cobró vida y se niega a calentar nada que no sea pizza",
+      "hook": "¡Mi microondas cobró vida y se niega a calentar nada que no sea pizza!",
+      "ideas": [
+        {"text": "Una mañana le puse café y me contestó, ofendido, que él no era un empleado cualquiera.", "visual": "robot", "label": "No es un empleado", "key": "Café rechazado"},
+        {"text": "Desde entonces solo acepta pizza y me cobra propina en monedas que desaparecen del frasco de mi papá.", "visual": "screen", "label": "Solo calienta pizza", "key": "Propina en monedas"},
+        {"text": "Cuando dije que lo iba a cambiar, me amenazó con calentar mi celular hasta convertirlo en sopa.", "visual": "screen", "label": "Me amenazó", "key": "Sopa de celular"}
+      ],
+      "closing": "Ahora cenamos pizza todas las noches y el microondas es el jefe de la casa. Sígueme para más historias."
     }
   ]
 }

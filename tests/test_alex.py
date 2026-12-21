@@ -10,6 +10,7 @@ from PIL import Image
 from shorts import alex, render
 from shorts.config import Settings
 from shorts.scenes import ScenePainter
+from shorts.script import build_long_script
 from shorts.topics import load_bank
 
 
@@ -77,14 +78,33 @@ def test_alex_voice_and_bank_art(settings):
         assert all(path.is_file() for path in images.values()), topic.id
 
 
-def test_all_videos_use_the_same_stickman(settings):
-    assert render.STICKMAN_CHARACTER == "Nico"
+def test_all_videos_use_alex_3d_art(settings):
+    assert render.ART_CHARACTER_3D == "Alex"
     bank = load_bank(settings.topics_path)
     for topic in bank:
         scenes = _scenes(len(topic.ideas) + 2, len(topic.ideas))
-        images, mode = render.art_for_render(settings, SimpleNamespace(topic_id=topic.id), scenes)
-        assert images == {}, topic.id
-        assert mode == render.STICKMAN_ART_MODE == "stickman"
+        images, mode = render.art_for_render(settings, SimpleNamespace(topic_id=topic.id, extras={}), scenes)
+        assert mode == render.ART_MODE_3D == "alex-3d", topic.id
+        assert set(images) == set(range(len(scenes))), topic.id
+        assert all(path.is_file() for path in images.values()), topic.id
+
+
+def test_fallback_to_stickman_without_3d_art(tmp_path):
+    empty = _fake_settings(tmp_path)
+    images, mode = render.art_for_render(empty, SimpleNamespace(topic_id="sin-arte", extras={}), _scenes(5, 3))
+    assert images == {}
+    assert mode == render.STICKMAN_ART_MODE == "stickman"
+
+
+def test_long_compilation_uses_3d_art_per_story(settings):
+    bank = load_bank(settings.topics_path)
+    chosen = bank[:3]
+    script = build_long_script(chosen)
+    scenes = [_scene("hook", i) for i in range(len(script.scenes))]
+    images, mode = render.art_for_render(settings, script, scenes)
+    assert mode == render.ART_MODE_3D
+    assert set(images) == set(range(len(script.scenes)))
+    assert all(path.is_file() for path in images.values())
 
 
 def test_generic_alex_set_covers_any_scene_list(settings):
