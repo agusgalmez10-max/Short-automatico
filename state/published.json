@@ -145,7 +145,6 @@
       "published_at": "2026-12-22T00:59:51+00:00",
       "uploaded_at": "2026-12-22T00:59:51+00:00"
     },
-<<<<<<< Updated upstream
     "d99dbb2dfce992815f93367f4306fbfad37def1a43fe264ab492a8e16c1635a5": {
       "sha256": "d99dbb2dfce992815f93367f4306fbfad37def1a43fe264ab492a8e16c1635a5",
       "video_id": "-0tk0F4QBDQ",
@@ -153,7 +152,15 @@
       "topic_id": "por-que-bostezamos",
       "run_id": "2026-12-22_por-que-bostezamos",
       "title": "Por qué bostezamos y qué significa realmente #Shorts",
-=======
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-22T01:02:25+00:00",
+      "uploaded_at": "2026-12-22T01:02:25+00:00"
+    },
     "0d8d6722ca7640cb9e3234cbb6e05eeb3d8c2db682e027a999cf2a3ab5b54a6d": {
       "sha256": "0d8d6722ca7640cb9e3234cbb6e05eeb3d8c2db682e027a999cf2a3ab5b54a6d",
       "video_id": "wVGiNn21sx4",
@@ -161,20 +168,14 @@
       "topic_id": "por-que-el-espacio-es-negro",
       "run_id": "2026-12-22_por-que-el-espacio-es-negro",
       "title": "Por qué el espacio es negro aunque está lleno de estrellas #Shorts",
->>>>>>> Stashed changes
       "visibility": "public",
       "privacy_status": "public",
       "publish_at": null,
       "state": "processing",
       "upload_status": "uploaded",
       "processing_status": "processing",
-<<<<<<< Updated upstream
-      "published_at": "2026-12-22T01:02:25+00:00",
-      "uploaded_at": "2026-12-22T01:02:25+00:00"
-=======
       "published_at": "2026-12-22T01:03:43+00:00",
       "uploaded_at": "2026-12-22T01:03:43+00:00"
->>>>>>> Stashed changes
     }
   },
   "topics": {
@@ -322,7 +323,6 @@
       "published_at": "2026-12-22T00:59:51+00:00",
       "uploaded_at": "2026-12-22T00:59:51+00:00"
     },
-<<<<<<< Updated upstream
     "por-que-bostezamos": {
       "sha256": "d99dbb2dfce992815f93367f4306fbfad37def1a43fe264ab492a8e16c1635a5",
       "video_id": "-0tk0F4QBDQ",
@@ -330,7 +330,15 @@
       "topic_id": "por-que-bostezamos",
       "run_id": "2026-12-22_por-que-bostezamos",
       "title": "Por qué bostezamos y qué significa realmente #Shorts",
-=======
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-22T01:02:25+00:00",
+      "uploaded_at": "2026-12-22T01:02:25+00:00"
+    },
     "por-que-el-espacio-es-negro": {
       "sha256": "0d8d6722ca7640cb9e3234cbb6e05eeb3d8c2db682e027a999cf2a3ab5b54a6d",
       "video_id": "wVGiNn21sx4",
@@ -338,20 +346,14 @@
       "topic_id": "por-que-el-espacio-es-negro",
       "run_id": "2026-12-22_por-que-el-espacio-es-negro",
       "title": "Por qué el espacio es negro aunque está lleno de estrellas #Shorts",
->>>>>>> Stashed changes
       "visibility": "public",
       "privacy_status": "public",
       "publish_at": null,
       "state": "processing",
       "upload_status": "uploaded",
       "processing_status": "processing",
-<<<<<<< Updated upstream
-      "published_at": "2026-12-22T01:02:25+00:00",
-      "uploaded_at": "2026-12-22T01:02:25+00:00"
-=======
       "published_at": "2026-12-22T01:03:43+00:00",
       "uploaded_at": "2026-12-22T01:03:43+00:00"
->>>>>>> Stashed changes
     }
   }
 }
