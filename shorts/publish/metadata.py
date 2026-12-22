@@ -181,9 +181,11 @@ def build_publish_metadata(
     *,
     visibility: str = DEFAULT_VISIBILITY,
     publish_at: str | None = None,
-    brand: str = "Bit Curioso",
+    brand: str = "Mundo Stickman",
     now: datetime | None = None,
     shorts: bool = True,
+    related_video_url: str | None = None,
+    related_video_id: str | None = None,
 ) -> PublishMetadata:
     """Construye los metadatos de YouTube a partir del guion y el tema.
 
@@ -224,6 +226,12 @@ def build_publish_metadata(
         description_parts.append("")
     description_parts.append(f"Historia: {topic_title}")
     description_parts.append("Voz: narración neural en español latino (es-419). Música: CC0 1.0, sintetizada por código.")
+    if related_video_url or related_video_id:
+        url = related_video_url or (f"https://www.youtube.com/watch?v={related_video_id}" if related_video_id else None)
+        if url:
+            description_parts.append("")
+            description_parts.append(f"Vídeo completo: {url}")
+            description_parts.append("¡MIRÁ EL VÍDEO COMPLETO EN NUESTRO CANAL!")
     description_parts.append("")
     description_parts.append(" ".join(hashtags))
     description = "\n".join(description_parts).strip()[:YOUTUBE_DESCRIPTION_MAX]

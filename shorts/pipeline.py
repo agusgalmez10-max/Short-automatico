@@ -146,18 +146,24 @@ def make_video(
     topic_arg: str | None = None,
     provider: str = "auto",
     logger: logging.Logger | None = None,
+    topic_override: Any = None,
+    script_override: Any = None,
 ) -> dict[str, Any]:
     """Ejecuta el pipeline completo y devuelve el resultado. Registra éxito o fracaso en state/history.json."""
     log = _log(settings, logger)
-    if auto and topic_arg:
-        raise PipelineError("Usa --auto o --topic, no ambos a la vez.")
-    if not auto and not topic_arg:
-        raise PipelineError("Debes indicar --auto o --topic '<id o frase>'.")
+    if topic_override is None:
+        if auto and topic_arg:
+            raise PipelineError("Usa --auto o --topic, no ambos a la vez.")
+        if not auto and not topic_arg:
+            raise PipelineError("Debes indicar --auto o --topic '<id o frase>'.")
     settings.ensure_dirs()
 
     bank = load_bank(settings.topics_path)
     rotation = TopicRotation(settings.topic_state_path, bank)
-    if auto:
+    if topic_override is not None:
+        topic = topic_override
+        mode = "teaser"
+    elif auto:
         topic = rotation.choose_auto()
         mode = "auto"
     else:
@@ -182,7 +188,10 @@ def make_video(
 
     try:
         # 1) Guion original -------------------------------------------------
-        script = generate_script(topic, settings, provider=provider, logger=log)
+        if script_override is not None:
+            script = script_override
+        else:
+            script = generate_script(topic, settings, provider=provider, logger=log)
         script_doc = {
             "topic": topic.to_dict(),
             "script": script.to_dict(),
@@ -345,6 +354,38 @@ def make_video(
         raise PipelineError(f"No se pudo generar el video ({run_id}): {exc}") from exc
 
 
+def make_teaser_video(
+    settings: Settings,
+    *,
+    story_id: str,
+    teaser_index: int = 0,
+    logger: logging.Logger | None = None,
+) -> dict[str, Any]:
+    """Genera un Short avance de una historia larga del banco."""
+    log = _log(settings, logger)
+    from .longform import build_teaser_scripts, get_long_story, load_long_stories
+
+    stories = load_long_stories(settings.long_stories_path)
+    story = get_long_story(story_id, stories)
+    if story is None:
+        raise PipelineError(f"No existe la historia larga '{story_id}'.")
+    scripts = build_teaser_scripts(story)
+    if not scripts:
+        raise PipelineError(f"No se pudieron generar avances para '{story_id}'.")
+    idx = max(0, min(teaser_index, len(scripts) - 1))
+    script = scripts[idx]
+    # Topic derivado del guion (custom) para el registro.
+    topic = Topic(
+        id=script.topic_id, category=story.category, subject=story.subject,
+        title=script.title, hook=script.hook, ideas=[], closing=script.closing,
+        custom=True, source="teaser",
+    )
+    log.info("Generando Short avance %d/%d de '%s'.", idx + 1, len(scripts), story.subject)
+    return make_video(
+        settings, topic_override=topic, script_override=script, logger=logger,
+    )
+
+
 def select_long_topics(
     bank: list[Topic], rotation: TopicRotation, *, target_seconds: float, max_seconds: float,
 ) -> list[Topic]:
@@ -504,6 +545,11 @@ def make_long_video(settings: Settings, *, logger: logging.Logger | None = None)
 
         # 6) Registro de rotación e historial ---------------------------------
         rotation.mark_used(story.id)
+        # Registra la última historia larga para que los Shorts de las 13:00/20:00 sean avances de ella.
+        try:
+            atomic_write_json(settings.state_dir / "last_long_story.json", {"story_id": story.id, "run_id": run_id, "finished_at": now_iso()})
+        except Exception:
+            pass
         finished = now_iso()
         entry.update(
             {
@@ -597,4 +643,4 @@ def retry_note() -> str:
     return "Voz, música, render, mezcla y unión se reintentan según SHORTS_RETRIES (por defecto 3)."
 
 
-__all__ = ["make_video", "make_long_video", "select_long_topics", "PipelineError", "retry_note"]
+__all__ = ["make_video", "make_long_video", "make_teaser_video", "select_long_topics", "PipelineError", "retry_note"]

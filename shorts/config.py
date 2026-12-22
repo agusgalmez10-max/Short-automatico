@@ -95,7 +95,7 @@ class Settings:
     ai_video_model: str = "v4.5"
     ai_video_quality: str = "540p"
     ai_video_duration: int = 5
-    brand: str = "Bit Curioso"
+    brand: str = "Mundo Stickman"
     width: int = 1080
     height: int = 1920
     fps: int = 30
@@ -152,7 +152,7 @@ class Settings:
             self.ffmpeg = _find_binary("ffmpeg", "SHORTS_FFMPEG", self.root)
         if self.ffprobe is None:
             self.ffprobe = _find_binary("ffprobe", "SHORTS_FFPROBE", self.root)
-        self.brand = self.brand.strip() or "Bit Curioso"
+        self.brand = self.brand.strip() or "Mundo Stickman"
 
     @classmethod
     def from_env(cls, root: Path | None = None, *, load_dotenv: bool = True) -> "Settings":
@@ -186,7 +186,7 @@ class Settings:
             long_min_duration=float(_env("SHORTS_LONG_MIN_DURATION", "840") or 840.0),
             long_max_duration=float(_env("SHORTS_LONG_MAX_DURATION", "1200") or 1200.0),
             long_target_duration=float(_env("SHORTS_LONG_TARGET_DURATION", "1000") or 1000.0),
-            brand=_env("SHORTS_BRAND", "Bit Curioso") or "Bit Curioso",
+            brand=_env("SHORTS_BRAND", "Mundo Stickman") or "Mundo Stickman",
             music_volume=float(_env("SHORTS_MUSIC_VOLUME", "0.16") or 0.16),
             retries=int(_env("SHORTS_RETRIES", "3") or 3),
             retry_delay=float(_env("SHORTS_RETRY_DELAY", "1.0") or 1.0),

@@ -13,7 +13,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-from .script import SceneLine, VideoScript, count_words
+from .script import SceneLine, VideoScript, build_script, count_words
+from .topics import Topic
 from .script_data import ALLOWED_VISUALS
 from .utils import atomic_write_json, now_iso, read_json
 
@@ -23,6 +24,21 @@ SCENE_MAX_WORDS = 46
 GENERATOR = "historia-larga-banco-local"
 TOPIC_SOURCE = "banco-historias-largas"
 _SENTENCE_RE = re.compile(r"(?<=[.!?…])\s+")
+
+# Texto obligatorio al final de los Shorts que son avances de un video largo.
+TEASER_CTA = (
+    "¡Y esto es solamente una parte de lo que descubrimos! "
+    "Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman."
+)
+TEASER_ON_SCREEN_TEXT = "¡MIRÁ EL VÍDEO COMPLETO EN NUESTRO CANAL!"
+# Alias para compatibilidad con otros nombres posibles.
+SHORT_TEASER_CTA = TEASER_CTA
+SHORT_CTA_TEXT = TEASER_CTA
+TEASER_ENDING_TEXT = TEASER_CTA
+TEASER_SCREEN_TEXT = TEASER_ON_SCREEN_TEXT
+MUST_WATCH_TEXT = TEASER_ON_SCREEN_TEXT
+SHORTS_CTA_TEXT = TEASER_CTA
+ON_SCREEN_CTA_TEXT = TEASER_ON_SCREEN_TEXT
 
 
 class LongStoryError(ValueError):
@@ -38,6 +54,7 @@ class LongStory:
     hook: str
     closing: str
     chapters: list[dict[str, str]]
+    teasers: list[dict[str, Any]] = field(default_factory=list)
     source: str = TOPIC_SOURCE
 
     def to_dict(self) -> dict[str, Any]:
@@ -49,6 +66,7 @@ class LongStory:
             "hook": self.hook,
             "closing": self.closing,
             "chapters": [dict(c) for c in self.chapters],
+            "teasers": [dict(t) for t in self.teasers],
             "source": self.source,
         }
 
@@ -83,6 +101,37 @@ def validate_long_story(raw: dict[str, Any]) -> LongStory:
                 "text": str(chapter["text"]).strip(),
             }
         )
+    # Teasers (Shorts avance) opcionales: validación ligera.
+    raw_teasers = raw.get("teasers") or []
+    teasers: list[dict[str, Any]] = []
+    if isinstance(raw_teasers, list):
+        for ti, tr in enumerate(raw_teasers, start=1):
+            if not isinstance(tr, dict):
+                continue
+            t_title = str(tr.get("title") or "").strip()
+            t_hook = str(tr.get("hook") or "").strip()
+            t_closing = str(tr.get("closing") or TEASER_CTA).strip()
+            t_ideas_raw = tr.get("ideas") or []
+            t_ideas: list[dict[str, str]] = []
+            if isinstance(t_ideas_raw, list):
+                for idea in t_ideas_raw:
+                    if not isinstance(idea, dict) or not str(idea.get("text", "")).strip():
+                        continue
+                    visual = str(idea.get("visual") or "screen").strip()
+                    if visual not in ALLOWED_VISUALS:
+                        visual = "screen"
+                    t_ideas.append(
+                        {
+                            "text": str(idea["text"]).strip(),
+                            "visual": visual,
+                            "label": str(idea.get("label") or "").strip(),
+                            "key": str(idea.get("key") or "").strip(),
+                        }
+                    )
+            if not t_title or not t_hook or len(t_ideas) < 3:
+                # Teaser inválido: se ignora (no rompe la carga).
+                continue
+            teasers.append({"title": t_title, "hook": t_hook, "ideas": t_ideas, "closing": t_closing})
     return LongStory(
         id=str(raw["id"]).strip(),
         category=str(raw["category"]).strip(),
@@ -91,6 +140,7 @@ def validate_long_story(raw: dict[str, Any]) -> LongStory:
         hook=str(raw["hook"]).strip(),
         closing=str(raw["closing"]).strip(),
         chapters=chapters,
+        teasers=teasers,
     )
 
 
@@ -253,8 +303,140 @@ class LongStoryRotation:
         }
 
 
+def _clip_words(text: str, n: int) -> str:
+    words = str(text or "").split()
+    if len(words) <= n:
+        return " ".join(words).strip()
+    return " ".join(words[:n]).rstrip(".,;:") + "."
+
+
+def _teaser_groups(story: LongStory) -> list[tuple[int, ...]]:
+    n = len(story.chapters)
+    if n >= 3:
+        return [(0, 1, 2)]
+    return [tuple(range(n))] if n else []
+
+
+def _auto_teaser_data(story: LongStory, group: tuple[int, ...], index: int) -> dict[str, Any]:
+    """Genera los datos de un Short avance a partir de un grupo de capítulos."""
+    chapters = story.chapters
+    idxs = [i for i in group if 0 <= i < len(chapters)]
+    if not idxs:
+        idxs = list(range(min(3, len(chapters))))
+    # Deduplicar manteniendo orden.
+    seen: set[int] = set()
+    unique: list[int] = []
+    for i in idxs:
+        if i not in seen:
+            seen.add(i)
+            unique.append(i)
+    if not unique:
+        unique = [0]
+    hook = _clip_words(story.hook, 16)
+    ideas: list[dict[str, str]] = []
+    for i in unique[:4]:
+        ch = chapters[i]
+        txt = _clip_words(ch.get("text", ""), 18)
+        ideas.append(
+            {
+                "text": txt,
+                "visual": str(ch.get("visual") or "screen").strip() or "screen",
+                "label": str(ch.get("title") or story.subject)[:30].strip(),
+                "key": "",
+            }
+        )
+    title = f"{story.subject}: lo que nadie te cuenta (parte {index + 1})"
+    return {"title": title, "hook": hook, "ideas": ideas, "closing": TEASER_CTA}
+
+
+def build_teaser_script(story: LongStory, index: int = 0, teaser: dict[str, Any] | None = None) -> VideoScript:
+    """Construye un guion de Short (20-40 s) que es avance de la historia larga."""
+    if teaser is None:
+        groups = _teaser_groups(story)
+        if not groups:
+            groups = [tuple(range(min(3, len(story.chapters))))]
+        gi = index % len(groups)
+        teaser = _auto_teaser_data(story, groups[gi], index)
+    title = str(teaser.get("title") or f"{story.subject} (parte {index + 1})").strip()
+    hook = str(teaser.get("hook") or story.hook).strip()
+    ideas_raw = teaser.get("ideas") or []
+    ideas: list[dict[str, str]] = []
+    for raw in ideas_raw:
+        if not isinstance(raw, dict) or not str(raw.get("text", "")).strip():
+            continue
+        visual = str(raw.get("visual") or "screen").strip()
+        if visual not in ALLOWED_VISUALS:
+            visual = "screen"
+        ideas.append(
+            {
+                "text": str(raw["text"]).strip(),
+                "visual": visual,
+                "label": str(raw.get("label") or story.subject).strip()[:30],
+                "key": str(raw.get("key") or "").strip(),
+            }
+        )
+    if len(ideas) < 3:
+        # Completa con ideas genéricas a partir de los capítulos.
+        for ch in story.chapters:
+            if len(ideas) >= 3:
+                break
+            ideas.append(
+                {
+                    "text": _clip_words(ch.get("text", ""), 18),
+                    "visual": str(ch.get("visual") or "screen").strip() or "screen",
+                    "label": str(ch.get("title") or story.subject)[:30],
+                    "key": "",
+                }
+            )
+    if len(ideas) > 4:
+        ideas = ideas[:4]
+    closing = str(teaser.get("closing") or TEASER_CTA).strip()
+    if TEASER_CTA not in closing:
+        closing = f"{closing} {TEASER_CTA}".strip()
+    topic = Topic(
+        id=f"{story.id}-teaser-{index + 1}",
+        category=story.category,
+        subject=story.subject,
+        title=title,
+        hook=hook,
+        ideas=ideas,
+        closing=closing,
+        custom=True,
+        source="teaser",
+    )
+    script = build_script(
+        topic, title=title, hook=hook, ideas=ideas, closing=closing,
+        generator="teaser-automatico",
+        notes=f"Short avance del video largo '{story.subject}'.",
+    )
+    script.topic_id = f"{story.id}-teaser-{index + 1}"
+    script.extras = {"story_id": story.id, "teaser_index": index, "format": "teaser"}
+    return script
+
+
+def build_teaser_scripts(story: LongStory) -> list[VideoScript]:
+    """Devuelve entre 2 y 3 guiones de Shorts que son avances de la historia larga."""
+    scripts: list[VideoScript] = []
+    if story.teasers:
+        for i, teaser in enumerate(story.teasers[:1]):
+            try:
+                scripts.append(build_teaser_script(story, index=i, teaser=teaser))
+            except Exception:
+                continue
+    if not scripts:
+        groups = _teaser_groups(story)
+        for i, group in enumerate(groups[:1]):
+            try:
+                scripts.append(build_teaser_script(story, index=i, teaser=_auto_teaser_data(story, group, i)))
+            except Exception:
+                continue
+    return scripts[:1]
+
+
 __all__ = [
     "LongStory", "LongStoryError", "LongStoryRotation", "LONG_STORIES_PATH", "GENERATOR", "TOPIC_SOURCE",
+    "TEASER_CTA", "TEASER_ON_SCREEN_TEXT", "SHORT_TEASER_CTA", "SHORT_CTA_TEXT", "TEASER_ENDING_TEXT",
+    "TEASER_SCREEN_TEXT", "MUST_WATCH_TEXT", "SHORTS_CTA_TEXT", "ON_SCREEN_CTA_TEXT",
     "validate_long_story", "load_long_stories", "get_long_story", "split_chapter_scenes",
-    "build_story_script", "estimate_story_duration",
+    "build_story_script", "estimate_story_duration", "build_teaser_script", "build_teaser_scripts",
 ]

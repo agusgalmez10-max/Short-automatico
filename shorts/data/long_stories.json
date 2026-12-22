@@ -90,7 +90,84 @@
           "text": "La campana sonó toda la noche y siguió sonando los días siguientes. Al principio los zombis solo se sentaban en el piso. Después empezaron a mirarse entre ellos, como si salieran de un sueño larguísimo. El primero en hablar fue un chico de mi edad que pidió perdón porque me había empujado en la calle. Nadie lo culpó. La gente despertaba cansada, con hambre y con muchas ganas de abrazar a alguien. Armamos cuadrillas para repartir agua y comida en las casas. Doña Rosa organizó una olla popular en la plaza y Toto se encargaba de que la radio nunca se quedara sin batería. Los bomberos aparecieron el cuarto día con camiones y medicinas, y con ellos llegó un camión lleno de familias que venían de la ruta. Entre esas familias estaban mis papás, que habían manejado dos días enteros para buscarnos."
         }
       ],
-      "closing": "Sígueme para más historias."
+      "closing": "Sígueme para más historias.",
+      "teasers": [
+        {
+          "title": "Apocalipsis zombi: lo que nadie te cuenta (parte 1)",
+          "hook": "¡El mundo se terminó un martes a la tarde y yo estaba comprando fideos!",
+          "ideas": [
+            {
+              "text": "Estaba en la fila de la caja del supermercado cuando la cajera se quedó quieta y empezó a.",
+              "visual": "screen",
+              "label": "El martes que todo cambió",
+              "key": ""
+            },
+            {
+              "text": "Pasé la primera noche temblando de frío y de miedo. A la mañana siguiente escuché un ruido raro.",
+              "visual": "clock",
+              "label": "Encerrado en el súper",
+              "key": ""
+            },
+            {
+              "text": "Los primeros días fueron los más difíciles. Marcaba cada mañana con una rayita en la pared del depósito.",
+              "visual": "clock",
+              "label": "Los días del súper",
+              "key": ""
+            }
+          ],
+          "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman."
+        },
+        {
+          "title": "Apocalipsis zombi: lo que nadie te cuenta (parte 2)",
+          "hook": "¡El mundo se terminó un martes a la tarde y yo estaba comprando fideos!",
+          "ideas": [
+            {
+              "text": "La camioneta frenó a mi lado y una señora de pelo blanco y anteojos me gritó que subiera.",
+              "visual": "orbit",
+              "label": "Doña Rosa y Toto",
+              "key": ""
+            },
+            {
+              "text": "El problema llegó en el puente del arroyo. El camino estaba cortado por un choque de autos y.",
+              "visual": "wave",
+              "label": "El puente cortado",
+              "key": ""
+            },
+            {
+              "text": "El colegio Rivadavia era un edificio de ladrillos rojos con las ventanas tapadas con maderas. Nos recibió un.",
+              "visual": "scale",
+              "label": "Refugio Siete",
+              "key": ""
+            }
+          ],
+          "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman."
+        },
+        {
+          "title": "Apocalipsis zombi: lo que nadie te cuenta (parte 3)",
+          "hook": "¡El mundo se terminó un martes a la tarde y yo estaba comprando fideos!",
+          "ideas": [
+            {
+              "text": "Fui a contarle todo a Doña Rosa, a Toto y a Vale. Al principio no me creyeron, hasta.",
+              "visual": "robot",
+              "label": "La frecuencia",
+              "key": ""
+            },
+            {
+              "text": "Hoy, tres semanas después, el barrio es otro. El químico se fue con la lluvia y la gente.",
+              "visual": "planets",
+              "label": "El nuevo comienzo",
+              "key": ""
+            },
+            {
+              "text": "La campana sonó toda la noche y siguió sonando los días siguientes. Al principio los zombis solo se.",
+              "visual": "planets",
+              "label": "Los que despertaron",
+              "key": ""
+            }
+          ],
+          "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman."
+        }
+      ]
     },
     {
       "id": "invasion-alienigena",
@@ -185,7 +262,84 @@
           "text": "Hoy la ciudad funciona otra vez y nadie habla del tema. Mi abuelo sigue arreglando radios en el garaje y dice que el ruido de la estática le recuerda que el mundo es más grande de lo que parece. Lola viene a comer los domingos y trae su computadora para grabar sonidos raros del cielo. Yo aprendí que las cosas más importantes no siempre se resuelven con fuerza: a veces se resuelven entendiendo al otro y devolviendo lo que no es tuyo. Del rayo azul no quedó nada, solo algunas personas que se despertaron con un recuerdo raro de estar soñando. Y de la placa, solo el dibujo en la pared del taller, que a veces brilla un poquito cuando se apagan las luces de la calle."
         }
       ],
-      "closing": "Sígueme para más historias."
+      "closing": "Sígueme para más historias.",
+      "teasers": [
+        {
+          "title": "Invasión alienígena: lo que nadie te cuenta (parte 1)",
+          "hook": "¡Los alienígenas apagaron todas las luces de la ciudad y mi abuelo dijo que eso ya.",
+          "ideas": [
+            {
+              "text": "Era un jueves de enero y yo estaba en la terraza con mi abuelo Ernesto, tomando mate y.",
+              "visual": "planets",
+              "label": "La noche que se apagó todo",
+              "key": ""
+            },
+            {
+              "text": "Bajamos a la calle a ver qué pasaba y lo primero que vimos fue a la vecina de.",
+              "visual": "robot",
+              "label": "Los grises",
+              "key": ""
+            },
+            {
+              "text": "Volvimos a casa corriendo y mi abuelo me llevó al garaje, donde tenía un taller lleno de cables.",
+              "visual": "cable",
+              "label": "El garaje de mi abuelo",
+              "key": ""
+            }
+          ],
+          "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman."
+        },
+        {
+          "title": "Invasión alienígena: lo que nadie te cuenta (parte 2)",
+          "hook": "¡Los alienígenas apagaron todas las luces de la ciudad y mi abuelo dijo que eso ya.",
+          "ideas": [
+            {
+              "text": "El plan era simple y terrible al mismo tiempo. Había que subir a la torre, conectar la placa.",
+              "visual": "satellite",
+              "label": "La torre",
+              "key": ""
+            },
+            {
+              "text": "Faltando tres cuadras para la torre, una luz azul nos cortó el paso. De la esquina salieron dos.",
+              "visual": "screen",
+              "label": "La emboscada",
+              "key": ""
+            },
+            {
+              "text": "Me quedé pegado al auto mientras los grises se llevaban a mi abuelo y a Lola flotando entre.",
+              "visual": "float",
+              "label": "La carrera",
+              "key": ""
+            }
+          ],
+          "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman."
+        },
+        {
+          "title": "Invasión alienígena: lo que nadie te cuenta (parte 3)",
+          "hook": "¡Los alienígenas apagaron todas las luces de la ciudad y mi abuelo dijo que eso ya.",
+          "ideas": [
+            {
+              "text": "Una semana después, mi abuelo recibió algo raro en el garaje. La radio vieja se encendió sola y.",
+              "visual": "telescope",
+              "label": "El mensaje del cielo",
+              "key": ""
+            },
+            {
+              "text": "Una semana después, la biblioteca volvió a abrir y Lola instaló su antena en el techo. Ahora transmite.",
+              "visual": "orbit",
+              "label": "La radio del barrio",
+              "key": ""
+            },
+            {
+              "text": "Hoy la ciudad funciona otra vez y nadie habla del tema. Mi abuelo sigue arreglando radios en el.",
+              "visual": "rocket",
+              "label": "El cielo otra vez",
+              "key": ""
+            }
+          ],
+          "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman."
+        }
+      ]
     },
     {
       "id": "la-isla-desierta",
@@ -285,7 +439,84 @@
           "text": "Hoy pienso en la isla casi todas las semanas. Aprendí que el mar te puede sacar todo en una tarde y devolverte algo distinto en otra. Aprendí que un hombre que parece un viejo loco puede ser solo alguien que carga con culpa desde hace mucho tiempo. Y aprendí que las reglas de Tomás, esas que me parecían tan raras, también me salvaron más de una noche. En mi pieza tengo una concha de la playa, la primera que usé para contar los días. A veces la miro y me acuerdo del fuego prohibido, de la cueva de las cajas y de la voz del guardacostas. Esa isla no salía en ningún mapa. Ahora, en los mapas nuevos, se llama Isla Tomás. Y tengo la suerte de haber estado ahí."
         }
       ],
-      "closing": "Sígueme para más historias."
+      "closing": "Sígueme para más historias.",
+      "teasers": [
+        {
+          "title": "La isla desierta: lo que nadie te cuenta (parte 1)",
+          "hook": "¡Naufragué en una isla que no salía en ningún mapa y encontré una radio que hablaba.",
+          "ideas": [
+            {
+              "text": "Era mi primer viaje de pesca con mi tío y la tormenta nos agarró a mitad de camino.",
+              "visual": "wave",
+              "label": "La tormenta",
+              "key": ""
+            },
+            {
+              "text": "Lo primero que hice fue gritar el nombre de mi tío hasta quedarme sin voz. Nadie contestó. Caminé.",
+              "visual": "planets",
+              "label": "Solo en la arena",
+              "key": ""
+            },
+            {
+              "text": "Los primeros días fueron una escuela de golpes. Aprendí a abrir cocos con una piedra, a hacer fuego.",
+              "visual": "clock",
+              "label": "Los primeros días",
+              "key": ""
+            }
+          ],
+          "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman."
+        },
+        {
+          "title": "La isla desierta: lo que nadie te cuenta (parte 2)",
+          "hook": "¡Naufragué en una isla que no salía en ningún mapa y encontré una radio que hablaba.",
+          "ideas": [
+            {
+              "text": "Tomás me contó que era marinero de un barco de investigación que había naufragado cerca de esa isla.",
+              "visual": "blackhole",
+              "label": "La verdad de Tomás",
+              "key": ""
+            },
+            {
+              "text": "Esa noche leí el cuaderno de Tomás mientras él dormía. En las últimas páginas había cartas escritas para.",
+              "visual": "heart",
+              "label": "El diario",
+              "key": ""
+            },
+            {
+              "text": "Esa noche, cuando Tomás se quedó dormido, me quedé sentado junto al fuego pensando en Valentina. Me imaginé.",
+              "visual": "heart",
+              "label": "La promesa",
+              "key": ""
+            }
+          ],
+          "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman."
+        },
+        {
+          "title": "La isla desierta: lo que nadie te cuenta (parte 3)",
+          "hook": "¡Naufragué en una isla que no salía en ningún mapa y encontré una radio que hablaba.",
+          "ideas": [
+            {
+              "text": "Antes de subir al barco, Tomás fue a la cabaña y cerró la puerta con cuidado. Se llevó.",
+              "visual": "orbit",
+              "label": "De vuelta a casa",
+              "key": ""
+            },
+            {
+              "text": "En el puerto nos esperaban mi tío y mis papás. Mi tío había sido rescatado por un pesquero.",
+              "visual": "telescope",
+              "label": "El faro",
+              "key": ""
+            },
+            {
+              "text": "Hoy pienso en la isla casi todas las semanas. Aprendí que el mar te puede sacar todo en.",
+              "visual": "planets",
+              "label": "Lo que aprendí",
+              "key": ""
+            }
+          ],
+          "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman."
+        }
+      ]
     },
     {
       "id": "agujero-negro-cerca-tierra",
@@ -375,7 +606,84 @@
           "text": "Día siete. Mañana. El final.\nMarcos mira el cielo: «¿Y la estrella amarilla?» Dani: «¿Cuál?»\nRivas mira el móvil. No se entera de nada.\nFermín barre el patio con su voz nasal. «Buenos días, buenos días.»\nLucía te pregunta: «¿La estrella amarilla sigue ahí?» Tú: «Sí.» Es verdad.\nEl reloj marca las nueve. El día empieza.\nFermín mira el cielo. La estrella amarilla brilla. Solo para él.\nLa mañana del día siete era el final. Marcos miraba el cielo y preguntaba por la estrella amarilla. Dani le preguntaba cuál. Rivas miraba el móvil. No se enteraba de nada. Fermín barre el patio con su voz nasal y decía buenos días, buenos días. Lucía te preguntaba si la estrella amarilla seguía ahí. Tú le decías que sí, y era verdad. El reloj marcaba las nueve. El día empezaba. Fermín miraba el cielo. La estrella amarilla brillaba. Solo para él. El agujero negro se había ido, pero había dejado algo. Una estrella. Y una promesa cumplida."
         }
       ],
-      "closing": "Sígueme para más historias de astronomía."
+      "closing": "Sígueme para más historias de astronomía.",
+      "teasers": [
+        {
+          "title": "Agujero negro cerca de la Tierra: lo que nadie te cuenta (parte 1)",
+          "hook": "Hoy has visto una mancha negra en el cielo desde el patio del instituto. No es.",
+          "ideas": [
+            {
+              "text": "¿Qué pasaría si un agujero negro pasa cerca de la Tierra? Hoy has visto una mancha negra en.",
+              "visual": "orbit",
+              "label": "La mancha negra",
+              "key": ""
+            },
+            {
+              "text": "Día uno. El agujero negro ya se ve a simple vista. Rivas entra a clase mirando el móvil.",
+              "visual": "wave",
+              "label": "Día uno: el cielo se oscurece",
+              "key": ""
+            },
+            {
+              "text": "Día uno. Tarde. El viento cambia. Rivas sigue con el móvil. «¿Alguien vio el eclipse?» Nadie responde. Marcos.",
+              "visual": "wave",
+              "label": "Día uno: el viento cambia",
+              "key": ""
+            }
+          ],
+          "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman."
+        },
+        {
+          "title": "Agujero negro cerca de la Tierra: lo que nadie te cuenta (parte 2)",
+          "hook": "Hoy has visto una mancha negra en el cielo desde el patio del instituto. No es.",
+          "ideas": [
+            {
+              "text": "Día tres. Mediodía. Una estrella cae. Marcos mira el cielo: «¡Una estrella fugaz!» Dani: «Eso no es una.",
+              "visual": "float",
+              "label": "Día tres: una estrella cae",
+              "key": ""
+            },
+            {
+              "text": "Día tres. Tarde. El agujero negro se aleja. Marcos mira el cielo: «Se va.» Dani: «Sí, se va.».",
+              "visual": "orbit",
+              "label": "Día tres: el agujero negro se",
+              "key": ""
+            },
+            {
+              "text": "Día cuatro. Mañana. El cielo vuelve. Marcos mira el cielo: «Volvió el sol.» Dani: «Sí.» Rivas mira el.",
+              "visual": "clock",
+              "label": "Día cuatro: el cielo vuelve",
+              "key": ""
+            }
+          ],
+          "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman."
+        },
+        {
+          "title": "Agujero negro cerca de la Tierra: lo que nadie te cuenta (parte 3)",
+          "hook": "Hoy has visto una mancha negra en el cielo desde el patio del instituto. No es.",
+          "ideas": [
+            {
+              "text": "Día seis. Mañana. El instituto sigue. Marcos mira el cielo: «¿Y si vuelve?» Dani: «No vuelve.» Rivas mira.",
+              "visual": "clock",
+              "label": "Día seis: ¿y si vuelve?",
+              "key": ""
+            },
+            {
+              "text": "Día seis. Noche. Fermín y la estrella. Fermín está solo en el patio. Mira el cielo. La estrella.",
+              "visual": "heart",
+              "label": "Día seis: Fermín ve la estrell",
+              "key": ""
+            },
+            {
+              "text": "Día siete. Mañana. El final. Marcos mira el cielo: «¿Y la estrella amarilla?» Dani: «¿Cuál?» Rivas mira el.",
+              "visual": "orbit",
+              "label": "Día siete: el final",
+              "key": ""
+            }
+          ],
+          "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman."
+        }
+      ]
     }
   ]
 }

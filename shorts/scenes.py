@@ -121,7 +121,7 @@ class ScenePainter:
     ) -> None:
         self.scene = scene
         self.title = title
-        self.brand = brand.strip() or "Bit Curioso"
+        self.brand = brand.strip() or "Mundo Stickman"
         self.fonts_dir = Path(fonts_dir)
         self.theme_name = theme_name
         self.theme = THEMES[theme_name]

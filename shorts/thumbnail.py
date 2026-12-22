@@ -76,7 +76,7 @@ def make_thumbnail(
     out = Path(out_path) if out_path else Path(settings.output_dir) / THUMB_NAME
     out.parent.mkdir(parents=True, exist_ok=True)
     fonts_dir = Path(settings.fonts_dir)
-    brand_text = str(brand or getattr(settings, "brand", "") or "Bit Curioso").strip().upper()
+    brand_text = str(brand or getattr(settings, "brand", "") or "Mundo Stickman").strip().upper()
 
     source: Path | None = Path(art_path) if art_path else default_art_path(settings)
     if source is not None and not source.is_file():

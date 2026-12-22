@@ -2,17 +2,13 @@ name: Videos automaticos (generar y publicar)
 
 # Horas configurables: edita los cron (UTC) o programa desde la pestana Actions con "Run workflow".
 # Por defecto (hora de Argentina, UTC-3), todos los dias:
-#   01:00 -> 04:00 UTC -> video largo (14-20 min, una historia completa de un solo tema)
-#   13:00 -> 16:00 UTC -> Short (20-40 s)
-#   17:00 -> 20:00 UTC -> video largo (14-20 min, una historia completa de un solo tema)
-#   20:00 -> 23:00 UTC -> Short (20-40 s)
-# Todos usan al stickman 3D (imágenes de assets/stickman) y la misma voz. Los cron de las 04:00 y 20:00 UTC generan el video largo.
+#   01:00 -> 04:00 UTC -> video largo (14-20 min) + 1 Short avance
+#   17:00 -> 20:00 UTC -> video largo (14-20 min) + 1 Short avance
+# Los Shorts son avances del video largo correspondiente (no independientes).
 on:
   schedule:
     - cron: "0 4 * * *"
-    - cron: "0 16 * * *"
     - cron: "0 20 * * *"
-    - cron: "0 23 * * *"
   workflow_dispatch:
     inputs:
       format:
@@ -54,7 +50,7 @@ jobs:
 
     env:
       PYTHONUNBUFFERED: "1"
-      SHORTS_BRAND: ${{ vars.SHORTS_BRAND || 'Bit Curioso' }}
+      SHORTS_BRAND: ${{ vars.SHORTS_BRAND || 'Mundo Stickman' }}
       SHORTS_YT_VISIBILITY: ${{ inputs.visibility || vars.SHORTS_YT_VISIBILITY || 'public' }}
       SHORTS_YT_PUBLISH_AT: ${{ inputs.publish_at || vars.SHORTS_YT_PUBLISH_AT || '' }}
       GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
@@ -102,19 +98,9 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
           INPUT_FORMAT: ${{ inputs.format }}
         run: |
-          # 13:00 y 20:00 (hora de Argentina) = Short; 17:00 y 01:00 = video largo.
-          FORMAT="short"
-          if [ "$EVENT_NAME" = "schedule" ] && { [ "$SCHEDULE" = "0 20 * * *" ] || [ "$SCHEDULE" = "0 4 * * *" ]; }; then
-            FORMAT="long"
-          elif [ "$EVENT_NAME" != "schedule" ] && [ "$INPUT_FORMAT" = "long" ]; then
-            FORMAT="long"
-          fi
-          echo "Formato a generar: $FORMAT (evento: $EVENT_NAME, cron: $SCHEDULE)"
-          if [ "$FORMAT" = "long" ]; then
-            python -m shorts make --auto --long --publish
-          else
-            python -m shorts make --auto --publish
-          fi
+          FORMAT="long"
+          echo "Formato a generar: long (evento: $EVENT_NAME, cron: $SCHEDULE)"
+          python -m shorts make --auto --long --publish --teasers
 
       - name: Guardar el MP4 como artefacto (1 dia)
         if: always()
