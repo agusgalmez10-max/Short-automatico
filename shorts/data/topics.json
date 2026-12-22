@@ -1261,6 +1261,426 @@
         }
       ],
       "closing": "Los sueños son mensajes que se borran al despertar. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-las-estrellas-parpadean",
+      "category": "ciencia",
+      "subject": "Por qué las estrellas parpadean",
+      "title": "Por qué las estrellas parpadean y no es culpa de ellas",
+      "hook": "¡Mi cielo hace parpadear a las estrellas y no es su culpa!",
+      "ideas": [
+        {
+          "text": "La luz de las estrellas viaja millones de años hasta llegar a la Tierra.",
+          "visual": "screen",
+          "label": "Viaje largo",
+          "key": "Luz"
+        },
+        {
+          "text": "Al entrar en la atmósfera, el aire la desvía y hace que parezca que parpadean.",
+          "visual": "chip",
+          "label": "Aire la desvía",
+          "key": "Atmósfera"
+        },
+        {
+          "text": "Por eso en el espacio las estrellas brillan fijas, sin parpadear.",
+          "visual": "heart",
+          "label": "En el espacio",
+          "key": "Fijas"
+        }
+      ],
+      "closing": "El parpadeo es un juego de la atmósfera, no de las estrellas. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-la-luna-cambia-de-forma",
+      "category": "ciencia",
+      "subject": "Por qué la luna cambia de forma",
+      "title": "Por qué la luna cambia de forma cada noche",
+      "hook": "¡Mi luna cambia de forma cada noche y no es magia!",
+      "ideas": [
+        {
+          "text": "La luna no produce luz propia, refleja la luz del sol.",
+          "visual": "screen",
+          "label": "Refleja el sol",
+          "key": "Luz"
+        },
+        {
+          "text": "A medida que gira alrededor de la Tierra, vemos más o menos de su lado iluminado.",
+          "visual": "chip",
+          "label": "Más o menos luz",
+          "key": "Órbita"
+        },
+        {
+          "text": "Por eso vemos cuarto creciente, luna llena y cuarto menguante.",
+          "visual": "heart",
+          "label": "Fases",
+          "key": "Ciclo"
+        }
+      ],
+      "closing": "La luna solo cambia de ángulo, no de forma. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-el-sol-es-amarillo",
+      "category": "ciencia",
+      "subject": "Por qué el sol es amarillo",
+      "title": "Por qué el sol parece amarillo y no es amarillo",
+      "hook": "¡Mi sol parece amarillo pero en realidad es blanco!",
+      "ideas": [
+        {
+          "text": "El sol emite luz blanca con todos los colores mezclados.",
+          "visual": "screen",
+          "label": "Luz blanca",
+          "key": "Colores"
+        },
+        {
+          "text": "La atmósfera dispersa el azul y deja pasar más amarillo y rojo.",
+          "visual": "chip",
+          "label": "Dispersa el azul",
+          "key": "Atmósfera"
+        },
+        {
+          "text": "Por eso desde la Tierra lo vemos amarillo o naranja.",
+          "visual": "heart",
+          "label": "Desde la Tierra",
+          "key": "Vista"
+        }
+      ],
+      "closing": "El sol es blanco, la atmósfera lo pinta de amarillo. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-hay-agujeros-negros",
+      "category": "ciencia",
+      "subject": "Qué son los agujeros negros",
+      "title": "Qué son los agujeros negros y por qué nada escapa de ellos",
+      "hook": "¡Mi universo tiene lugares donde ni la luz puede escapar!",
+      "ideas": [
+        {
+          "text": "Un agujero negro se forma cuando una estrella muy masiva colapsa sobre sí misma.",
+          "visual": "screen",
+          "label": "Estrella colapsa",
+          "key": "Formación"
+        },
+        {
+          "text": "Su gravedad es tan fuerte que ni la luz puede salir de él.",
+          "visual": "chip",
+          "label": "Gravedad extrema",
+          "key": "Gravedad"
+        },
+        {
+          "text": "Por eso los vemos solo por cómo afectan a la materia y la luz a su alrededor.",
+          "visual": "heart",
+          "label": "Cómo los vemos",
+          "key": "Efecto"
+        }
+      ],
+      "closing": "Los agujeros negros son los traga-todo del universo. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-saturno-tiene-anillos",
+      "category": "ciencia",
+      "subject": "Por qué Saturno tiene anillos",
+      "title": "Por qué Saturno tiene anillos y los demás planetas no",
+      "hook": "¡Mi planeta favorito tiene anillos y no es el único que los tuvo!",
+      "ideas": [
+        {
+          "text": "Los anillos de Saturno están hechos de hielo, roca y polvo.",
+          "visual": "screen",
+          "label": "Hielo y roca",
+          "key": "Composición"
+        },
+        {
+          "text": "Se formaron cuando una luna o cometa se acercó demasiado y se rompió.",
+          "visual": "chip",
+          "label": "Luna rota",
+          "key": "Origen"
+        },
+        {
+          "text": "Por eso otros planetas como Júpiter también tienen anillos, aunque más tenues.",
+          "visual": "heart",
+          "label": "Otros planetas",
+          "key": "Júpiter"
+        }
+      ],
+      "closing": "Los anillos son restos de cuerpos que se rompieron. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-los-cometas-tienen-cola",
+      "category": "ciencia",
+      "subject": "Por qué los cometas tienen cola",
+      "title": "Por qué los cometas tienen cola cuando se acercan al sol",
+      "hook": "¡Mi cometa crece una cola gigante cuando se acerca al sol!",
+      "ideas": [
+        {
+          "text": "Los cometas son bolas de hielo y polvo que orbitan el sol.",
+          "visual": "screen",
+          "label": "Bolas de hielo",
+          "key": "Composición"
+        },
+        {
+          "text": "Al acercarse al sol, el hielo se evapora y forma una cola de gas y polvo.",
+          "visual": "chip",
+          "label": "Hielo se evapora",
+          "key": "Calor"
+        },
+        {
+          "text": "El viento solar empuja esa cola, que siempre apunta lejos del sol.",
+          "visual": "heart",
+          "label": "Viento solar",
+          "key": "Dirección"
+        }
+      ],
+      "closing": "La cola del cometa es hielo que se escapa. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-el-espacio-es-negro",
+      "category": "ciencia",
+      "subject": "Por qué el espacio es negro",
+      "title": "Por qué el espacio es negro aunque está lleno de estrellas",
+      "hook": "¡Mi espacio es negro aunque está lleno de estrellas brillantes!",
+      "ideas": [
+        {
+          "text": "El universo tiene miles de millones de estrellas, pero están muy lejos.",
+          "visual": "screen",
+          "label": "Muy lejos",
+          "key": "Distancia"
+        },
+        {
+          "text": "La luz de la mayoría no llega hasta nosotros o es muy débil.",
+          "visual": "chip",
+          "label": "Luz débil",
+          "key": "Intensidad"
+        },
+        {
+          "text": "Por eso entre las estrellas el cielo se ve negro.",
+          "visual": "heart",
+          "label": "Cielo negro",
+          "key": "Oscuridad"
+        }
+      ],
+      "closing": "El espacio es negro porque la luz no nos alcanza. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-la-tierra-gira",
+      "category": "ciencia",
+      "subject": "Por qué la Tierra gira",
+      "title": "Por qué la Tierra gira y por qué no nos mareamos",
+      "hook": "¡Mi Tierra gira a mil seiscientos kilómetros por hora y no lo siento!",
+      "ideas": [
+        {
+          "text": "La Tierra gira porque conserva el movimiento que tuvo al formarse.",
+          "visual": "screen",
+          "label": "Movimiento inicial",
+          "key": "Origen"
+        },
+        {
+          "text": "No nos mareamos porque el aire, el suelo y nosotros giramos juntos.",
+          "visual": "chip",
+          "label": "Todo gira junto",
+          "key": "Referencia"
+        },
+        {
+          "text": "Por eso sentimos que estamos quietos aunque la Tierra se mueve.",
+          "visual": "heart",
+          "label": "Sensación",
+          "key": "Quietud"
+        }
+      ],
+      "closing": "Giramos con la Tierra sin darnos cuenta. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-hay-eclipses",
+      "category": "ciencia",
+      "subject": "Por qué hay eclipses",
+      "title": "Por qué hay eclipses y por qué no ocurren todos los meses",
+      "hook": "¡Mi sol y mi luna se tapan entre sí de vez en cuando!",
+      "ideas": [
+        {
+          "text": "Un eclipse ocurre cuando la Tierra, la luna y el sol se alinean.",
+          "visual": "screen",
+          "label": "Alineación",
+          "key": "Posición"
+        },
+        {
+          "text": "En un eclipse solar, la luna tapa al sol; en uno lunar, la Tierra tapa a la luna.",
+          "visual": "chip",
+          "label": "Quién tapa a quién",
+          "key": "Tipos"
+        },
+        {
+          "text": "No ocurren todos los meses porque la órbita de la luna está inclinada.",
+          "visual": "heart",
+          "label": "Inclinación",
+          "key": "Órbita"
+        }
+      ],
+      "closing": "Los eclipses son alineaciones perfectas. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-marte-es-rojo",
+      "category": "ciencia",
+      "subject": "Por qué Marte es rojo",
+      "title": "Por qué Marte es rojo y qué tiene en su superficie",
+      "hook": "¡Mi Marte es rojo porque está oxidado como el hierro!",
+      "ideas": [
+        {
+          "text": "La superficie de Marte contiene mucho hierro en su suelo y rocas.",
+          "visual": "screen",
+          "label": "Mucho hierro",
+          "key": "Superficie"
+        },
+        {
+          "text": "Ese hierro se oxida lentamente con el oxígeno y se vuelve rojizo.",
+          "visual": "chip",
+          "label": "Óxido",
+          "key": "Oxidación"
+        },
+        {
+          "text": "Por eso Marte parece rojo brillante cuando lo vemos desde la Tierra.",
+          "visual": "heart",
+          "label": "Color rojo",
+          "key": "Vista"
+        }
+      ],
+      "closing": "Marte es rojo por el óxido de hierro. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-el-hielo-flota",
+      "category": "ciencia",
+      "subject": "Por qué el hielo flota",
+      "title": "Por qué el hielo flota en el agua y no se hunde",
+      "hook": "¡Mi hielo flota en el agua y es una excepción de la naturaleza!",
+      "ideas": [
+        {
+          "text": "Cuando el agua se congela, sus moléculas se ordenan y ocupan más espacio.",
+          "visual": "screen",
+          "label": "Moléculas se ordenan",
+          "key": "Cristal"
+        },
+        {
+          "text": "Por eso el hielo es menos denso que el agua líquida.",
+          "visual": "chip",
+          "label": "Menos denso",
+          "key": "Densidad"
+        },
+        {
+          "text": "Por eso el hielo flota y los lagos no se congelan del todo.",
+          "visual": "heart",
+          "label": "Flota",
+          "key": "Protección"
+        }
+      ],
+      "closing": "El hielo flota porque es menos denso. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-los-imanes-atraen",
+      "category": "ciencia",
+      "subject": "Por qué los imanes atraen",
+      "title": "Por qué los imanes atraen metales y cómo funciona",
+      "hook": "¡Mi imán atrae el hierro sin tocarlo y es por sus campos!",
+      "ideas": [
+        {
+          "text": "Dentro de un imán, los átomos se alinean y crean un campo magnético.",
+          "visual": "screen",
+          "label": "Átomos alineados",
+          "key": "Campo"
+        },
+        {
+          "text": "Ese campo actúa sobre metales como el hierro, el níquel y el cobalto.",
+          "visual": "chip",
+          "label": "Metales",
+          "key": "Atracción"
+        },
+        {
+          "text": "Por eso los imanes atraen esos metales y no el plástico ni la madera.",
+          "visual": "heart",
+          "label": "Solo metales",
+          "key": "Selección"
+        }
+      ],
+      "closing": "Los imanes atraen por su campo magnético. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-el-rayo-cae",
+      "category": "ciencia",
+      "subject": "Por qué cae el rayo",
+      "title": "Por qué cae el rayo y por qué busca lo más alto",
+      "hook": "¡Mi rayo cae del cielo buscando el camino más corto a tierra!",
+      "ideas": [
+        {
+          "text": "Dentro de una nube, las cargas eléctricas se separan por el viento.",
+          "visual": "screen",
+          "label": "Cargas separadas",
+          "key": "Nube"
+        },
+        {
+          "text": "Cuando la diferencia es muy grande, se descarga en forma de rayo.",
+          "visual": "chip",
+          "label": "Descarga",
+          "key": "Rayo"
+        },
+        {
+          "text": "El rayo busca el camino más corto a tierra, por eso golpea lo más alto.",
+          "visual": "heart",
+          "label": "Lo más alto",
+          "key": "Tierra"
+        }
+      ],
+      "closing": "El rayo busca el camino más corto. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-los-volcanes-erupcionan",
+      "category": "ciencia",
+      "subject": "Por qué los volcanes erupcionan",
+      "title": "Por qué los volcanes erupcionan y qué hay bajo la tierra",
+      "hook": "¡Mi volcán escupe fuego porque la tierra tiene magma bajo la superficie!",
+      "ideas": [
+        {
+          "text": "Bajo la corteza terrestre hay magma muy caliente.",
+          "visual": "screen",
+          "label": "Magma caliente",
+          "key": "Interior"
+        },
+        {
+          "text": "Cuando la presión es muy grande, el magma busca salir por una grieta.",
+          "visual": "chip",
+          "label": "Presión",
+          "key": "Salida"
+        },
+        {
+          "text": "Por eso el volcán erupciona y expulsa lava, ceniza y gases.",
+          "visual": "heart",
+          "label": "Erupción",
+          "key": "Expulsión"
+        }
+      ],
+      "closing": "Los volcanes son la tierra respirando. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-el-sonido-no-viaja-en-vacio",
+      "category": "ciencia",
+      "subject": "Por qué el sonido no viaja en el vacío",
+      "title": "Por qué el sonido no viaja en el vacío del espacio",
+      "hook": "¡Mi sonido necesita aire para viajar y en el espacio no se oye nada!",
+      "ideas": [
+        {
+          "text": "El sonido se propaga por vibraciones en un medio, como el aire o el agua.",
+          "visual": "screen",
+          "label": "Vibraciones",
+          "key": "Medio"
+        },
+        {
+          "text": "En el vacío no hay moléculas que transmitan esas vibraciones.",
+          "visual": "chip",
+          "label": "Sin moléculas",
+          "key": "Vacío"
+        },
+        {
+          "text": "Por eso en el espacio nadie puede oírte gritar.",
+          "visual": "heart",
+          "label": "Silencio",
+          "key": "Espacio"
+        }
+      ],
+      "closing": "El sonido necesita un medio para viajar. Sígueme para más curiosidades."
     }
   ]
 }

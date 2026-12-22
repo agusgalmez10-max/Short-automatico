@@ -87,7 +87,7 @@ class Settings:
     piper_voice: str = "es_MX-ald-medium"
     # Voz de narración: 'edge' = voz neural más humana (con respaldo Piper) o 'piper'.
     tts_engine: str = "edge"
-    edge_voice: str = "es-MX-JorgeNeural"
+    edge_voice: str = "es-AR-TomasNeural"
     tts_length_scale: float = 1.0
     # Clips animados 3D con IA (PixVerse): convierten cada imagen de Nico en un video corto con movimiento.
     # Sin clave, los videos usan las imágenes 3D de assets/nico (sin animación).
@@ -177,7 +177,7 @@ class Settings:
             piper_model=model_path,
             piper_voice=model_path.stem,
             tts_engine=(_env("SHORTS_TTS_ENGINE", "edge") or "edge").lower(),
-            edge_voice=_env("SHORTS_EDGE_VOICE", "es-MX-JorgeNeural") or "es-MX-JorgeNeural",
+            edge_voice=_env("SHORTS_EDGE_VOICE", "es-AR-TomasNeural") or "es-AR-TomasNeural",
             tts_length_scale=float(_env("SHORTS_TTS_LENGTH_SCALE", "1.0") or 1.0),
             pixverse_api_key=_env("PIXVERSE_API_KEY"),
             ai_video_model=_env("SHORTS_AI_VIDEO_MODEL", "v4.5") or "v4.5",

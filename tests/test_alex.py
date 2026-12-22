@@ -85,7 +85,7 @@ def _scenes(kind_count: int, idea_count: int) -> list[SimpleNamespace]:
 def test_nico_voice_and_bank_art(settings):
     assert settings.piper_voice == "es_MX-ald-medium"
     assert settings.tts_engine == "edge"
-    assert settings.edge_voice == "es-MX-JorgeNeural"
+    assert settings.edge_voice == "es-AR-TomasNeural"
     assert alex.has_character(settings)
     bank = load_bank(settings.topics_path)
     with_own_art = [t for t in bank if alex.scene_images(settings, t.id, len(t.ideas) + 2)]
