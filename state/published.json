@@ -224,6 +224,38 @@
       "processing_status": "processing",
       "published_at": "2026-12-22T14:56:47+00:00",
       "uploaded_at": "2026-12-22T14:56:47+00:00"
+    },
+    "798354c26f1f193960c565eea3843c01c34a2778181557454dd112352f3b6fd6": {
+      "sha256": "798354c26f1f193960c565eea3843c01c34a2778181557454dd112352f3b6fd6",
+      "video_id": "4s39wHdZtnA",
+      "url": "https://www.youtube.com/watch?v=4s39wHdZtnA",
+      "topic_id": "que-pasaria-si-la-luna-desapareciera-2026-12-22-que-pasaria-si-la-luna-desapareciera",
+      "run_id": "2026-12-22_que-pasaria-si-la-luna-desapareciera",
+      "title": "¿Qué pasaría si la luna desapareciera de un día para el otro?",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-22T16:18:39+00:00",
+      "uploaded_at": "2026-12-22T16:18:39+00:00"
+    },
+    "7288112e15ad91ebbcdd39f127117b3348db7fc3cc51e73f39a2842e7d796c2a": {
+      "sha256": "7288112e15ad91ebbcdd39f127117b3348db7fc3cc51e73f39a2842e7d796c2a",
+      "video_id": "aQImOVV1QMI",
+      "url": "https://youtube.com/shorts/aQImOVV1QMI",
+      "topic_id": "que-pasaria-si-la-luna-desapareciera-teaser-1",
+      "run_id": "2026-12-22_la-luna-desaparece",
+      "title": "La luna desaparece: lo que nadie te cuenta (parte 1) #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-22T16:21:13+00:00",
+      "uploaded_at": "2026-12-22T16:21:13+00:00"
     }
   },
   "topics": {
@@ -450,6 +482,38 @@
       "processing_status": "processing",
       "published_at": "2026-12-22T14:56:47+00:00",
       "uploaded_at": "2026-12-22T14:56:47+00:00"
+    },
+    "que-pasaria-si-la-luna-desapareciera-2026-12-22-que-pasaria-si-la-luna-desapareciera": {
+      "sha256": "798354c26f1f193960c565eea3843c01c34a2778181557454dd112352f3b6fd6",
+      "video_id": "4s39wHdZtnA",
+      "url": "https://www.youtube.com/watch?v=4s39wHdZtnA",
+      "topic_id": "que-pasaria-si-la-luna-desapareciera-2026-12-22-que-pasaria-si-la-luna-desapareciera",
+      "run_id": "2026-12-22_que-pasaria-si-la-luna-desapareciera",
+      "title": "¿Qué pasaría si la luna desapareciera de un día para el otro?",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-22T16:18:39+00:00",
+      "uploaded_at": "2026-12-22T16:18:39+00:00"
+    },
+    "que-pasaria-si-la-luna-desapareciera-teaser-1": {
+      "sha256": "7288112e15ad91ebbcdd39f127117b3348db7fc3cc51e73f39a2842e7d796c2a",
+      "video_id": "aQImOVV1QMI",
+      "url": "https://youtube.com/shorts/aQImOVV1QMI",
+      "topic_id": "que-pasaria-si-la-luna-desapareciera-teaser-1",
+      "run_id": "2026-12-22_la-luna-desaparece",
+      "title": "La luna desaparece: lo que nadie te cuenta (parte 1) #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-22T16:21:13+00:00",
+      "uploaded_at": "2026-12-22T16:21:13+00:00"
     }
   }
 }
