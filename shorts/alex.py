@@ -16,7 +16,7 @@ from pathlib import Path
 from typing import Any
 
 NARRATOR = "Nico"
-ART_DIR = "nico"
+ART_DIR = "stickman"
 CHARACTER_SHEET = "nico_base.png"
 SCENE_PREFIX = "escena_"
 GENERIC_DIR = "generico"
@@ -34,9 +34,9 @@ MODE_NONE = "2d"
 
 # Descripción fija del personaje: se usa para generar todas las imágenes con el mismo aspecto.
 APPEARANCE = (
-    "Nico, joven de veintidós años en estilo de película animada 3D (tipo Pixar): pelo corto castaño "
-    "oscuro peinado hacia arriba, ojos grandes y expresivos color marrón, piel clara, remera azul lisa, "
-    "jeans oscuros. Personaje humano 3D con volumen, iluminación y sombras suaves, encuadre vertical 9:16."
+    "Nico, stickman 3D en estilo de película animada: figura humana simplificada con cabeza redonda, "
+    "ojos grandes y expresivos, cuerpo alargado y extremidades delgadas, sudadera amarilla, jeans oscuros. "
+    "Personaje 3D con volumen, iluminación y sombras suaves, encuadre vertical 9:16."
 )
 
 

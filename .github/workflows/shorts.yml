@@ -6,7 +6,7 @@ name: Videos automaticos (generar y publicar)
 #   13:00 -> 16:00 UTC -> Short (20-40 s)
 #   17:00 -> 20:00 UTC -> video largo (14-20 min, una historia completa de un solo tema)
 #   20:00 -> 23:00 UTC -> Short (20-40 s)
-# Todos usan a Nico en 3D animado (clips de assets/nico) y la misma voz. Los cron de las 04:00 y 20:00 UTC generan el video largo.
+# Todos usan al stickman 3D (imágenes de assets/stickman) y la misma voz. Los cron de las 04:00 y 20:00 UTC generan el video largo.
 on:
   schedule:
     - cron: "0 4 * * *"
