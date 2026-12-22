@@ -1,0 +1,692 @@
+{
+  "app_version": "1.0.0",
+  "run_id": "2026-12-22_la-isla-desierta-3",
+  "finished_at": "2026-12-22T05:36:16+00:00",
+  "mode": "teaser",
+  "format": "short",
+  "video": {
+    "file": "2026-12-22_la-isla-desierta-3.mp4",
+    "path": "/workspace/chats/64ceb3a460ead8e52603aa25/output/2026-12-22_la-isla-desierta-3/2026-12-22_la-isla-desierta-3.mp4",
+    "verification": {
+      "duration_seconds": 32.9,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "pix_fmt": "yuv420p",
+      "video_profile": "High",
+      "audio_codec": "aac",
+      "audio_channels": 2,
+      "audio_sample_rate": 48000,
+      "audio_duration_seconds": 32.9,
+      "has_audio": true,
+      "size_bytes": 4774329,
+      "bit_rate": 1160931,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "audio_mean_volume_db": -21.0
+    }
+  },
+  "art": {
+    "character": "Nico",
+    "mode": "imagenes-3d",
+    "images": [
+      "assets/stickman/generico/gancho.png",
+      "assets/stickman/generico/idea_01.png",
+      "assets/stickman/generico/idea_02.png",
+      "assets/stickman/generico/idea_03.png",
+      "assets/stickman/generico/cierre.png"
+    ]
+  },
+  "topic": {
+    "id": "la-isla-desierta-teaser-1",
+    "category": "aventura",
+    "subject": "La isla desierta",
+    "title": "La isla desierta: lo que nadie te cuenta (parte 1)",
+    "hook": "¡Naufragué en una isla que no salía en ningún mapa y encontré una radio que hablaba.",
+    "ideas": [],
+    "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman.",
+    "custom": true,
+    "source": "teaser"
+  },
+  "script": {
+    "topic_id": "la-isla-desierta-teaser-1",
+    "topic": "La isla desierta",
+    "category": "aventura",
+    "title": "La isla desierta: lo que nadie te cuenta (parte 1)",
+    "hook": "¡Naufragué en una isla que no salía en ningún mapa y encontré una radio que hablaba.",
+    "ideas": [
+      "Era mi primer viaje de pesca con mi tío y la tormenta nos agarró a mitad de camino.",
+      "Lo primero que hice fue gritar el nombre de mi tío hasta quedarme sin voz. Nadie contestó. Caminé.",
+      "Los primeros días fueron una escuela de golpes. Aprendí a abrir cocos con una piedra, a hacer fuego."
+    ],
+    "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman.",
+    "scenes": [
+      {
+        "index": 0,
+        "kind": "hook",
+        "text": "¡Naufragué en una isla que no salía en ningún mapa y encontré una radio que hablaba.",
+        "visual": "hook",
+        "label": "",
+        "key": "",
+        "title": ""
+      },
+      {
+        "index": 1,
+        "kind": "idea",
+        "text": "Era mi primer viaje de pesca con mi tío y la tormenta nos agarró a mitad de camino.",
+        "visual": "wave",
+        "label": "La tormenta",
+        "key": "",
+        "title": ""
+      },
+      {
+        "index": 2,
+        "kind": "idea",
+        "text": "Lo primero que hice fue gritar el nombre de mi tío hasta quedarme sin voz. Nadie contestó. Caminé.",
+        "visual": "planets",
+        "label": "Solo en la arena",
+        "key": "",
+        "title": ""
+      },
+      {
+        "index": 3,
+        "kind": "idea",
+        "text": "Los primeros días fueron una escuela de golpes. Aprendí a abrir cocos con una piedra, a hacer fuego.",
+        "visual": "clock",
+        "label": "Los primeros días",
+        "key": "",
+        "title": ""
+      },
+      {
+        "index": 4,
+        "kind": "outro",
+        "text": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman.",
+        "visual": "outro",
+        "label": "",
+        "key": "",
+        "title": ""
+      }
+    ],
+    "full_text": "¡Naufragué en una isla que no salía en ningún mapa y encontré una radio que hablaba. Era mi primer viaje de pesca con mi tío y la tormenta nos agarró a mitad de camino. Lo primero que hice fue gritar el nombre de mi tío hasta quedarme sin voz. Nadie contestó. Caminé. Los primeros días fueron una escuela de golpes. Aprendí a abrir cocos con una piedra, a hacer fuego. ¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman.",
+    "word_count": 95,
+    "created_at": "2026-12-22T05:34:49+00:00",
+    "generator": "teaser-automatico",
+    "topic_source": "teaser",
+    "notes": "Short avance del video largo 'La isla desierta'."
+  },
+  "timeline": {
+    "fps": 30,
+    "total_duration": 32.9,
+    "total_frames": 987,
+    "narration_duration": 28.512,
+    "overhead": 4.388,
+    "tts_length_scale": 0.8,
+    "scenes": [
+      {
+        "index": 0,
+        "kind": "hook",
+        "text": "¡Naufragué en una isla que no salía en ningún mapa y encontré una radio que hablaba.",
+        "visual": "hook",
+        "label": "",
+        "key": "",
+        "title": "",
+        "audio_path": "audio/escena_00.wav",
+        "audio_duration": 4.176,
+        "duration": 4.967,
+        "frames": 149,
+        "start": 0.0,
+        "audio_start": 0.45,
+        "audio_end": 4.626,
+        "lead": 0.45,
+        "tail": 0.341
+      },
+      {
+        "index": 1,
+        "kind": "idea",
+        "text": "Era mi primer viaje de pesca con mi tío y la tormenta nos agarró a mitad de camino.",
+        "visual": "wave",
+        "label": "La tormenta",
+        "key": "",
+        "title": "",
+        "audio_path": "audio/escena_01.wav",
+        "audio_duration": 4.32,
+        "duration": 5.133,
+        "frames": 154,
+        "start": 4.967,
+        "audio_start": 5.423,
+        "audio_end": 9.743,
+        "lead": 0.45,
+        "tail": 0.357
+      },
+      {
+        "index": 2,
+        "kind": "idea",
+        "text": "Lo primero que hice fue gritar el nombre de mi tío hasta quedarme sin voz. Nadie contestó. Caminé.",
+        "visual": "planets",
+        "label": "Solo en la arena",
+        "key": "",
+        "title": "",
+        "audio_path": "audio/escena_02.wav",
+        "audio_duration": 6.36,
+        "duration": 7.167,
+        "frames": 215,
+        "start": 10.1,
+        "audio_start": 10.553,
+        "audio_end": 16.913,
+        "lead": 0.45,
+        "tail": 0.353
+      },
+      {
+        "index": 3,
+        "kind": "idea",
+        "text": "Los primeros días fueron una escuela de golpes. Aprendí a abrir cocos con una piedra, a hacer fuego.",
+        "visual": "clock",
+        "label": "Los primeros días",
+        "key": "",
+        "title": "",
+        "audio_path": "audio/escena_03.wav",
+        "audio_duration": 5.808,
+        "duration": 6.6,
+        "frames": 198,
+        "start": 17.267,
+        "audio_start": 17.717,
+        "audio_end": 23.525,
+        "lead": 0.45,
+        "tail": 0.342
+      },
+      {
+        "index": 4,
+        "kind": "outro",
+        "text": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman.",
+        "visual": "outro",
+        "label": "",
+        "key": "",
+        "title": "",
+        "audio_path": "audio/escena_04.wav",
+        "audio_duration": 7.848,
+        "duration": 9.033,
+        "frames": 271,
+        "start": 23.867,
+        "audio_start": 24.317,
+        "audio_end": 32.165,
+        "lead": 0.45,
+        "tail": 0.735
+      }
+    ],
+    "voice": {
+      "engine": "edge-tts",
+      "model": "edge-tts",
+      "voice": "es-AR-TomasNeural",
+      "language": "es-419 (es-MX)",
+      "license": "Voz neuronal de Microsoft Edge via edge-tts (gratuita, en línea)",
+      "fallback": "es_MX-ald-medium"
+    },
+    "captions": [
+      {
+        "index": 1,
+        "start": 0.45,
+        "end": 1.566,
+        "text": "¡Naufragué en una isla",
+        "scene_index": 0
+      },
+      {
+        "index": 2,
+        "start": 1.566,
+        "end": 2.393,
+        "text": "que no salía en",
+        "scene_index": 0
+      },
+      {
+        "index": 3,
+        "start": 2.393,
+        "end": 3.51,
+        "text": "ningún mapa y encontré",
+        "scene_index": 0
+      },
+      {
+        "index": 4,
+        "start": 3.51,
+        "end": 4.626,
+        "text": "una radio que hablaba.",
+        "scene_index": 0
+      },
+      {
+        "index": 5,
+        "start": 5.423,
+        "end": 6.44,
+        "text": "Era mi primer viaje",
+        "scene_index": 1
+      },
+      {
+        "index": 6,
+        "start": 6.44,
+        "end": 7.287,
+        "text": "de pesca con mi",
+        "scene_index": 1
+      },
+      {
+        "index": 7,
+        "start": 7.287,
+        "end": 8.219,
+        "text": "tío y la tormenta",
+        "scene_index": 1
+      },
+      {
+        "index": 8,
+        "start": 8.219,
+        "end": 9.193,
+        "text": "nos agarró a mitad",
+        "scene_index": 1
+      },
+      {
+        "index": 9,
+        "start": 9.193,
+        "end": 9.743,
+        "text": "de camino.",
+        "scene_index": 1
+      },
+      {
+        "index": 10,
+        "start": 10.553,
+        "end": 11.858,
+        "text": "Lo primero que hice",
+        "scene_index": 2
+      },
+      {
+        "index": 11,
+        "start": 11.858,
+        "end": 13.217,
+        "text": "fue gritar el nombre",
+        "scene_index": 2
+      },
+      {
+        "index": 12,
+        "start": 13.217,
+        "end": 14.304,
+        "text": "de mi tío hasta",
+        "scene_index": 2
+      },
+      {
+        "index": 13,
+        "start": 14.304,
+        "end": 15.446,
+        "text": "quedarme sin voz.",
+        "scene_index": 2
+      },
+      {
+        "index": 14,
+        "start": 15.446,
+        "end": 16.424,
+        "text": "Nadie contestó.",
+        "scene_index": 2
+      },
+      {
+        "index": 15,
+        "start": 16.424,
+        "end": 16.913,
+        "text": "Caminé.",
+        "scene_index": 2
+      },
+      {
+        "index": 16,
+        "start": 17.717,
+        "end": 19.132,
+        "text": "Los primeros días fueron",
+        "scene_index": 3
+      },
+      {
+        "index": 17,
+        "start": 19.132,
+        "end": 20.45,
+        "text": "una escuela de golpes.",
+        "scene_index": 3
+      },
+      {
+        "index": 18,
+        "start": 20.45,
+        "end": 21.719,
+        "text": "Aprendí a abrir cocos",
+        "scene_index": 3
+      },
+      {
+        "index": 19,
+        "start": 21.719,
+        "end": 22.793,
+        "text": "con una piedra, a",
+        "scene_index": 3
+      },
+      {
+        "index": 20,
+        "start": 22.793,
+        "end": 23.525,
+        "text": "hacer fuego.",
+        "scene_index": 3
+      },
+      {
+        "index": 21,
+        "start": 24.317,
+        "end": 25.419,
+        "text": "¡Y esto es solamente",
+        "scene_index": 4
+      },
+      {
+        "index": 22,
+        "start": 25.419,
+        "end": 26.301,
+        "text": "una parte de lo",
+        "scene_index": 4
+      },
+      {
+        "index": 23,
+        "start": 26.301,
+        "end": 27.138,
+        "text": "que descubrimos!",
+        "scene_index": 4
+      },
+      {
+        "index": 24,
+        "start": 27.138,
+        "end": 28.241,
+        "text": "Si querés conocer la",
+        "scene_index": 4
+      },
+      {
+        "index": 25,
+        "start": 28.241,
+        "end": 29.299,
+        "text": "explicación completa,",
+        "scene_index": 4
+      },
+      {
+        "index": 26,
+        "start": 29.299,
+        "end": 30.489,
+        "text": "mirá el vídeo completo",
+        "scene_index": 4
+      },
+      {
+        "index": 27,
+        "start": 30.489,
+        "end": 31.68,
+        "text": "en nuestro canal Mundo",
+        "scene_index": 4
+      },
+      {
+        "index": 28,
+        "start": 31.68,
+        "end": 32.165,
+        "text": "Stickman.",
+        "scene_index": 4
+      }
+    ],
+    "music": {
+      "title": "Fondo cósmico sintetizado",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_text": "Música instrumental generada por código con osciladores senoidales y ruido (shorts/music.py). No contiene samples, grabaciones ni melodías de terceros. Se publica bajo CC0 1.0 Universal (dominio público): se puede usar, copiar y distribuir sin atribución.",
+      "attribution_required": false,
+      "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros.",
+      "bpm": 92,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 32.9,
+      "seed": 3937689320,
+      "generator": "shorts.music"
+    }
+  },
+  "subtitles": {
+    "srt": "subtitles.srt",
+    "count": 28,
+    "cues": [
+      {
+        "index": 1,
+        "start": 0.45,
+        "end": 1.566,
+        "text": "¡Naufragué en una isla",
+        "scene_index": 0
+      },
+      {
+        "index": 2,
+        "start": 1.566,
+        "end": 2.393,
+        "text": "que no salía en",
+        "scene_index": 0
+      },
+      {
+        "index": 3,
+        "start": 2.393,
+        "end": 3.51,
+        "text": "ningún mapa y encontré",
+        "scene_index": 0
+      },
+      {
+        "index": 4,
+        "start": 3.51,
+        "end": 4.626,
+        "text": "una radio que hablaba.",
+        "scene_index": 0
+      },
+      {
+        "index": 5,
+        "start": 5.423,
+        "end": 6.44,
+        "text": "Era mi primer viaje",
+        "scene_index": 1
+      },
+      {
+        "index": 6,
+        "start": 6.44,
+        "end": 7.287,
+        "text": "de pesca con mi",
+        "scene_index": 1
+      },
+      {
+        "index": 7,
+        "start": 7.287,
+        "end": 8.219,
+        "text": "tío y la tormenta",
+        "scene_index": 1
+      },
+      {
+        "index": 8,
+        "start": 8.219,
+        "end": 9.193,
+        "text": "nos agarró a mitad",
+        "scene_index": 1
+      },
+      {
+        "index": 9,
+        "start": 9.193,
+        "end": 9.743,
+        "text": "de camino.",
+        "scene_index": 1
+      },
+      {
+        "index": 10,
+        "start": 10.553,
+        "end": 11.858,
+        "text": "Lo primero que hice",
+        "scene_index": 2
+      },
+      {
+        "index": 11,
+        "start": 11.858,
+        "end": 13.217,
+        "text": "fue gritar el nombre",
+        "scene_index": 2
+      },
+      {
+        "index": 12,
+        "start": 13.217,
+        "end": 14.304,
+        "text": "de mi tío hasta",
+        "scene_index": 2
+      },
+      {
+        "index": 13,
+        "start": 14.304,
+        "end": 15.446,
+        "text": "quedarme sin voz.",
+        "scene_index": 2
+      },
+      {
+        "index": 14,
+        "start": 15.446,
+        "end": 16.424,
+        "text": "Nadie contestó.",
+        "scene_index": 2
+      },
+      {
+        "index": 15,
+        "start": 16.424,
+        "end": 16.913,
+        "text": "Caminé.",
+        "scene_index": 2
+      },
+      {
+        "index": 16,
+        "start": 17.717,
+        "end": 19.132,
+        "text": "Los primeros días fueron",
+        "scene_index": 3
+      },
+      {
+        "index": 17,
+        "start": 19.132,
+        "end": 20.45,
+        "text": "una escuela de golpes.",
+        "scene_index": 3
+      },
+      {
+        "index": 18,
+        "start": 20.45,
+        "end": 21.719,
+        "text": "Aprendí a abrir cocos",
+        "scene_index": 3
+      },
+      {
+        "index": 19,
+        "start": 21.719,
+        "end": 22.793,
+        "text": "con una piedra, a",
+        "scene_index": 3
+      },
+      {
+        "index": 20,
+        "start": 22.793,
+        "end": 23.525,
+        "text": "hacer fuego.",
+        "scene_index": 3
+      },
+      {
+        "index": 21,
+        "start": 24.317,
+        "end": 25.419,
+        "text": "¡Y esto es solamente",
+        "scene_index": 4
+      },
+      {
+        "index": 22,
+        "start": 25.419,
+        "end": 26.301,
+        "text": "una parte de lo",
+        "scene_index": 4
+      },
+      {
+        "index": 23,
+        "start": 26.301,
+        "end": 27.138,
+        "text": "que descubrimos!",
+        "scene_index": 4
+      },
+      {
+        "index": 24,
+        "start": 27.138,
+        "end": 28.241,
+        "text": "Si querés conocer la",
+        "scene_index": 4
+      },
+      {
+        "index": 25,
+        "start": 28.241,
+        "end": 29.299,
+        "text": "explicación completa,",
+        "scene_index": 4
+      },
+      {
+        "index": 26,
+        "start": 29.299,
+        "end": 30.489,
+        "text": "mirá el vídeo completo",
+        "scene_index": 4
+      },
+      {
+        "index": 27,
+        "start": 30.489,
+        "end": 31.68,
+        "text": "en nuestro canal Mundo",
+        "scene_index": 4
+      },
+      {
+        "index": 28,
+        "start": 31.68,
+        "end": 32.165,
+        "text": "Stickman.",
+        "scene_index": 4
+      }
+    ]
+  },
+  "audio": {
+    "voice_wav": "audio/voz_completa.wav",
+    "music_wav": "audio/musica.wav",
+    "mixed_wav": "audio/audio_final.wav",
+    "music": {
+      "title": "Fondo cósmico sintetizado",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_text": "Música instrumental generada por código con osciladores senoidales y ruido (shorts/music.py). No contiene samples, grabaciones ni melodías de terceros. Se publica bajo CC0 1.0 Universal (dominio público): se puede usar, copiar y distribuir sin atribución.",
+      "attribution_required": false,
+      "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros.",
+      "bpm": 92,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 32.9,
+      "seed": 3937689320,
+      "generator": "shorts.music"
+    },
+    "tts": {
+      "engine": "edge-tts",
+      "model": "edge-tts",
+      "voice": "es-AR-TomasNeural",
+      "language": "es-419 (es-MX)",
+      "license": "Voz neuronal de Microsoft Edge via edge-tts (gratuita, en línea)",
+      "fallback": "es_MX-ald-medium"
+    }
+  },
+  "files": {
+    "guion": "guion.json",
+    "timeline": "timeline.json",
+    "probe": "probe.json",
+    "music_license": "music_license.json",
+    "subtitles": "subtitles.srt",
+    "silent_video": "render/video_silencioso.mp4"
+  },
+  "publish": {
+    "status": "failed",
+    "video_id": null,
+    "url": null,
+    "title": "La isla desierta: lo que nadie te cuenta (parte 1) #Shorts",
+    "visibility": "public",
+    "privacy_status": "public",
+    "publish_at": null,
+    "state": null,
+    "sha256": "bff73d0cfd92c98de0132740755863322c9166abd89833ef41131682298aca85",
+    "duplicate": false,
+    "matched_by": null,
+    "attempts": null,
+    "verification": {},
+    "error": "YouTubeApiError: videos.insert (inicio de la subida) falló (HTTP 400): The user has exceeded the number of videos they may upload. Se alcanzó el límite diario de subidas del canal. [códigos: uploadLimitExceeded]",
+    "error_type": "YouTubeApiError",
+    "updated_at": "2026-12-22T05:47:07+00:00"
+  }
+}

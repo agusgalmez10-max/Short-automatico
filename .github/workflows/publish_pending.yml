@@ -1,0 +1,81 @@
+name: Publicar video y Short pendientes (limite diario de YouTube)
+
+# Reintenta publicar el video largo y su Short avance que quedaron pendientes
+# porque el canal alcanzo el limite diario de subidas (uploadLimitExceeded).
+# Corre en los horarios en que se libera cupo (24 h despues de cada subida de ayer).
+# Se puede quitar cuando ya no haga falta.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "35 16 22 12 *"   # 22/12 13:35 ART
+    - cron: "1 21 22 12 *"    # 22/12 18:01 ART
+    - cron: "31 23 22 12 *"   # 22/12 20:31 ART
+    - cron: "2 1 23 12 *"     # 22/12 22:02 ART
+    - cron: "16 1 23 12 *"    # 22/12 22:16 ART
+    - cron: "30 2 23 12 *"    # 22/12 23:30 ART
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: publish-pending
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    env:
+      PYTHONUNBUFFERED: "1"
+      SHORTS_BRAND: ${{ vars.SHORTS_BRAND || 'Mundo Stickman' }}
+      GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+      GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Instalar Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Bajar los artefactos de las corridas de hoy a output/
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p /tmp/arts
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts?per_page=100" \
+            --jq '.artifacts[] | select(.expired == false) | select(.created_at >= "2026-12-22T04:00:00Z") | "\(.id) \(.name)"' \
+            > /tmp/arts/list.txt || true
+          cat /tmp/arts/list.txt || true
+          while read -r id name; do
+            [ -n "$id" ] || continue
+            echo "Descargando artefacto ${name} (${id})"
+            gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${id}/zip" > "/tmp/arts/${id}.zip" || continue
+            unzip -q -o "/tmp/arts/${id}.zip" -d output/ || true
+          done < /tmp/arts/list.txt
+          ls -la output/ | tail -10
+
+      - name: Reintentar la publicacion de los pendientes
+        run: python scripts/publish_pending.py
+
+      - name: Persistir state/ en el repositorio (historial, publicados)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A state/
+          if git diff --cached --quiet; then
+            echo "state/ no tiene cambios que guardar."
+            exit 0
+          fi
+          git commit -m "chore: actualizar estado del canal [skip ci]" || { echo "commit fallo, se omite la persistencia."; exit 0; }
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || { git rebase --abort 2>/dev/null || true; echo "rebase fallo, se omite la persistencia."; exit 0; }
+          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push origin "HEAD:${GITHUB_REF_NAME}" || { echo "push fallo, se omite la persistencia."; exit 0; }
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

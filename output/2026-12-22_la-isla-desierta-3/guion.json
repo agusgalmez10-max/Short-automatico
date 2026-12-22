@@ -1,0 +1,80 @@
+{
+  "topic": {
+    "id": "la-isla-desierta-teaser-1",
+    "category": "aventura",
+    "subject": "La isla desierta",
+    "title": "La isla desierta: lo que nadie te cuenta (parte 1)",
+    "hook": "¡Naufragué en una isla que no salía en ningún mapa y encontré una radio que hablaba.",
+    "ideas": [],
+    "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman.",
+    "custom": true,
+    "source": "teaser"
+  },
+  "script": {
+    "topic_id": "la-isla-desierta-teaser-1",
+    "topic": "La isla desierta",
+    "category": "aventura",
+    "title": "La isla desierta: lo que nadie te cuenta (parte 1)",
+    "hook": "¡Naufragué en una isla que no salía en ningún mapa y encontré una radio que hablaba.",
+    "ideas": [
+      "Era mi primer viaje de pesca con mi tío y la tormenta nos agarró a mitad de camino.",
+      "Lo primero que hice fue gritar el nombre de mi tío hasta quedarme sin voz. Nadie contestó. Caminé.",
+      "Los primeros días fueron una escuela de golpes. Aprendí a abrir cocos con una piedra, a hacer fuego."
+    ],
+    "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman.",
+    "scenes": [
+      {
+        "index": 0,
+        "kind": "hook",
+        "text": "¡Naufragué en una isla que no salía en ningún mapa y encontré una radio que hablaba.",
+        "visual": "hook",
+        "label": "",
+        "key": "",
+        "title": ""
+      },
+      {
+        "index": 1,
+        "kind": "idea",
+        "text": "Era mi primer viaje de pesca con mi tío y la tormenta nos agarró a mitad de camino.",
+        "visual": "wave",
+        "label": "La tormenta",
+        "key": "",
+        "title": ""
+      },
+      {
+        "index": 2,
+        "kind": "idea",
+        "text": "Lo primero que hice fue gritar el nombre de mi tío hasta quedarme sin voz. Nadie contestó. Caminé.",
+        "visual": "planets",
+        "label": "Solo en la arena",
+        "key": "",
+        "title": ""
+      },
+      {
+        "index": 3,
+        "kind": "idea",
+        "text": "Los primeros días fueron una escuela de golpes. Aprendí a abrir cocos con una piedra, a hacer fuego.",
+        "visual": "clock",
+        "label": "Los primeros días",
+        "key": "",
+        "title": ""
+      },
+      {
+        "index": 4,
+        "kind": "outro",
+        "text": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman.",
+        "visual": "outro",
+        "label": "",
+        "key": "",
+        "title": ""
+      }
+    ],
+    "full_text": "¡Naufragué en una isla que no salía en ningún mapa y encontré una radio que hablaba. Era mi primer viaje de pesca con mi tío y la tormenta nos agarró a mitad de camino. Lo primero que hice fue gritar el nombre de mi tío hasta quedarme sin voz. Nadie contestó. Caminé. Los primeros días fueron una escuela de golpes. Aprendí a abrir cocos con una piedra, a hacer fuego. ¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman.",
+    "word_count": 95,
+    "created_at": "2026-12-22T05:34:49+00:00",
+    "generator": "teaser-automatico",
+    "topic_source": "teaser",
+    "notes": "Short avance del video largo 'La isla desierta'."
+  },
+  "saved_at": "2026-12-22T05:34:49+00:00"
+}
