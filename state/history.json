@@ -2,6 +2,932 @@
   "version": 1,
   "entries": [
     {
+      "run_id": "2026-12-22_agujero-negro-cerca-tierra",
+      "created_at": "2026-12-22T23:14:01+00:00",
+      "updated_at": "2026-12-22T23:18:06+00:00",
+      "finished_at": "2026-12-22T23:18:06+00:00",
+      "status": "failed",
+      "mode": "long",
+      "topic_id": "agujero-negro-cerca-tierra",
+      "topic": "Agujero negro cerca de la Tierra",
+      "category": "ciencia",
+      "title": "¿Qué pasaría si un agujero negro pasa cerca de la Tierra?",
+      "video_path": null,
+      "run_dir": "output/2026-12-22_agujero-negro-cerca-tierra",
+      "duration_seconds": null,
+      "script": {
+        "topic_id": "agujero-negro-cerca-tierra",
+        "topic": "Agujero negro cerca de la Tierra",
+        "category": "ciencia",
+        "title": "¿Qué pasaría si un agujero negro pasa cerca de la Tierra?",
+        "hook": "Hoy has visto una mancha negra en el cielo desde el patio del instituto. No es una nube. Es un agujero negro y viene hacia nosotros.",
+        "ideas": [
+          "¿Qué pasaría si un agujero negro pasa cerca de la Tierra?\nHoy has visto una mancha negra en el cielo desde el patio del instituto. No es una nube. Es un agujero negro y viene hacia nosotros.\nLas reglas son estas. El agujero negro está a un año luz. Se acerca a mil kilómetros por segundo. Llega en tres días. El mínimo para no ser absorbidos es diez millones de kilómetros. Si se pasa de eso, la Tierra se deforma. Si se queda a más de diez millones, solo hay olas gigantes y noches largas.\nMarcos mira el cielo y dice: «Es un avión.»\nTú le prometiste a Lucía que contarías las estrellas con ella esta noche.\nFermín barre el pasillo. «Buenos días, buenos días.»\n¿Te quedarías mirando el cielo o correrías a buscar a tu familia?\nEl patio del instituto estaba lleno de chicos mirando hacia arriba. Nadie entendía qué era esa mancha negra en el cielo. Fermín seguía barriendo como si nada, con su delantal gris y su escoba gastada. Marcos decía que era un avión, pero los aviones no se quedan quietos. Lucía te miraba con los ojos grandes y te preguntaba si las estrellas se iban a apagar. Tú le prometiste que contarías las estrellas con ella esa noche, y no podías romper esa promesa. El reloj del instituto marcaba las diez y el cielo seguía oscureciéndose. El agujero negro ya estaba a medio año luz y se acercaba a mil kilómetros por segundo. Tres días. Solo tres días para prepararse. Pero nadie en el instituto parecía entender lo que pasaba, excepto tú.",
+          "Día uno. El agujero negro ya se ve a simple vista.\nRivas entra a clase mirando el móvil. «Buenos días, clase.» No mira el cielo.\nMarcos presume: «Yo ya lo vi ayer.» Dani le pregunta qué es. Marcos: «Un satélite.»\nEl problema nuevo: el cielo se oscurece. Las estrellas brillan de día. Lucía te pregunta si las estrellas se murieron.\nTú le dices que no. Es verdad. Tu nariz no crece.\nFermín barre. «Buenos días, buenos días.»\nEl reloj marca las doce. El agujero negro ya está a medio año luz.\nEl profesor Rivas entró a clase mirando el móvil, como siempre. No levantó la vista ni un segundo. Marcos presumía que ya lo había visto ayer, pero todos sabían que no. Dani le preguntaba qué era, y Marcos respondía que un satélite, pero los satélites no se ven de día. El cielo se oscurecía poco a poco, y las estrellas empezaban a brillar en pleno mediodía. Lucía te llamaba por teléfono y te preguntaba si las estrellas se habían muerto. Tú le decías que no, y era verdad. Tu nariz no crecía porque no mentías. Fermín barre el pasillo con su escoba gastada y decía buenos días, buenos días, como si el mundo no se estuviera acabando. El reloj marcaba las doce. El agujero negro ya estaba a medio año luz y seguía acercándose.",
+          "Día uno. Tarde. El viento cambia.\nRivas sigue con el móvil. «¿Alguien vio el eclipse?» Nadie responde.\nMarcos se ríe: «Es un eclipse raro.» Dani le dice que no es un eclipse. Marcos no escucha.\nEl problema nuevo: la marea sube dos metros. El mar llega al patio del instituto. Fermín barre agua. «Buenos días, buenos días.»\nLucía te manda un mensaje: «¿Vamos a contar estrellas?» Tú respondes: «Sí.» Es verdad.\nEl reloj marca las seis. El agujero negro ya está a un cuarto de año luz.\nLa tarde trajo un viento que nadie había sentido antes. Rivas seguía con el móvil y preguntaba si alguien había visto el eclipse. Nadie respondía porque no era un eclipse. Marcos se reía y decía que era un eclipse raro, pero Dani le explicaba que no. Marcos no escuchaba. La marea subió dos metros y el mar llegó al patio del instituto. Fermín barre el agua con su escoba y decía buenos días, buenos días. Lucía te mandaba un mensaje preguntando si iban a contar estrellas esa noche. Tú respondías que sí, y era verdad. El reloj marcaba las seis. El agujero negro ya estaba a un cuarto de año luz. El viento no paraba.",
+          "Día dos. Mañana. El cielo es negro de día.\nRivas entra a clase. «Buenos días, clase.» Móvil en mano. No mira el cielo.\nMarcos: «El sol se fue de vacaciones.» Dani: «No, Marcos.»\nEl problema nuevo: la gravedad cambia. Los lápices flotan un segundo al caer. Fermín barre y el polvo sube. «Buenos días, buenos días.»\nLucía te llama: «¿Las estrellas siguen ahí?» Tú: «Sí.» Es verdad.\nEl reloj marca las nueve. El agujero negro está a diez millones de kilómetros. El límite.\nLa mañana del día dos amaneció con el cielo negro. Rivas entró a clase con el móvil en la mano y no miró el cielo ni una vez. Marcos decía que el sol se había ido de vacaciones. Dani le decía que no, Marcos. La gravedad cambió. Los lápices flotaban un segundo al caer. Fermín barre el pasillo y el polvo subía en vez de caer. Buenos días, buenos días. Lucía te llamaba y te preguntaba si las estrellas seguían ahí. Tú le decías que sí, y era verdad. El reloj marcaba las nueve. El agujero negro estaba a diez millones de kilómetros. El límite. Si se pasaba de ahí, la Tierra se deformaba.",
+          "Día dos. Mediodía. El límite se toca.\nMarcos presume: «Yo no tengo miedo.» Dani le pregunta si vio las olas. Marcos: «Olas normales.»\nRivas mira el móvil: «¿Hay alerta?» Nadie responde.\nEl problema nuevo: si el agujero negro se pasa de los diez millones, la Tierra se deforma. No hay tiempo de correr.\nLucía te manda una foto del cielo negro. Sonríe. No sabe lo que pasa.\nFermín barre. «Buenos días, buenos días.»\nEl reloj marca las doce. El agujero negro está justo en el límite.\nEl mediodía del día dos fue el momento más tenso. Marcos presumía que no tenía miedo. Dani le preguntaba si había visto las olas. Marcos decía que eran olas normales. Rivas miraba el móvil y preguntaba si había alerta. Nadie respondía. Si el agujero negro se pasaba de los diez millones de kilómetros, la Tierra se deformaba. No había tiempo de correr. Lucía te mandaba una foto del cielo negro y sonreía. No sabía lo que pasaba. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las doce. El agujero negro estaba justo en el límite. Un kilómetro más y todo cambiaba.",
+          "Día dos. Tarde. El agujero negro se detiene.\nMarcos mira el cielo: «¿Y ahora?» Dani: «Se quedó.»\nRivas: «¿Se acabó?» Nadie responde.\nEl problema nuevo: el agujero negro no se va. Se queda ahí. Las noches son eternas. Las estrellas no salen.\nLucía te pregunta: «¿Cuándo contamos estrellas?» Tú no respondes.\nFermín barre. «Buenos días, buenos días.»\nEl reloj marca las seis. El agujero negro sigue ahí.\nLa tarde del día dos trajo algo inesperado. El agujero negro se detuvo. Marcos miraba el cielo y preguntaba qué pasaba ahora. Dani decía que se había quedado. Rivas preguntaba si se había acabado. Nadie respondía. El agujero negro no se iba. Se quedaba ahí. Las noches eran eternas. Las estrellas no salían. Lucía te preguntaba cuándo iban a contar estrellas. Tú no respondías porque no sabías. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las seis. El agujero negro seguía ahí, quieto, como esperando algo.",
+          "Día tres. Mañana. El cielo no cambia.\nMarcos: «Ya me aburrí.» Dani: «A mí también.»\nRivas mira el móvil: «¿Sigue ahí?» Sí. Sigue ahí.\nEl problema nuevo: sin estrellas, Lucía no puede dormir. Te pide que le cuentes una estrella inventada.\nTú le cuentas una estrella amarilla. Es mentira. Pero es para que duerma.\nFermín barre. «Buenos días, buenos días.»\nEl reloj marca las nueve. El agujero negro no se mueve.\nLa mañana del día tres el cielo no cambió. Marcos decía que ya se había aburrido. Dani también. Rivas miraba el móvil y preguntaba si seguía ahí. Sí. Seguía ahí. Sin estrellas, Lucía no podía dormir. Te pedía que le contaras una estrella inventada. Tú le contabas una estrella amarilla. Era mentira, pero era para que durmiera. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las nueve. El agujero negro no se movía. Lucía dormía con la estrella amarilla en la cabeza.",
+          "Día tres. Mediodía. Una estrella cae.\nMarcos mira el cielo: «¡Una estrella fugaz!» Dani: «Eso no es una estrella.»\nRivas mira el móvil. No se entera de nada.\nEl problema nuevo: el agujero negro escupe una estrella. La estrella cae cerca del instituto. Fermín la barre. «Buenos días, buenos días.»\nLucía te llama: «¿Viste la estrella?» Tú: «Sí.» Es verdad.\nEl reloj marca las doce. El agujero negro empieza a moverse.\nEl mediodía del día tres trajo una sorpresa. Una estrella cayó del cielo. Marcos miraba hacia arriba y gritaba que era una estrella fugaz. Dani le decía que eso no era una estrella. Rivas miraba el móvil. No se enteraba de nada. El agujero negro escupía una estrella. La estrella caía cerca del instituto. Fermín la barre con su escoba y decía buenos días, buenos días. Lucía te llamaba y te preguntaba si habías visto la estrella. Tú le decías que sí, y era verdad. El reloj marcaba las doce. El agujero negro empezaba a moverse. Algo cambiaba.",
+          "Día tres. Tarde. El agujero negro se aleja.\nMarcos mira el cielo: «Se va.» Dani: «Sí, se va.»\nRivas mira el móvil: «¿Se fue?» Sí. Se fue.\nEl problema nuevo: el agujero negro se aleja pero la Tierra quedó torcida. El sol sale a la una de la tarde. Las estrellas salen a las seis de la mañana.\nLucía te pregunta: «¿Cuándo contamos estrellas?» Tú: «Esta noche.» Es verdad.\nFermín barre. «Buenos días, buenos días.»\nEl reloj marca las seis. El cielo empieza a cambiar.\nLa tarde del día tres el agujero negro empezó a alejarse. Marcos miraba el cielo y decía que se iba. Dani decía que sí, se iba. Rivas miraba el móvil y preguntaba si se había ido. Sí. Se había ido. Pero la Tierra quedó torcida. El sol salía a la una de la tarde. Las estrellas salían a las seis de la mañana. Lucía te preguntaba cuándo iban a contar estrellas. Tú le decías que esa noche, y era verdad. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las seis. El cielo empezaba a cambiar. Las estrellas volvían.",
+          "Día cuatro. Mañana. El cielo vuelve.\nMarcos mira el cielo: «Volvió el sol.» Dani: «Sí.»\nRivas mira el móvil: «¿Todo normal?» Sí. Todo normal.\nEl problema nuevo: las estrellas salen a las seis de la mañana. Lucía ya está despierta. Te llama: «¿Vamos?»\nTú: «Vamos.» Es verdad.\nFermín barre. «Buenos días, buenos días.»\nEl reloj marca las seis. Las estrellas aparecen.\nLa mañana del día cuatro el cielo volvió. Marcos miraba hacia arriba y decía que había vuelto el sol. Dani decía que sí. Rivas miraba el móvil y preguntaba si todo estaba normal. Sí. Todo normal. Pero las estrellas salían a las seis de la mañana. Lucía ya estaba despierta. Te llamaba y te preguntaba si iban. Tú le decías que sí, y era verdad. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las seis. Las estrellas aparecían en el cielo. El mundo volvía a ser el mundo.",
+          "Día cuatro. Noche. Contar estrellas.\nMarcos ya se fue a dormir. Dani te ayuda a contar. Rivas mira el móvil desde su casa.\nEl problema nuevo: las estrellas no están en su lugar. Las constelaciones cambiaron. Lucía no reconoce ninguna.\nTú le cuentas la estrella amarilla del día tres. Ahora es verdad. La estrella amarilla existe.\nLucía sonríe. «La encontré.»\nFermín barre el patio. «Buenos días, buenos días.»\nEl reloj marca las doce. La noche es larga.\nLa noche del día cuatro fue la noche de contar estrellas. Marcos ya se había ido a dormir. Dani te ayudaba a contar. Rivas miraba el móvil desde su casa. Las estrellas no estaban en su lugar. Las constelaciones habían cambiado. Lucía no reconocía ninguna. Tú le contabas la estrella amarilla del día tres. Ahora era verdad. La estrella amarilla existía. Lucía sonreía y decía que la había encontrado. Fermín barre el patio y decía buenos días, buenos días. El reloj marcaba las doce. La noche era larga, pero las estrellas brillaban más que nunca.",
+          "Día cinco. Mañana. El instituto sigue.\nMarcos mira el cielo: «¿Y ahora qué?» Dani: «Ahora normal.»\nRivas entra a clase. «Buenos días, clase.» Móvil en mano.\nEl problema nuevo: el agujero negro se fue pero dejó una estrella nueva. La estrella amarilla. Nadie sabe de dónde salió.\nLucía te pregunta: «¿Es la estrella que me contaste?» Tú: «Sí.» Es verdad.\nFermín barre. «Buenos días, buenos días.»\nEl reloj marca las nueve. El día empieza.\nLa mañana del día cinco el instituto seguía. Marcos miraba el cielo y preguntaba qué pasaba ahora. Dani decía que ahora era normal. Rivas entraba a clase con el móvil en la mano. El agujero negro se había ido, pero había dejado una estrella nueva. La estrella amarilla. Nadie sabía de dónde había salido. Lucía te preguntaba si era la estrella que le habías contado. Tú le decías que sí, y era verdad. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las nueve. El día empezaba. La estrella amarilla brillaba en el cielo.",
+          "Día cinco. Tarde. El cielo es normal.\nMarcos presume: «Yo sabía que se iba.» Dani le dice que no sabía nada.\nRivas mira el móvil: «¿Todo bien?» Sí. Todo bien.\nEl problema nuevo: el agujero negro se fue pero el cielo quedó un poco más oscuro. Las noches son más largas. Pero las estrellas son más brillantes.\nLucía te manda un mensaje: «Gracias por la estrella.» Tú respondes: «Gracias a ti.»\nFermín barre. «Buenos días, buenos días.»\nEl reloj marca las seis. El día termina.\nLa tarde del día cinco el cielo era normal, pero un poco más oscuro. Marcos presumía que sabía que el agujero negro se iba a ir. Dani le decía que no sabía nada. Rivas miraba el móvil y preguntaba si todo estaba bien. Sí. Todo bien. El agujero negro se había ido, pero el cielo quedó un poco más oscuro. Las noches eran más largas. Pero las estrellas eran más brillantes. Lucía te mandaba un mensaje y te agradecía por la estrella. Tú le respondías que gracias a ella. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las seis. El día terminaba.",
+          "Día seis. Mañana. El instituto sigue.\nMarcos mira el cielo: «¿Y si vuelve?» Dani: «No vuelve.»\nRivas mira el móvil. No se entera de nada.\nEl problema nuevo: el agujero negro se fue pero dejó una estrella nueva en el cielo. La estrella amarilla. Lucía la busca cada noche.\nTú le prometiste que la contarías siempre. Y lo cumples.\nFermín barre. «Buenos días, buenos días.»\nEl reloj marca las nueve. El día empieza.\nLa mañana del día seis el instituto seguía. Marcos miraba el cielo y preguntaba si el agujero negro iba a volver. Dani le decía que no volvía. Rivas miraba el móvil. No se enteraba de nada. El agujero negro se había ido, pero había dejado una estrella nueva en el cielo. La estrella amarilla. Lucía la buscaba cada noche. Tú le habías prometido que la contarías siempre, y lo cumplías. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las nueve. El día empezaba. La estrella amarilla seguía ahí.",
+          "Día seis. Noche. Fermín y la estrella.\nFermín está solo en el patio. Mira el cielo. La estrella amarilla brilla.\nMarcos pasa y pregunta: «¿Qué miras?» Fermín: «La estrella.»\nMarcos: «¿Cuál estrella?» Fermín señala. Marcos no la ve. Fermín sí.\nFermín barre. «Buenos días, buenos días.» Ahora su voz suena distinta. Más nasal.\nEl problema nuevo: Fermín ve la estrella amarilla. Nadie más la ve. Ni Marcos. Ni Rivas. Solo Fermín y Lucía.\nEl reloj marca las doce. La noche sigue.\nLa noche del día seis Fermín estaba solo en el patio. Miraba el cielo. La estrella amarilla brillaba. Marcos pasaba y le preguntaba qué miraba. Fermín le decía que la estrella. Marcos le preguntaba cuál estrella. Fermín señalaba. Marcos no la veía. Fermín sí. Fermín barre el pasillo y decía buenos días, buenos días. Ahora su voz sonaba distinta. Más nasal. Fermín veía la estrella amarilla. Nadie más la veía. Ni Marcos. Ni Rivas. Solo Fermín y Lucía. El reloj marcaba las doce. La noche seguía. La estrella amarilla brillaba para ellos.",
+          "Día siete. Mañana. El final.\nMarcos mira el cielo: «¿Y la estrella amarilla?» Dani: «¿Cuál?»\nRivas mira el móvil. No se entera de nada.\nFermín barre el patio con su voz nasal. «Buenos días, buenos días.»\nLucía te pregunta: «¿La estrella amarilla sigue ahí?» Tú: «Sí.» Es verdad.\nEl reloj marca las nueve. El día empieza.\nFermín mira el cielo. La estrella amarilla brilla. Solo para él.\nLa mañana del día siete era el final. Marcos miraba el cielo y preguntaba por la estrella amarilla. Dani le preguntaba cuál. Rivas miraba el móvil. No se enteraba de nada. Fermín barre el patio con su voz nasal y decía buenos días, buenos días. Lucía te preguntaba si la estrella amarilla seguía ahí. Tú le decías que sí, y era verdad. El reloj marcaba las nueve. El día empezaba. Fermín miraba el cielo. La estrella amarilla brillaba. Solo para él. El agujero negro se había ido, pero había dejado algo. Una estrella. Y una promesa cumplida."
+        ],
+        "closing": "Sígueme para más historias de astronomía.",
+        "scenes": [
+          {
+            "index": 0,
+            "kind": "hook",
+            "text": "Hoy has visto una mancha negra en el cielo desde el patio del instituto. No es una nube. Es un agujero negro y viene hacia nosotros.",
+            "visual": "hook",
+            "label": "",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 1,
+            "kind": "idea",
+            "text": "¿Qué pasaría si un agujero negro pasa cerca de la Tierra? Hoy has visto una mancha negra en el cielo desde el patio del instituto. No es una nube. Es un agujero negro y viene hacia nosotros.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "La mancha negra"
+          },
+          {
+            "index": 2,
+            "kind": "idea",
+            "text": "Las reglas son estas. El agujero negro está a un año luz. Se acerca a mil kilómetros por segundo. Llega en tres días. El mínimo para no ser absorbidos es diez millones de kilómetros.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "La mancha negra"
+          },
+          {
+            "index": 3,
+            "kind": "idea",
+            "text": "Si se pasa de eso, la Tierra se deforma. Si se queda a más de diez millones, solo hay olas gigantes y noches largas. Marcos mira el cielo y dice: «Es un avión.» Tú le prometiste a Lucía que contarías las estrellas con ella esta noche.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "La mancha negra"
+          },
+          {
+            "index": 4,
+            "kind": "idea",
+            "text": "Fermín barre el pasillo. «Buenos días, buenos días.» ¿Te quedarías mirando el cielo o correrías a buscar a tu familia? El patio del instituto estaba lleno de chicos mirando hacia arriba.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "La mancha negra"
+          },
+          {
+            "index": 5,
+            "kind": "idea",
+            "text": "Nadie entendía qué era esa mancha negra en el cielo. Fermín seguía barriendo como si nada, con su delantal gris y su escoba gastada. Marcos decía que era un avión, pero los aviones no se quedan quietos.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "La mancha negra"
+          },
+          {
+            "index": 6,
+            "kind": "idea",
+            "text": "Lucía te miraba con los ojos grandes y te preguntaba si las estrellas se iban a apagar. Tú le prometiste que contarías las estrellas con ella esa noche, y no podías romper esa promesa.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "La mancha negra"
+          },
+          {
+            "index": 7,
+            "kind": "idea",
+            "text": "El reloj del instituto marcaba las diez y el cielo seguía oscureciéndose. El agujero negro ya estaba a medio año luz y se acercaba a mil kilómetros por segundo. Tres días.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "La mancha negra"
+          },
+          {
+            "index": 8,
+            "kind": "idea",
+            "text": "Solo tres días para prepararse. Pero nadie en el instituto parecía entender lo que pasaba, excepto tú.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "La mancha negra"
+          },
+          {
+            "index": 9,
+            "kind": "idea",
+            "text": "Día uno. El agujero negro ya se ve a simple vista. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No mira el cielo. Marcos presume: «Yo ya lo vi ayer.» Dani le pregunta qué es.",
+            "visual": "wave",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día uno: el cielo se oscurece"
+          },
+          {
+            "index": 10,
+            "kind": "idea",
+            "text": "Marcos: «Un satélite.» El problema nuevo: el cielo se oscurece. Las estrellas brillan de día. Lucía te pregunta si las estrellas se murieron. Tú le dices que no. Es verdad.",
+            "visual": "wave",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día uno: el cielo se oscurece"
+          },
+          {
+            "index": 11,
+            "kind": "idea",
+            "text": "Tu nariz no crece. Fermín barre. «Buenos días, buenos días.» El reloj marca las doce. El agujero negro ya está a medio año luz. El profesor Rivas entró a clase mirando el móvil, como siempre.",
+            "visual": "wave",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día uno: el cielo se oscurece"
+          },
+          {
+            "index": 12,
+            "kind": "idea",
+            "text": "No levantó la vista ni un segundo. Marcos presumía que ya lo había visto ayer, pero todos sabían que no. Dani le preguntaba qué era, y Marcos respondía que un satélite, pero los satélites no se ven de día.",
+            "visual": "wave",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día uno: el cielo se oscurece"
+          },
+          {
+            "index": 13,
+            "kind": "idea",
+            "text": "El cielo se oscurecía poco a poco, y las estrellas empezaban a brillar en pleno mediodía. Lucía te llamaba por teléfono y te preguntaba si las estrellas se habían muerto.",
+            "visual": "wave",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día uno: el cielo se oscurece"
+          },
+          {
+            "index": 14,
+            "kind": "idea",
+            "text": "Tú le decías que no, y era verdad. Tu nariz no crecía porque no mentías. Fermín barre el pasillo con su escoba gastada y decía buenos días, buenos días, como si el mundo no se estuviera acabando.",
+            "visual": "wave",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día uno: el cielo se oscurece"
+          },
+          {
+            "index": 15,
+            "kind": "idea",
+            "text": "El reloj marcaba las doce. El agujero negro ya estaba a medio año luz y seguía acercándose.",
+            "visual": "wave",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día uno: el cielo se oscurece"
+          },
+          {
+            "index": 16,
+            "kind": "idea",
+            "text": "Día uno. Tarde. El viento cambia. Rivas sigue con el móvil. «¿Alguien vio el eclipse?» Nadie responde. Marcos se ríe: «Es un eclipse raro.» Dani le dice que no es un eclipse.",
+            "visual": "wave",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día uno: el viento cambia"
+          },
+          {
+            "index": 17,
+            "kind": "idea",
+            "text": "Marcos no escucha. El problema nuevo: la marea sube dos metros. El mar llega al patio del instituto. Fermín barre agua. «Buenos días, buenos días.» Lucía te manda un mensaje: «¿Vamos a contar estrellas?» Tú respondes: «Sí.» Es verdad.",
+            "visual": "wave",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día uno: el viento cambia"
+          },
+          {
+            "index": 18,
+            "kind": "idea",
+            "text": "El reloj marca las seis. El agujero negro ya está a un cuarto de año luz. La tarde trajo un viento que nadie había sentido antes. Rivas seguía con el móvil y preguntaba si alguien había visto el eclipse.",
+            "visual": "wave",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día uno: el viento cambia"
+          },
+          {
+            "index": 19,
+            "kind": "idea",
+            "text": "Nadie respondía porque no era un eclipse. Marcos se reía y decía que era un eclipse raro, pero Dani le explicaba que no. Marcos no escuchaba. La marea subió dos metros y el mar llegó al patio del instituto.",
+            "visual": "wave",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día uno: el viento cambia"
+          },
+          {
+            "index": 20,
+            "kind": "idea",
+            "text": "Fermín barre el agua con su escoba y decía buenos días, buenos días. Lucía te mandaba un mensaje preguntando si iban a contar estrellas esa noche. Tú respondías que sí, y era verdad.",
+            "visual": "wave",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día uno: el viento cambia"
+          },
+          {
+            "index": 21,
+            "kind": "idea",
+            "text": "El reloj marcaba las seis. El agujero negro ya estaba a un cuarto de año luz. El viento no paraba.",
+            "visual": "wave",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día uno: el viento cambia"
+          },
+          {
+            "index": 22,
+            "kind": "idea",
+            "text": "Día dos. Mañana. El cielo es negro de día. Rivas entra a clase. «Buenos días, clase.» Móvil en mano. No mira el cielo. Marcos: «El sol se fue de vacaciones.» Dani: «No, Marcos.» El problema nuevo: la gravedad cambia.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día dos: el límite"
+          },
+          {
+            "index": 23,
+            "kind": "idea",
+            "text": "Los lápices flotan un segundo al caer. Fermín barre y el polvo sube. «Buenos días, buenos días.» Lucía te llama: «¿Las estrellas siguen ahí?» Tú: «Sí.» Es verdad. El reloj marca las nueve.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día dos: el límite"
+          },
+          {
+            "index": 24,
+            "kind": "idea",
+            "text": "El agujero negro está a diez millones de kilómetros. El límite. La mañana del día dos amaneció con el cielo negro. Rivas entró a clase con el móvil en la mano y no miró el cielo ni una vez.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día dos: el límite"
+          },
+          {
+            "index": 25,
+            "kind": "idea",
+            "text": "Marcos decía que el sol se había ido de vacaciones. Dani le decía que no, Marcos. La gravedad cambió. Los lápices flotaban un segundo al caer. Fermín barre el pasillo y el polvo subía en vez de caer.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día dos: el límite"
+          },
+          {
+            "index": 26,
+            "kind": "idea",
+            "text": "Buenos días, buenos días. Lucía te llamaba y te preguntaba si las estrellas seguían ahí. Tú le decías que sí, y era verdad. El reloj marcaba las nueve. El agujero negro estaba a diez millones de kilómetros.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día dos: el límite"
+          },
+          {
+            "index": 27,
+            "kind": "idea",
+            "text": "El límite. Si se pasaba de ahí, la Tierra se deformaba.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día dos: el límite"
+          },
+          {
+            "index": 28,
+            "kind": "idea",
+            "text": "Día dos. Mediodía. El límite se toca. Marcos presume: «Yo no tengo miedo.» Dani le pregunta si vio las olas. Marcos: «Olas normales.» Rivas mira el móvil: «¿Hay alerta?» Nadie responde.",
+            "visual": "scale",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día dos: el límite se toca"
+          },
+          {
+            "index": 29,
+            "kind": "idea",
+            "text": "El problema nuevo: si el agujero negro se pasa de los diez millones, la Tierra se deforma. No hay tiempo de correr. Lucía te manda una foto del cielo negro.",
+            "visual": "scale",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día dos: el límite se toca"
+          },
+          {
+            "index": 30,
+            "kind": "idea",
+            "text": "Sonríe. No sabe lo que pasa. Fermín barre. «Buenos días, buenos días.» El reloj marca las doce. El agujero negro está justo en el límite. El mediodía del día dos fue el momento más tenso.",
+            "visual": "scale",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día dos: el límite se toca"
+          },
+          {
+            "index": 31,
+            "kind": "idea",
+            "text": "Marcos presumía que no tenía miedo. Dani le preguntaba si había visto las olas. Marcos decía que eran olas normales. Rivas miraba el móvil y preguntaba si había alerta. Nadie respondía.",
+            "visual": "scale",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día dos: el límite se toca"
+          },
+          {
+            "index": 32,
+            "kind": "idea",
+            "text": "Si el agujero negro se pasaba de los diez millones de kilómetros, la Tierra se deformaba. No había tiempo de correr. Lucía te mandaba una foto del cielo negro y sonreía.",
+            "visual": "scale",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día dos: el límite se toca"
+          },
+          {
+            "index": 33,
+            "kind": "idea",
+            "text": "No sabía lo que pasaba. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las doce. El agujero negro estaba justo en el límite. Un kilómetro más y todo cambiaba.",
+            "visual": "scale",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día dos: el límite se toca"
+          },
+          {
+            "index": 34,
+            "kind": "idea",
+            "text": "Día dos. Tarde. El agujero negro se detiene. Marcos mira el cielo: «¿Y ahora?» Dani: «Se quedó.» Rivas: «¿Se acabó?» Nadie responde. El problema nuevo: el agujero negro no se va.",
+            "visual": "clock",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día dos: el agujero negro se detiene"
+          },
+          {
+            "index": 35,
+            "kind": "idea",
+            "text": "Se queda ahí. Las noches son eternas. Las estrellas no salen. Lucía te pregunta: «¿Cuándo contamos estrellas?» Tú no respondes. Fermín barre. «Buenos días, buenos días.» El reloj marca las seis.",
+            "visual": "clock",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día dos: el agujero negro se detiene"
+          },
+          {
+            "index": 36,
+            "kind": "idea",
+            "text": "El agujero negro sigue ahí. La tarde del día dos trajo algo inesperado. El agujero negro se detuvo. Marcos miraba el cielo y preguntaba qué pasaba ahora. Dani decía que se había quedado.",
+            "visual": "clock",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día dos: el agujero negro se detiene"
+          },
+          {
+            "index": 37,
+            "kind": "idea",
+            "text": "Rivas preguntaba si se había acabado. Nadie respondía. El agujero negro no se iba. Se quedaba ahí. Las noches eran eternas. Las estrellas no salían. Lucía te preguntaba cuándo iban a contar estrellas.",
+            "visual": "clock",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día dos: el agujero negro se detiene"
+          },
+          {
+            "index": 38,
+            "kind": "idea",
+            "text": "Tú no respondías porque no sabías. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las seis. El agujero negro seguía ahí, quieto, como esperando algo.",
+            "visual": "clock",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día dos: el agujero negro se detiene"
+          },
+          {
+            "index": 39,
+            "kind": "idea",
+            "text": "Día tres. Mañana. El cielo no cambia. Marcos: «Ya me aburrí.» Dani: «A mí también.» Rivas mira el móvil: «¿Sigue ahí?» Sí. Sigue ahí. El problema nuevo: sin estrellas, Lucía no puede dormir.",
+            "visual": "heart",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día tres: una estrella inventada"
+          },
+          {
+            "index": 40,
+            "kind": "idea",
+            "text": "Te pide que le cuentes una estrella inventada. Tú le cuentas una estrella amarilla. Es mentira. Pero es para que duerma. Fermín barre. «Buenos días, buenos días.» El reloj marca las nueve.",
+            "visual": "heart",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día tres: una estrella inventada"
+          },
+          {
+            "index": 41,
+            "kind": "idea",
+            "text": "El agujero negro no se mueve. La mañana del día tres el cielo no cambió. Marcos decía que ya se había aburrido. Dani también. Rivas miraba el móvil y preguntaba si seguía ahí.",
+            "visual": "heart",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día tres: una estrella inventada"
+          },
+          {
+            "index": 42,
+            "kind": "idea",
+            "text": "Sí. Seguía ahí. Sin estrellas, Lucía no podía dormir. Te pedía que le contaras una estrella inventada. Tú le contabas una estrella amarilla. Era mentira, pero era para que durmiera.",
+            "visual": "heart",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día tres: una estrella inventada"
+          },
+          {
+            "index": 43,
+            "kind": "idea",
+            "text": "Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las nueve. El agujero negro no se movía. Lucía dormía con la estrella amarilla en la cabeza.",
+            "visual": "heart",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día tres: una estrella inventada"
+          },
+          {
+            "index": 44,
+            "kind": "idea",
+            "text": "Día tres. Mediodía. Una estrella cae. Marcos mira el cielo: «¡Una estrella fugaz!» Dani: «Eso no es una estrella.» Rivas mira el móvil. No se entera de nada. El problema nuevo: el agujero negro escupe una estrella.",
+            "visual": "float",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día tres: una estrella cae"
+          },
+          {
+            "index": 45,
+            "kind": "idea",
+            "text": "La estrella cae cerca del instituto. Fermín la barre. «Buenos días, buenos días.» Lucía te llama: «¿Viste la estrella?» Tú: «Sí.» Es verdad. El reloj marca las doce. El agujero negro empieza a moverse.",
+            "visual": "float",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día tres: una estrella cae"
+          },
+          {
+            "index": 46,
+            "kind": "idea",
+            "text": "El mediodía del día tres trajo una sorpresa. Una estrella cayó del cielo. Marcos miraba hacia arriba y gritaba que era una estrella fugaz. Dani le decía que eso no era una estrella.",
+            "visual": "float",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día tres: una estrella cae"
+          },
+          {
+            "index": 47,
+            "kind": "idea",
+            "text": "Rivas miraba el móvil. No se enteraba de nada. El agujero negro escupía una estrella. La estrella caía cerca del instituto. Fermín la barre con su escoba y decía buenos días, buenos días.",
+            "visual": "float",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día tres: una estrella cae"
+          },
+          {
+            "index": 48,
+            "kind": "idea",
+            "text": "Lucía te llamaba y te preguntaba si habías visto la estrella. Tú le decías que sí, y era verdad. El reloj marcaba las doce. El agujero negro empezaba a moverse.",
+            "visual": "float",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día tres: una estrella cae"
+          },
+          {
+            "index": 49,
+            "kind": "idea",
+            "text": "Algo cambiaba.",
+            "visual": "float",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día tres: una estrella cae"
+          },
+          {
+            "index": 50,
+            "kind": "idea",
+            "text": "Día tres. Tarde. El agujero negro se aleja. Marcos mira el cielo: «Se va.» Dani: «Sí, se va.» Rivas mira el móvil: «¿Se fue?» Sí. Se fue. El problema nuevo: el agujero negro se aleja pero la Tierra quedó torcida.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día tres: el agujero negro se aleja"
+          },
+          {
+            "index": 51,
+            "kind": "idea",
+            "text": "El sol sale a la una de la tarde. Las estrellas salen a las seis de la mañana. Lucía te pregunta: «¿Cuándo contamos estrellas?» Tú: «Esta noche.» Es verdad. Fermín barre.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día tres: el agujero negro se aleja"
+          },
+          {
+            "index": 52,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las seis. El cielo empieza a cambiar. La tarde del día tres el agujero negro empezó a alejarse. Marcos miraba el cielo y decía que se iba.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día tres: el agujero negro se aleja"
+          },
+          {
+            "index": 53,
+            "kind": "idea",
+            "text": "Dani decía que sí, se iba. Rivas miraba el móvil y preguntaba si se había ido. Sí. Se había ido. Pero la Tierra quedó torcida. El sol salía a la una de la tarde.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día tres: el agujero negro se aleja"
+          },
+          {
+            "index": 54,
+            "kind": "idea",
+            "text": "Las estrellas salían a las seis de la mañana. Lucía te preguntaba cuándo iban a contar estrellas. Tú le decías que esa noche, y era verdad. Fermín barre el pasillo y decía buenos días, buenos días.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día tres: el agujero negro se aleja"
+          },
+          {
+            "index": 55,
+            "kind": "idea",
+            "text": "El reloj marcaba las seis. El cielo empezaba a cambiar. Las estrellas volvían.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día tres: el agujero negro se aleja"
+          },
+          {
+            "index": 56,
+            "kind": "idea",
+            "text": "Día cuatro. Mañana. El cielo vuelve. Marcos mira el cielo: «Volvió el sol.» Dani: «Sí.» Rivas mira el móvil: «¿Todo normal?» Sí. Todo normal. El problema nuevo: las estrellas salen a las seis de la mañana.",
+            "visual": "clock",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cuatro: el cielo vuelve"
+          },
+          {
+            "index": 57,
+            "kind": "idea",
+            "text": "Lucía ya está despierta. Te llama: «¿Vamos?» Tú: «Vamos.» Es verdad. Fermín barre. «Buenos días, buenos días.» El reloj marca las seis. Las estrellas aparecen. La mañana del día cuatro el cielo volvió.",
+            "visual": "clock",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cuatro: el cielo vuelve"
+          },
+          {
+            "index": 58,
+            "kind": "idea",
+            "text": "Marcos miraba hacia arriba y decía que había vuelto el sol. Dani decía que sí. Rivas miraba el móvil y preguntaba si todo estaba normal. Sí. Todo normal. Pero las estrellas salían a las seis de la mañana.",
+            "visual": "clock",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cuatro: el cielo vuelve"
+          },
+          {
+            "index": 59,
+            "kind": "idea",
+            "text": "Lucía ya estaba despierta. Te llamaba y te preguntaba si iban. Tú le decías que sí, y era verdad. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las seis.",
+            "visual": "clock",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cuatro: el cielo vuelve"
+          },
+          {
+            "index": 60,
+            "kind": "idea",
+            "text": "Las estrellas aparecían en el cielo. El mundo volvía a ser el mundo.",
+            "visual": "clock",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cuatro: el cielo vuelve"
+          },
+          {
+            "index": 61,
+            "kind": "idea",
+            "text": "Día cuatro. Noche. Contar estrellas. Marcos ya se fue a dormir. Dani te ayuda a contar. Rivas mira el móvil desde su casa. El problema nuevo: las estrellas no están en su lugar.",
+            "visual": "heart",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cuatro: contar estrellas"
+          },
+          {
+            "index": 62,
+            "kind": "idea",
+            "text": "Las constelaciones cambiaron. Lucía no reconoce ninguna. Tú le cuentas la estrella amarilla del día tres. Ahora es verdad. La estrella amarilla existe. Lucía sonríe. «La encontré.» Fermín barre el patio.",
+            "visual": "heart",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cuatro: contar estrellas"
+          },
+          {
+            "index": 63,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las doce. La noche es larga. La noche del día cuatro fue la noche de contar estrellas. Marcos ya se había ido a dormir.",
+            "visual": "heart",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cuatro: contar estrellas"
+          },
+          {
+            "index": 64,
+            "kind": "idea",
+            "text": "Dani te ayudaba a contar. Rivas miraba el móvil desde su casa. Las estrellas no estaban en su lugar. Las constelaciones habían cambiado. Lucía no reconocía ninguna. Tú le contabas la estrella amarilla del día tres.",
+            "visual": "heart",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cuatro: contar estrellas"
+          },
+          {
+            "index": 65,
+            "kind": "idea",
+            "text": "Ahora era verdad. La estrella amarilla existía. Lucía sonreía y decía que la había encontrado. Fermín barre el patio y decía buenos días, buenos días. El reloj marcaba las doce.",
+            "visual": "heart",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cuatro: contar estrellas"
+          },
+          {
+            "index": 66,
+            "kind": "idea",
+            "text": "La noche era larga, pero las estrellas brillaban más que nunca.",
+            "visual": "heart",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cuatro: contar estrellas"
+          },
+          {
+            "index": 67,
+            "kind": "idea",
+            "text": "Día cinco. Mañana. El instituto sigue. Marcos mira el cielo: «¿Y ahora qué?» Dani: «Ahora normal.» Rivas entra a clase. «Buenos días, clase.» Móvil en mano. El problema nuevo: el agujero negro se fue pero dejó una estrella nueva.",
+            "visual": "satellite",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cinco: la estrella nueva"
+          },
+          {
+            "index": 68,
+            "kind": "idea",
+            "text": "La estrella amarilla. Nadie sabe de dónde salió. Lucía te pregunta: «¿Es la estrella que me contaste?» Tú: «Sí.» Es verdad. Fermín barre. «Buenos días, buenos días.» El reloj marca las nueve.",
+            "visual": "satellite",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cinco: la estrella nueva"
+          },
+          {
+            "index": 69,
+            "kind": "idea",
+            "text": "El día empieza. La mañana del día cinco el instituto seguía. Marcos miraba el cielo y preguntaba qué pasaba ahora. Dani decía que ahora era normal. Rivas entraba a clase con el móvil en la mano.",
+            "visual": "satellite",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cinco: la estrella nueva"
+          },
+          {
+            "index": 70,
+            "kind": "idea",
+            "text": "El agujero negro se había ido, pero había dejado una estrella nueva. La estrella amarilla. Nadie sabía de dónde había salido. Lucía te preguntaba si era la estrella que le habías contado.",
+            "visual": "satellite",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cinco: la estrella nueva"
+          },
+          {
+            "index": 71,
+            "kind": "idea",
+            "text": "Tú le decías que sí, y era verdad. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las nueve. El día empezaba. La estrella amarilla brillaba en el cielo.",
+            "visual": "satellite",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cinco: la estrella nueva"
+          },
+          {
+            "index": 72,
+            "kind": "idea",
+            "text": "Día cinco. Tarde. El cielo es normal. Marcos presume: «Yo sabía que se iba.» Dani le dice que no sabía nada. Rivas mira el móvil: «¿Todo bien?» Sí. Todo bien.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cinco: el cielo más oscuro"
+          },
+          {
+            "index": 73,
+            "kind": "idea",
+            "text": "El problema nuevo: el agujero negro se fue pero el cielo quedó un poco más oscuro. Las noches son más largas. Pero las estrellas son más brillantes. Lucía te manda un mensaje: «Gracias por la estrella.» Tú respondes: «Gracias a ti.» Fermín barre.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cinco: el cielo más oscuro"
+          },
+          {
+            "index": 74,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las seis. El día termina. La tarde del día cinco el cielo era normal, pero un poco más oscuro. Marcos presumía que sabía que el agujero negro se iba a ir.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cinco: el cielo más oscuro"
+          },
+          {
+            "index": 75,
+            "kind": "idea",
+            "text": "Dani le decía que no sabía nada. Rivas miraba el móvil y preguntaba si todo estaba bien. Sí. Todo bien. El agujero negro se había ido, pero el cielo quedó un poco más oscuro.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cinco: el cielo más oscuro"
+          },
+          {
+            "index": 76,
+            "kind": "idea",
+            "text": "Las noches eran más largas. Pero las estrellas eran más brillantes. Lucía te mandaba un mensaje y te agradecía por la estrella. Tú le respondías que gracias a ella. Fermín barre el pasillo y decía buenos días, buenos días.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cinco: el cielo más oscuro"
+          },
+          {
+            "index": 77,
+            "kind": "idea",
+            "text": "El reloj marcaba las seis. El día terminaba.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día cinco: el cielo más oscuro"
+          },
+          {
+            "index": 78,
+            "kind": "idea",
+            "text": "Día seis. Mañana. El instituto sigue. Marcos mira el cielo: «¿Y si vuelve?» Dani: «No vuelve.» Rivas mira el móvil. No se entera de nada. El problema nuevo: el agujero negro se fue pero dejó una estrella nueva en el cielo.",
+            "visual": "clock",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día seis: ¿y si vuelve?"
+          },
+          {
+            "index": 79,
+            "kind": "idea",
+            "text": "La estrella amarilla. Lucía la busca cada noche. Tú le prometiste que la contarías siempre. Y lo cumples. Fermín barre. «Buenos días, buenos días.» El reloj marca las nueve. El día empieza.",
+            "visual": "clock",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día seis: ¿y si vuelve?"
+          },
+          {
+            "index": 80,
+            "kind": "idea",
+            "text": "La mañana del día seis el instituto seguía. Marcos miraba el cielo y preguntaba si el agujero negro iba a volver. Dani le decía que no volvía. Rivas miraba el móvil.",
+            "visual": "clock",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día seis: ¿y si vuelve?"
+          },
+          {
+            "index": 81,
+            "kind": "idea",
+            "text": "No se enteraba de nada. El agujero negro se había ido, pero había dejado una estrella nueva en el cielo. La estrella amarilla. Lucía la buscaba cada noche. Tú le habías prometido que la contarías siempre, y lo cumplías.",
+            "visual": "clock",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día seis: ¿y si vuelve?"
+          },
+          {
+            "index": 82,
+            "kind": "idea",
+            "text": "Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las nueve. El día empezaba. La estrella amarilla seguía ahí.",
+            "visual": "clock",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día seis: ¿y si vuelve?"
+          },
+          {
+            "index": 83,
+            "kind": "idea",
+            "text": "Día seis. Noche. Fermín y la estrella. Fermín está solo en el patio. Mira el cielo. La estrella amarilla brilla. Marcos pasa y pregunta: «¿Qué miras?» Fermín: «La estrella.» Marcos: «¿Cuál estrella?» Fermín señala.",
+            "visual": "heart",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día seis: Fermín ve la estrella"
+          },
+          {
+            "index": 84,
+            "kind": "idea",
+            "text": "Marcos no la ve. Fermín sí. Fermín barre. «Buenos días, buenos días.» Ahora su voz suena distinta. Más nasal. El problema nuevo: Fermín ve la estrella amarilla. Nadie más la ve.",
+            "visual": "heart",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día seis: Fermín ve la estrella"
+          },
+          {
+            "index": 85,
+            "kind": "idea",
+            "text": "Ni Marcos. Ni Rivas. Solo Fermín y Lucía. El reloj marca las doce. La noche sigue. La noche del día seis Fermín estaba solo en el patio. Miraba el cielo.",
+            "visual": "heart",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día seis: Fermín ve la estrella"
+          },
+          {
+            "index": 86,
+            "kind": "idea",
+            "text": "La estrella amarilla brillaba. Marcos pasaba y le preguntaba qué miraba. Fermín le decía que la estrella. Marcos le preguntaba cuál estrella. Fermín señalaba. Marcos no la veía. Fermín sí.",
+            "visual": "heart",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día seis: Fermín ve la estrella"
+          },
+          {
+            "index": 87,
+            "kind": "idea",
+            "text": "Fermín barre el pasillo y decía buenos días, buenos días. Ahora su voz sonaba distinta. Más nasal. Fermín veía la estrella amarilla. Nadie más la veía. Ni Marcos. Ni Rivas.",
+            "visual": "heart",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día seis: Fermín ve la estrella"
+          },
+          {
+            "index": 88,
+            "kind": "idea",
+            "text": "Solo Fermín y Lucía. El reloj marcaba las doce. La noche seguía. La estrella amarilla brillaba para ellos.",
+            "visual": "heart",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día seis: Fermín ve la estrella"
+          },
+          {
+            "index": 89,
+            "kind": "idea",
+            "text": "Día siete. Mañana. El final. Marcos mira el cielo: «¿Y la estrella amarilla?» Dani: «¿Cuál?» Rivas mira el móvil. No se entera de nada. Fermín barre el patio con su voz nasal.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día siete: el final"
+          },
+          {
+            "index": 90,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» Lucía te pregunta: «¿La estrella amarilla sigue ahí?» Tú: «Sí.» Es verdad. El reloj marca las nueve. El día empieza. Fermín mira el cielo. La estrella amarilla brilla.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día siete: el final"
+          },
+          {
+            "index": 91,
+            "kind": "idea",
+            "text": "Solo para él. La mañana del día siete era el final. Marcos miraba el cielo y preguntaba por la estrella amarilla. Dani le preguntaba cuál. Rivas miraba el móvil. No se enteraba de nada.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día siete: el final"
+          },
+          {
+            "index": 92,
+            "kind": "idea",
+            "text": "Fermín barre el patio con su voz nasal y decía buenos días, buenos días. Lucía te preguntaba si la estrella amarilla seguía ahí. Tú le decías que sí, y era verdad.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día siete: el final"
+          },
+          {
+            "index": 93,
+            "kind": "idea",
+            "text": "El reloj marcaba las nueve. El día empezaba. Fermín miraba el cielo. La estrella amarilla brillaba. Solo para él. El agujero negro se había ido, pero había dejado algo. Una estrella.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día siete: el final"
+          },
+          {
+            "index": 94,
+            "kind": "idea",
+            "text": "Y una promesa cumplida.",
+            "visual": "orbit",
+            "label": "Agujero negro cerca de la Tierra",
+            "key": "",
+            "title": "Día siete: el final"
+          },
+          {
+            "index": 95,
+            "kind": "outro",
+            "text": "Sígueme para más historias de astronomía.",
+            "visual": "outro",
+            "label": "",
+            "key": "",
+            "title": ""
+          }
+        ],
+        "full_text": "Hoy has visto una mancha negra en el cielo desde el patio del instituto. No es una nube. Es un agujero negro y viene hacia nosotros. ¿Qué pasaría si un agujero negro pasa cerca de la Tierra? Hoy has visto una mancha negra en el cielo desde el patio del instituto. No es una nube. Es un agujero negro y viene hacia nosotros. Las reglas son estas. El agujero negro está a un año luz. Se acerca a mil kilómetros por segundo. Llega en tres días. El mínimo para no ser absorbidos es diez millones de kilómetros. Si se pasa de eso, la Tierra se deforma. Si se queda a más de diez millones, solo hay olas gigantes y noches largas. Marcos mira el cielo y dice: «Es un avión.» Tú le prometiste a Lucía que contarías las estrellas con ella esta noche. Fermín barre el pasillo. «Buenos días, buenos días.» ¿Te quedarías mirando el cielo o correrías a buscar a tu familia? El patio del instituto estaba lleno de chicos mirando hacia arriba. Nadie entendía qué era esa mancha negra en el cielo. Fermín seguía barriendo como si nada, con su delantal gris y su escoba gastada. Marcos decía que era un avión, pero los aviones no se quedan quietos. Lucía te miraba con los ojos grandes y te preguntaba si las estrellas se iban a apagar. Tú le prometiste que contarías las estrellas con ella esa noche, y no podías romper esa promesa. El reloj del instituto marcaba las diez y el cielo seguía oscureciéndose. El agujero negro ya estaba a medio año luz y se acercaba a mil kilómetros por segundo. Tres días. Solo tres días para prepararse. Pero nadie en el instituto parecía entender lo que pasaba, excepto tú. Día uno. El agujero negro ya se ve a simple vista. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No mira el cielo. Marcos presume: «Yo ya lo vi ayer.» Dani le pregunta qué es. Marcos: «Un satélite.» El problema nuevo: el cielo se oscurece. Las estrellas brillan de día. Lucía te pregunta si las estrellas se murieron. Tú le dices que no. Es verdad. Tu nariz no crece. Fermín barre. «Buenos días, buenos días.» El reloj marca las doce. El agujero negro ya está a medio año luz. El profesor Rivas entró a clase mirando el móvil, como siempre. No levantó la vista ni un segundo. Marcos presumía que ya lo había visto ayer, pero todos sabían que no. Dani le preguntaba qué era, y Marcos respondía que un satélite, pero los satélites no se ven de día. El cielo se oscurecía poco a poco, y las estrellas empezaban a brillar en pleno mediodía. Lucía te llamaba por teléfono y te preguntaba si las estrellas se habían muerto. Tú le decías que no, y era verdad. Tu nariz no crecía porque no mentías. Fermín barre el pasillo con su escoba gastada y decía buenos días, buenos días, como si el mundo no se estuviera acabando. El reloj marcaba las doce. El agujero negro ya estaba a medio año luz y seguía acercándose. Día uno. Tarde. El viento cambia. Rivas sigue con el móvil. «¿Alguien vio el eclipse?» Nadie responde. Marcos se ríe: «Es un eclipse raro.» Dani le dice que no es un eclipse. Marcos no escucha. El problema nuevo: la marea sube dos metros. El mar llega al patio del instituto. Fermín barre agua. «Buenos días, buenos días.» Lucía te manda un mensaje: «¿Vamos a contar estrellas?» Tú respondes: «Sí.» Es verdad. El reloj marca las seis. El agujero negro ya está a un cuarto de año luz. La tarde trajo un viento que nadie había sentido antes. Rivas seguía con el móvil y preguntaba si alguien había visto el eclipse. Nadie respondía porque no era un eclipse. Marcos se reía y decía que era un eclipse raro, pero Dani le explicaba que no. Marcos no escuchaba. La marea subió dos metros y el mar llegó al patio del instituto. Fermín barre el agua con su escoba y decía buenos días, buenos días. Lucía te mandaba un mensaje preguntando si iban a contar estrellas esa noche. Tú respondías que sí, y era verdad. El reloj marcaba las seis. El agujero negro ya estaba a un cuarto de año luz. El viento no paraba. Día dos. Mañana. El cielo es negro de día. Rivas entra a clase. «Buenos días, clase.» Móvil en mano. No mira el cielo. Marcos: «El sol se fue de vacaciones.» Dani: «No, Marcos.» El problema nuevo: la gravedad cambia. Los lápices flotan un segundo al caer. Fermín barre y el polvo sube. «Buenos días, buenos días.» Lucía te llama: «¿Las estrellas siguen ahí?» Tú: «Sí.» Es verdad. El reloj marca las nueve. El agujero negro está a diez millones de kilómetros. El límite. La mañana del día dos amaneció con el cielo negro. Rivas entró a clase con el móvil en la mano y no miró el cielo ni una vez. Marcos decía que el sol se había ido de vacaciones. Dani le decía que no, Marcos. La gravedad cambió. Los lápices flotaban un segundo al caer. Fermín barre el pasillo y el polvo subía en vez de caer. Buenos días, buenos días. Lucía te llamaba y te preguntaba si las estrellas seguían ahí. Tú le decías que sí, y era verdad. El reloj marcaba las nueve. El agujero negro estaba a diez millones de kilómetros. El límite. Si se pasaba de ahí, la Tierra se deformaba. Día dos. Mediodía. El límite se toca. Marcos presume: «Yo no tengo miedo.» Dani le pregunta si vio las olas. Marcos: «Olas normales.» Rivas mira el móvil: «¿Hay alerta?» Nadie responde. El problema nuevo: si el agujero negro se pasa de los diez millones, la Tierra se deforma. No hay tiempo de correr. Lucía te manda una foto del cielo negro. Sonríe. No sabe lo que pasa. Fermín barre. «Buenos días, buenos días.» El reloj marca las doce. El agujero negro está justo en el límite. El mediodía del día dos fue el momento más tenso. Marcos presumía que no tenía miedo. Dani le preguntaba si había visto las olas. Marcos decía que eran olas normales. Rivas miraba el móvil y preguntaba si había alerta. Nadie respondía. Si el agujero negro se pasaba de los diez millones de kilómetros, la Tierra se deformaba. No había tiempo de correr. Lucía te mandaba una foto del cielo negro y sonreía. No sabía lo que pasaba. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las doce. El agujero negro estaba justo en el límite. Un kilómetro más y todo cambiaba. Día dos. Tarde. El agujero negro se detiene. Marcos mira el cielo: «¿Y ahora?» Dani: «Se quedó.» Rivas: «¿Se acabó?» Nadie responde. El problema nuevo: el agujero negro no se va. Se queda ahí. Las noches son eternas. Las estrellas no salen. Lucía te pregunta: «¿Cuándo contamos estrellas?» Tú no respondes. Fermín barre. «Buenos días, buenos días.» El reloj marca las seis. El agujero negro sigue ahí. La tarde del día dos trajo algo inesperado. El agujero negro se detuvo. Marcos miraba el cielo y preguntaba qué pasaba ahora. Dani decía que se había quedado. Rivas preguntaba si se había acabado. Nadie respondía. El agujero negro no se iba. Se quedaba ahí. Las noches eran eternas. Las estrellas no salían. Lucía te preguntaba cuándo iban a contar estrellas. Tú no respondías porque no sabías. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las seis. El agujero negro seguía ahí, quieto, como esperando algo. Día tres. Mañana. El cielo no cambia. Marcos: «Ya me aburrí.» Dani: «A mí también.» Rivas mira el móvil: «¿Sigue ahí?» Sí. Sigue ahí. El problema nuevo: sin estrellas, Lucía no puede dormir. Te pide que le cuentes una estrella inventada. Tú le cuentas una estrella amarilla. Es mentira. Pero es para que duerma. Fermín barre. «Buenos días, buenos días.» El reloj marca las nueve. El agujero negro no se mueve. La mañana del día tres el cielo no cambió. Marcos decía que ya se había aburrido. Dani también. Rivas miraba el móvil y preguntaba si seguía ahí. Sí. Seguía ahí. Sin estrellas, Lucía no podía dormir. Te pedía que le contaras una estrella inventada. Tú le contabas una estrella amarilla. Era mentira, pero era para que durmiera. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las nueve. El agujero negro no se movía. Lucía dormía con la estrella amarilla en la cabeza. Día tres. Mediodía. Una estrella cae. Marcos mira el cielo: «¡Una estrella fugaz!» Dani: «Eso no es una estrella.» Rivas mira el móvil. No se entera de nada. El problema nuevo: el agujero negro escupe una estrella. La estrella cae cerca del instituto. Fermín la barre. «Buenos días, buenos días.» Lucía te llama: «¿Viste la estrella?» Tú: «Sí.» Es verdad. El reloj marca las doce. El agujero negro empieza a moverse. El mediodía del día tres trajo una sorpresa. Una estrella cayó del cielo. Marcos miraba hacia arriba y gritaba que era una estrella fugaz. Dani le decía que eso no era una estrella. Rivas miraba el móvil. No se enteraba de nada. El agujero negro escupía una estrella. La estrella caía cerca del instituto. Fermín la barre con su escoba y decía buenos días, buenos días. Lucía te llamaba y te preguntaba si habías visto la estrella. Tú le decías que sí, y era verdad. El reloj marcaba las doce. El agujero negro empezaba a moverse. Algo cambiaba. Día tres. Tarde. El agujero negro se aleja. Marcos mira el cielo: «Se va.» Dani: «Sí, se va.» Rivas mira el móvil: «¿Se fue?» Sí. Se fue. El problema nuevo: el agujero negro se aleja pero la Tierra quedó torcida. El sol sale a la una de la tarde. Las estrellas salen a las seis de la mañana. Lucía te pregunta: «¿Cuándo contamos estrellas?» Tú: «Esta noche.» Es verdad. Fermín barre. «Buenos días, buenos días.» El reloj marca las seis. El cielo empieza a cambiar. La tarde del día tres el agujero negro empezó a alejarse. Marcos miraba el cielo y decía que se iba. Dani decía que sí, se iba. Rivas miraba el móvil y preguntaba si se había ido. Sí. Se había ido. Pero la Tierra quedó torcida. El sol salía a la una de la tarde. Las estrellas salían a las seis de la mañana. Lucía te preguntaba cuándo iban a contar estrellas. Tú le decías que esa noche, y era verdad. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las seis. El cielo empezaba a cambiar. Las estrellas volvían. Día cuatro. Mañana. El cielo vuelve. Marcos mira el cielo: «Volvió el sol.» Dani: «Sí.» Rivas mira el móvil: «¿Todo normal?» Sí. Todo normal. El problema nuevo: las estrellas salen a las seis de la mañana. Lucía ya está despierta. Te llama: «¿Vamos?» Tú: «Vamos.» Es verdad. Fermín barre. «Buenos días, buenos días.» El reloj marca las seis. Las estrellas aparecen. La mañana del día cuatro el cielo volvió. Marcos miraba hacia arriba y decía que había vuelto el sol. Dani decía que sí. Rivas miraba el móvil y preguntaba si todo estaba normal. Sí. Todo normal. Pero las estrellas salían a las seis de la mañana. Lucía ya estaba despierta. Te llamaba y te preguntaba si iban. Tú le decías que sí, y era verdad. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las seis. Las estrellas aparecían en el cielo. El mundo volvía a ser el mundo. Día cuatro. Noche. Contar estrellas. Marcos ya se fue a dormir. Dani te ayuda a contar. Rivas mira el móvil desde su casa. El problema nuevo: las estrellas no están en su lugar. Las constelaciones cambiaron. Lucía no reconoce ninguna. Tú le cuentas la estrella amarilla del día tres. Ahora es verdad. La estrella amarilla existe. Lucía sonríe. «La encontré.» Fermín barre el patio. «Buenos días, buenos días.» El reloj marca las doce. La noche es larga. La noche del día cuatro fue la noche de contar estrellas. Marcos ya se había ido a dormir. Dani te ayudaba a contar. Rivas miraba el móvil desde su casa. Las estrellas no estaban en su lugar. Las constelaciones habían cambiado. Lucía no reconocía ninguna. Tú le contabas la estrella amarilla del día tres. Ahora era verdad. La estrella amarilla existía. Lucía sonreía y decía que la había encontrado. Fermín barre el patio y decía buenos días, buenos días. El reloj marcaba las doce. La noche era larga, pero las estrellas brillaban más que nunca. Día cinco. Mañana. El instituto sigue. Marcos mira el cielo: «¿Y ahora qué?» Dani: «Ahora normal.» Rivas entra a clase. «Buenos días, clase.» Móvil en mano. El problema nuevo: el agujero negro se fue pero dejó una estrella nueva. La estrella amarilla. Nadie sabe de dónde salió. Lucía te pregunta: «¿Es la estrella que me contaste?» Tú: «Sí.» Es verdad. Fermín barre. «Buenos días, buenos días.» El reloj marca las nueve. El día empieza. La mañana del día cinco el instituto seguía. Marcos miraba el cielo y preguntaba qué pasaba ahora. Dani decía que ahora era normal. Rivas entraba a clase con el móvil en la mano. El agujero negro se había ido, pero había dejado una estrella nueva. La estrella amarilla. Nadie sabía de dónde había salido. Lucía te preguntaba si era la estrella que le habías contado. Tú le decías que sí, y era verdad. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las nueve. El día empezaba. La estrella amarilla brillaba en el cielo. Día cinco. Tarde. El cielo es normal. Marcos presume: «Yo sabía que se iba.» Dani le dice que no sabía nada. Rivas mira el móvil: «¿Todo bien?» Sí. Todo bien. El problema nuevo: el agujero negro se fue pero el cielo quedó un poco más oscuro. Las noches son más largas. Pero las estrellas son más brillantes. Lucía te manda un mensaje: «Gracias por la estrella.» Tú respondes: «Gracias a ti.» Fermín barre. «Buenos días, buenos días.» El reloj marca las seis. El día termina. La tarde del día cinco el cielo era normal, pero un poco más oscuro. Marcos presumía que sabía que el agujero negro se iba a ir. Dani le decía que no sabía nada. Rivas miraba el móvil y preguntaba si todo estaba bien. Sí. Todo bien. El agujero negro se había ido, pero el cielo quedó un poco más oscuro. Las noches eran más largas. Pero las estrellas eran más brillantes. Lucía te mandaba un mensaje y te agradecía por la estrella. Tú le respondías que gracias a ella. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las seis. El día terminaba. Día seis. Mañana. El instituto sigue. Marcos mira el cielo: «¿Y si vuelve?» Dani: «No vuelve.» Rivas mira el móvil. No se entera de nada. El problema nuevo: el agujero negro se fue pero dejó una estrella nueva en el cielo. La estrella amarilla. Lucía la busca cada noche. Tú le prometiste que la contarías siempre. Y lo cumples. Fermín barre. «Buenos días, buenos días.» El reloj marca las nueve. El día empieza. La mañana del día seis el instituto seguía. Marcos miraba el cielo y preguntaba si el agujero negro iba a volver. Dani le decía que no volvía. Rivas miraba el móvil. No se enteraba de nada. El agujero negro se había ido, pero había dejado una estrella nueva en el cielo. La estrella amarilla. Lucía la buscaba cada noche. Tú le habías prometido que la contarías siempre, y lo cumplías. Fermín barre el pasillo y decía buenos días, buenos días. El reloj marcaba las nueve. El día empezaba. La estrella amarilla seguía ahí. Día seis. Noche. Fermín y la estrella. Fermín está solo en el patio. Mira el cielo. La estrella amarilla brilla. Marcos pasa y pregunta: «¿Qué miras?» Fermín: «La estrella.» Marcos: «¿Cuál estrella?» Fermín señala. Marcos no la ve. Fermín sí. Fermín barre. «Buenos días, buenos días.» Ahora su voz suena distinta. Más nasal. El problema nuevo: Fermín ve la estrella amarilla. Nadie más la ve. Ni Marcos. Ni Rivas. Solo Fermín y Lucía. El reloj marca las doce. La noche sigue. La noche del día seis Fermín estaba solo en el patio. Miraba el cielo. La estrella amarilla brillaba. Marcos pasaba y le preguntaba qué miraba. Fermín le decía que la estrella. Marcos le preguntaba cuál estrella. Fermín señalaba. Marcos no la veía. Fermín sí. Fermín barre el pasillo y decía buenos días, buenos días. Ahora su voz sonaba distinta. Más nasal. Fermín veía la estrella amarilla. Nadie más la veía. Ni Marcos. Ni Rivas. Solo Fermín y Lucía. El reloj marcaba las doce. La noche seguía. La estrella amarilla brillaba para ellos. Día siete. Mañana. El final. Marcos mira el cielo: «¿Y la estrella amarilla?» Dani: «¿Cuál?» Rivas mira el móvil. No se entera de nada. Fermín barre el patio con su voz nasal. «Buenos días, buenos días.» Lucía te pregunta: «¿La estrella amarilla sigue ahí?» Tú: «Sí.» Es verdad. El reloj marca las nueve. El día empieza. Fermín mira el cielo. La estrella amarilla brilla. Solo para él. La mañana del día siete era el final. Marcos miraba el cielo y preguntaba por la estrella amarilla. Dani le preguntaba cuál. Rivas miraba el móvil. No se enteraba de nada. Fermín barre el patio con su voz nasal y decía buenos días, buenos días. Lucía te preguntaba si la estrella amarilla seguía ahí. Tú le decías que sí, y era verdad. El reloj marcaba las nueve. El día empezaba. Fermín miraba el cielo. La estrella amarilla brillaba. Solo para él. El agujero negro se había ido, pero había dejado algo. Una estrella. Y una promesa cumplida. Sígueme para más historias de astronomía.",
+        "word_count": 2981,
+        "created_at": "2026-12-22T23:14:01+00:00",
+        "generator": "historia-larga-banco-local",
+        "topic_source": "banco-historias-largas",
+        "notes": "Historia larga de un solo tema: Agujero negro cerca de la Tierra (16 capítulos)."
+      },
+      "generator": "historia-larga-banco-local",
+      "tts": null,
+      "music_license": null,
+      "subtitles_path": null,
+      "verification": null,
+      "errors": [
+        "PipelineError: La historia dura 24.40 min y supera el máximo de 20 min. Acorta los capítulos en shorts/data/long_stories.json o sube SHORTS_LONG_MAX_DURATION."
+      ],
+      "app_version": "1.0.0",
+      "story": {
+        "id": "agujero-negro-cerca-tierra",
+        "chapters": 16
+      }
+    },
+    {
       "run_id": "2026-12-22_la-luna-desaparece",
       "created_at": "2026-12-22T16:18:52+00:00",
       "updated_at": "2026-12-22T16:21:13+00:00",
