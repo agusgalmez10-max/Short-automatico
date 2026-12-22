@@ -133,6 +133,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin
+          git rebase "origin/${GITHUB_REF_NAME}" || { git rebase --abort; echo "rebase falló, se omite la persistencia."; exit 0; }
           git add -A state/
           if git diff --cached --quiet; then
             echo "state/ no tiene cambios que guardar."
