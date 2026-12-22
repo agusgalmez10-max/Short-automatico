@@ -2,12 +2,14 @@ name: Videos automaticos (generar y publicar)
 
 # Horas configurables: edita los cron (UTC) o programa desde la pestana Actions con "Run workflow".
 # Por defecto (hora de Argentina, UTC-3), todos los dias:
+#   01:00 -> 04:00 UTC -> video largo (14-20 min, una historia completa de un solo tema)
 #   13:00 -> 16:00 UTC -> Short (20-40 s)
 #   17:00 -> 20:00 UTC -> video largo (14-20 min, una historia completa de un solo tema)
 #   20:00 -> 23:00 UTC -> Short (20-40 s)
-# Todos usan a Nico en 3D animado (clips de assets/nico) y la misma voz. El cron de las 20:00 UTC genera el video largo.
+# Todos usan a Nico en 3D animado (clips de assets/nico) y la misma voz. Los cron de las 04:00 y 20:00 UTC generan el video largo.
 on:
   schedule:
+    - cron: "0 4 * * *"
     - cron: "0 16 * * *"
     - cron: "0 20 * * *"
     - cron: "0 23 * * *"
@@ -100,9 +102,9 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
           INPUT_FORMAT: ${{ inputs.format }}
         run: |
-          # 13:00 y 20:00 (hora de Argentina) = Short; 17:00 = video largo.
+          # 13:00 y 20:00 (hora de Argentina) = Short; 17:00 y 01:00 = video largo.
           FORMAT="short"
-          if [ "$EVENT_NAME" = "schedule" ] && [ "$SCHEDULE" = "0 20 * * *" ]; then
+          if [ "$EVENT_NAME" = "schedule" ] && { [ "$SCHEDULE" = "0 20 * * *" ] || [ "$SCHEDULE" = "0 4 * * *" ]; }; then
             FORMAT="long"
           elif [ "$EVENT_NAME" != "schedule" ] && [ "$INPUT_FORMAT" = "long" ]; then
             FORMAT="long"
