@@ -2,6 +2,140 @@
   "version": 1,
   "entries": [
     {
+      "run_id": "2026-12-22_por-que-el-hielo-flota",
+      "created_at": "2026-12-22T01:15:06+00:00",
+      "updated_at": "2026-12-22T01:15:43+00:00",
+      "finished_at": "2026-12-22T01:15:40+00:00",
+      "status": "success",
+      "mode": "auto",
+      "topic_id": "por-que-el-hielo-flota",
+      "topic": "Por qué el hielo flota",
+      "category": "ciencia",
+      "title": "Por qué el hielo flota en el agua y no se hunde",
+      "video_path": "output/2026-12-22_por-que-el-hielo-flota/2026-12-22_por-que-el-hielo-flota.mp4",
+      "run_dir": "output/2026-12-22_por-que-el-hielo-flota",
+      "duration_seconds": 26.867,
+      "script": {
+        "topic_id": "por-que-el-hielo-flota",
+        "topic": "Por qué el hielo flota",
+        "category": "ciencia",
+        "title": "Por qué el hielo flota en el agua y no se hunde",
+        "hook": "¡Mi hielo flota en el agua y es una excepción de la naturaleza!",
+        "ideas": [
+          "Cuando el agua se congela, sus moléculas se ordenan y ocupan más espacio.",
+          "Por eso el hielo es menos denso que el agua líquida.",
+          "Por eso el hielo flota y los lagos no se congelan del todo."
+        ],
+        "closing": "El hielo flota porque es menos denso. Sígueme para más curiosidades.",
+        "scenes": [
+          {
+            "index": 0,
+            "kind": "hook",
+            "text": "¡Mi hielo flota en el agua y es una excepción de la naturaleza!",
+            "visual": "hook",
+            "label": "",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 1,
+            "kind": "idea",
+            "text": "Cuando el agua se congela, sus moléculas se ordenan y ocupan más espacio.",
+            "visual": "screen",
+            "label": "Moléculas se ordenan",
+            "key": "Cristal",
+            "title": ""
+          },
+          {
+            "index": 2,
+            "kind": "idea",
+            "text": "Por eso el hielo es menos denso que el agua líquida.",
+            "visual": "chip",
+            "label": "Menos denso",
+            "key": "Densidad",
+            "title": ""
+          },
+          {
+            "index": 3,
+            "kind": "idea",
+            "text": "Por eso el hielo flota y los lagos no se congelan del todo.",
+            "visual": "heart",
+            "label": "Flota",
+            "key": "Protección",
+            "title": ""
+          },
+          {
+            "index": 4,
+            "kind": "outro",
+            "text": "El hielo flota porque es menos denso. Sígueme para más curiosidades.",
+            "visual": "outro",
+            "label": "",
+            "key": "",
+            "title": ""
+          }
+        ],
+        "full_text": "¡Mi hielo flota en el agua y es una excepción de la naturaleza! Cuando el agua se congela, sus moléculas se ordenan y ocupan más espacio. Por eso el hielo es menos denso que el agua líquida. Por eso el hielo flota y los lagos no se congelan del todo. El hielo flota porque es menos denso. Sígueme para más curiosidades.",
+        "word_count": 61,
+        "created_at": "2026-12-22T01:15:06+00:00",
+        "generator": "local-plantillas",
+        "topic_source": "banco-local",
+        "notes": ""
+      },
+      "generator": "local-plantillas",
+      "tts": {
+        "engine": "edge-tts",
+        "model": "edge-tts",
+        "voice": "es-AR-TomasNeural",
+        "language": "es-419 (es-MX)",
+        "license": "Voz neuronal de Microsoft Edge via edge-tts (gratuita, en línea)",
+        "fallback": "es_MX-ald-medium"
+      },
+      "music_license": {
+        "license": "CC0-1.0",
+        "title": "Fondo cósmico sintetizado",
+        "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros."
+      },
+      "subtitles_path": "output/2026-12-22_por-que-el-hielo-flota/subtitles.srt",
+      "verification": {
+        "duration_seconds": 26.867,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "video_codec": "h264",
+        "pix_fmt": "yuv420p",
+        "video_profile": "High",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_duration_seconds": 26.866,
+        "has_audio": true,
+        "size_bytes": 4033830,
+        "bit_rate": 1201140,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "audio_mean_volume_db": -20.3
+      },
+      "errors": [],
+      "app_version": "1.0.0",
+      "youtube": {
+        "status": "failed",
+        "video_id": null,
+        "url": null,
+        "title": "Por qué el hielo flota en el agua y no se hunde #Shorts",
+        "visibility": "public",
+        "privacy_status": "public",
+        "publish_at": null,
+        "state": null,
+        "sha256": "8030f198dd9d725cab9ec2a7b92cac66d1f070de729e8080a426350fe6ecc274",
+        "duplicate": false,
+        "matched_by": null,
+        "attempts": null,
+        "verification": {},
+        "error": "YouTubeApiError: videos.insert (inicio de la subida) falló (HTTP 400): The user has exceeded the number of videos they may upload. Se alcanzó el límite diario de subidas del canal. [códigos: uploadLimitExceeded]",
+        "error_type": "YouTubeApiError",
+        "updated_at": "2026-12-22T01:15:43+00:00"
+      }
+    },
+    {
       "run_id": "2026-12-22_por-que-sonamos",
       "created_at": "2026-12-22T01:13:28+00:00",
       "updated_at": "2026-12-22T01:14:13+00:00",

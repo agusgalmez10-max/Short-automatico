@@ -9,7 +9,8 @@
     "por-que-cielo-azul",
     "por-que-bostezamos",
     "por-que-el-espacio-es-negro",
-    "por-que-sonamos"
+    "por-que-sonamos",
+    "por-que-el-hielo-flota"
   ],
   "history": {
     "jefe-no-sabia-quien-era": {
@@ -210,6 +211,11 @@
     "por-que-sonamos": {
       "uses": 1,
       "last_used": "2026-12-22T01:14:13+00:00",
+      "cycle": 5
+    },
+    "por-que-el-hielo-flota": {
+      "uses": 1,
+      "last_used": "2026-12-22T01:15:40+00:00",
       "cycle": 5
     }
   }
