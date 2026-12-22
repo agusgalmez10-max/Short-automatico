@@ -61,7 +61,7 @@ TAGS_BY_CATEGORY: dict[str, list[str]] = {
     "suspenso": ["suspenso", "historia", "sobrevivir", "apocalipsis"],
     "aventura": ["aventura", "historia", "supervivencia", "isla"],
     "ciencia-ficcion": ["ciencia ficcion", "historia", "alienigenas", "invasión"],
-    "ciencia": ["curiosidades", "ciencia", "cuerpo humano", "historia de vida"],
+    "ciencia": ["curiosidades", "ciencia", "astronomía", "qué pasaría si", "cuerpo humano", "historia de vida"],
     "personalizado": ["historia", "relato", "historias en español"],
 }
 
@@ -232,6 +232,11 @@ def build_publish_metadata(
             description_parts.append("")
             description_parts.append(f"Vídeo completo: {url}")
             description_parts.append("¡MIRÁ EL VÍDEO COMPLETO EN NUESTRO CANAL!")
+    description_parts.append("")
+    if shorts:
+        description_parts.append("Suscribite al canal para más curiosidades de ciencia y astronomía.")
+    else:
+        description_parts.append("Suscribite al canal para más videos de ciencia y astronomía.")
     description_parts.append("")
     description_parts.append(" ".join(hashtags))
     description = "\n".join(description_parts).strip()[:YOUTUBE_DESCRIPTION_MAX]
