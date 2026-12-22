@@ -567,6 +567,7 @@ def make_long_video(settings: Settings, *, logger: logging.Logger | None = None)
             make_thumbnail(
                 settings, title=story.subject, subtitle=script.title,
                 out_path=run_dir / thumb_name,
+                seed=run_id, topic_id=story.id,
             )
             log.info("Miniatura lista: %s.", thumb_name)
         except Exception as exc:  # la miniatura es opcional: no frena la publicación

@@ -8,6 +8,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
+import hashlib
 import numpy as np
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 
@@ -72,6 +73,49 @@ def default_art_path(settings: Any) -> Path | None:
     return sheet if sheet.is_file() else None
 
 
+def _thumbnail_art_pool(settings: Any, topic_id: str | None = None) -> list[Path]:
+    """Imágenes 3D candidatas para la miniatura (solo imágenes, nunca clips de video).
+
+    Prioriza las imágenes propias de la historia; si no hay, usa el set genérico
+    completo (gancho, ideas, cierre) y la hoja del personaje. Solo archivos .png.
+    """
+    pool: list[Path] = []
+    if topic_id:
+        folder = alex.topic_dir(settings, topic_id)
+        if folder.is_dir():
+            pool.extend(sorted(folder.glob("*.png")))
+    if not pool:
+        folder = alex.generic_dir(settings)
+        if folder.is_dir():
+            pool.extend(sorted(folder.glob("*.png")))
+        sheet = alex.character_sheet(settings)
+        if sheet.is_file() and sheet not in pool:
+            pool.append(sheet)
+    # Deduplicar conservando el orden.
+    unique: list[Path] = []
+    seen: set[str] = set()
+    for path in pool:
+        key = str(path.resolve()) if path.exists() else str(path)
+        if key in seen:
+            continue
+        seen.add(key)
+        unique.append(path)
+    return unique
+
+
+def _pick_thumbnail_art(settings: Any, seed: Any = None, topic_id: str | None = None) -> Path | None:
+    """Elige una imagen 3D distinta por video a partir de la semilla (nunca un frame de clip)."""
+    pool = _thumbnail_art_pool(settings, topic_id)
+    if not pool:
+        return None
+    key = str(seed if seed is not None else (topic_id or ""))
+    if not key.strip():
+        key = "Mundo Stickman"
+    idx = int(hashlib.md5(key.encode("utf-8")).hexdigest(), 16) % len(pool)
+    candidate = pool[idx]
+    return candidate if candidate.is_file() else None
+
+
 def _left_gradient(width: int, height: int) -> Image.Image:
     """Máscara alfa: opaca a la izquierda (detrás del texto) y transparente hacia la derecha."""
     xs = np.linspace(0.0, 1.0, width, dtype=np.float32)
@@ -90,6 +134,8 @@ def make_thumbnail(
     out_path: Path | str | None = None,
     brand: str | None = None,
     variant: int | None = None,
+    seed: Any = None,
+    topic_id: str | None = None,
 ) -> Path:
     """Crea la miniatura 1280x720 (JPG) y la guarda en out_path. Devuelve la ruta."""
     out = Path(out_path) if out_path else Path(settings.output_dir) / THUMB_NAME
@@ -99,11 +145,19 @@ def make_thumbnail(
 
     title_text = str(title or "").strip().upper() or "HISTORIAS INCREÍBLES"
     if variant is None:
-        brand_fill, title_fill, subtitle_fill, tint = _palette_for(title_text)
+        palette_seed = f"{seed if seed is not None else ''}|{topic_id or ''}|{title_text}"
+        brand_fill, title_fill, subtitle_fill, tint = _palette_for(palette_seed)
     else:
         brand_fill, title_fill, subtitle_fill, tint = PALETTES[variant % len(PALETTES)]
 
-    source: Path | None = Path(art_path) if art_path else default_art_path(settings)
+    if art_path is not None:
+        source = Path(art_path)
+    elif seed is not None or topic_id is not None:
+        source = _pick_thumbnail_art(settings, seed=seed, topic_id=topic_id)
+        if source is None or not source.is_file():
+            source = default_art_path(settings)
+    else:
+        source = default_art_path(settings)
     if source is not None and not source.is_file():
         source = None
 
