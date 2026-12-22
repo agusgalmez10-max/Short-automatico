@@ -8,7 +8,8 @@
     "la-receta-de-mi-abuela",
     "por-que-cielo-azul",
     "por-que-bostezamos",
-    "por-que-el-espacio-es-negro"
+    "por-que-el-espacio-es-negro",
+    "por-que-sonamos"
   ],
   "history": {
     "jefe-no-sabia-quien-era": {
@@ -204,6 +205,11 @@
     "por-que-el-espacio-es-negro": {
       "uses": 1,
       "last_used": "2026-12-22T01:03:34+00:00",
+      "cycle": 5
+    },
+    "por-que-sonamos": {
+      "uses": 1,
+      "last_used": "2026-12-22T01:14:13+00:00",
       "cycle": 5
     }
   }

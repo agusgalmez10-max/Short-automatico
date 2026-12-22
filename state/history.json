@@ -2,6 +2,140 @@
   "version": 1,
   "entries": [
     {
+      "run_id": "2026-12-22_por-que-sonamos",
+      "created_at": "2026-12-22T01:13:28+00:00",
+      "updated_at": "2026-12-22T01:14:13+00:00",
+      "finished_at": "2026-12-22T01:14:13+00:00",
+      "status": "success",
+      "mode": "auto",
+      "topic_id": "por-que-sonamos",
+      "topic": "Por qué soñamos",
+      "category": "ciencia",
+      "title": "Por qué soñamos cada noche y qué intenta decirte tu cerebro",
+      "video_path": "output/2026-12-22_por-que-sonamos/2026-12-22_por-que-sonamos.mp4",
+      "run_dir": "output/2026-12-22_por-que-sonamos",
+      "duration_seconds": 32.833,
+      "script": {
+        "topic_id": "por-que-sonamos",
+        "topic": "Por qué soñamos",
+        "category": "ciencia",
+        "title": "Por qué soñamos cada noche y qué intenta decirte tu cerebro",
+        "hook": "¡Mi cerebro me envía películas cada noche y la ciencia recién empieza a entender por qué!",
+        "ideas": [
+          "Soñar ayuda a ordenar los recuerdos del día y a guardar lo importante en la memoria.",
+          "Durante el sueño, el cerebro borra lo que no necesitas y refuerza lo que sí sirve.",
+          "Por eso los sueños a veces son raros: mezclan personas, lugares y miedos sin filtro."
+        ],
+        "closing": "Tu cerebro trabaja toda la noche para que despiertes mejor. Sígueme para más curiosidades.",
+        "scenes": [
+          {
+            "index": 0,
+            "kind": "hook",
+            "text": "¡Mi cerebro me envía películas cada noche y la ciencia recién empieza a entender por qué!",
+            "visual": "hook",
+            "label": "",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 1,
+            "kind": "idea",
+            "text": "Soñar ayuda a ordenar los recuerdos del día y a guardar lo importante en la memoria.",
+            "visual": "screen",
+            "label": "Ordenar recuerdos",
+            "key": "Memoria",
+            "title": ""
+          },
+          {
+            "index": 2,
+            "kind": "idea",
+            "text": "Durante el sueño, el cerebro borra lo que no necesitas y refuerza lo que sí sirve.",
+            "visual": "chip",
+            "label": "Borrar y guardar",
+            "key": "Limpieza",
+            "title": ""
+          },
+          {
+            "index": 3,
+            "kind": "idea",
+            "text": "Por eso los sueños a veces son raros: mezclan personas, lugares y miedos sin filtro.",
+            "visual": "heart",
+            "label": "Sueños raros",
+            "key": "Sin filtro",
+            "title": ""
+          },
+          {
+            "index": 4,
+            "kind": "outro",
+            "text": "Tu cerebro trabaja toda la noche para que despiertes mejor. Sígueme para más curiosidades.",
+            "visual": "outro",
+            "label": "",
+            "key": "",
+            "title": ""
+          }
+        ],
+        "full_text": "¡Mi cerebro me envía películas cada noche y la ciencia recién empieza a entender por qué! Soñar ayuda a ordenar los recuerdos del día y a guardar lo importante en la memoria. Durante el sueño, el cerebro borra lo que no necesitas y refuerza lo que sí sirve. Por eso los sueños a veces son raros: mezclan personas, lugares y miedos sin filtro. Tu cerebro trabaja toda la noche para que despiertes mejor. Sígueme para más curiosidades.",
+        "word_count": 77,
+        "created_at": "2026-12-22T01:13:28+00:00",
+        "generator": "local-plantillas",
+        "topic_source": "banco-local",
+        "notes": ""
+      },
+      "generator": "local-plantillas",
+      "tts": {
+        "engine": "edge-tts",
+        "model": "edge-tts",
+        "voice": "es-AR-TomasNeural",
+        "language": "es-419 (es-MX)",
+        "license": "Voz neuronal de Microsoft Edge via edge-tts (gratuita, en línea)",
+        "fallback": "es_MX-ald-medium"
+      },
+      "music_license": {
+        "license": "CC0-1.0",
+        "title": "Fondo cósmico sintetizado",
+        "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros."
+      },
+      "subtitles_path": "output/2026-12-22_por-que-sonamos/subtitles.srt",
+      "verification": {
+        "duration_seconds": 32.833,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "video_codec": "h264",
+        "pix_fmt": "yuv420p",
+        "video_profile": "High",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_duration_seconds": 32.833,
+        "has_audio": true,
+        "size_bytes": 4771864,
+        "bit_rate": 1162687,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "audio_mean_volume_db": -20.9
+      },
+      "errors": [],
+      "app_version": "1.0.0",
+      "youtube": {
+        "status": "failed",
+        "video_id": null,
+        "url": null,
+        "title": "Por qué soñamos cada noche y qué intenta decirte tu cerebro #Shorts",
+        "visibility": "public",
+        "privacy_status": "public",
+        "publish_at": null,
+        "state": null,
+        "sha256": "6a717339d49981845005b97935d77cbd6c5bb57fe538a61a55ab66f97030d54e",
+        "duplicate": false,
+        "matched_by": null,
+        "attempts": null,
+        "verification": {},
+        "error": "YouTubeApiError: videos.insert (inicio de la subida) falló (HTTP 400): The user has exceeded the number of videos they may upload. Se alcanzó el límite diario de subidas del canal. [códigos: uploadLimitExceeded]",
+        "error_type": "YouTubeApiError",
+        "updated_at": "2026-12-22T01:14:13+00:00"
+      }
+    },
+    {
       "run_id": "2026-12-22_por-que-bostezamos",
       "created_at": "2026-12-22T01:01:32+00:00",
       "updated_at": "2026-12-22T01:02:25+00:00",
