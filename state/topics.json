@@ -6,7 +6,8 @@
     "mi-mejor-amigo-y-su-bici",
     "mi-amigo-de-la-infancia",
     "la-receta-de-mi-abuela",
-    "por-que-cielo-azul"
+    "por-que-cielo-azul",
+    "por-que-bostezamos"
   ],
   "history": {
     "jefe-no-sabia-quien-era": {
@@ -192,6 +193,11 @@
     "por-que-cielo-azul": {
       "uses": 1,
       "last_used": "2026-12-22T00:59:43+00:00",
+      "cycle": 5
+    },
+    "por-que-bostezamos": {
+      "uses": 1,
+      "last_used": "2026-12-22T01:02:17+00:00",
       "cycle": 5
     }
   }
