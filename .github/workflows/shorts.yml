@@ -91,6 +91,13 @@ jobs:
       - name: Diagnostico del entorno
         run: python -m shorts doctor
 
+      - name: Generar clips animados faltantes (PixVerse)
+        if: ${{ env.PIXVERSE_API_KEY != '' }}
+        continue-on-error: true
+        run: |
+          echo "Generando clips animados que falten (PixVerse)..."
+          python -m shorts clips --all || true
+
       - name: Generar video largo + Short avance (sin publicar)
         env:
           EVENT_NAME: ${{ github.event_name }}
@@ -119,12 +126,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A state/
+          git add -A state/ assets/
           if git diff --cached --quiet; then
-            echo "state/ no tiene cambios que guardar."
+            echo "state/ y assets/ no tienen cambios que guardar."
             exit 0
           fi
-          git commit -m "chore: actualizar estado del canal [skip ci]" || { echo "commit falló, se omite la persistencia."; exit 0; }
+          git commit -m "chore: actualizar estado y clips del canal [skip ci]" || { echo "commit falló, se omite la persistencia."; exit 0; }
           git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git push origin "HEAD:${GITHUB_REF_NAME}" || { echo "push falló, se omite la persistencia."; exit 0; }
         env:
