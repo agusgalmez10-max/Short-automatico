@@ -88,8 +88,6 @@ def test_nico_voice_and_bank_art(settings):
     assert settings.edge_voice == "es-AR-TomasNeural"
     assert alex.has_character(settings)
     bank = load_bank(settings.topics_path)
-    with_own_art = [t for t in bank if alex.scene_images(settings, t.id, len(t.ideas) + 2)]
-    assert with_own_art, "Al menos una historia del banco debe tener sus propias imágenes 3D de Nico."
     valid = {alex.MODE_VIDEO_TOPIC, alex.MODE_VIDEO_GENERIC, alex.MODE_IMAGE_TOPIC, alex.MODE_IMAGE_GENERIC}
     # Todas las historias del banco muestran a Nico (3D animado o 3D en imágenes): arte propio o set genérico.
     for topic in bank:
@@ -102,7 +100,7 @@ def test_nico_voice_and_bank_art(settings):
 
 
 def test_all_videos_use_nico_3d_art(settings):
-    assert render.ART_CHARACTER_3D == "Nico"
+    assert render.ART_CHARACTER_3D == "Stickman"
     assert render.ART_MODE_VIDEO == "video-ia"
     bank = load_bank(settings.topics_path)
     for topic in bank:

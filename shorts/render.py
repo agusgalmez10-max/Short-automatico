@@ -21,9 +21,9 @@ from .utils import ExternalCommandError, ToolMissingError, retry_call, run_comma
 TRANSITION_SECONDS = 0.28
 CAPTION_BOTTOM = 1684
 CAPTION_TOP_LIMIT = 1420
-STICKMAN_CHARACTER = "Nico"
+STICKMAN_CHARACTER = "Stickman"
 STICKMAN_ART_MODE = "stickman"
-ART_CHARACTER_3D = "Nico"
+ART_CHARACTER_3D = "Stickman"
 ART_MODE_VIDEO = "video-ia"
 ART_MODE_IMAGES = "imagenes-3d"
 CLIP_SUFFIXES = (".mp4", ".mov", ".webm")

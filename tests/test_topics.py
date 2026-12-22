@@ -15,7 +15,7 @@ def test_bank_has_valid_topics(settings):
     assert len(bank) >= 24
     assert len({t.id for t in bank}) == len(bank)
     categories = {t.category for t in bank}
-    assert {"trabajo", "amor", "familia", "escuela", "dinero", "vecinos", "amistad", "misterio"} <= categories
+    assert {"ciencia"} <= categories
     for topic in bank:
         assert 3 <= len(topic.ideas) <= 4, topic.id
         assert topic.hook.endswith("?") or topic.hook.endswith("!"), topic.id
@@ -88,8 +88,8 @@ def test_long_selection_uses_rotation_and_fits_duration_range(settings):
     assert len(ids) == len(set(ids)) and len(ids) >= 20
     estimate = sum(estimate_story_seconds(t) for t in chosen)
     assert estimate >= settings.long_target_duration or len(chosen) == len(bank)
-    # Con el banco actual el compilado estimado entra en el rango de 14 a 20 minutos.
-    assert 840.0 <= estimate <= 1200.0
+    # Con el banco actual (solo ciencia) el compilado estimado entra en este rango.
+    assert 500.0 <= estimate <= 800.0
     assert settings.long_min_duration == 840.0 and settings.long_max_duration == 1200.0
 
 

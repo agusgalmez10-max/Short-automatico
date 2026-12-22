@@ -21,7 +21,7 @@ def test_bank_has_single_topic_stories_that_fit_long_duration(settings):
     stories = load_long_stories(settings.long_stories_path)
     assert len(stories) >= 3
     ids = [s.id for s in stories]
-    assert "apocalipsis-zombi" in ids
+    assert "agujero-negro-cerca-tierra" in ids
     for story in stories:
         script = build_story_script(story)
         assert story.word_count == script.word_count

@@ -15,7 +15,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
-NARRATOR = "Nico"
+NARRATOR = "Stickman"
 ART_DIR = "stickman"
 CHARACTER_SHEET = "nico_base.png"
 SCENE_PREFIX = "escena_"
