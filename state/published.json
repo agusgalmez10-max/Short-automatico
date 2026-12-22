@@ -208,6 +208,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-22T14:32:18+00:00",
       "uploaded_at": "2026-12-22T14:32:18+00:00"
+    },
+    "923f47b08f365cf90fd45343b71fb9039f7e0d645f0a9df2b28cafc966173211": {
+      "sha256": "923f47b08f365cf90fd45343b71fb9039f7e0d645f0a9df2b28cafc966173211",
+      "video_id": "ZUy655EDyKw",
+      "url": "https://youtube.com/shorts/ZUy655EDyKw",
+      "topic_id": "agujero-negro-cerca-tierra-teaser-1",
+      "run_id": "2026-12-22_agujero-negro-cerca-de-la-tierra-2",
+      "title": "Agujero negro cerca de la Tierra: lo que nadie te cuenta (parte 1) #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-22T14:56:47+00:00",
+      "uploaded_at": "2026-12-22T14:56:47+00:00"
     }
   },
   "topics": {
@@ -420,11 +436,11 @@
       "uploaded_at": "2026-12-22T14:00:06+00:00"
     },
     "agujero-negro-cerca-tierra-teaser-1": {
-      "sha256": "d1e74e17ae64596704a08f69d2d2fd6487e9ec2b3c2cab0dfcda1b50b87fecb9",
-      "video_id": "P_e_JQUAhxQ",
-      "url": "https://youtube.com/shorts/P_e_JQUAhxQ",
+      "sha256": "923f47b08f365cf90fd45343b71fb9039f7e0d645f0a9df2b28cafc966173211",
+      "video_id": "ZUy655EDyKw",
+      "url": "https://youtube.com/shorts/ZUy655EDyKw",
       "topic_id": "agujero-negro-cerca-tierra-teaser-1",
-      "run_id": "2026-12-22_agujero-negro-cerca-de-la-tierra",
+      "run_id": "2026-12-22_agujero-negro-cerca-de-la-tierra-2",
       "title": "Agujero negro cerca de la Tierra: lo que nadie te cuenta (parte 1) #Shorts",
       "visibility": "public",
       "privacy_status": "public",
@@ -432,8 +448,8 @@
       "state": "processing",
       "upload_status": "uploaded",
       "processing_status": "processing",
-      "published_at": "2026-12-22T14:32:11+00:00",
-      "uploaded_at": "2026-12-22T14:32:11+00:00"
+      "published_at": "2026-12-22T14:56:47+00:00",
+      "uploaded_at": "2026-12-22T14:56:47+00:00"
     }
   }
 }
