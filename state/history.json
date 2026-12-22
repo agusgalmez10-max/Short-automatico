@@ -4,7 +4,7 @@
     {
       "run_id": "2026-12-22_la-isla-desierta-3",
       "created_at": "2026-12-22T05:34:49+00:00",
-      "updated_at": "2026-12-22T05:47:07+00:00",
+      "updated_at": "2026-12-22T09:06:31+00:00",
       "finished_at": "2026-12-22T05:36:16+00:00",
       "status": "success",
       "mode": "teaser",
@@ -132,13 +132,13 @@
         "verification": {},
         "error": "YouTubeApiError: videos.insert (inicio de la subida) falló (HTTP 400): The user has exceeded the number of videos they may upload. Se alcanzó el límite diario de subidas del canal. [códigos: uploadLimitExceeded]",
         "error_type": "YouTubeApiError",
-        "updated_at": "2026-12-22T05:47:07+00:00"
+        "updated_at": "2026-12-22T09:06:31+00:00"
       }
     },
     {
       "run_id": "2026-12-22_la-isla-desierta",
       "created_at": "2026-12-22T04:37:50+00:00",
-      "updated_at": "2026-12-22T05:28:12+00:00",
+      "updated_at": "2026-12-22T09:06:31+00:00",
       "finished_at": "2026-12-22T04:55:13+00:00",
       "status": "success",
       "mode": "long",
@@ -960,7 +960,7 @@
         "verification": {},
         "error": "YouTubeApiError: videos.insert (inicio de la subida) falló (HTTP 400): The user has exceeded the number of videos they may upload. Se alcanzó el límite diario de subidas del canal. [códigos: uploadLimitExceeded]",
         "error_type": "YouTubeApiError",
-        "updated_at": "2026-12-22T05:28:12+00:00"
+        "updated_at": "2026-12-22T09:06:31+00:00"
       }
     },
     {
