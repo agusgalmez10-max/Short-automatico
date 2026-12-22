@@ -197,14 +197,20 @@ class ScenePainter:
         base = self.image
         assert base is not None
         p = clamp(t / max(self.dur, 0.1))
-        zoom = 1.0 + 0.08 * ease_in_out(p)
+        # Variacion por escena para que las imagenes repetidas no se vean iguales.
+        zoom_amount = 0.06 + 0.06 * ((self.scene.index * 37) % 5) / 4.0
+        zoom = 1.0 + zoom_amount * ease_in_out(p)
         vw, vh = base.width / zoom, base.height / zoom
-        direction = 1.0 if self.scene.index % 2 == 0 else -1.0
-        cx = base.width / 2.0 + direction * (p - 0.5) * (base.width - vw) * 0.9
-        cy = base.height / 2.0 + (p - 0.5) * (base.height - vh) * 0.3
+        h_dir = 1.0 if self.scene.index % 2 == 0 else -1.0
+        v_dir = 1.0 if (self.scene.index // 2) % 2 == 0 else -1.0
+        cx = base.width / 2.0 + h_dir * (p - 0.5) * (base.width - vw) * 0.9
+        cy = base.height / 2.0 + v_dir * (p - 0.5) * (base.height - vh) * 0.6
         left = max(0.0, min(base.width - vw, cx - vw / 2.0))
         top = max(0.0, min(base.height - vh, cy - vh / 2.0))
         frame = base.crop((left, top, left + vw, top + vh)).resize((W, H), Image.Resampling.BILINEAR)
+        # Tinte suave por escena para diferenciar imagenes repetidas.
+        tint = Image.new("RGB", (W, H), self.accent)
+        frame = Image.blend(frame, tint, 0.08)
         d = ImageDraw.Draw(frame)
         if self.scene.kind == "hook":
             self._draw_overlay_title(d, t)

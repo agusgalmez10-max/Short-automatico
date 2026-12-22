@@ -1,12 +1,21 @@
 {
   "version": 1,
   "used_in_cycle": [
-    "la-isla-desierta"
+    "que-pasaria-si-el-sol-se-apagara",
+    "que-pasaria-si-la-luna-desapareciera"
   ],
   "history": {
     "la-isla-desierta": {
       "uses": 1,
       "last_used": "2026-12-22T04:55:13+00:00"
+    },
+    "que-pasaria-si-el-sol-se-apagara": {
+      "uses": 1,
+      "last_used": "2026-12-22T15:33:21+00:00"
+    },
+    "que-pasaria-si-la-luna-desapareciera": {
+      "uses": 1,
+      "last_used": "2026-12-22T16:17:53+00:00"
     }
   }
 }

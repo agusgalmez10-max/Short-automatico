@@ -22,7 +22,7 @@ SCENE_PREFIX = "escena_"
 GENERIC_DIR = "generico"
 GENERIC_GANCHO = "gancho"
 GENERIC_CIERRE = "cierre"
-GENERIC_IDEAS = ("idea_01", "idea_02", "idea_03")
+GENERIC_IDEAS = ("idea_01", "idea_02", "idea_03", "idea_04", "idea_05", "idea_06")
 CLIP_SUFFIX = ".mp4"
 IMAGE_SUFFIX = ".png"
 
