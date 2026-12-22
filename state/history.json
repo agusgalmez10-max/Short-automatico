@@ -2,6 +2,7 @@
   "version": 1,
   "entries": [
     {
+<<<<<<< Updated upstream
       "run_id": "2026-12-22_por-que-bostezamos",
       "created_at": "2026-12-22T01:01:32+00:00",
       "updated_at": "2026-12-22T01:02:25+00:00",
@@ -27,11 +28,42 @@
           "Los científicos dicen que el bostezo también ayuda a despertar el cuerpo cuando baja la atención."
         ],
         "closing": "La próxima vez que bosteces, ya sabes: tu cerebro se está enfriando. Sígueme para más curiosidades.",
+=======
+      "run_id": "2026-12-22_por-que-el-espacio-es-negro",
+      "created_at": "2026-12-22T01:03:04+00:00",
+      "updated_at": "2026-12-22T01:03:43+00:00",
+      "finished_at": "2026-12-22T01:03:34+00:00",
+      "status": "success",
+      "mode": "auto",
+      "topic_id": "por-que-el-espacio-es-negro",
+      "topic": "Por qué el espacio es negro",
+      "category": "ciencia",
+      "title": "Por qué el espacio es negro aunque está lleno de estrellas",
+      "video_path": "output/2026-12-22_por-que-el-espacio-es-negro/2026-12-22_por-que-el-espacio-es-negro.mp4",
+      "run_dir": "output/2026-12-22_por-que-el-espacio-es-negro",
+      "duration_seconds": 27.633,
+      "script": {
+        "topic_id": "por-que-el-espacio-es-negro",
+        "topic": "Por qué el espacio es negro",
+        "category": "ciencia",
+        "title": "Por qué el espacio es negro aunque está lleno de estrellas",
+        "hook": "¡Mi espacio es negro aunque está lleno de estrellas brillantes!",
+        "ideas": [
+          "El universo tiene miles de millones de estrellas, pero están muy lejos.",
+          "La luz de la mayoría no llega hasta nosotros o es muy débil.",
+          "Por eso entre las estrellas el cielo se ve negro."
+        ],
+        "closing": "El espacio es negro porque la luz no nos alcanza. Sígueme para más curiosidades.",
+>>>>>>> Stashed changes
         "scenes": [
           {
             "index": 0,
             "kind": "hook",
+<<<<<<< Updated upstream
             "text": "¡Yo bostezo para enfriar mi cerebro y la ciencia lo acaba de confirmar!",
+=======
+            "text": "¡Mi espacio es negro aunque está lleno de estrellas brillantes!",
+>>>>>>> Stashed changes
             "visual": "hook",
             "label": "",
             "key": "",
@@ -40,43 +72,74 @@
           {
             "index": 1,
             "kind": "idea",
+<<<<<<< Updated upstream
             "text": "Tu cerebro bosteza para enfriarse: al abrir la boca entra aire fresco que baja la temperatura del cerebro.",
             "visual": "screen",
             "label": "Enfriar el cerebro",
             "key": "Temperatura",
+=======
+            "text": "El universo tiene miles de millones de estrellas, pero están muy lejos.",
+            "visual": "screen",
+            "label": "Muy lejos",
+            "key": "Distancia",
+>>>>>>> Stashed changes
             "title": ""
           },
           {
             "index": 2,
             "kind": "idea",
+<<<<<<< Updated upstream
             "text": "Por eso bostezas más cuando hace calor y cuando ves a alguien más bostezar.",
             "visual": "chip",
             "label": "Contagioso",
             "key": "Ver a otros",
+=======
+            "text": "La luz de la mayoría no llega hasta nosotros o es muy débil.",
+            "visual": "chip",
+            "label": "Luz débil",
+            "key": "Intensidad",
+>>>>>>> Stashed changes
             "title": ""
           },
           {
             "index": 3,
             "kind": "idea",
+<<<<<<< Updated upstream
             "text": "Los científicos dicen que el bostezo también ayuda a despertar el cuerpo cuando baja la atención.",
             "visual": "heart",
             "label": "Despertar",
             "key": "Atención",
+=======
+            "text": "Por eso entre las estrellas el cielo se ve negro.",
+            "visual": "heart",
+            "label": "Cielo negro",
+            "key": "Oscuridad",
+>>>>>>> Stashed changes
             "title": ""
           },
           {
             "index": 4,
             "kind": "outro",
+<<<<<<< Updated upstream
             "text": "La próxima vez que bosteces, ya sabes: tu cerebro se está enfriando. Sígueme para más curiosidades.",
+=======
+            "text": "El espacio es negro porque la luz no nos alcanza. Sígueme para más curiosidades.",
+>>>>>>> Stashed changes
             "visual": "outro",
             "label": "",
             "key": "",
             "title": ""
           }
         ],
+<<<<<<< Updated upstream
         "full_text": "¡Yo bostezo para enfriar mi cerebro y la ciencia lo acaba de confirmar! Tu cerebro bosteza para enfriarse: al abrir la boca entra aire fresco que baja la temperatura del cerebro. Por eso bostezas más cuando hace calor y cuando ves a alguien más bostezar. Los científicos dicen que el bostezo también ayuda a despertar el cuerpo cuando baja la atención. La próxima vez que bosteces, ya sabes: tu cerebro se está enfriando. Sígueme para más curiosidades.",
         "word_count": 77,
         "created_at": "2026-12-22T01:01:32+00:00",
+=======
+        "full_text": "¡Mi espacio es negro aunque está lleno de estrellas brillantes! El universo tiene miles de millones de estrellas, pero están muy lejos. La luz de la mayoría no llega hasta nosotros o es muy débil. Por eso entre las estrellas el cielo se ve negro. El espacio es negro porque la luz no nos alcanza. Sígueme para más curiosidades.",
+        "word_count": 59,
+        "created_at": "2026-12-22T01:03:04+00:00",
+>>>>>>> Stashed changes
         "generator": "local-plantillas",
         "topic_source": "banco-local",
         "notes": ""
@@ -95,9 +158,15 @@
         "title": "Fondo cósmico sintetizado",
         "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros."
       },
+<<<<<<< Updated upstream
       "subtitles_path": "output/2026-12-22_por-que-bostezamos/subtitles.srt",
       "verification": {
         "duration_seconds": 33.2,
+=======
+      "subtitles_path": "output/2026-12-22_por-que-el-espacio-es-negro/subtitles.srt",
+      "verification": {
+        "duration_seconds": 27.633,
+>>>>>>> Stashed changes
         "width": 1080,
         "height": 1920,
         "fps": 30.0,
@@ -107,31 +176,55 @@
         "audio_codec": "aac",
         "audio_channels": 2,
         "audio_sample_rate": 48000,
+<<<<<<< Updated upstream
         "audio_duration_seconds": 33.2,
         "has_audio": true,
         "size_bytes": 4897323,
         "bit_rate": 1180077,
         "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
         "audio_mean_volume_db": -21.0
+=======
+        "audio_duration_seconds": 27.633,
+        "has_audio": true,
+        "size_bytes": 4182117,
+        "bit_rate": 1210745,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "audio_mean_volume_db": -20.8
+>>>>>>> Stashed changes
       },
       "errors": [],
       "app_version": "1.0.0",
       "youtube": {
         "status": "uploaded",
+<<<<<<< Updated upstream
         "video_id": "-0tk0F4QBDQ",
         "url": "https://youtube.com/shorts/-0tk0F4QBDQ",
         "title": "Por qué bostezamos y qué significa realmente #Shorts",
+=======
+        "video_id": "wVGiNn21sx4",
+        "url": "https://youtube.com/shorts/wVGiNn21sx4",
+        "title": "Por qué el espacio es negro aunque está lleno de estrellas #Shorts",
+>>>>>>> Stashed changes
         "visibility": "public",
         "privacy_status": "public",
         "publish_at": null,
         "state": "processing",
+<<<<<<< Updated upstream
         "sha256": "d99dbb2dfce992815f93367f4306fbfad37def1a43fe264ab492a8e16c1635a5",
+=======
+        "sha256": "0d8d6722ca7640cb9e3234cbb6e05eeb3d8c2db682e027a999cf2a3ab5b54a6d",
+>>>>>>> Stashed changes
         "duplicate": false,
         "matched_by": null,
         "attempts": 1,
         "verification": {
+<<<<<<< Updated upstream
           "video_id": "-0tk0F4QBDQ",
           "title": "Por qué bostezamos y qué significa realmente #Shorts",
+=======
+          "video_id": "wVGiNn21sx4",
+          "title": "Por qué el espacio es negro aunque está lleno de estrellas #Shorts",
+>>>>>>> Stashed changes
           "privacy_status": "public",
           "upload_status": "uploaded",
           "publish_at": null,
@@ -140,14 +233,25 @@
           "failure_reason": null,
           "rejection_reason": null,
           "processing_status": "processing",
+<<<<<<< Updated upstream
           "processing_progress": null,
           "processing_failure_reason": null,
           "snippet_published_at": "2026-12-22T01:02:17Z",
+=======
+          "processing_progress": {
+            "partsTotal": "1000",
+            "partsProcessed": "1000",
+            "timeLeftMs": "0"
+          },
+          "processing_failure_reason": null,
+          "snippet_published_at": "2026-12-22T01:03:34Z",
+>>>>>>> Stashed changes
           "channel_title": "mundo stickman",
           "channel_id": "UCPj4rKEXDauKfOq2U9fI_iw",
           "category_id": "24",
           "default_language": "es-419",
           "default_audio_language": "es-419",
+<<<<<<< Updated upstream
           "checked_at": "2026-12-22T01:02:25+00:00",
           "state": "processing",
           "url": "https://youtube.com/shorts/-0tk0F4QBDQ",
@@ -155,6 +259,15 @@
         },
         "error": null,
         "updated_at": "2026-12-22T01:02:25+00:00"
+=======
+          "checked_at": "2026-12-22T01:03:43+00:00",
+          "state": "processing",
+          "url": "https://youtube.com/shorts/wVGiNn21sx4",
+          "poll_attempts": 3
+        },
+        "error": null,
+        "updated_at": "2026-12-22T01:03:43+00:00"
+>>>>>>> Stashed changes
       }
     },
     {

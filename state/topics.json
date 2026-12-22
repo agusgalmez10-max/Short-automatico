@@ -7,7 +7,11 @@
     "mi-amigo-de-la-infancia",
     "la-receta-de-mi-abuela",
     "por-que-cielo-azul",
+<<<<<<< Updated upstream
     "por-que-bostezamos"
+=======
+    "por-que-el-espacio-es-negro"
+>>>>>>> Stashed changes
   ],
   "history": {
     "jefe-no-sabia-quien-era": {
@@ -195,9 +199,15 @@
       "last_used": "2026-12-22T00:59:43+00:00",
       "cycle": 5
     },
+<<<<<<< Updated upstream
     "por-que-bostezamos": {
       "uses": 1,
       "last_used": "2026-12-22T01:02:17+00:00",
+=======
+    "por-que-el-espacio-es-negro": {
+      "uses": 1,
+      "last_used": "2026-12-22T01:03:34+00:00",
+>>>>>>> Stashed changes
       "cycle": 5
     }
   }
