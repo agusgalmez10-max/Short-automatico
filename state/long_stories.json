@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "used_in_cycle": [
+    "la-isla-desierta"
+  ],
+  "history": {
+    "la-isla-desierta": {
+      "uses": 1,
+      "last_used": "2026-12-22T04:55:13+00:00"
+    }
+  }
+}

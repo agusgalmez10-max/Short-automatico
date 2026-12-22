@@ -2,6 +2,834 @@
   "version": 1,
   "entries": [
     {
+      "run_id": "2026-12-22_la-isla-desierta",
+      "created_at": "2026-12-22T04:37:50+00:00",
+      "updated_at": "2026-12-22T04:55:14+00:00",
+      "finished_at": "2026-12-22T04:55:13+00:00",
+      "status": "success",
+      "mode": "long",
+      "topic_id": "la-isla-desierta",
+      "topic": "La isla desierta",
+      "category": "aventura",
+      "title": "Naufragué en una isla desierta y encontré a alguien que llevaba veinte años escondido",
+      "video_path": "output/2026-12-22_la-isla-desierta/2026-12-22_la-isla-desierta.mp4",
+      "run_dir": "output/2026-12-22_la-isla-desierta",
+      "duration_seconds": 928.067,
+      "script": {
+        "topic_id": "la-isla-desierta",
+        "topic": "La isla desierta",
+        "category": "aventura",
+        "title": "Naufragué en una isla desierta y encontré a alguien que llevaba veinte años escondido",
+        "hook": "¡Naufragué en una isla que no salía en ningún mapa y encontré una radio que hablaba de mí!",
+        "ideas": [
+          "Era mi primer viaje de pesca con mi tío y la tormenta nos agarró a mitad de camino. El cielo se puso negro en cuestión de minutos y el mar se levantó como una pared. Yo estaba agarrado de la baranda del bote, gritándole a mi tío que volviéramos, cuando una ola enorme nos dio de costado. Lo último que escuché fue el crujido de la madera y el motor apagándose. Después todo fue agua salada, ruido y oscuridad. No recuerdo cuánto tiempo floté agarrado de un pedazo del bote. Me desperté tirado en una playa de arena blanca, con el sol pegándome en la cara y el cuerpo entero dolorido. A mi lado había una caja de plástico con una botella de agua y nada más. Y no se veía ni un alma en ningún lado.",
+          "Lo primero que hice fue gritar el nombre de mi tío hasta quedarme sin voz. Nadie contestó. Caminé por la playa en las dos direcciones y solo encontré troncos, algas y pedazos de la red de pesca. El bote había desaparecido. Del otro lado de la arena había una pared de árboles altísimos y, más lejos, una montaña con la punta blanca. Pensé que era una isla chica y que iba a ver pasar algún barco. Me senté en la arena y lloré un rato largo, de rabia y de miedo. Después me limpié la cara con la remera y me dije que si me quedaba quieto no iba a salir nunca. Abrí la caja, conté mis cosas y empecé a caminar hacia los árboles buscando agua. No sabía que esa isla me iba a cambiar la vida entera.",
+          "Los primeros días fueron una escuela de golpes. Aprendí a abrir cocos con una piedra, a hacer fuego con dos palitos secos y a juntar agua de lluvia con hojas grandes. Armé una cama de ramas debajo de una roca y marqué cada día con una conchita en la arena. En la playa escribí un «SOS» gigante con piedras blancas, por si pasaba un avión. Cada mañana subía a la loma más cercana a mirar el horizonte y cada tarde volvía sin novedades. Al quinto día encontré huellas de animal y pensé que había jabalíes. Al séptimo me di cuenta de que esas huellas no eran de un animal: eran de una persona. Las seguí durante un buen rato, con el corazón en la boca, hasta que llegaron a una zona de árboles tan tupida que no se veía nada. Ahí decidí volver otro día.",
+          "Al día siguiente seguí las huellas con una lanza de palo que me había armado y llegué a un claro. En el medio había una cabaña de madera, con el techo tapado con chapas y una puerta hecha con tablas desparejas. Tenía una ventana chica y un caño de estufa oxidado. Me asomé con cuidado y vi una cama con una manta, una olla colgada de un clavo y una silla de madera. Sobre una mesa había un cuaderno lleno de letras apretadas y un lápiz gastado. En la primera página decía: «Tomás, año dos mil cinco». Me quedé helado. ¿Alguien vivía ahí? ¿Hacía cuánto tiempo? Afuera, entre los árboles, una rama se quebró y sentí que alguien me miraba. Me di la vuelta despacio, con la lanza levantada, y no había nadie. Pero juro que algo se movió entre las hojas.",
+          "Esa noche, cuando volví a la playa, encendí mi fogata como siempre. De la nada apareció un hombre viejo, flaco, con la barba larga y blanca y una camisa que había sido azul hace mucho tiempo. Me asusté tanto que casi me caigo para atrás. Él levantó las manos y me dijo que no me iba a hacer nada. Se llamaba Tomás, como el cuaderno, y vivía en la isla desde hacía muchísimo tiempo. Le conté que me había naufragado con mi tío. Él escuchó todo sin moverse y después me miró la fogata con cara seria. «No prendas fuego de noche», me dijo. «Nunca. Si te ven, no te van a venir a buscar». Le pregunté quién me iba a ver y él contestó: «Los barcos no. Otras cosas». Después se dio la vuelta y se fue por la playa a oscuras.",
+          "Al día siguiente fui a la cabaña a buscarlo. Tomás me recibió con una taza de algo caliente hecho con raíces y me puso tres reglas. La primera: nada de fuego de noche. La segunda: no ir nunca al acantilado del norte, que era peligroso. Y la tercera: no tocar la radio que él tenía en una caja. Me pareció rarísimo. Si tenía una radio, ¿por qué no pedía ayuda? Cuando se lo pregunté, se puso nervioso y cambió de tema. Me ofreció quedarme en la cabaña, en un catre que tenía afuera, y prometió enseñarme a pescar y a buscar frutas. Yo le dije que sí, porque algo me decía que ese hombre no era malo. Pero también me prometí a mí mismo averiguar qué estaba escondiendo.",
+          "Los días con Tomás eran tranquilos. Me enseñó a pescar con una red que él mismo había tejido, a encender el fuego sin que saliera humo y a distinguir las frutas que se podían comer de las que te daban dolor de panza. A la tarde nos sentábamos en el catre y me contaba cosas de cuando era joven, de barcos y de puertos con nombres raros. De su familia no hablaba nunca. Cuando yo le preguntaba, se quedaba callado y miraba el mar. Una vez le pregunté por qué no había vuelto a su casa después del naufragio y él me contestó que el mar te cambia. «Algunos vuelven distintos», dijo. «Yo no estaba seguro de haber vuelto yo». Después se levantó y se fue a revisar las trampas. Yo me quedé pensando en esa frase durante horas, mirando cómo el sol se caía detrás de la montaña.",
+          "Una tarde, mientras Tomás juntaba leña, lo seguí sin que me viera y lo vi entrar en una cueva detrás de una cascada chica. Esperé un rato y entré. Adentro había cajas de madera apiladas, un farol, herramientas oxidadas y una radio grande con micrófono, de esas que usan los barcos. También había una foto pegada a la pared: Tomás joven, con uniforme de marinero, abrazado a una mujer y a una nena chiquita. Cuando me di vuelta, Tomás estaba en la entrada de la cueva mirándome. No gritó ni se enojó. Solo se sentó en una de las cajas, suspiró y me dijo: «Ya era hora de que alguien lo supiera». Yo me senté enfrente, sin decir nada, y él empezó a hablar.",
+          "Tomás me contó que era marinero de un barco de investigación que había naufragado cerca de esa isla hacía veinte años. Él era el encargado del mapa y de la ruta. Esa noche leyó mal las coordenadas y el barco se fue contra las rocas. Él se salvó agarrado de una tabla, pero los demás no. Nunca se perdonó. Cuando la marea trajo los restos, él ya no quiso irse. Se convenció de que su familia iba a estar mejor sin un padre que había hundido un barco. «Preferí desaparecer», me dijo. «Si nadie me encuentra, nadie tiene que perdonarme». Yo me quedé en silencio un buen rato. Entonces saqué la foto de la pared, se la puse en las manos y le dije que la nena de la foto no era culpable de nada. Tomás se tapó la cara con las manos y lloró como un chico.",
+          "Esa noche leí el cuaderno de Tomás mientras él dormía. En las últimas páginas había cartas escritas para su hija. Le contaba que pensaba en ella todos los días, que había visto un pájaro con su mismo nombre y que la isla era más linda de lo que parecía. En una página había pegado un dibujo de la montaña y abajo decía: «Si algún día alguien llega a esta isla, que le diga a mi hija que estoy bien». Nunca las había enviado. Guardé el cuaderno en mi mochila y al día siguiente se lo mostré. «Tomás, esto hay que mandarlo», le dije. «Por lo menos una vez». Él miró la radio de la cueva, después me miró a mí y asintió despacio. «Hace falta una antena alta», dijo. Y yo ya sabía dónde encontrarla: en el acantilado del norte que él me prohibió.",
+          "Esa noche, cuando Tomás se quedó dormido, me quedé sentado junto al fuego pensando en Valentina. Me imaginé que era chica y que esperaba a su papá en la puerta de una casa, como yo esperaba a mi tío en el puerto. Al día siguiente se lo conté a Tomás y le pedí que me enseñara a usar la radio. Él me miró un largo rato sin decir nada, como si estuviera midiendo si yo era capaz de guardar un secreto. Después metió la mano en el bolsillo y me dio una brújula vieja y oxidada: «Era de mi barco», me dijo. «Tómala como promesa. Si logramos que nos escuchen, quiero que esta brújula vuelva a navegar». Yo apreté la brújula en el puño y le dije que sí. Esa noche dormí con ella en la mano, mirando el techo de la cabaña y escuchando el mar.",
+          "Pasamos una semana arreglando la radio. Con cables de la cueva y piezas de la red de pesca armamos una antena de casi cinco metros, con una parte de metal que sacamos de una caja. Tomás explicó que desde abajo de los árboles no había señal suficiente y que había que subir al acantilado. Yo le recordé que él mismo lo había prohibido. «Porque es peligroso», contestó. «Pero ya no tengo miedo de lo que haya arriba. Tengo miedo de lo que digo cuando me escuchen». Lo convencí de que subiéramos juntos. Cargamos la antena y la radio entre los dos, escalando despacio, con cuerdas hechas de lianas. Cuando llegamos a la punta, el viento era tan fuerte que apenas podíamos mantenernos de pie. Abajo se veía toda la isla: el verde de los árboles y el azul del mar hasta donde llegaba la vista.",
+          "Tomás conectó la radio y la antena, y yo me puse a mover la perilla, como me había enseñado. Estuvimos una hora larga escuchando estática. De golpe, una voz cortó el ruido: «Aquí guardacostas Santa Clara, ¿quién habla?». Tomás se quedó paralizado. Yo le puse el micrófono en la mano. Él respiró hondo y dijo su nombre, el de su barco y el año del naufragio. Del otro lado hubo un silencio largo. Después la voz preguntó si había alguien más con él. Yo me identifiqué y dije el nombre de mi tío. La voz nos pidió que no nos moviéramos de la isla y nos dijo que iban a mandar un barco desde la costa. Tomás se sentó en una piedra y miró el horizonte con los ojos llenos de agua. «Veinte años», repetía bajito. «Veinte años para apretar un botón».",
+          "Pero el barco no llegó esa noche. Llegó la tormenta. El cielo se puso negro y el viento empezó a tirar ramas por todos lados. Bajamos del acantilado y cuando quisimos cruzar el arroyo, el agua ya había crecido y me llevó de costado. Tomás me agarró del brazo y me arrastró hasta la orilla, con el agua hasta la cintura. Nos quedamos en la cabaña tres días, tapando las goteras con lo que teníamos. Tomás me hablaba de su hija, de su casa, del barco y de las cosas que iba a hacer cuando saliera de la isla. «Ella va a estar enojada conmigo», decía. «Y con razón». Yo le contesté que estar enojado es mejor que estar sin saber nada. Cuando paró la lluvia, salimos y volvimos a encender la radio. El barco ya estaba cerca.",
+          "El guardacostas apareció al amanecer, blanco y enorme, echando humo por la chimenea. Tomás se quedó quieto en la playa mirándolo. Yo corrí y le hice señas con los brazos hasta que me vieron. Del bote que bajaron se apeó una mujer de unos treinta y pico años, con una campera amarilla. Caminó despacio por la arena, mirando a Tomás como si no lo pudiera creer. Él la miró a ella y se puso a temblar. «Valentina», dijo. Ella se le colgó del cuello y lloró tanto que se le mojó toda la campera. A mí se me hizo un nudo en la garganta. La radio del barco había llamado a su familia cuando escuchó el nombre. Valentina había viajado toda la noche para subir al guardacostas. Tomás la abrazaba y le pedía perdón una y otra vez. Ella no le contestaba nada, solo lo apretaba fuerte.",
+          "Antes de subir al barco, Tomás fue a la cabaña y cerró la puerta con cuidado. Se llevó el cuaderno y la foto. Valentina nos contó que su mamá había muerto unos años antes y que ella siempre le decía que su papá no se había ido por decisión propia. Tomás escuchaba con la cabeza baja. Cuando el barco se alejaba de la isla, nos quedamos los tres en la cubierta mirando cómo se hacía chiquita. Valentina le preguntó a su papá por qué nunca había mandado una señal. Él se quedó un rato pensando y contestó: «Porque estaba más enojado conmigo de lo que estaba asustado». Yo miré la isla hasta que desapareció en el horizonte y sentí que iba a extrañar ese lugar aunque me hubiera hecho pasar los peores días de mi vida.",
+          "En el puerto nos esperaban mi tío y mis papás. Mi tío había sido rescatado por un pesquero dos días después de la tormenta y también pensaba que yo no estaba vivo. Nos abrazamos durante un montón de tiempo. Unos meses después, Tomás y Valentina me invitaron a comer a su casa y me mostraron una carta del gobierno: iban a instalar un faro y una radio en la isla, para que no vuelva a pasar lo mismo. Tomás iba a ser el encargado de cuidarlo, porque conocía cada rincón. Cuando le pregunté si estaba seguro, me miró y se rió por primera vez desde que lo conocí. «Nico, esa isla me escondió veinte años», dijo. «La verdad: me salvó la vida. Ahora me toca cuidarla a ella».",
+          "Hoy pienso en la isla casi todas las semanas. Aprendí que el mar te puede sacar todo en una tarde y devolverte algo distinto en otra. Aprendí que un hombre que parece un viejo loco puede ser solo alguien que carga con culpa desde hace mucho tiempo. Y aprendí que las reglas de Tomás, esas que me parecían tan raras, también me salvaron más de una noche. En mi pieza tengo una concha de la playa, la primera que usé para contar los días. A veces la miro y me acuerdo del fuego prohibido, de la cueva de las cajas y de la voz del guardacostas. Esa isla no salía en ningún mapa. Ahora, en los mapas nuevos, se llama Isla Tomás. Y tengo la suerte de haber estado ahí."
+        ],
+        "closing": "Sígueme para más historias.",
+        "scenes": [
+          {
+            "index": 0,
+            "kind": "hook",
+            "text": "¡Naufragué en una isla que no salía en ningún mapa y encontré una radio que hablaba de mí!",
+            "visual": "hook",
+            "label": "",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 1,
+            "kind": "idea",
+            "text": "Era mi primer viaje de pesca con mi tío y la tormenta nos agarró a mitad de camino. El cielo se puso negro en cuestión de minutos y el mar se levantó como una pared.",
+            "visual": "wave",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La tormenta"
+          },
+          {
+            "index": 2,
+            "kind": "idea",
+            "text": "Yo estaba agarrado de la baranda del bote, gritándole a mi tío que volviéramos, cuando una ola enorme nos dio de costado. Lo último que escuché fue el crujido de la madera y el motor apagándose.",
+            "visual": "wave",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La tormenta"
+          },
+          {
+            "index": 3,
+            "kind": "idea",
+            "text": "Después todo fue agua salada, ruido y oscuridad. No recuerdo cuánto tiempo floté agarrado de un pedazo del bote. Me desperté tirado en una playa de arena blanca, con el sol pegándome en la cara y el cuerpo entero dolorido.",
+            "visual": "wave",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La tormenta"
+          },
+          {
+            "index": 4,
+            "kind": "idea",
+            "text": "A mi lado había una caja de plástico con una botella de agua y nada más. Y no se veía ni un alma en ningún lado.",
+            "visual": "wave",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La tormenta"
+          },
+          {
+            "index": 5,
+            "kind": "idea",
+            "text": "Lo primero que hice fue gritar el nombre de mi tío hasta quedarme sin voz. Nadie contestó. Caminé por la playa en las dos direcciones y solo encontré troncos, algas y pedazos de la red de pesca.",
+            "visual": "planets",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "Solo en la arena"
+          },
+          {
+            "index": 6,
+            "kind": "idea",
+            "text": "El bote había desaparecido. Del otro lado de la arena había una pared de árboles altísimos y, más lejos, una montaña con la punta blanca. Pensé que era una isla chica y que iba a ver pasar algún barco.",
+            "visual": "planets",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "Solo en la arena"
+          },
+          {
+            "index": 7,
+            "kind": "idea",
+            "text": "Me senté en la arena y lloré un rato largo, de rabia y de miedo. Después me limpié la cara con la remera y me dije que si me quedaba quieto no iba a salir nunca.",
+            "visual": "planets",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "Solo en la arena"
+          },
+          {
+            "index": 8,
+            "kind": "idea",
+            "text": "Abrí la caja, conté mis cosas y empecé a caminar hacia los árboles buscando agua. No sabía que esa isla me iba a cambiar la vida entera.",
+            "visual": "planets",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "Solo en la arena"
+          },
+          {
+            "index": 9,
+            "kind": "idea",
+            "text": "Los primeros días fueron una escuela de golpes. Aprendí a abrir cocos con una piedra, a hacer fuego con dos palitos secos y a juntar agua de lluvia con hojas grandes.",
+            "visual": "clock",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "Los primeros días"
+          },
+          {
+            "index": 10,
+            "kind": "idea",
+            "text": "Armé una cama de ramas debajo de una roca y marqué cada día con una conchita en la arena. En la playa escribí un «SOS» gigante con piedras blancas, por si pasaba un avión.",
+            "visual": "clock",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "Los primeros días"
+          },
+          {
+            "index": 11,
+            "kind": "idea",
+            "text": "Cada mañana subía a la loma más cercana a mirar el horizonte y cada tarde volvía sin novedades. Al quinto día encontré huellas de animal y pensé que había jabalíes.",
+            "visual": "clock",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "Los primeros días"
+          },
+          {
+            "index": 12,
+            "kind": "idea",
+            "text": "Al séptimo me di cuenta de que esas huellas no eran de un animal: eran de una persona. Las seguí durante un buen rato, con el corazón en la boca, hasta que llegaron a una zona de árboles tan tupida que no se veía nada.",
+            "visual": "clock",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "Los primeros días"
+          },
+          {
+            "index": 13,
+            "kind": "idea",
+            "text": "Ahí decidí volver otro día.",
+            "visual": "clock",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "Los primeros días"
+          },
+          {
+            "index": 14,
+            "kind": "idea",
+            "text": "Al día siguiente seguí las huellas con una lanza de palo que me había armado y llegué a un claro. En el medio había una cabaña de madera, con el techo tapado con chapas y una puerta hecha con tablas desparejas.",
+            "visual": "screen",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La cabaña"
+          },
+          {
+            "index": 15,
+            "kind": "idea",
+            "text": "Tenía una ventana chica y un caño de estufa oxidado. Me asomé con cuidado y vi una cama con una manta, una olla colgada de un clavo y una silla de madera.",
+            "visual": "screen",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La cabaña"
+          },
+          {
+            "index": 16,
+            "kind": "idea",
+            "text": "Sobre una mesa había un cuaderno lleno de letras apretadas y un lápiz gastado. En la primera página decía: «Tomás, año dos mil cinco». Me quedé helado. ¿Alguien vivía ahí?",
+            "visual": "screen",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La cabaña"
+          },
+          {
+            "index": 17,
+            "kind": "idea",
+            "text": "¿Hacía cuánto tiempo? Afuera, entre los árboles, una rama se quebró y sentí que alguien me miraba. Me di la vuelta despacio, con la lanza levantada, y no había nadie.",
+            "visual": "screen",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La cabaña"
+          },
+          {
+            "index": 18,
+            "kind": "idea",
+            "text": "Pero juro que algo se movió entre las hojas.",
+            "visual": "screen",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La cabaña"
+          },
+          {
+            "index": 19,
+            "kind": "idea",
+            "text": "Esa noche, cuando volví a la playa, encendí mi fogata como siempre. De la nada apareció un hombre viejo, flaco, con la barba larga y blanca y una camisa que había sido azul hace mucho tiempo.",
+            "visual": "float",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El dueño de la cabaña"
+          },
+          {
+            "index": 20,
+            "kind": "idea",
+            "text": "Me asusté tanto que casi me caigo para atrás. Él levantó las manos y me dijo que no me iba a hacer nada. Se llamaba Tomás, como el cuaderno, y vivía en la isla desde hacía muchísimo tiempo.",
+            "visual": "float",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El dueño de la cabaña"
+          },
+          {
+            "index": 21,
+            "kind": "idea",
+            "text": "Le conté que me había naufragado con mi tío. Él escuchó todo sin moverse y después me miró la fogata con cara seria. «No prendas fuego de noche», me dijo.",
+            "visual": "float",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El dueño de la cabaña"
+          },
+          {
+            "index": 22,
+            "kind": "idea",
+            "text": "«Nunca. Si te ven, no te van a venir a buscar». Le pregunté quién me iba a ver y él contestó: «Los barcos no. Otras cosas». Después se dio la vuelta y se fue por la playa a oscuras.",
+            "visual": "float",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El dueño de la cabaña"
+          },
+          {
+            "index": 23,
+            "kind": "idea",
+            "text": "Al día siguiente fui a la cabaña a buscarlo. Tomás me recibió con una taza de algo caliente hecho con raíces y me puso tres reglas. La primera: nada de fuego de noche.",
+            "visual": "scale",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "Las reglas de Tomás"
+          },
+          {
+            "index": 24,
+            "kind": "idea",
+            "text": "La segunda: no ir nunca al acantilado del norte, que era peligroso. Y la tercera: no tocar la radio que él tenía en una caja. Me pareció rarísimo. Si tenía una radio, ¿por qué no pedía ayuda?",
+            "visual": "scale",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "Las reglas de Tomás"
+          },
+          {
+            "index": 25,
+            "kind": "idea",
+            "text": "Cuando se lo pregunté, se puso nervioso y cambió de tema. Me ofreció quedarme en la cabaña, en un catre que tenía afuera, y prometió enseñarme a pescar y a buscar frutas.",
+            "visual": "scale",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "Las reglas de Tomás"
+          },
+          {
+            "index": 26,
+            "kind": "idea",
+            "text": "Yo le dije que sí, porque algo me decía que ese hombre no era malo. Pero también me prometí a mí mismo averiguar qué estaba escondiendo.",
+            "visual": "scale",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "Las reglas de Tomás"
+          },
+          {
+            "index": 27,
+            "kind": "idea",
+            "text": "Los días con Tomás eran tranquilos. Me enseñó a pescar con una red que él mismo había tejido, a encender el fuego sin que saliera humo y a distinguir las frutas que se podían comer de las que te daban dolor de panza.",
+            "visual": "orbit",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La pesca"
+          },
+          {
+            "index": 28,
+            "kind": "idea",
+            "text": "A la tarde nos sentábamos en el catre y me contaba cosas de cuando era joven, de barcos y de puertos con nombres raros. De su familia no hablaba nunca.",
+            "visual": "orbit",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La pesca"
+          },
+          {
+            "index": 29,
+            "kind": "idea",
+            "text": "Cuando yo le preguntaba, se quedaba callado y miraba el mar. Una vez le pregunté por qué no había vuelto a su casa después del naufragio y él me contestó que el mar te cambia.",
+            "visual": "orbit",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La pesca"
+          },
+          {
+            "index": 30,
+            "kind": "idea",
+            "text": "«Algunos vuelven distintos», dijo. «Yo no estaba seguro de haber vuelto yo». Después se levantó y se fue a revisar las trampas. Yo me quedé pensando en esa frase durante horas, mirando cómo el sol se caía detrás de la montaña.",
+            "visual": "orbit",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La pesca"
+          },
+          {
+            "index": 31,
+            "kind": "idea",
+            "text": "Una tarde, mientras Tomás juntaba leña, lo seguí sin que me viera y lo vi entrar en una cueva detrás de una cascada chica. Esperé un rato y entré.",
+            "visual": "battery",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La cueva de las cajas"
+          },
+          {
+            "index": 32,
+            "kind": "idea",
+            "text": "Adentro había cajas de madera apiladas, un farol, herramientas oxidadas y una radio grande con micrófono, de esas que usan los barcos. También había una foto pegada a la pared: Tomás joven, con uniforme de marinero, abrazado a una mujer y a una nena chiquita.",
+            "visual": "battery",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La cueva de las cajas"
+          },
+          {
+            "index": 33,
+            "kind": "idea",
+            "text": "Cuando me di vuelta, Tomás estaba en la entrada de la cueva mirándome. No gritó ni se enojó. Solo se sentó en una de las cajas, suspiró y me dijo: «Ya era hora de que alguien lo supiera».",
+            "visual": "battery",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La cueva de las cajas"
+          },
+          {
+            "index": 34,
+            "kind": "idea",
+            "text": "Yo me senté enfrente, sin decir nada, y él empezó a hablar.",
+            "visual": "battery",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La cueva de las cajas"
+          },
+          {
+            "index": 35,
+            "kind": "idea",
+            "text": "Tomás me contó que era marinero de un barco de investigación que había naufragado cerca de esa isla hacía veinte años. Él era el encargado del mapa y de la ruta.",
+            "visual": "blackhole",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La verdad de Tomás"
+          },
+          {
+            "index": 36,
+            "kind": "idea",
+            "text": "Esa noche leyó mal las coordenadas y el barco se fue contra las rocas. Él se salvó agarrado de una tabla, pero los demás no. Nunca se perdonó. Cuando la marea trajo los restos, él ya no quiso irse.",
+            "visual": "blackhole",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La verdad de Tomás"
+          },
+          {
+            "index": 37,
+            "kind": "idea",
+            "text": "Se convenció de que su familia iba a estar mejor sin un padre que había hundido un barco. «Preferí desaparecer», me dijo. «Si nadie me encuentra, nadie tiene que perdonarme».",
+            "visual": "blackhole",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La verdad de Tomás"
+          },
+          {
+            "index": 38,
+            "kind": "idea",
+            "text": "Yo me quedé en silencio un buen rato. Entonces saqué la foto de la pared, se la puse en las manos y le dije que la nena de la foto no era culpable de nada.",
+            "visual": "blackhole",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La verdad de Tomás"
+          },
+          {
+            "index": 39,
+            "kind": "idea",
+            "text": "Tomás se tapó la cara con las manos y lloró como un chico.",
+            "visual": "blackhole",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La verdad de Tomás"
+          },
+          {
+            "index": 40,
+            "kind": "idea",
+            "text": "Esa noche leí el cuaderno de Tomás mientras él dormía. En las últimas páginas había cartas escritas para su hija.",
+            "visual": "heart",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El diario"
+          },
+          {
+            "index": 41,
+            "kind": "idea",
+            "text": "Le contaba que pensaba en ella todos los días, que había visto un pájaro con su mismo nombre y que la isla era más linda de lo que parecía.",
+            "visual": "heart",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El diario"
+          },
+          {
+            "index": 42,
+            "kind": "idea",
+            "text": "En una página había pegado un dibujo de la montaña y abajo decía: «Si algún día alguien llega a esta isla, que le diga a mi hija que estoy bien».",
+            "visual": "heart",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El diario"
+          },
+          {
+            "index": 43,
+            "kind": "idea",
+            "text": "Nunca las había enviado. Guardé el cuaderno en mi mochila y al día siguiente se lo mostré. «Tomás, esto hay que mandarlo», le dije. «Por lo menos una vez». Él miró la radio de la cueva, después me miró a mí y asintió despacio.",
+            "visual": "heart",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El diario"
+          },
+          {
+            "index": 44,
+            "kind": "idea",
+            "text": "«Hace falta una antena alta», dijo. Y yo ya sabía dónde encontrarla: en el acantilado del norte que él me prohibió.",
+            "visual": "heart",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El diario"
+          },
+          {
+            "index": 45,
+            "kind": "idea",
+            "text": "Esa noche, cuando Tomás se quedó dormido, me quedé sentado junto al fuego pensando en Valentina. Me imaginé que era chica y que esperaba a su papá en la puerta de una casa, como yo esperaba a mi tío en el puerto.",
+            "visual": "heart",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La promesa"
+          },
+          {
+            "index": 46,
+            "kind": "idea",
+            "text": "Al día siguiente se lo conté a Tomás y le pedí que me enseñara a usar la radio. Él me miró un largo rato sin decir nada, como si estuviera midiendo si yo era capaz de guardar un secreto.",
+            "visual": "heart",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La promesa"
+          },
+          {
+            "index": 47,
+            "kind": "idea",
+            "text": "Después metió la mano en el bolsillo y me dio una brújula vieja y oxidada: «Era de mi barco», me dijo. «Tómala como promesa. Si logramos que nos escuchen, quiero que esta brújula vuelva a navegar».",
+            "visual": "heart",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La promesa"
+          },
+          {
+            "index": 48,
+            "kind": "idea",
+            "text": "Yo apreté la brújula en el puño y le dije que sí. Esa noche dormí con ella en la mano, mirando el techo de la cabaña y escuchando el mar.",
+            "visual": "heart",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La promesa"
+          },
+          {
+            "index": 49,
+            "kind": "idea",
+            "text": "Pasamos una semana arreglando la radio. Con cables de la cueva y piezas de la red de pesca armamos una antena de casi cinco metros, con una parte de metal que sacamos de una caja.",
+            "visual": "satellite",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La antena"
+          },
+          {
+            "index": 50,
+            "kind": "idea",
+            "text": "Tomás explicó que desde abajo de los árboles no había señal suficiente y que había que subir al acantilado. Yo le recordé que él mismo lo había prohibido. «Porque es peligroso», contestó.",
+            "visual": "satellite",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La antena"
+          },
+          {
+            "index": 51,
+            "kind": "idea",
+            "text": "«Pero ya no tengo miedo de lo que haya arriba. Tengo miedo de lo que digo cuando me escuchen». Lo convencí de que subiéramos juntos. Cargamos la antena y la radio entre los dos, escalando despacio, con cuerdas hechas de lianas.",
+            "visual": "satellite",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La antena"
+          },
+          {
+            "index": 52,
+            "kind": "idea",
+            "text": "Cuando llegamos a la punta, el viento era tan fuerte que apenas podíamos mantenernos de pie. Abajo se veía toda la isla: el verde de los árboles y el azul del mar hasta donde llegaba la vista.",
+            "visual": "satellite",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La antena"
+          },
+          {
+            "index": 53,
+            "kind": "idea",
+            "text": "Tomás conectó la radio y la antena, y yo me puse a mover la perilla, como me había enseñado. Estuvimos una hora larga escuchando estática. De golpe, una voz cortó el ruido: «Aquí guardacostas Santa Clara, ¿quién habla?».",
+            "visual": "cable",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La señal"
+          },
+          {
+            "index": 54,
+            "kind": "idea",
+            "text": "Tomás se quedó paralizado. Yo le puse el micrófono en la mano. Él respiró hondo y dijo su nombre, el de su barco y el año del naufragio. Del otro lado hubo un silencio largo.",
+            "visual": "cable",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La señal"
+          },
+          {
+            "index": 55,
+            "kind": "idea",
+            "text": "Después la voz preguntó si había alguien más con él. Yo me identifiqué y dije el nombre de mi tío. La voz nos pidió que no nos moviéramos de la isla y nos dijo que iban a mandar un barco desde la costa.",
+            "visual": "cable",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La señal"
+          },
+          {
+            "index": 56,
+            "kind": "idea",
+            "text": "Tomás se sentó en una piedra y miró el horizonte con los ojos llenos de agua. «Veinte años», repetía bajito. «Veinte años para apretar un botón».",
+            "visual": "cable",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La señal"
+          },
+          {
+            "index": 57,
+            "kind": "idea",
+            "text": "Pero el barco no llegó esa noche. Llegó la tormenta. El cielo se puso negro y el viento empezó a tirar ramas por todos lados. Bajamos del acantilado y cuando quisimos cruzar el arroyo, el agua ya había crecido y me llevó de costado.",
+            "visual": "wave",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La tormenta"
+          },
+          {
+            "index": 58,
+            "kind": "idea",
+            "text": "Tomás me agarró del brazo y me arrastró hasta la orilla, con el agua hasta la cintura. Nos quedamos en la cabaña tres días, tapando las goteras con lo que teníamos.",
+            "visual": "wave",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La tormenta"
+          },
+          {
+            "index": 59,
+            "kind": "idea",
+            "text": "Tomás me hablaba de su hija, de su casa, del barco y de las cosas que iba a hacer cuando saliera de la isla. «Ella va a estar enojada conmigo», decía.",
+            "visual": "wave",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La tormenta"
+          },
+          {
+            "index": 60,
+            "kind": "idea",
+            "text": "«Y con razón». Yo le contesté que estar enojado es mejor que estar sin saber nada. Cuando paró la lluvia, salimos y volvimos a encender la radio. El barco ya estaba cerca.",
+            "visual": "wave",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "La tormenta"
+          },
+          {
+            "index": 61,
+            "kind": "idea",
+            "text": "El guardacostas apareció al amanecer, blanco y enorme, echando humo por la chimenea. Tomás se quedó quieto en la playa mirándolo. Yo corrí y le hice señas con los brazos hasta que me vieron.",
+            "visual": "rocket",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El barco"
+          },
+          {
+            "index": 62,
+            "kind": "idea",
+            "text": "Del bote que bajaron se apeó una mujer de unos treinta y pico años, con una campera amarilla. Caminó despacio por la arena, mirando a Tomás como si no lo pudiera creer.",
+            "visual": "rocket",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El barco"
+          },
+          {
+            "index": 63,
+            "kind": "idea",
+            "text": "Él la miró a ella y se puso a temblar. «Valentina», dijo. Ella se le colgó del cuello y lloró tanto que se le mojó toda la campera. A mí se me hizo un nudo en la garganta.",
+            "visual": "rocket",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El barco"
+          },
+          {
+            "index": 64,
+            "kind": "idea",
+            "text": "La radio del barco había llamado a su familia cuando escuchó el nombre. Valentina había viajado toda la noche para subir al guardacostas. Tomás la abrazaba y le pedía perdón una y otra vez.",
+            "visual": "rocket",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El barco"
+          },
+          {
+            "index": 65,
+            "kind": "idea",
+            "text": "Ella no le contestaba nada, solo lo apretaba fuerte.",
+            "visual": "rocket",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El barco"
+          },
+          {
+            "index": 66,
+            "kind": "idea",
+            "text": "Antes de subir al barco, Tomás fue a la cabaña y cerró la puerta con cuidado. Se llevó el cuaderno y la foto.",
+            "visual": "orbit",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "De vuelta a casa"
+          },
+          {
+            "index": 67,
+            "kind": "idea",
+            "text": "Valentina nos contó que su mamá había muerto unos años antes y que ella siempre le decía que su papá no se había ido por decisión propia. Tomás escuchaba con la cabeza baja.",
+            "visual": "orbit",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "De vuelta a casa"
+          },
+          {
+            "index": 68,
+            "kind": "idea",
+            "text": "Cuando el barco se alejaba de la isla, nos quedamos los tres en la cubierta mirando cómo se hacía chiquita. Valentina le preguntó a su papá por qué nunca había mandado una señal.",
+            "visual": "orbit",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "De vuelta a casa"
+          },
+          {
+            "index": 69,
+            "kind": "idea",
+            "text": "Él se quedó un rato pensando y contestó: «Porque estaba más enojado conmigo de lo que estaba asustado».",
+            "visual": "orbit",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "De vuelta a casa"
+          },
+          {
+            "index": 70,
+            "kind": "idea",
+            "text": "Yo miré la isla hasta que desapareció en el horizonte y sentí que iba a extrañar ese lugar aunque me hubiera hecho pasar los peores días de mi vida.",
+            "visual": "orbit",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "De vuelta a casa"
+          },
+          {
+            "index": 71,
+            "kind": "idea",
+            "text": "En el puerto nos esperaban mi tío y mis papás. Mi tío había sido rescatado por un pesquero dos días después de la tormenta y también pensaba que yo no estaba vivo.",
+            "visual": "telescope",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El faro"
+          },
+          {
+            "index": 72,
+            "kind": "idea",
+            "text": "Nos abrazamos durante un montón de tiempo. Unos meses después, Tomás y Valentina me invitaron a comer a su casa y me mostraron una carta del gobierno: iban a instalar un faro y una radio en la isla, para que no vuelva a pasar lo mismo.",
+            "visual": "telescope",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El faro"
+          },
+          {
+            "index": 73,
+            "kind": "idea",
+            "text": "Tomás iba a ser el encargado de cuidarlo, porque conocía cada rincón. Cuando le pregunté si estaba seguro, me miró y se rió por primera vez desde que lo conocí.",
+            "visual": "telescope",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El faro"
+          },
+          {
+            "index": 74,
+            "kind": "idea",
+            "text": "«Nico, esa isla me escondió veinte años», dijo. «La verdad: me salvó la vida. Ahora me toca cuidarla a ella».",
+            "visual": "telescope",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "El faro"
+          },
+          {
+            "index": 75,
+            "kind": "idea",
+            "text": "Hoy pienso en la isla casi todas las semanas. Aprendí que el mar te puede sacar todo en una tarde y devolverte algo distinto en otra.",
+            "visual": "planets",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "Lo que aprendí"
+          },
+          {
+            "index": 76,
+            "kind": "idea",
+            "text": "Aprendí que un hombre que parece un viejo loco puede ser solo alguien que carga con culpa desde hace mucho tiempo. Y aprendí que las reglas de Tomás, esas que me parecían tan raras, también me salvaron más de una noche.",
+            "visual": "planets",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "Lo que aprendí"
+          },
+          {
+            "index": 77,
+            "kind": "idea",
+            "text": "En mi pieza tengo una concha de la playa, la primera que usé para contar los días. A veces la miro y me acuerdo del fuego prohibido, de la cueva de las cajas y de la voz del guardacostas.",
+            "visual": "planets",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "Lo que aprendí"
+          },
+          {
+            "index": 78,
+            "kind": "idea",
+            "text": "Esa isla no salía en ningún mapa. Ahora, en los mapas nuevos, se llama Isla Tomás. Y tengo la suerte de haber estado ahí.",
+            "visual": "planets",
+            "label": "La isla desierta",
+            "key": "",
+            "title": "Lo que aprendí"
+          },
+          {
+            "index": 79,
+            "kind": "outro",
+            "text": "Sígueme para más historias.",
+            "visual": "outro",
+            "label": "",
+            "key": "",
+            "title": ""
+          }
+        ],
+        "full_text": "¡Naufragué en una isla que no salía en ningún mapa y encontré una radio que hablaba de mí! Era mi primer viaje de pesca con mi tío y la tormenta nos agarró a mitad de camino. El cielo se puso negro en cuestión de minutos y el mar se levantó como una pared. Yo estaba agarrado de la baranda del bote, gritándole a mi tío que volviéramos, cuando una ola enorme nos dio de costado. Lo último que escuché fue el crujido de la madera y el motor apagándose. Después todo fue agua salada, ruido y oscuridad. No recuerdo cuánto tiempo floté agarrado de un pedazo del bote. Me desperté tirado en una playa de arena blanca, con el sol pegándome en la cara y el cuerpo entero dolorido. A mi lado había una caja de plástico con una botella de agua y nada más. Y no se veía ni un alma en ningún lado. Lo primero que hice fue gritar el nombre de mi tío hasta quedarme sin voz. Nadie contestó. Caminé por la playa en las dos direcciones y solo encontré troncos, algas y pedazos de la red de pesca. El bote había desaparecido. Del otro lado de la arena había una pared de árboles altísimos y, más lejos, una montaña con la punta blanca. Pensé que era una isla chica y que iba a ver pasar algún barco. Me senté en la arena y lloré un rato largo, de rabia y de miedo. Después me limpié la cara con la remera y me dije que si me quedaba quieto no iba a salir nunca. Abrí la caja, conté mis cosas y empecé a caminar hacia los árboles buscando agua. No sabía que esa isla me iba a cambiar la vida entera. Los primeros días fueron una escuela de golpes. Aprendí a abrir cocos con una piedra, a hacer fuego con dos palitos secos y a juntar agua de lluvia con hojas grandes. Armé una cama de ramas debajo de una roca y marqué cada día con una conchita en la arena. En la playa escribí un «SOS» gigante con piedras blancas, por si pasaba un avión. Cada mañana subía a la loma más cercana a mirar el horizonte y cada tarde volvía sin novedades. Al quinto día encontré huellas de animal y pensé que había jabalíes. Al séptimo me di cuenta de que esas huellas no eran de un animal: eran de una persona. Las seguí durante un buen rato, con el corazón en la boca, hasta que llegaron a una zona de árboles tan tupida que no se veía nada. Ahí decidí volver otro día. Al día siguiente seguí las huellas con una lanza de palo que me había armado y llegué a un claro. En el medio había una cabaña de madera, con el techo tapado con chapas y una puerta hecha con tablas desparejas. Tenía una ventana chica y un caño de estufa oxidado. Me asomé con cuidado y vi una cama con una manta, una olla colgada de un clavo y una silla de madera. Sobre una mesa había un cuaderno lleno de letras apretadas y un lápiz gastado. En la primera página decía: «Tomás, año dos mil cinco». Me quedé helado. ¿Alguien vivía ahí? ¿Hacía cuánto tiempo? Afuera, entre los árboles, una rama se quebró y sentí que alguien me miraba. Me di la vuelta despacio, con la lanza levantada, y no había nadie. Pero juro que algo se movió entre las hojas. Esa noche, cuando volví a la playa, encendí mi fogata como siempre. De la nada apareció un hombre viejo, flaco, con la barba larga y blanca y una camisa que había sido azul hace mucho tiempo. Me asusté tanto que casi me caigo para atrás. Él levantó las manos y me dijo que no me iba a hacer nada. Se llamaba Tomás, como el cuaderno, y vivía en la isla desde hacía muchísimo tiempo. Le conté que me había naufragado con mi tío. Él escuchó todo sin moverse y después me miró la fogata con cara seria. «No prendas fuego de noche», me dijo. «Nunca. Si te ven, no te van a venir a buscar». Le pregunté quién me iba a ver y él contestó: «Los barcos no. Otras cosas». Después se dio la vuelta y se fue por la playa a oscuras. Al día siguiente fui a la cabaña a buscarlo. Tomás me recibió con una taza de algo caliente hecho con raíces y me puso tres reglas. La primera: nada de fuego de noche. La segunda: no ir nunca al acantilado del norte, que era peligroso. Y la tercera: no tocar la radio que él tenía en una caja. Me pareció rarísimo. Si tenía una radio, ¿por qué no pedía ayuda? Cuando se lo pregunté, se puso nervioso y cambió de tema. Me ofreció quedarme en la cabaña, en un catre que tenía afuera, y prometió enseñarme a pescar y a buscar frutas. Yo le dije que sí, porque algo me decía que ese hombre no era malo. Pero también me prometí a mí mismo averiguar qué estaba escondiendo. Los días con Tomás eran tranquilos. Me enseñó a pescar con una red que él mismo había tejido, a encender el fuego sin que saliera humo y a distinguir las frutas que se podían comer de las que te daban dolor de panza. A la tarde nos sentábamos en el catre y me contaba cosas de cuando era joven, de barcos y de puertos con nombres raros. De su familia no hablaba nunca. Cuando yo le preguntaba, se quedaba callado y miraba el mar. Una vez le pregunté por qué no había vuelto a su casa después del naufragio y él me contestó que el mar te cambia. «Algunos vuelven distintos», dijo. «Yo no estaba seguro de haber vuelto yo». Después se levantó y se fue a revisar las trampas. Yo me quedé pensando en esa frase durante horas, mirando cómo el sol se caía detrás de la montaña. Una tarde, mientras Tomás juntaba leña, lo seguí sin que me viera y lo vi entrar en una cueva detrás de una cascada chica. Esperé un rato y entré. Adentro había cajas de madera apiladas, un farol, herramientas oxidadas y una radio grande con micrófono, de esas que usan los barcos. También había una foto pegada a la pared: Tomás joven, con uniforme de marinero, abrazado a una mujer y a una nena chiquita. Cuando me di vuelta, Tomás estaba en la entrada de la cueva mirándome. No gritó ni se enojó. Solo se sentó en una de las cajas, suspiró y me dijo: «Ya era hora de que alguien lo supiera». Yo me senté enfrente, sin decir nada, y él empezó a hablar. Tomás me contó que era marinero de un barco de investigación que había naufragado cerca de esa isla hacía veinte años. Él era el encargado del mapa y de la ruta. Esa noche leyó mal las coordenadas y el barco se fue contra las rocas. Él se salvó agarrado de una tabla, pero los demás no. Nunca se perdonó. Cuando la marea trajo los restos, él ya no quiso irse. Se convenció de que su familia iba a estar mejor sin un padre que había hundido un barco. «Preferí desaparecer», me dijo. «Si nadie me encuentra, nadie tiene que perdonarme». Yo me quedé en silencio un buen rato. Entonces saqué la foto de la pared, se la puse en las manos y le dije que la nena de la foto no era culpable de nada. Tomás se tapó la cara con las manos y lloró como un chico. Esa noche leí el cuaderno de Tomás mientras él dormía. En las últimas páginas había cartas escritas para su hija. Le contaba que pensaba en ella todos los días, que había visto un pájaro con su mismo nombre y que la isla era más linda de lo que parecía. En una página había pegado un dibujo de la montaña y abajo decía: «Si algún día alguien llega a esta isla, que le diga a mi hija que estoy bien». Nunca las había enviado. Guardé el cuaderno en mi mochila y al día siguiente se lo mostré. «Tomás, esto hay que mandarlo», le dije. «Por lo menos una vez». Él miró la radio de la cueva, después me miró a mí y asintió despacio. «Hace falta una antena alta», dijo. Y yo ya sabía dónde encontrarla: en el acantilado del norte que él me prohibió. Esa noche, cuando Tomás se quedó dormido, me quedé sentado junto al fuego pensando en Valentina. Me imaginé que era chica y que esperaba a su papá en la puerta de una casa, como yo esperaba a mi tío en el puerto. Al día siguiente se lo conté a Tomás y le pedí que me enseñara a usar la radio. Él me miró un largo rato sin decir nada, como si estuviera midiendo si yo era capaz de guardar un secreto. Después metió la mano en el bolsillo y me dio una brújula vieja y oxidada: «Era de mi barco», me dijo. «Tómala como promesa. Si logramos que nos escuchen, quiero que esta brújula vuelva a navegar». Yo apreté la brújula en el puño y le dije que sí. Esa noche dormí con ella en la mano, mirando el techo de la cabaña y escuchando el mar. Pasamos una semana arreglando la radio. Con cables de la cueva y piezas de la red de pesca armamos una antena de casi cinco metros, con una parte de metal que sacamos de una caja. Tomás explicó que desde abajo de los árboles no había señal suficiente y que había que subir al acantilado. Yo le recordé que él mismo lo había prohibido. «Porque es peligroso», contestó. «Pero ya no tengo miedo de lo que haya arriba. Tengo miedo de lo que digo cuando me escuchen». Lo convencí de que subiéramos juntos. Cargamos la antena y la radio entre los dos, escalando despacio, con cuerdas hechas de lianas. Cuando llegamos a la punta, el viento era tan fuerte que apenas podíamos mantenernos de pie. Abajo se veía toda la isla: el verde de los árboles y el azul del mar hasta donde llegaba la vista. Tomás conectó la radio y la antena, y yo me puse a mover la perilla, como me había enseñado. Estuvimos una hora larga escuchando estática. De golpe, una voz cortó el ruido: «Aquí guardacostas Santa Clara, ¿quién habla?». Tomás se quedó paralizado. Yo le puse el micrófono en la mano. Él respiró hondo y dijo su nombre, el de su barco y el año del naufragio. Del otro lado hubo un silencio largo. Después la voz preguntó si había alguien más con él. Yo me identifiqué y dije el nombre de mi tío. La voz nos pidió que no nos moviéramos de la isla y nos dijo que iban a mandar un barco desde la costa. Tomás se sentó en una piedra y miró el horizonte con los ojos llenos de agua. «Veinte años», repetía bajito. «Veinte años para apretar un botón». Pero el barco no llegó esa noche. Llegó la tormenta. El cielo se puso negro y el viento empezó a tirar ramas por todos lados. Bajamos del acantilado y cuando quisimos cruzar el arroyo, el agua ya había crecido y me llevó de costado. Tomás me agarró del brazo y me arrastró hasta la orilla, con el agua hasta la cintura. Nos quedamos en la cabaña tres días, tapando las goteras con lo que teníamos. Tomás me hablaba de su hija, de su casa, del barco y de las cosas que iba a hacer cuando saliera de la isla. «Ella va a estar enojada conmigo», decía. «Y con razón». Yo le contesté que estar enojado es mejor que estar sin saber nada. Cuando paró la lluvia, salimos y volvimos a encender la radio. El barco ya estaba cerca. El guardacostas apareció al amanecer, blanco y enorme, echando humo por la chimenea. Tomás se quedó quieto en la playa mirándolo. Yo corrí y le hice señas con los brazos hasta que me vieron. Del bote que bajaron se apeó una mujer de unos treinta y pico años, con una campera amarilla. Caminó despacio por la arena, mirando a Tomás como si no lo pudiera creer. Él la miró a ella y se puso a temblar. «Valentina», dijo. Ella se le colgó del cuello y lloró tanto que se le mojó toda la campera. A mí se me hizo un nudo en la garganta. La radio del barco había llamado a su familia cuando escuchó el nombre. Valentina había viajado toda la noche para subir al guardacostas. Tomás la abrazaba y le pedía perdón una y otra vez. Ella no le contestaba nada, solo lo apretaba fuerte. Antes de subir al barco, Tomás fue a la cabaña y cerró la puerta con cuidado. Se llevó el cuaderno y la foto. Valentina nos contó que su mamá había muerto unos años antes y que ella siempre le decía que su papá no se había ido por decisión propia. Tomás escuchaba con la cabeza baja. Cuando el barco se alejaba de la isla, nos quedamos los tres en la cubierta mirando cómo se hacía chiquita. Valentina le preguntó a su papá por qué nunca había mandado una señal. Él se quedó un rato pensando y contestó: «Porque estaba más enojado conmigo de lo que estaba asustado». Yo miré la isla hasta que desapareció en el horizonte y sentí que iba a extrañar ese lugar aunque me hubiera hecho pasar los peores días de mi vida. En el puerto nos esperaban mi tío y mis papás. Mi tío había sido rescatado por un pesquero dos días después de la tormenta y también pensaba que yo no estaba vivo. Nos abrazamos durante un montón de tiempo. Unos meses después, Tomás y Valentina me invitaron a comer a su casa y me mostraron una carta del gobierno: iban a instalar un faro y una radio en la isla, para que no vuelva a pasar lo mismo. Tomás iba a ser el encargado de cuidarlo, porque conocía cada rincón. Cuando le pregunté si estaba seguro, me miró y se rió por primera vez desde que lo conocí. «Nico, esa isla me escondió veinte años», dijo. «La verdad: me salvó la vida. Ahora me toca cuidarla a ella». Hoy pienso en la isla casi todas las semanas. Aprendí que el mar te puede sacar todo en una tarde y devolverte algo distinto en otra. Aprendí que un hombre que parece un viejo loco puede ser solo alguien que carga con culpa desde hace mucho tiempo. Y aprendí que las reglas de Tomás, esas que me parecían tan raras, también me salvaron más de una noche. En mi pieza tengo una concha de la playa, la primera que usé para contar los días. A veces la miro y me acuerdo del fuego prohibido, de la cueva de las cajas y de la voz del guardacostas. Esa isla no salía en ningún mapa. Ahora, en los mapas nuevos, se llama Isla Tomás. Y tengo la suerte de haber estado ahí. Sígueme para más historias.",
+        "word_count": 2534,
+        "created_at": "2026-12-22T04:37:50+00:00",
+        "generator": "historia-larga-banco-local",
+        "topic_source": "banco-historias-largas",
+        "notes": "Historia larga de un solo tema: La isla desierta (18 capítulos)."
+      },
+      "generator": "historia-larga-banco-local",
+      "tts": {
+        "engine": "edge-tts",
+        "model": "edge-tts",
+        "voice": "es-AR-TomasNeural",
+        "language": "es-419 (es-MX)",
+        "license": "Voz neuronal de Microsoft Edge via edge-tts (gratuita, en línea)",
+        "fallback": "es_MX-ald-medium"
+      },
+      "music_license": {
+        "license": "CC0-1.0",
+        "title": "Fondo cósmico sintetizado",
+        "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros."
+      },
+      "subtitles_path": "output/2026-12-22_la-isla-desierta/subtitles.srt",
+      "verification": {
+        "duration_seconds": 928.067,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "video_codec": "h264",
+        "pix_fmt": "yuv420p",
+        "video_profile": "High",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_duration_seconds": 928.066,
+        "has_audio": true,
+        "size_bytes": 116018189,
+        "bit_rate": 1000084,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "audio_mean_volume_db": -20.4
+      },
+      "errors": [],
+      "app_version": "1.0.0",
+      "story": {
+        "id": "la-isla-desierta",
+        "chapters": 18
+      },
+      "youtube": {
+        "status": "failed",
+        "video_id": null,
+        "url": null,
+        "title": "Naufragué en una isla desierta y encontré a alguien que llevaba veinte años escondido",
+        "visibility": "public",
+        "privacy_status": "public",
+        "publish_at": null,
+        "state": null,
+        "sha256": "cf8d0c9b80b2701b3196f1a35107ad5de29e780f78aea06e0266d98122560699",
+        "duplicate": false,
+        "matched_by": null,
+        "attempts": null,
+        "verification": {},
+        "error": "YouTubeApiError: videos.insert (inicio de la subida) falló (HTTP 400): The user has exceeded the number of videos they may upload. Se alcanzó el límite diario de subidas del canal. [códigos: uploadLimitExceeded]",
+        "error_type": "YouTubeApiError",
+        "updated_at": "2026-12-22T04:55:14+00:00"
+      }
+    },
+    {
       "run_id": "2026-12-22_por-que-el-hielo-flota",
       "created_at": "2026-12-22T01:15:06+00:00",
       "updated_at": "2026-12-22T01:15:43+00:00",
