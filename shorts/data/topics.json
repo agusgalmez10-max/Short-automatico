@@ -981,6 +981,286 @@
         }
       ],
       "closing": "Ahora cocino yo todas las noches y ella me felicita desde la mesa. Sígueme para más historias."
+    },
+    {
+      "id": "por-que-bostezamos",
+      "category": "ciencia",
+      "subject": "Por qué bostezamos",
+      "title": "Por qué bostezamos y qué significa realmente",
+      "hook": "¡Yo bostezo para enfriar mi cerebro y la ciencia lo acaba de confirmar!",
+      "ideas": [
+        {
+          "text": "Tu cerebro bosteza para enfriarse: al abrir la boca entra aire fresco que baja la temperatura del cerebro.",
+          "visual": "screen",
+          "label": "Enfriar el cerebro",
+          "key": "Temperatura"
+        },
+        {
+          "text": "Por eso bostezas más cuando hace calor y cuando ves a alguien más bostezar.",
+          "visual": "chip",
+          "label": "Contagioso",
+          "key": "Ver a otros"
+        },
+        {
+          "text": "Los científicos dicen que el bostezo también ayuda a despertar el cuerpo cuando baja la atención.",
+          "visual": "heart",
+          "label": "Despertar",
+          "key": "Atención"
+        }
+      ],
+      "closing": "La próxima vez que bosteces, ya sabes: tu cerebro se está enfriando. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-sonamos",
+      "category": "ciencia",
+      "subject": "Por qué soñamos",
+      "title": "Por qué soñamos cada noche y qué intenta decirte tu cerebro",
+      "hook": "¡Mi cerebro me envía películas cada noche y la ciencia recién empieza a entender por qué!",
+      "ideas": [
+        {
+          "text": "Soñar ayuda a ordenar los recuerdos del día y a guardar lo importante en la memoria.",
+          "visual": "screen",
+          "label": "Ordenar recuerdos",
+          "key": "Memoria"
+        },
+        {
+          "text": "Durante el sueño, el cerebro borra lo que no necesitas y refuerza lo que sí sirve.",
+          "visual": "chip",
+          "label": "Borrar y guardar",
+          "key": "Limpieza"
+        },
+        {
+          "text": "Por eso los sueños a veces son raros: mezclan personas, lugares y miedos sin filtro.",
+          "visual": "heart",
+          "label": "Sueños raros",
+          "key": "Sin filtro"
+        }
+      ],
+      "closing": "Tu cerebro trabaja toda la noche para que despiertes mejor. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-piel-gallina",
+      "category": "ciencia",
+      "subject": "Piel de gallina",
+      "title": "Por qué se nos eriza la piel cuando hace frío o escuchamos música",
+      "hook": "¡Mi piel se eriza cuando hace frío o escucho música y no es un error!",
+      "ideas": [
+        {
+          "text": "Cuando hace frío, los músculos de la piel se contraen para levantar el vello y retener calor.",
+          "visual": "screen",
+          "label": "Retener calor",
+          "key": "Frío"
+        },
+        {
+          "text": "Los animales peludos se ven más grandes así, y eso los protege de los depredadores.",
+          "visual": "chip",
+          "label": "Parecer más grande",
+          "key": "Protección"
+        },
+        {
+          "text": "Por eso también se nos eriza con música o emociones fuertes: el cuerpo repite la respuesta.",
+          "visual": "heart",
+          "label": "Emociones",
+          "key": "Música"
+        }
+      ],
+      "closing": "La piel de gallina es un recuerdo de nuestros ancestros peludos. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-estornudamos",
+      "category": "ciencia",
+      "subject": "Por qué estornudamos",
+      "title": "Por qué estornudamos y por qué los ojos se cierran solos",
+      "hook": "¡Mi cuerpo estornuda a más de cien kilómetros por hora y no puedo evitarlo!",
+      "ideas": [
+        {
+          "text": "El estornudo es la forma de expulsar del cuerpo lo que irrita la nariz, como polvo o virus.",
+          "visual": "screen",
+          "label": "Expulsar irritantes",
+          "key": "Nariz"
+        },
+        {
+          "text": "Antes de estornudar, el cuerpo cierra los ojos para protegerlos del aire que sale con fuerza.",
+          "visual": "chip",
+          "label": "Cerrar los ojos",
+          "key": "Protección"
+        },
+        {
+          "text": "Por eso nunca debes taparte la boca y la nariz con fuerza: el aire busca salir igual.",
+          "visual": "heart",
+          "label": "No te tapes",
+          "key": "Salud"
+        }
+      ],
+      "closing": "Estornudar es un escudo del cuerpo, no un defecto. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-mareo-auto",
+      "category": "ciencia",
+      "subject": "Mareo en el auto",
+      "title": "Por qué nos mareamos en el auto y cómo evitarlo",
+      "hook": "¡Mi cerebro se confunde en el auto y no es del estómago!",
+      "ideas": [
+        {
+          "text": "Los ojos ven el interior quieto, pero el oído interno siente que el cuerpo se mueve.",
+          "visual": "screen",
+          "label": "Ojos vs oído",
+          "key": "Confusión"
+        },
+        {
+          "text": "Esa contradicción hace que el cerebro piense que fuiste envenenado y active las náuseas.",
+          "visual": "chip",
+          "label": "Pensar en veneno",
+          "key": "Náuseas"
+        },
+        {
+          "text": "Por eso mirar el horizonte o sentarse adelante ayuda: el cerebro vuelve a tener referencia.",
+          "visual": "heart",
+          "label": "Mirar afuera",
+          "key": "Horizonte"
+        }
+      ],
+      "closing": "Tu cerebro solo se confunde, no estás enfermo. Sígueme para más curiosidades."
+    },
+    {
+      "id": "dedos-arrugados-agua",
+      "category": "ciencia",
+      "subject": "Dedos arrugados en el agua",
+      "title": "Por qué los dedos se arrugan en el agua y no es por absorción",
+      "hook": "¡Mi dedo se arruga en el agua y no es por absorber agua!",
+      "ideas": [
+        {
+          "text": "La piel no absorbe agua, sino que los nervios cambian el flujo de sangre en los dedos.",
+          "visual": "screen",
+          "label": "No es absorción",
+          "key": "Nervios"
+        },
+        {
+          "text": "Eso forma canales que mejoran el agarre en superficies mojadas, como los neumáticos.",
+          "visual": "chip",
+          "label": "Mejor agarre",
+          "key": "Canales"
+        },
+        {
+          "text": "Los científicos lo comparan con las llantas de un auto: mejor tracción en mojado.",
+          "visual": "heart",
+          "label": "Como un auto",
+          "key": "Tracción"
+        }
+      ],
+      "closing": "Tu cuerpo es una máquina diseñada para sobrevivir. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-cielo-azul",
+      "category": "ciencia",
+      "subject": "Por qué el cielo es azul",
+      "title": "Por qué el cielo es azul y por qué el atardecer es rojo",
+      "hook": "¡Mi cielo es azul por cómo la luz choca con el aire!",
+      "ideas": [
+        {
+          "text": "La luz del sol es blanca, pero al chocar con las moléculas del aire se dispersa en todas direcciones.",
+          "visual": "screen",
+          "label": "Dispersión",
+          "key": "Luz blanca"
+        },
+        {
+          "text": "El color azul se dispersa más que los demás, por eso lo vemos en todo el cielo.",
+          "visual": "chip",
+          "label": "Azul se dispersa más",
+          "key": "Azul"
+        },
+        {
+          "text": "Al atardecer la luz viaja más lejos y el azul se pierde, dejando solo los rojos y naranjas.",
+          "visual": "heart",
+          "label": "Atardecer rojo",
+          "key": "Más lejos"
+        }
+      ],
+      "closing": "El color del cielo es un juego de luz y aire. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-hambre",
+      "category": "ciencia",
+      "subject": "Por qué nos da hambre",
+      "title": "Por qué nos da hambre y qué le dice el estómago al cerebro",
+      "hook": "¡Mi estómago me avisa cuando necesita combustible y la ciencia lo explica!",
+      "ideas": [
+        {
+          "text": "Cuando el estómago está vacío, libera una hormona llamada grelina que avisa al cerebro.",
+          "visual": "screen",
+          "label": "La grelina",
+          "key": "Hormona"
+        },
+        {
+          "text": "El cerebro recibe la señal y activa la sensación de hambre para que busques comida.",
+          "visual": "chip",
+          "label": "Buscar comida",
+          "key": "Señal"
+        },
+        {
+          "text": "Por eso el hambre a veces aparece aunque hayas comido poco: el cerebro pide energía.",
+          "visual": "heart",
+          "label": "Pide energía",
+          "key": "Energía"
+        }
+      ],
+      "closing": "Tu cuerpo es una máquina que avisa cuando necesita combustible. Sígueme para más curiosidades."
+    },
+    {
+      "id": "mariposas-estomago",
+      "category": "ciencia",
+      "subject": "Mariposas en el estómago",
+      "title": "Por qué sentimos mariposas en el estómago cuando nos enamoramos",
+      "hook": "¡Mi estómago siente mariposas cuando me enamoro y no es imaginación!",
+      "ideas": [
+        {
+          "text": "Cuando te gusta alguien, el cerebro libera adrenalina que acelera el corazón.",
+          "visual": "screen",
+          "label": "Adrenalina",
+          "key": "Corazón"
+        },
+        {
+          "text": "Esa adrenalina reduce el flujo de sangre al estómago y causa esa sensación de revuelo.",
+          "visual": "chip",
+          "label": "Menos sangre",
+          "key": "Estómago"
+        },
+        {
+          "text": "Por eso también sentimos náuseas o cosquilleo: el cuerpo prioriza el peligro o el amor.",
+          "visual": "heart",
+          "label": "Cosquilleo",
+          "key": "Prioridad"
+        }
+      ],
+      "closing": "Tu cuerpo reacciona al amor como si fuera una aventura. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-olvidamos-suenos",
+      "category": "ciencia",
+      "subject": "Olvidar los sueños",
+      "title": "Por qué olvidamos los sueños minutos después de despertar",
+      "hook": "¡Yo olvido mis sueños en minutos porque mi cerebro apaga la memoria al despertar!",
+      "ideas": [
+        {
+          "text": "Durante el sueño, el cerebro produce sustancias que bloquean la formación de recuerdos duraderos.",
+          "visual": "screen",
+          "label": "Bloqueo de memoria",
+          "key": "Sustancias"
+        },
+        {
+          "text": "Al despertar, el cerebro cambia de modo y los sueños se desvanecen como humo.",
+          "visual": "chip",
+          "label": "Cambio de modo",
+          "key": "Despertar"
+        },
+        {
+          "text": "Por eso, si quieres recordar un sueño, debes anotarlo apenas abras los ojos.",
+          "visual": "heart",
+          "label": "Anotarlo",
+          "key": "Rápido"
+        }
+      ],
+      "closing": "Los sueños son mensajes que se borran al despertar. Sígueme para más curiosidades."
     }
   ]
 }

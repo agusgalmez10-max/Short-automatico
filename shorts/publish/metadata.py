@@ -27,6 +27,7 @@ CATEGORY_NAMES = {
     "suspenso": "Suspenso",
     "aventura": "Aventura",
     "ciencia-ficcion": "Ciencia ficción",
+    "ciencia": "Ciencia",
     "personalizado": "Historia",
 }
 
@@ -42,6 +43,7 @@ HASHTAGS_BY_CATEGORY: dict[str, list[str]] = {
     "suspenso": ["#Shorts", "#Historia", "#Suspenso", "#HistoriasReales"],
     "aventura": ["#Shorts", "#Historia", "#Aventura", "#HistoriasReales"],
     "ciencia-ficcion": ["#Shorts", "#Historia", "#CienciaFiccion", "#HistoriasReales"],
+    "ciencia": ["#Shorts", "#Curiosidades", "#Ciencia", "#HistoriasReales"],
     "personalizado": ["#Shorts", "#Historia", "#HistoriasReales"],
 }
 
@@ -59,6 +61,7 @@ TAGS_BY_CATEGORY: dict[str, list[str]] = {
     "suspenso": ["suspenso", "historia", "sobrevivir", "apocalipsis"],
     "aventura": ["aventura", "historia", "supervivencia", "isla"],
     "ciencia-ficcion": ["ciencia ficcion", "historia", "alienigenas", "invasión"],
+    "ciencia": ["curiosidades", "ciencia", "cuerpo humano", "historia de vida"],
     "personalizado": ["historia", "relato", "historias en español"],
 }
 

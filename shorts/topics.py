@@ -25,6 +25,7 @@ CATEGORY_LABELS = {
     "suspenso": "Suspenso",
     "aventura": "Aventura",
     "ciencia-ficcion": "Ciencia ficción",
+    "ciencia": "Ciencia",
     "personalizado": "Tema libre",
 }
 
