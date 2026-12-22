@@ -136,7 +136,9 @@ def test_generic_set_covers_any_scene_list(settings):
     suffixes = {path.suffix for path in images.values()}
     assert len(suffixes) == 1
     assert names[0].startswith("gancho") and names[-1].startswith("cierre")
-    assert names[1:5] == ["idea_01" + next(iter(suffixes)), "idea_02" + next(iter(suffixes)), "idea_03" + next(iter(suffixes)), "idea_01" + next(iter(suffixes))]
+    expected = alex._generic_names(_scenes(6, 4), seed="historia-sin-arte")
+    expected_names = [name + next(iter(suffixes)) for name in expected[1:5]]
+    assert names[1:5] == expected_names
     with pytest.raises(KeyError):
         images[6]
 

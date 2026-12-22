@@ -99,7 +99,13 @@ def generic_dir(settings: Any) -> Path:
     return alex_root(settings) / GENERIC_DIR
 
 
-def _generic_names(scenes: list[Any]) -> list[str]:
+def _generic_names(scenes: list[Any], seed: Any = None) -> list[str]:
+    """Nombres genéricos para cada escena. Si se pasa seed, rota las ideas para
+    que distintas historias no usen la misma secuencia de imágenes."""
+    import hashlib
+    offset = 0
+    if seed is not None:
+        offset = int(hashlib.md5(str(seed).encode("utf-8")).hexdigest(), 16) % len(GENERIC_IDEAS)
     names: list[str] = []
     idea_number = 0
     for scene in scenes:
@@ -109,16 +115,19 @@ def _generic_names(scenes: list[Any]) -> list[str]:
         elif kind == "outro":
             names.append(GENERIC_CIERRE)
         else:
-            names.append(GENERIC_IDEAS[idea_number % len(GENERIC_IDEAS)])
+            names.append(GENERIC_IDEAS[(idea_number + offset) % len(GENERIC_IDEAS)])
             idea_number += 1
     return names
 
 
-def generic_images(settings: Any, scenes: list[Any]) -> dict[int, Path]:
-    """Set genérico de imágenes 3D de Nico para cada escena (gancho, idea, cierre)."""
+def generic_images(settings: Any, scenes: list[Any], seed: Any = None) -> dict[int, Path]:
+    """Set genérico de imágenes 3D de Nico para cada escena (gancho, idea, cierre).
+
+    Si se pasa seed, rota las ideas para que distintas historias no repitan la
+    misma secuencia de imágenes."""
     folder = generic_dir(settings)
     images: dict[int, Path] = {}
-    for position, name in enumerate(_generic_names(scenes)):
+    for position, name in enumerate(_generic_names(scenes, seed=seed)):
         path = folder / (name + IMAGE_SUFFIX)
         if not path.is_file():
             return {}
@@ -162,7 +171,7 @@ def art_for_scenes(settings: Any, topic_id: str, scenes: list[Any]) -> tuple[dic
     if clips:
         return clips, MODE_VIDEO_TOPIC if own_clips else MODE_VIDEO_GENERIC
     own_images = scene_images(settings, topic_id, count)
-    gen_images = generic_images(settings, scenes)
+    gen_images = generic_images(settings, scenes, seed=topic_id)
     # Si hay clips pero falta alguno, la imagen propia de esa escena tiene prioridad sobre la genérica.
     images = _pick(own_images, gen_images, count)
     if images:
