@@ -49,22 +49,6 @@
       "published_at": "2026-12-20T04:27:47+00:00",
       "uploaded_at": "2026-12-20T04:27:47+00:00"
     },
-    "e5d1cf89eff002f0a36714dcdd15a8fa865dad69de23bdd257ceeba1a11ae44e": {
-      "sha256": "e5d1cf89eff002f0a36714dcdd15a8fa865dad69de23bdd257ceeba1a11ae44e",
-      "video_id": "ygDVi4tt8Yc",
-      "url": "https://youtube.com/shorts/ygDVi4tt8Yc",
-      "topic_id": "mi-amigo-de-la-infancia",
-      "run_id": "2026-12-20_mi-amigo-de-la-infancia",
-      "title": "Mi amigo de la infancia reapareció después de diez años para pedirme dinero #Shorts",
-      "visibility": "public",
-      "privacy_status": "public",
-      "publish_at": null,
-      "state": "processing",
-      "upload_status": "uploaded",
-      "processing_status": "processing",
-      "published_at": "2026-12-20T16:52:04+00:00",
-      "uploaded_at": "2026-12-20T16:52:04+00:00"
-    },
     "cb65b2c75acbd1901d3868ba82942ea424b39bf69c70ea2bad77634b08637934": {
       "sha256": "cb65b2c75acbd1901d3868ba82942ea424b39bf69c70ea2bad77634b08637934",
       "video_id": "XjN-gto9Q6M",
@@ -176,6 +160,54 @@
       "processing_status": "processing",
       "published_at": "2026-12-22T01:03:43+00:00",
       "uploaded_at": "2026-12-22T01:03:43+00:00"
+    },
+    "cf8d0c9b80b2701b3196f1a35107ad5de29e780f78aea06e0266d98122560699": {
+      "sha256": "cf8d0c9b80b2701b3196f1a35107ad5de29e780f78aea06e0266d98122560699",
+      "video_id": "eTZSRqNTgA4",
+      "url": "https://www.youtube.com/watch?v=eTZSRqNTgA4",
+      "topic_id": "la-isla-desierta-2026-12-22-la-isla-desierta",
+      "run_id": "2026-12-22_la-isla-desierta",
+      "title": "Naufragué en una isla desierta y encontré a alguien que llevaba veinte años escondido",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-22T13:59:51+00:00",
+      "uploaded_at": "2026-12-22T13:59:51+00:00"
+    },
+    "bff73d0cfd92c98de0132740755863322c9166abd89833ef41131682298aca85": {
+      "sha256": "bff73d0cfd92c98de0132740755863322c9166abd89833ef41131682298aca85",
+      "video_id": "wChAjdn2PXA",
+      "url": "https://youtube.com/shorts/wChAjdn2PXA",
+      "topic_id": "la-isla-desierta-teaser-1",
+      "run_id": "2026-12-22_la-isla-desierta-3",
+      "title": "La isla desierta: lo que nadie te cuenta (parte 1) #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-22T14:00:06+00:00",
+      "uploaded_at": "2026-12-22T14:00:06+00:00"
+    },
+    "b00ee32276e68e92b6e5c19be2aba4decd2614decb2c9cebf79124fd219d1f74": {
+      "sha256": "b00ee32276e68e92b6e5c19be2aba4decd2614decb2c9cebf79124fd219d1f74",
+      "video_id": "EZV26C1HG-Y",
+      "url": "https://www.youtube.com/watch?v=EZV26C1HG-Y",
+      "topic_id": "compilado-historias-2026-12-19-compilado-32-historias",
+      "run_id": "2026-12-19_compilado-32-historias",
+      "title": "32 historias con giro final que te van a sorprender",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-22T14:32:18+00:00",
+      "uploaded_at": "2026-12-22T14:32:18+00:00"
     }
   },
   "topics": {
@@ -354,6 +386,54 @@
       "processing_status": "processing",
       "published_at": "2026-12-22T01:03:43+00:00",
       "uploaded_at": "2026-12-22T01:03:43+00:00"
+    },
+    "la-isla-desierta-2026-12-22-la-isla-desierta": {
+      "sha256": "cf8d0c9b80b2701b3196f1a35107ad5de29e780f78aea06e0266d98122560699",
+      "video_id": "eTZSRqNTgA4",
+      "url": "https://www.youtube.com/watch?v=eTZSRqNTgA4",
+      "topic_id": "la-isla-desierta-2026-12-22-la-isla-desierta",
+      "run_id": "2026-12-22_la-isla-desierta",
+      "title": "Naufragué en una isla desierta y encontré a alguien que llevaba veinte años escondido",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-22T13:59:51+00:00",
+      "uploaded_at": "2026-12-22T13:59:51+00:00"
+    },
+    "la-isla-desierta-teaser-1": {
+      "sha256": "bff73d0cfd92c98de0132740755863322c9166abd89833ef41131682298aca85",
+      "video_id": "wChAjdn2PXA",
+      "url": "https://youtube.com/shorts/wChAjdn2PXA",
+      "topic_id": "la-isla-desierta-teaser-1",
+      "run_id": "2026-12-22_la-isla-desierta-3",
+      "title": "La isla desierta: lo que nadie te cuenta (parte 1) #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-22T14:00:06+00:00",
+      "uploaded_at": "2026-12-22T14:00:06+00:00"
+    },
+    "agujero-negro-cerca-tierra-teaser-1": {
+      "sha256": "d1e74e17ae64596704a08f69d2d2fd6487e9ec2b3c2cab0dfcda1b50b87fecb9",
+      "video_id": "P_e_JQUAhxQ",
+      "url": "https://youtube.com/shorts/P_e_JQUAhxQ",
+      "topic_id": "agujero-negro-cerca-tierra-teaser-1",
+      "run_id": "2026-12-22_agujero-negro-cerca-de-la-tierra",
+      "title": "Agujero negro cerca de la Tierra: lo que nadie te cuenta (parte 1) #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-22T14:32:11+00:00",
+      "uploaded_at": "2026-12-22T14:32:11+00:00"
     }
   }
 }

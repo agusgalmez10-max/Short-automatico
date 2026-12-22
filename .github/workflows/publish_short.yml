@@ -1,0 +1,73 @@
+name: Publicar Short diario (12:00 ART)
+
+# Publica exactamente 1 YouTube Short (avance del video largo del dia) a las 12:00 ART.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 15 * * *"   # 12:00 ART
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: publish-short
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    env:
+      PYTHONUNBUFFERED: "1"
+      SHORTS_BRAND: ${{ vars.SHORTS_BRAND || 'Mundo Stickman' }}
+      GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+      GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Instalar Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Bajar el artefacto del dia a output/
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p /tmp/arts
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts?per_page=100" \
+            --jq '.artifacts[] | select(.expired == false) | select(.created_at >= "'"$(date -u -d 'today 06:00' +%Y-%m-%dT%H:%M:%SZ)"'") | "\(.id) \(.name)"' \
+            > /tmp/arts/list.txt || true
+          cat /tmp/arts/list.txt || true
+          while read -r id name; do
+            [ -n "$id" ] || continue
+            echo "Descargando artefacto ${name} (${id})"
+            gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${id}/zip" > "/tmp/arts/${id}.zip" || continue
+            unzip -q -o "/tmp/arts/${id}.zip" -d output/ || true
+          done < /tmp/arts/list.txt
+          ls -la output/ 2>/dev/null | tail -5
+
+      - name: Publicar el Short del dia
+        run: python scripts/publish_by_format.py short
+
+      - name: Persistir state/
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A state/
+          if git diff --cached --quiet; then
+            echo "state/ no tiene cambios que guardar."
+            exit 0
+          fi
+          git commit -m "chore: actualizar estado del canal [skip ci]" || { echo "commit fallo, se omite la persistencia."; exit 0; }
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || { git rebase --abort 2>/dev/null || true; echo "rebase fallo, se omite la persistencia."; exit 0; }
+          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push origin "HEAD:${GITHUB_REF_NAME}" || { echo "push fallo, se omite la persistencia."; exit 0; }
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

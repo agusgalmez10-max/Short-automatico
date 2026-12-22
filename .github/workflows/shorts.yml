@@ -1,20 +1,20 @@
-name: Videos automaticos (generar y publicar)
+name: Videos automaticos (generar)
 
-# Horas configurables: edita los cron (UTC) o programa desde la pestana Actions con "Run workflow".
-# Por defecto (hora de Argentina, UTC-3), todos los dias:
-#   01:00 -> 04:00 UTC -> video largo (14-20 min) + 1 Short avance
-#   17:00 -> 20:00 UTC -> video largo (14-20 min) + 1 Short avance
+# Nueva politica de publicacion:
+#   12:00 ART (15:00 UTC) -> 1 YouTube Short (avance del video largo del dia)
+#   18:00 ART (21:00 UTC) -> 1 video largo
+# La generacion (sin publicar) se hace a las 03:00 ART (06:00 UTC) para tener
+# listos el video largo y su Short avance antes de publicar.
 # Los Shorts son avances del video largo correspondiente (no independientes).
 on:
   schedule:
-    - cron: "0 4 * * *"
-    - cron: "0 20 * * *"
+    - cron: "0 6 * * *"
   workflow_dispatch:
     inputs:
       format:
         description: "Que generar al lanzarlo a mano: short (20-40 s) o long (video largo de 14-20 min)"
         required: false
-        default: "short"
+        default: "long"
         type: choice
         options:
           - short
@@ -44,7 +44,7 @@ concurrency:
 
 jobs:
   video:
-    name: Generar y publicar (Short o video largo)
+    name: Generar (sin publicar)
     runs-on: ubuntu-latest
     timeout-minutes: 120
 
@@ -56,7 +56,6 @@ jobs:
       GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
       GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
       YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-      # Opcional: solo hace falta para generar clips animados nuevos con 'python -m shorts clips'.
       PIXVERSE_API_KEY: ${{ secrets.PIXVERSE_API_KEY }}
 
     steps:
@@ -92,15 +91,14 @@ jobs:
       - name: Diagnostico del entorno
         run: python -m shorts doctor
 
-      - name: Generar y publicar
+      - name: Generar video largo + Short avance (sin publicar)
         env:
           EVENT_NAME: ${{ github.event_name }}
           SCHEDULE: ${{ github.event.schedule }}
           INPUT_FORMAT: ${{ inputs.format }}
         run: |
-          FORMAT="long"
-          echo "Formato a generar: long (evento: $EVENT_NAME, cron: $SCHEDULE)"
-          python -m shorts make --auto --long --publish --teasers
+          echo "Generando: long (evento: $EVENT_NAME, cron: $SCHEDULE)"
+          python -m shorts make --auto --long --teasers
 
       - name: Guardar el MP4 como artefacto (1 dia)
         if: always()
