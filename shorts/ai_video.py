@@ -221,8 +221,16 @@ def generate_clip(
     return out
 
 
-def clip_targets(settings: Any, *, topic_ids: list[str] | None = None, include_generic: bool = False) -> list[tuple[Path, Path]]:
-    """Lista (imagen 3D -> clip MP4) que faltan o que se pueden generar."""
+def clip_targets(
+    settings: Any, *, topic_ids: list[str] | None = None, include_generic: bool = False,
+    include_long_stories: bool = False,
+) -> list[tuple[Path, Path]]:
+    """Lista (imagen 3D -> clip MP4) que faltan o que se pueden generar.
+
+    - include_generic: incluye el set genérico (gancho, ideas, cierre).
+    - include_long_stories: incluye las carpetas de las historias largas del banco.
+    - topic_ids=None: todos los temas del banco de Shorts (solo si no se limita).
+    """
     targets: list[tuple[Path, Path]] = []
     if include_generic:
         folder = alex.generic_dir(settings)
@@ -238,6 +246,13 @@ def clip_targets(settings: Any, *, topic_ids: list[str] | None = None, include_g
             ids.extend(t.id for t in load_bank(settings.topics_path))
         except Exception:
             ids = []
+    if include_long_stories:
+        try:
+            from .longform import load_long_stories
+
+            ids.extend(s.id for s in load_long_stories(settings.long_stories_path))
+        except Exception:
+            pass
     for topic_id in ids:
         folder = alex.topic_dir(settings, topic_id)
         if not folder.is_dir():
@@ -249,7 +264,7 @@ def clip_targets(settings: Any, *, topic_ids: list[str] | None = None, include_g
 
 def generate_missing_clips(
     settings: Any, *, topic_ids: list[str] | None = None, include_generic: bool = False,
-    force: bool = False, logger: logging.Logger | None = None,
+    include_long_stories: bool = False, force: bool = False, logger: logging.Logger | None = None,
 ) -> list[Path]:
     """Genera con PixVerse los clips animados que falten. Devuelve los clips nuevos."""
     log = logger or logging.getLogger("shorts.ai_video")
@@ -258,7 +273,10 @@ def generate_missing_clips(
     model = str(getattr(settings, "ai_video_model", "v4.5") or "v4.5")
     quality = str(getattr(settings, "ai_video_quality", "540p") or "540p")
     duration = int(getattr(settings, "ai_video_duration", 5) or 5)
-    for image, clip in clip_targets(settings, topic_ids=topic_ids, include_generic=include_generic):
+    for image, clip in clip_targets(
+        settings, topic_ids=topic_ids, include_generic=include_generic,
+        include_long_stories=include_long_stories,
+    ):
         if clip.is_file() and not force:
             continue
         if force and clip.is_file():

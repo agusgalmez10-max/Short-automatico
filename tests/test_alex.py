@@ -99,16 +99,14 @@ def test_nico_voice_and_bank_art(settings):
         assert all(path.suffix in (".mp4", ".png") for path in art.values()), topic.id
 
 
-def test_all_videos_use_nico_3d_art(settings):
-    assert render.ART_CHARACTER_3D == "Stickman"
-    assert render.ART_MODE_VIDEO == "video-ia"
+def test_all_videos_use_stickman_2d_art(settings):
+    assert render.STICKMAN_CHARACTER == "Stickman"
     bank = load_bank(settings.topics_path)
     for topic in bank:
         scenes = _scenes(len(topic.ideas) + 2, len(topic.ideas))
         images, mode = render.art_for_render(settings, SimpleNamespace(topic_id=topic.id, extras={}), scenes)
-        assert mode in (render.ART_MODE_VIDEO, render.ART_MODE_IMAGES), topic.id
-        assert set(images) == set(range(len(scenes))), topic.id
-        assert all(path.is_file() for path in images.values()), topic.id
+        assert images == {}, topic.id
+        assert mode == render.STICKMAN_ART_MODE == "stickman", topic.id
 
 
 def test_fallback_to_2d_without_art(tmp_path):
@@ -118,15 +116,14 @@ def test_fallback_to_2d_without_art(tmp_path):
     assert mode == render.STICKMAN_ART_MODE == "stickman"
 
 
-def test_long_compilation_uses_3d_art_per_story(settings):
+def test_long_compilation_uses_stickman_2d_art(settings):
     bank = load_bank(settings.topics_path)
     chosen = bank[:3]
     script = build_long_script(chosen)
     scenes = [_scene("hook", i) for i in range(len(script.scenes))]
     images, mode = render.art_for_render(settings, script, scenes)
-    assert mode in (render.ART_MODE_VIDEO, render.ART_MODE_IMAGES)
-    assert set(images) == set(range(len(script.scenes)))
-    assert all(path.is_file() for path in images.values())
+    assert images == {}
+    assert mode == render.STICKMAN_ART_MODE
 
 
 def test_generic_set_covers_any_scene_list(settings):

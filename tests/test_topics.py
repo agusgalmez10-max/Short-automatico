@@ -90,7 +90,7 @@ def test_long_selection_uses_rotation_and_fits_duration_range(settings):
     assert estimate >= settings.long_target_duration or len(chosen) == len(bank)
     # Con el banco actual (solo ciencia) el compilado estimado entra en este rango.
     assert 500.0 <= estimate <= 800.0
-    assert settings.long_min_duration == 840.0 and settings.long_max_duration == 1200.0
+    assert settings.long_min_duration == 840.0 and settings.long_max_duration == 1500.0
 
 
 def test_custom_topic_uses_editable_template(settings):

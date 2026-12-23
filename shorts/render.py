@@ -11,11 +11,9 @@ from typing import Any, Sequence
 
 from PIL import Image, ImageDraw
 
-from . import alex
 from .art import H, IDEA_THEME_ORDER, INK, THEMES, W, WHITE, ease_in_out, fit_lines, load_font, mix
 from .scenes import FONT_NAMES, ScenePainter
 from .subtitles import active_cue
-from .topics import load_bank
 from .utils import ExternalCommandError, ToolMissingError, retry_call, run_command
 
 TRANSITION_SECONDS = 0.28
@@ -45,41 +43,12 @@ def _mode_for_paths(paths: dict[int, Path]) -> str:
 
 
 def art_for_render(settings: Any, script: Any, scenes: Sequence[Any]) -> tuple[dict[int, Path], str]:
-    """Arte de Nico 3D para todas las escenas: clips animados (video IA) o, si faltan, imágenes 3D.
+    """Arte stickman 2D dibujado por código para todas las escenas.
 
-    En un Short usa el arte propio de la historia completado con el set genérico. En un compilado
-    usa el arte propio de cada historia y, para lo que falta, el set genérico. Si no hay arte 3D,
-    devuelve ({}, 'stickman') y el render cae al dibujo 2D por código.
+    El canal usa siempre stickman 2D (sin imágenes 3D, sin clips IA y sin personas).
+    Se devuelve un mapa vacío y el modo 'stickman' para que el render dibuje cada
+    escena por código (fondo espacial, stickman, textos y transiciones).
     """
-    scenes_list = list(scenes)
-    extras = getattr(script, "extras", {}) or {}
-    topic_ids = extras.get("topics") if isinstance(extras, dict) else None
-    if topic_ids:
-        try:
-            by_id = {t.id: t for t in load_bank(settings.topics_path)}
-        except Exception:
-            by_id = {}
-        art: dict[int, Path] = {}
-        cursor = 0
-        for tid in topic_ids:
-            topic = by_id.get(str(tid))
-            count = (len(topic.ideas) + 2) if topic is not None else 5
-            local_scenes = [{"kind": _kind_for_local(local, count)} for local in range(count)]
-            specific, _ = alex.art_for_scenes(settings, str(tid), local_scenes)
-            if not specific:
-                return {}, STICKMAN_ART_MODE
-            for local in range(count):
-                index = cursor + local
-                if index >= len(scenes_list):
-                    break
-                art[index] = specific[local]
-            cursor += count
-        if art and len(art) == len(scenes_list):
-            return art, _mode_for_paths(art)
-        return {}, STICKMAN_ART_MODE
-    art, mode = alex.art_for_scenes(settings, str(getattr(script, "topic_id", "") or ""), scenes_list)
-    if art and mode != alex.MODE_NONE:
-        return art, _mode_for_paths(art)
     return {}, STICKMAN_ART_MODE
 
 

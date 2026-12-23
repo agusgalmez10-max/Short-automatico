@@ -24,7 +24,6 @@ def test_thumbnail_falls_back_without_art(settings, tmp_path):
         assert img.size == (THUMB_W, THUMB_H)
 
 
-def test_default_thumbnail_art_is_nico_3d(settings):
-    art = default_art_path(settings)
-    assert art is not None and art.is_file()
-    assert art.parent.name == "generico"
+def test_thumbnail_uses_stickman_2d_without_external_art(settings):
+    # El canal dibuja stickman 2D por código: no usa imágenes 3D ni personas.
+    assert default_art_path(settings) is None

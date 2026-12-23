@@ -1,19 +1,22 @@
-"""Miniatura 1280x720 para los videos largos: Nico en 3D, título grande y etiqueta de marca.
+"""Miniatura 1280x720 para los videos largos: stickman 2D, título grande y etiqueta de marca.
 
-YouTube no permite miniatura personalizada en Shorts; en los videos largos sí, y una buena
-miniatura con la cara de Nico y el título en grande hace que entren más clics.
+El canal usa siempre stickman 2D dibujado por código: la miniatura no usa fotos,
+imágenes 3D ni personas. YouTube no permite miniatura personalizada en Shorts;
+en los videos largos sí, y una buena miniatura hace que entren más clics.
 """
 from __future__ import annotations
 
+import hashlib
 from pathlib import Path
 from typing import Any
 
-import hashlib
 import numpy as np
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
+from PIL import Image, ImageDraw
 
-from . import alex
-from .art import INK, WHITE, draw_pill, draw_text_lines, fit_lines, load_font
+from .art import (
+    INK, THEMES, WHITE, draw_pill, draw_stickman, draw_text_lines, draw_twinkle_stars,
+    fit_lines, load_font, make_background, make_twinkle_stars,
+)
 
 THUMB_W = 1280
 THUMB_H = 720
@@ -21,6 +24,8 @@ THUMB_NAME = "thumbnail.jpg"
 TITLE_MAX_BYTES = 2_000_000
 
 LEFT_X = 54
+STICKMAN_ACCENT = "#FF8A1E"
+POSES = ("wave", "point", "cheer", "jump")
 
 # Paletas de color para que cada miniatura sea distinta y llamativa.
 # (color de marca, color del título, color de la etiqueta inferior, tinte del fondo)
@@ -36,8 +41,6 @@ PALETTES = [
 
 def _palette_for(seed: str) -> tuple[str, str, str, tuple[int, int, int]]:
     """Elige una paleta de forma determinista a partir del texto (título)."""
-    import hashlib
-
     if not seed:
         seed = "Mundo Stickman"
     idx = int(hashlib.md5(seed.encode("utf-8")).hexdigest(), 16) % len(PALETTES)
@@ -54,66 +57,13 @@ def _cover(img: Image.Image, target_w: int, target_h: int) -> Image.Image:
     return resized.crop((left, top, left + target_w, top + target_h))
 
 
-def _person(img: Image.Image, target_h: int) -> Image.Image:
-    """Recorta a Nico desde la cabeza hasta la cintura y lo escala a target_h de alto."""
-    w, h = img.size
-    crop = img.crop((0, 0, w, max(1, int(round(h * 0.76)))))
-    new_w = max(1, int(round(crop.width * target_h / crop.height)))
-    return crop.resize((new_w, int(target_h)), Image.Resampling.LANCZOS)
-
-
 def default_art_path(settings: Any) -> Path | None:
-    """Imagen 3D de Nico para la miniatura: el gancho del set genérico o, si falta, el personaje base."""
-    folder = alex.generic_dir(settings)
-    for name in (alex.GENERIC_GANCHO, alex.GENERIC_CIERRE):
-        candidate = folder / (name + alex.IMAGE_SUFFIX)
-        if candidate.is_file():
-            return candidate
-    sheet = alex.character_sheet(settings)
-    return sheet if sheet.is_file() else None
+    """Ya no se usa arte externo: el canal dibuja stickman 2D por código."""
+    return None
 
 
-def _thumbnail_art_pool(settings: Any, topic_id: str | None = None) -> list[Path]:
-    """Imágenes 3D candidatas para la miniatura (solo imágenes, nunca clips de video).
-
-    Prioriza las imágenes propias de la historia; si no hay, usa el set genérico
-    completo (gancho, ideas, cierre) y la hoja del personaje. Solo archivos .png.
-    """
-    pool: list[Path] = []
-    if topic_id:
-        folder = alex.topic_dir(settings, topic_id)
-        if folder.is_dir():
-            pool.extend(sorted(folder.glob("*.png")))
-    if not pool:
-        folder = alex.generic_dir(settings)
-        if folder.is_dir():
-            pool.extend(sorted(folder.glob("*.png")))
-        sheet = alex.character_sheet(settings)
-        if sheet.is_file() and sheet not in pool:
-            pool.append(sheet)
-    # Deduplicar conservando el orden.
-    unique: list[Path] = []
-    seen: set[str] = set()
-    for path in pool:
-        key = str(path.resolve()) if path.exists() else str(path)
-        if key in seen:
-            continue
-        seen.add(key)
-        unique.append(path)
-    return unique
-
-
-def _pick_thumbnail_art(settings: Any, seed: Any = None, topic_id: str | None = None) -> Path | None:
-    """Elige una imagen 3D distinta por video a partir de la semilla (nunca un frame de clip)."""
-    pool = _thumbnail_art_pool(settings, topic_id)
-    if not pool:
-        return None
-    key = str(seed if seed is not None else (topic_id or ""))
-    if not key.strip():
-        key = "Mundo Stickman"
-    idx = int(hashlib.md5(key.encode("utf-8")).hexdigest(), 16) % len(pool)
-    candidate = pool[idx]
-    return candidate if candidate.is_file() else None
+def _seed_int(seed: Any) -> int:
+    return int(hashlib.md5(str(seed or "Mundo Stickman").encode("utf-8")).hexdigest(), 16) % 100_000
 
 
 def _left_gradient(width: int, height: int) -> Image.Image:
@@ -137,7 +87,7 @@ def make_thumbnail(
     seed: Any = None,
     topic_id: str | None = None,
 ) -> Path:
-    """Crea la miniatura 1280x720 (JPG) y la guarda en out_path. Devuelve la ruta."""
+    """Crea la miniatura 1280x720 (JPG) con stickman 2D y la guarda en out_path."""
     out = Path(out_path) if out_path else Path(settings.output_dir) / THUMB_NAME
     out.parent.mkdir(parents=True, exist_ok=True)
     fonts_dir = Path(settings.fonts_dir)
@@ -150,34 +100,18 @@ def make_thumbnail(
     else:
         brand_fill, title_fill, subtitle_fill, tint = PALETTES[variant % len(PALETTES)]
 
-    if art_path is not None:
-        source = Path(art_path)
-    elif seed is not None or topic_id is not None:
-        source = _pick_thumbnail_art(settings, seed=seed, topic_id=topic_id)
-        if source is None or not source.is_file():
-            source = default_art_path(settings)
-    else:
-        source = default_art_path(settings)
-    if source is not None and not source.is_file():
-        source = None
-
-    if source is not None:
-        with Image.open(source) as raw:
-            art = raw.convert("RGB")
-        bg = _cover(art, THUMB_W, THUMB_H).filter(ImageFilter.GaussianBlur(24))
-        bg = ImageEnhance.Brightness(bg).enhance(0.52)
-        bg = ImageEnhance.Color(bg).enhance(1.15)
-        canvas = bg.convert("RGBA")
-        person = _person(art, THUMB_H + 40).convert("RGBA")
-        px = THUMB_W - person.width - 6
-        py = -14
-        # Sombra suave detrás de Nico para separarlo del fondo.
-        shadow = Image.new("RGBA", (THUMB_W, THUMB_H), (0, 0, 0, 0))
-        shadow.paste(Image.new("RGBA", person.size, (0, 0, 0, 190)), (max(0, px - 12), py + 10))
-        canvas.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(20)))
-        canvas.alpha_composite(person, (max(0, px), py))
-    else:
-        canvas = Image.new("RGBA", (THUMB_W, THUMB_H), (10, 14, 40, 255))
+    # Fondo espacial y stickman 2D dibujados por código (sin imágenes ni personas).
+    key = f"{seed if seed is not None else ''}|{topic_id or ''}|{title_text}"
+    rng = _seed_int(key)
+    theme = THEMES["cosmos"]
+    canvas = _cover(make_background(theme, rng % 9973), THUMB_W, THUMB_H).convert("RGBA")
+    d = ImageDraw.Draw(canvas)
+    draw_twinkle_stars(d, make_twinkle_stars(rng % 9973, 46), 0.6, theme)
+    pose = POSES[rng % len(POSES)]
+    draw_stickman(
+        d, cx=THUMB_W - 210, feet_y=THUMB_H + 26, t=0.35, pose=pose, facing=-1,
+        accent=STICKMAN_ACCENT, scale=2.05,
+    )
 
     # Tinte de color por paleta: hace cada miniatura más distinta y atractiva.
     tint_layer = Image.new("RGBA", (THUMB_W, THUMB_H), (*tint, 58))

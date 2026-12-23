@@ -86,6 +86,8 @@ def build_parser() -> argparse.ArgumentParser:
     p_clips = sub.add_parser("clips", help="Genera con IA (PixVerse) los clips animados 3D que faltan a partir de las imágenes de assets/nico.")
     p_clips.add_argument("--topic", metavar="ID", default="", help="Genera solo los clips de esta historia (usa 'generico' para el set genérico).")
     p_clips.add_argument("--all", action="store_true", help="Genera los clips de todas las historias del banco y del set genérico.")
+    p_clips.add_argument("--long-stories", action="store_true", help="Incluye las carpetas de las historias largas del banco (genérico + historia del día).")
+    p_clips.add_argument("--generic", action="store_true", help="Genera solo el set genérico de clips (gancho, ideas, cierre).")
     p_clips.add_argument("--force", action="store_true", help="Regenera los clips aunque ya existan.")
     p_clips.add_argument("-v", "--verbose", action="store_true")
 
@@ -339,15 +341,28 @@ def _cmd_clips(args: argparse.Namespace) -> int:
     from .ai_video import generate_missing_clips
 
     topic = str(getattr(args, "topic", "") or "").strip()
-    include_generic = bool(getattr(args, "all", False)) or topic == alex.GENERIC_DIR
-    if not getattr(args, "all", False) and not topic:
-        print("ERROR: indica --topic ID (o 'generico') o --all.", file=sys.stderr)
+    use_all = bool(getattr(args, "all", False))
+    use_generic = bool(getattr(args, "generic", False)) or topic == alex.GENERIC_DIR
+    use_long = bool(getattr(args, "long_stories", False))
+    include_generic = use_all or use_generic or topic == alex.GENERIC_DIR
+    include_long_stories = use_all or use_long
+    if not use_all and not topic and not use_generic and not use_long:
+        print("ERROR: indica --topic ID, --generic, --long-stories o --all.", file=sys.stderr)
         return 2
-    topic_ids = None if getattr(args, "all", False) else ([] if topic == alex.GENERIC_DIR else [topic])
-    log.info("Comando: clips %s", "--all" if getattr(args, "all", False) else f"--topic {topic!r}")
+    if use_all:
+        topic_ids = None
+    elif topic and topic != alex.GENERIC_DIR:
+        topic_ids = [topic]
+    else:
+        topic_ids = []
+    log.info(
+        "Comando: clips %s",
+        "--all" if use_all else ("--generic" if use_generic else ("--long-stories" if use_long else f"--topic {topic!r}")),
+    )
     try:
         created = generate_missing_clips(
             settings, topic_ids=topic_ids, include_generic=include_generic,
+            include_long_stories=include_long_stories,
             force=bool(getattr(args, "force", False)), logger=log,
         )
     except Exception as exc:

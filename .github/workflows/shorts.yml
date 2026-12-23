@@ -57,7 +57,6 @@ jobs:
       GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
       GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
       YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-      PIXVERSE_API_KEY: ${{ secrets.PIXVERSE_API_KEY }}
 
     steps:
       - name: Descargar el repositorio
@@ -91,28 +90,6 @@ jobs:
 
       - name: Diagnostico del entorno
         run: python -m shorts doctor
-
-      - name: Verificar clave PixVerse (obligatoria para videos con movimiento)
-        run: |
-          if [ -z "${PIXVERSE_API_KEY}" ]; then
-            echo "ERROR: falta PIXVERSE_API_KEY. Sin ella el video sale con imagenes fijas." >&2
-            exit 1
-          fi
-          echo "PIXVERSE_API_KEY presente."
-
-      - name: Generar clips animados faltantes (PixVerse)
-        run: |
-          echo "Generando clips animados que falten (PixVerse)..."
-          python -m shorts clips --all
-
-      - name: Verificar que existen clips animados (videos, no imagenes)
-        run: |
-          n=$(find assets/nico -name '*.mp4' | wc -l)
-          echo "Clips MP4 encontrados: $n"
-          if [ "$n" -lt 1 ]; then
-            echo "ERROR: no se genero ningun clip animado; no se publica con imagenes." >&2
-            exit 1
-          fi
 
       - name: Generar video largo + Short avance (sin publicar)
         env:

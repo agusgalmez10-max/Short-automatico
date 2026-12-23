@@ -74,11 +74,11 @@ def test_long_story_rotation_uses_each_story_before_repeating(tmp_path):
     assert all(int(status["history"][sid]["uses"]) == 1 for sid in first_cycle)
 
 
-def test_long_story_script_uses_generic_nico_art(settings):
+def test_long_story_script_uses_stickman_2d_art(settings):
     from shorts.render import art_for_render
 
     story = load_long_stories(settings.long_stories_path)[0]
     script = build_story_script(story)
     art, mode = art_for_render(settings, script, script.scenes)
-    assert mode != "stickman"
-    assert len(art) == len(script.scenes)
+    assert art == {}
+    assert mode == "stickman"

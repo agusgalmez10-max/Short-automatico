@@ -99,13 +99,24 @@ def generic_dir(settings: Any) -> Path:
     return alex_root(settings) / GENERIC_DIR
 
 
-def _generic_names(scenes: list[Any], seed: Any = None) -> list[str]:
+def _available_ideas(settings: Any) -> list[str]:
+    """Idea genéricas que realmente tienen imagen PNG en assets/nico/generico."""
+    folder = generic_dir(settings)
+    return [name for name in GENERIC_IDEAS if (folder / (name + IMAGE_SUFFIX)).is_file()]
+
+
+def _generic_names(scenes: list[Any], seed: Any = None, available_ideas: list[str] | None = None) -> list[str]:
     """Nombres genéricos para cada escena. Si se pasa seed, rota las ideas para
-    que distintas historias no usen la misma secuencia de imágenes."""
+    que distintas historias no usen la misma secuencia de imágenes.
+
+    Solo usa ideas cuya imagen exista; si faltan algunas, rota entre las disponibles."""
+    ideas = available_ideas if available_ideas is not None else list(GENERIC_IDEAS)
+    if not ideas:
+        ideas = list(GENERIC_IDEAS)
     import hashlib
     offset = 0
-    if seed is not None:
-        offset = int(hashlib.md5(str(seed).encode("utf-8")).hexdigest(), 16) % len(GENERIC_IDEAS)
+    if seed is not None and ideas:
+        offset = int(hashlib.md5(str(seed).encode("utf-8")).hexdigest(), 16) % len(ideas)
     names: list[str] = []
     idea_number = 0
     for scene in scenes:
@@ -115,7 +126,7 @@ def _generic_names(scenes: list[Any], seed: Any = None) -> list[str]:
         elif kind == "outro":
             names.append(GENERIC_CIERRE)
         else:
-            names.append(GENERIC_IDEAS[(idea_number + offset) % len(GENERIC_IDEAS)])
+            names.append(ideas[(idea_number + offset) % len(ideas)])
             idea_number += 1
     return names
 
@@ -124,10 +135,11 @@ def generic_images(settings: Any, scenes: list[Any], seed: Any = None) -> dict[i
     """Set genérico de imágenes 3D de Nico para cada escena (gancho, idea, cierre).
 
     Si se pasa seed, rota las ideas para que distintas historias no repitan la
-    misma secuencia de imágenes."""
+    misma secuencia de imágenes. Solo usa ideas cuya imagen exista."""
     folder = generic_dir(settings)
+    available = _available_ideas(settings)
     images: dict[int, Path] = {}
-    for position, name in enumerate(_generic_names(scenes, seed=seed)):
+    for position, name in enumerate(_generic_names(scenes, seed=seed, available_ideas=available)):
         path = folder / (name + IMAGE_SUFFIX)
         if not path.is_file():
             return {}
@@ -135,11 +147,12 @@ def generic_images(settings: Any, scenes: list[Any], seed: Any = None) -> dict[i
     return images
 
 
-def generic_clips(settings: Any, scenes: list[Any]) -> dict[int, Path]:
+def generic_clips(settings: Any, scenes: list[Any], seed: Any = None) -> dict[int, Path]:
     """Set genérico de clips animados 3D de Nico para cada escena."""
     folder = generic_dir(settings)
+    available = _available_ideas(settings)
     clips: dict[int, Path] = {}
-    for position, name in enumerate(_generic_names(scenes)):
+    for position, name in enumerate(_generic_names(scenes, seed=seed, available_ideas=available)):
         path = folder / (name + CLIP_SUFFIX)
         if not path.is_file():
             return {}
