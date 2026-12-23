@@ -16,8 +16,8 @@ from .history import HistoryStore
 from .longform import LongStoryRotation, build_story_script, load_long_stories
 from .music import generate_music, seed_from_text, write_music_license
 from .render import (
-    ART_CHARACTER_3D, RenderError, STICKMAN_ART_MODE, STICKMAN_CHARACTER, VerificationError,
-    art_for_render, render_final_video,
+    ART_CHARACTER_3D, ART_MODE_VIDEO, RenderError, STICKMAN_ART_MODE, STICKMAN_CHARACTER,
+    VerificationError, art_for_render, render_final_video,
 )
 from .script import VideoScript, build_long_script, estimate_story_seconds, generate_script
 from .subtitles import build_cues, write_srt
@@ -265,6 +265,14 @@ def make_video(
         atomic_write_json(run_dir / "timeline.json", timeline_doc)
         entry["tts"] = voice.describe()
 
+        # 6) Verificar que haya clips animados (videos) si PixVerse está configurado.
+        if getattr(settings, "pixverse_api_key", ""):
+            _art, _mode = art_for_render(settings, script, timeline.scenes)
+            if _mode != ART_MODE_VIDEO:
+                raise PipelineError(
+                    f"Los clips animados (video) no están disponibles (modo: {_mode}); "
+                    "no se publica con imágenes fijas."
+                )
         # 6) Render + unión + verificación ------------------------------------
         render_result = render_final_video(
             settings, timeline, script, cues, audio_wav,
@@ -530,6 +538,14 @@ def make_long_video(settings: Settings, *, logger: logging.Logger | None = None)
         atomic_write_json(run_dir / "timeline.json", timeline_doc)
         entry["tts"] = voice.describe()
 
+        # 5) Verificar que haya clips animados (videos) si PixVerse está configurado.
+        if getattr(settings, "pixverse_api_key", ""):
+            _art, _mode = art_for_render(settings, script, timeline.scenes)
+            if _mode != ART_MODE_VIDEO:
+                raise PipelineError(
+                    f"Los clips animados (video) no están disponibles (modo: {_mode}); "
+                    "no se publica con imágenes fijas."
+                )
         # 5) Render + unión + verificación ------------------------------------
         render_result = render_final_video(
             long_settings, timeline, script, cues, audio_wav,

@@ -57,7 +57,11 @@ class PixVerseClient:
         self.timeout = float(timeout)
 
     def _headers(self, content_type: str | None = None) -> dict[str, str]:
-        headers = {"API-KEY": self.api_key, "Ai-trace-id": str(uuid.uuid4())}
+        headers = {
+            "API-KEY": self.api_key,
+            "Ai-trace-id": str(uuid.uuid4()),
+            "User-Agent": "ShortsBot/1.0 (Python; PixVerse client)",
+        }
         if content_type:
             headers["Content-Type"] = content_type
         return headers
@@ -165,7 +169,7 @@ class PixVerseClient:
         out = Path(out_path)
         out.parent.mkdir(parents=True, exist_ok=True)
         tmp = out.with_suffix(out.suffix + ".part")
-        request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        request = urllib.request.Request(url, headers={"User-Agent": "ShortsBot/1.0 (Python; PixVerse client)"})
         try:
             with urllib.request.urlopen(request, timeout=self.timeout) as response, tmp.open("wb") as fh:
                 while True:

@@ -104,7 +104,7 @@ class Settings:
     target_duration: float = 29.5
     # Video largo diario (una historia completa de un solo tema): 14 a 20 minutos.
     long_min_duration: float = 840.0
-    long_max_duration: float = 1200.0
+    long_max_duration: float = 1500.0
     long_target_duration: float = 1000.0
     retries: int = 3
     retry_delay: float = 1.0
