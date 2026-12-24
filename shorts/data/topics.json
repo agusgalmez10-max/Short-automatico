@@ -1,287 +1,7 @@
 {
-  "version": 2,
-  "description": "Banco local de historias en primera persona, estilo 'La Historia de Él': relatos adictivos con un giro final, de temas variados (trabajo, amor, familia, escuela, dinero, vecinos, amistad, misterio). Edita los textos libremente; cada idea necesita text, visual, label y key. Los números se escriben con letras para que la voz los pronuncie bien.",
+  "version": 3,
+  "description": "Banco local de temas del canal Mundo Stickman: todos son curiosidades de ciencia y astronomía del espacio (planetas, estrellas, galaxias, luna, sol, agujeros negros, cometas). Edita los textos libremente; cada idea necesita text, visual, label y key. Los números se escriben con letras para que la voz los pronuncie bien.",
   "topics": [
-    {
-      "id": "por-que-bostezamos",
-      "category": "ciencia",
-      "subject": "Por qué bostezamos",
-      "title": "Por qué bostezamos y qué significa realmente",
-      "hook": "¿Sabías que bostezar enfría tu cerebro? ¡Mi cuerpo lo usa como aire acondicionado natural!",
-      "ideas": [
-        {
-          "text": "Tu cerebro bosteza para enfriarse: al abrir la boca entra aire fresco que baja la temperatura del cerebro.",
-          "visual": "screen",
-          "label": "Enfriar el cerebro",
-          "key": "Temperatura"
-        },
-        {
-          "text": "Por eso bostezas más cuando hace calor y cuando ves a alguien más bostezar.",
-          "visual": "chip",
-          "label": "Contagioso",
-          "key": "Ver a otros"
-        },
-        {
-          "text": "Los científicos dicen que el bostezo también ayuda a despertar el cuerpo cuando baja la atención.",
-          "visual": "heart",
-          "label": "Despertar",
-          "key": "Atención"
-        }
-      ],
-      "closing": "La próxima vez que bosteces, ya sabes: tu cerebro se está enfriando. Sígueme para más curiosidades."
-    },
-    {
-      "id": "por-que-sonamos",
-      "category": "ciencia",
-      "subject": "Por qué soñamos",
-      "title": "Por qué soñamos cada noche y qué intenta decirte tu cerebro",
-      "hook": "Cada noche mi cerebro te pasa películas. ¡Mis sueños son su forma de ordenar recuerdos!",
-      "ideas": [
-        {
-          "text": "Soñar ayuda a ordenar los recuerdos del día y a guardar lo importante en la memoria.",
-          "visual": "screen",
-          "label": "Ordenar recuerdos",
-          "key": "Memoria"
-        },
-        {
-          "text": "Durante el sueño, el cerebro borra lo que no necesitas y refuerza lo que sí sirve.",
-          "visual": "chip",
-          "label": "Borrar y guardar",
-          "key": "Limpieza"
-        },
-        {
-          "text": "Por eso los sueños a veces son raros: mezclan personas, lugares y miedos sin filtro.",
-          "visual": "heart",
-          "label": "Sueños raros",
-          "key": "Sin filtro"
-        }
-      ],
-      "closing": "Tu cerebro trabaja toda la noche para que despiertes mejor. Sígueme para más curiosidades."
-    },
-    {
-      "id": "por-que-piel-gallina",
-      "category": "ciencia",
-      "subject": "Piel de gallina",
-      "title": "Por qué se nos eriza la piel cuando hace frío o escuchamos música",
-      "hook": "¿Por qué se te eriza la piel con el frío o la música? ¡Mi piel reacciona antes que yo!",
-      "ideas": [
-        {
-          "text": "Cuando hace frío, los músculos de la piel se contraen para levantar el vello y retener calor.",
-          "visual": "screen",
-          "label": "Retener calor",
-          "key": "Frío"
-        },
-        {
-          "text": "Los animales peludos se ven más grandes así, y eso los protege de los depredadores.",
-          "visual": "chip",
-          "label": "Parecer más grande",
-          "key": "Protección"
-        },
-        {
-          "text": "Por eso también se nos eriza con música o emociones fuertes: el cuerpo repite la respuesta.",
-          "visual": "heart",
-          "label": "Emociones",
-          "key": "Música"
-        }
-      ],
-      "closing": "La piel de gallina es un recuerdo de nuestros ancestros peludos. Sígueme para más curiosidades."
-    },
-    {
-      "id": "por-que-estornudamos",
-      "category": "ciencia",
-      "subject": "Por qué estornudamos",
-      "title": "Por qué estornudamos y por qué los ojos se cierran solos",
-      "hook": "Un estornudo supera los 100 km/h. ¡Mi cuerpo expulsa intrusos a toda velocidad!",
-      "ideas": [
-        {
-          "text": "El estornudo es la forma de expulsar del cuerpo lo que irrita la nariz, como polvo o virus.",
-          "visual": "screen",
-          "label": "Expulsar irritantes",
-          "key": "Nariz"
-        },
-        {
-          "text": "Antes de estornudar, el cuerpo cierra los ojos para protegerlos del aire que sale con fuerza.",
-          "visual": "chip",
-          "label": "Cerrar los ojos",
-          "key": "Protección"
-        },
-        {
-          "text": "Por eso nunca debes taparte la boca y la nariz con fuerza: el aire busca salir igual.",
-          "visual": "heart",
-          "label": "No te tapes",
-          "key": "Salud"
-        }
-      ],
-      "closing": "Estornudar es un escudo del cuerpo, no un defecto. Sígueme para más curiosidades."
-    },
-    {
-      "id": "por-que-mareo-auto",
-      "category": "ciencia",
-      "subject": "Mareo en el auto",
-      "title": "Por qué nos mareamos en el auto y cómo evitarlo",
-      "hook": "¿Te marea el auto aunque no tengas nada en el estómago? ¡Mi cerebro se confunde con el movimiento!",
-      "ideas": [
-        {
-          "text": "Los ojos ven el interior quieto, pero el oído interno siente que el cuerpo se mueve.",
-          "visual": "screen",
-          "label": "Ojos vs oído",
-          "key": "Confusión"
-        },
-        {
-          "text": "Esa contradicción hace que el cerebro piense que fuiste envenenado y active las náuseas.",
-          "visual": "chip",
-          "label": "Pensar en veneno",
-          "key": "Náuseas"
-        },
-        {
-          "text": "Por eso mirar el horizonte o sentarse adelante ayuda: el cerebro vuelve a tener referencia.",
-          "visual": "heart",
-          "label": "Mirar afuera",
-          "key": "Horizonte"
-        }
-      ],
-      "closing": "Tu cerebro solo se confunde, no estás enfermo. Sígueme para más curiosidades."
-    },
-    {
-      "id": "dedos-arrugados-agua",
-      "category": "ciencia",
-      "subject": "Dedos arrugados en el agua",
-      "title": "Por qué los dedos se arrugan en el agua y no es por absorción",
-      "hook": "¿Por qué se arrugan tus dedos en el agua? ¡Mi piel no absorbe agua, se adapta!",
-      "ideas": [
-        {
-          "text": "La piel no absorbe agua, sino que los nervios cambian el flujo de sangre en los dedos.",
-          "visual": "screen",
-          "label": "No es absorción",
-          "key": "Nervios"
-        },
-        {
-          "text": "Eso forma canales que mejoran el agarre en superficies mojadas, como los neumáticos.",
-          "visual": "chip",
-          "label": "Mejor agarre",
-          "key": "Canales"
-        },
-        {
-          "text": "Los científicos lo comparan con las llantas de un auto: mejor tracción en mojado.",
-          "visual": "heart",
-          "label": "Como un auto",
-          "key": "Tracción"
-        }
-      ],
-      "closing": "Tu cuerpo es una máquina diseñada para sobrevivir. Sígueme para más curiosidades."
-    },
-    {
-      "id": "por-que-cielo-azul",
-      "category": "ciencia",
-      "subject": "Por qué el cielo es azul",
-      "title": "Por qué el cielo es azul y por qué el atardecer es rojo",
-      "hook": "El cielo no es azul por casualidad. ¡Mi luz choca con el aire y se dispersa!",
-      "ideas": [
-        {
-          "text": "La luz del sol es blanca, pero al chocar con las moléculas del aire se dispersa en todas direcciones.",
-          "visual": "screen",
-          "label": "Dispersión",
-          "key": "Luz blanca"
-        },
-        {
-          "text": "El color azul se dispersa más que los demás, por eso lo vemos en todo el cielo.",
-          "visual": "chip",
-          "label": "Azul se dispersa más",
-          "key": "Azul"
-        },
-        {
-          "text": "Al atardecer la luz viaja más lejos y el azul se pierde, dejando solo los rojos y naranjas.",
-          "visual": "heart",
-          "label": "Atardecer rojo",
-          "key": "Más lejos"
-        }
-      ],
-      "closing": "El color del cielo es un juego de luz y aire. Sígueme para más curiosidades."
-    },
-    {
-      "id": "por-que-hambre",
-      "category": "ciencia",
-      "subject": "Por qué nos da hambre",
-      "title": "Por qué nos da hambre y qué le dice el estómago al cerebro",
-      "hook": "¿Por qué te gruñe el estómago cuando tenés hambre? ¡Mi cuerpo pide combustible!",
-      "ideas": [
-        {
-          "text": "Cuando el estómago está vacío, libera una hormona llamada grelina que avisa al cerebro.",
-          "visual": "screen",
-          "label": "La grelina",
-          "key": "Hormona"
-        },
-        {
-          "text": "El cerebro recibe la señal y activa la sensación de hambre para que busques comida.",
-          "visual": "chip",
-          "label": "Buscar comida",
-          "key": "Señal"
-        },
-        {
-          "text": "Por eso el hambre a veces aparece aunque hayas comido poco: el cerebro pide energía.",
-          "visual": "heart",
-          "label": "Pide energía",
-          "key": "Energía"
-        }
-      ],
-      "closing": "Tu cuerpo es una máquina que avisa cuando necesita combustible. Sígueme para más curiosidades."
-    },
-    {
-      "id": "mariposas-estomago",
-      "category": "ciencia",
-      "subject": "Mariposas en el estómago",
-      "title": "Por qué sentimos mariposas en el estómago cuando nos enamoramos",
-      "hook": "Sentís mariposas en el estómago al enamorarte. ¡Mi sistema nervioso reacciona antes que yo!",
-      "ideas": [
-        {
-          "text": "Cuando te gusta alguien, el cerebro libera adrenalina que acelera el corazón.",
-          "visual": "screen",
-          "label": "Adrenalina",
-          "key": "Corazón"
-        },
-        {
-          "text": "Esa adrenalina reduce el flujo de sangre al estómago y causa esa sensación de revuelo.",
-          "visual": "chip",
-          "label": "Menos sangre",
-          "key": "Estómago"
-        },
-        {
-          "text": "Por eso también sentimos náuseas o cosquilleo: el cuerpo prioriza el peligro o el amor.",
-          "visual": "heart",
-          "label": "Cosquilleo",
-          "key": "Prioridad"
-        }
-      ],
-      "closing": "Tu cuerpo reacciona al amor como si fuera una aventura. Sígueme para más curiosidades."
-    },
-    {
-      "id": "por-que-olvidamos-suenos",
-      "category": "ciencia",
-      "subject": "Olvidar los sueños",
-      "title": "Por qué olvidamos los sueños minutos después de despertar",
-      "hook": "Olvidás tus sueños en minutos. ¡Mi cerebro apaga la memoria al despertar!",
-      "ideas": [
-        {
-          "text": "Durante el sueño, el cerebro produce sustancias que bloquean la formación de recuerdos duraderos.",
-          "visual": "screen",
-          "label": "Bloqueo de memoria",
-          "key": "Sustancias"
-        },
-        {
-          "text": "Al despertar, el cerebro cambia de modo y los sueños se desvanecen como humo.",
-          "visual": "chip",
-          "label": "Cambio de modo",
-          "key": "Despertar"
-        },
-        {
-          "text": "Por eso, si quieres recordar un sueño, debes anotarlo apenas abras los ojos.",
-          "visual": "heart",
-          "label": "Anotarlo",
-          "key": "Rápido"
-        }
-      ],
-      "closing": "Los sueños son mensajes que se borran al despertar. Sígueme para más curiosidades."
-    },
     {
       "id": "por-que-las-estrellas-parpadean",
       "category": "ciencia",
@@ -563,118 +283,6 @@
       "closing": "Marte es rojo por el óxido de hierro. Sígueme para más curiosidades."
     },
     {
-      "id": "por-que-el-hielo-flota",
-      "category": "ciencia",
-      "subject": "Por qué el hielo flota",
-      "title": "Por qué el hielo flota en el agua y no se hunde",
-      "hook": "El hielo flota y es una excepción. ¡Mi agua se expande al congelarse!",
-      "ideas": [
-        {
-          "text": "Cuando el agua se congela, sus moléculas se ordenan y ocupan más espacio.",
-          "visual": "screen",
-          "label": "Moléculas se ordenan",
-          "key": "Cristal"
-        },
-        {
-          "text": "Por eso el hielo es menos denso que el agua líquida.",
-          "visual": "chip",
-          "label": "Menos denso",
-          "key": "Densidad"
-        },
-        {
-          "text": "Por eso el hielo flota y los lagos no se congelan del todo.",
-          "visual": "heart",
-          "label": "Flota",
-          "key": "Protección"
-        }
-      ],
-      "closing": "El hielo flota porque es menos denso. Sígueme para más curiosidades."
-    },
-    {
-      "id": "por-que-los-imanes-atraen",
-      "category": "ciencia",
-      "subject": "Por qué los imanes atraen",
-      "title": "Por qué los imanes atraen metales y cómo funciona",
-      "hook": "Un imán atrae el hierro sin tocarlo. ¡Mi campo magnético hace la magia!",
-      "ideas": [
-        {
-          "text": "Dentro de un imán, los átomos se alinean y crean un campo magnético.",
-          "visual": "screen",
-          "label": "Átomos alineados",
-          "key": "Campo"
-        },
-        {
-          "text": "Ese campo actúa sobre metales como el hierro, el níquel y el cobalto.",
-          "visual": "chip",
-          "label": "Metales",
-          "key": "Atracción"
-        },
-        {
-          "text": "Por eso los imanes atraen esos metales y no el plástico ni la madera.",
-          "visual": "heart",
-          "label": "Solo metales",
-          "key": "Selección"
-        }
-      ],
-      "closing": "Los imanes atraen por su campo magnético. Sígueme para más curiosidades."
-    },
-    {
-      "id": "por-que-el-rayo-cae",
-      "category": "ciencia",
-      "subject": "Por qué cae el rayo",
-      "title": "Por qué cae el rayo y por qué busca lo más alto",
-      "hook": "El rayo busca el camino más corto a tierra. ¡Mi electricidad natural cae del cielo!",
-      "ideas": [
-        {
-          "text": "Dentro de una nube, las cargas eléctricas se separan por el viento.",
-          "visual": "screen",
-          "label": "Cargas separadas",
-          "key": "Nube"
-        },
-        {
-          "text": "Cuando la diferencia es muy grande, se descarga en forma de rayo.",
-          "visual": "chip",
-          "label": "Descarga",
-          "key": "Rayo"
-        },
-        {
-          "text": "El rayo busca el camino más corto a tierra, por eso golpea lo más alto.",
-          "visual": "heart",
-          "label": "Lo más alto",
-          "key": "Tierra"
-        }
-      ],
-      "closing": "El rayo busca el camino más corto. Sígueme para más curiosidades."
-    },
-    {
-      "id": "por-que-los-volcanes-erupcionan",
-      "category": "ciencia",
-      "subject": "Por qué los volcanes erupcionan",
-      "title": "Por qué los volcanes erupcionan y qué hay bajo la tierra",
-      "hook": "Un volcán escupe fuego por el magma. ¡Mi tierra tiene un motor bajo la superficie!",
-      "ideas": [
-        {
-          "text": "Bajo la corteza terrestre hay magma muy caliente.",
-          "visual": "screen",
-          "label": "Magma caliente",
-          "key": "Interior"
-        },
-        {
-          "text": "Cuando la presión es muy grande, el magma busca salir por una grieta.",
-          "visual": "chip",
-          "label": "Presión",
-          "key": "Salida"
-        },
-        {
-          "text": "Por eso el volcán erupciona y expulsa lava, ceniza y gases.",
-          "visual": "heart",
-          "label": "Erupción",
-          "key": "Expulsión"
-        }
-      ],
-      "closing": "Los volcanes son la tierra respirando. Sígueme para más curiosidades."
-    },
-    {
       "id": "por-que-el-sonido-no-viaja-en-vacio",
       "category": "ciencia",
       "subject": "Por qué el sonido no viaja en el vacío",
@@ -701,6 +309,398 @@
         }
       ],
       "closing": "El sonido necesita un medio para viajar. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-pluton-no-es-planeta",
+      "category": "ciencia",
+      "subject": "Por qué Plutón no es un planeta",
+      "title": "Por qué Plutón dejó de ser un planeta y qué lo cambió todo",
+      "hook": "¿Sabías que Plutón dejó de ser planeta? ¡Mi sistema solar tiene una nueva regla!",
+      "ideas": [
+        {
+          "text": "En dos mil seis, los astrónomos decidieron que un planeta debe despejar su órbita de otros cuerpos.",
+          "visual": "orbit",
+          "label": "Regla nueva",
+          "key": "Órbita limpia"
+        },
+        {
+          "text": "Plutón comparte su zona con muchos objetos helados parecidos a él, como sus vecinos del cinturón.",
+          "visual": "planets",
+          "label": "Vecinos helados",
+          "key": "Cinturón"
+        },
+        {
+          "text": "Por eso ahora se llama planeta enano, junto a otros mundos pequeños y lejanos.",
+          "visual": "scale",
+          "label": "Planeta enano",
+          "key": "Nueva categoría"
+        }
+      ],
+      "closing": "Plutón no desapareció: solo cambió de categoría. Sígueme para más curiosidades del espacio."
+    },
+    {
+      "id": "por-que-hay-planetas-por-miles",
+      "category": "ciencia",
+      "subject": "Cuántos planetas hay en el universo",
+      "title": "Cuántos planetas existen en el universo y cómo los buscamos",
+      "hook": "¿Cuántos planetas crees que existen? ¡Mi telescopio ya encontró miles!",
+      "ideas": [
+        {
+          "text": "Los astrónomos ya confirmaron más de cinco mil planetas fuera de mi sistema solar.",
+          "visual": "telescope",
+          "label": "Más de cinco mil",
+          "key": "Exoplanetas"
+        },
+        {
+          "text": "Cada estrella puede tener varios planetas girando a su alrededor, como en mi sistema solar.",
+          "visual": "orbit",
+          "label": "Varios por estrella",
+          "key": "Órbita"
+        },
+        {
+          "text": "Con tantas estrellas en el universo, deben existir miles de millones de planetas.",
+          "visual": "planets",
+          "label": "Miles de millones",
+          "key": "Universo"
+        }
+      ],
+      "closing": "El universo está lleno de mundos que todavía no conocemos. Sígueme para más curiosidades del espacio."
+    },
+    {
+      "id": "por-que-la-via-lactea-es-espiral",
+      "category": "ciencia",
+      "subject": "Por qué la Vía Láctea es espiral",
+      "title": "Por qué la Vía Láctea gira como un remolino gigante",
+      "hook": "¿Sabías que mi galaxia gira como un remolino? ¡La Vía Láctea tiene brazos gigantes!",
+      "ideas": [
+        {
+          "text": "La Vía Láctea es una galaxia espiral con brazos de estrellas, gas y polvo que giran alrededor del centro.",
+          "visual": "orbit",
+          "label": "Brazos de estrellas",
+          "key": "Galaxia espiral"
+        },
+        {
+          "text": "En el centro hay un agujero negro gigante, y todo a su alrededor gira muy despacio.",
+          "visual": "blackhole",
+          "label": "Centro oscuro",
+          "key": "Agujero negro"
+        },
+        {
+          "text": "Mi sol está en uno de esos brazos, a unos veintiséis mil años luz del centro.",
+          "visual": "planets",
+          "label": "Mi lugar",
+          "key": "Brazo de Orión"
+        }
+      ],
+      "closing": "Mi galaxia es un remolino enorme y yo giro con ella. Sígueme para más curiosidades del espacio."
+    },
+    {
+      "id": "por-que-las-galaxias-se-alejan",
+      "category": "ciencia",
+      "subject": "Por qué las galaxias se alejan",
+      "title": "Por qué las galaxias se alejan y el universo sigue creciendo",
+      "hook": "¿Sabías que las galaxias se alejan de mí? ¡Mi universo está creciendo cada día!",
+      "ideas": [
+        {
+          "text": "El universo se expande desde el Big Bang, y el espacio entre galaxias se estira con el tiempo.",
+          "visual": "orbit",
+          "label": "Todo se estira",
+          "key": "Big Bang"
+        },
+        {
+          "text": "Por eso las galaxias lejanas se ven cada vez más rojas: su luz se alarga al viajar.",
+          "visual": "telescope",
+          "label": "Luz rojiza",
+          "key": "Corrimiento"
+        },
+        {
+          "text": "Cuanto más lejos está una galaxia, más rápido parece alejarse de mi Vía Láctea.",
+          "visual": "planets",
+          "label": "Más rápido",
+          "key": "Distancia"
+        }
+      ],
+      "closing": "El universo no tiene un centro: todo se aleja de todo. Sígueme para más curiosidades del espacio."
+    },
+    {
+      "id": "por-que-jupiter-tiene-gran-mancha-roja",
+      "category": "ciencia",
+      "subject": "La Gran Mancha Roja de Júpiter",
+      "title": "Por qué Júpiter tiene una mancha roja gigante que no se detiene",
+      "hook": "¿Viste la mancha roja de Júpiter? ¡Mi tormenta gigante lleva siglos girando!",
+      "ideas": [
+        {
+          "text": "La Gran Mancha Roja es una tormenta enorme, más grande que toda la Tierra.",
+          "visual": "planets",
+          "label": "Más grande que la Tierra",
+          "key": "Tormenta"
+        },
+        {
+          "text": "Gira a gran velocidad y ya se observa desde hace cientos de años.",
+          "visual": "clock",
+          "label": "Siglos girando",
+          "key": "Historia"
+        },
+        {
+          "text": "Júpiter es un gigante de gas, y su gravedad ayuda a que esa tormenta no se apague.",
+          "visual": "orbit",
+          "label": "Gigante de gas",
+          "key": "Gravedad"
+        }
+      ],
+      "closing": "Júpiter esconde tormentas que duran más que cualquier país. Sígueme para más curiosidades del espacio."
+    },
+    {
+      "id": "por-que-neptuno-es-azul",
+      "category": "ciencia",
+      "subject": "Por qué Neptuno es azul",
+      "title": "Por qué Neptuno es azul intenso y tan frío",
+      "hook": "¿Por qué Neptuno es azul intenso? ¡Mi planeta más lejano esconde un secreto!",
+      "ideas": [
+        {
+          "text": "Neptuno se ve azul porque su atmósfera tiene metano, un gas que absorbe la luz roja.",
+          "visual": "planets",
+          "label": "Metano en el aire",
+          "key": "Color"
+        },
+        {
+          "text": "Está tan lejos del sol que recibe muy poca luz y calor.",
+          "visual": "orbit",
+          "label": "Muy lejos",
+          "key": "Distancia"
+        },
+        {
+          "text": "En sus nubes hay vientos más rápidos que los de cualquier otro planeta de mi sistema solar.",
+          "visual": "wave",
+          "label": "Vientos locos",
+          "key": "Tormentas"
+        }
+      ],
+      "closing": "Neptuno es un mundo azul, helado y ventoso. Sígueme para más curiosidades del espacio."
+    },
+    {
+      "id": "por-que-mercurio-es-extremo",
+      "category": "ciencia",
+      "subject": "Por qué Mercurio tiene temperaturas extremas",
+      "title": "Por qué Mercurio pasa del calor terrible al frío congelante",
+      "hook": "¿Sabías que en Mercurio se pasa del infierno al congelador? ¡Mi planeta vecino del sol es extremo!",
+      "ideas": [
+        {
+          "text": "Mercurio está muy cerca del sol, así que de día su superficie se calienta muchísimo.",
+          "visual": "planets",
+          "label": "Día ardiente",
+          "key": "Cerca del sol"
+        },
+        {
+          "text": "No tiene una atmósfera gruesa que guarde el calor, y de noche la temperatura cae bajo cero.",
+          "visual": "screen",
+          "label": "Noche helada",
+          "key": "Sin atmósfera"
+        },
+        {
+          "text": "Un día en Mercurio dura mucho más que un año terrestre, y su año es de solo ochenta y ocho días.",
+          "visual": "clock",
+          "label": "Día largo",
+          "key": "Curiosidad"
+        }
+      ],
+      "closing": "Mercurio es un planeta de extremos que gira muy cerca del sol. Sígueme para más curiosidades del espacio."
+    },
+    {
+      "id": "como-nacen-las-estrellas",
+      "category": "ciencia",
+      "subject": "Cómo nacen las estrellas",
+      "title": "Cómo nacen las estrellas en enormes nubes de gas y polvo",
+      "hook": "¿Sabías que las estrellas nacen en guarderías de gas? ¡Mi galaxia fabrica soles todo el tiempo!",
+      "ideas": [
+        {
+          "text": "Las estrellas nacen cuando una nube gigante de gas y polvo se junta por la gravedad.",
+          "visual": "screen",
+          "label": "Nube gigante",
+          "key": "Nebulosa"
+        },
+        {
+          "text": "Al apretarse, la nube se calienta tanto que enciende su propio brillo.",
+          "visual": "orbit",
+          "label": "Se enciende",
+          "key": "Calor"
+        },
+        {
+          "text": "Las estrellas más grandes viven menos y explotan al final de su vida como supernovas.",
+          "visual": "rocket",
+          "label": "Final explosivo",
+          "key": "Supernova"
+        }
+      ],
+      "closing": "Cada estrella que ves nació de una nube de gas. Sígueme para más curiosidades del espacio."
+    },
+    {
+      "id": "por-que-venus-es-el-planeta-mas-caliente",
+      "category": "ciencia",
+      "subject": "Por qué Venus es el planeta más caliente",
+      "title": "Por qué Venus es más caliente que Mercurio aunque esté más lejos del sol",
+      "hook": "¿Sabías que Venus es más caliente que Mercurio? ¡Mi planeta gemelo es un horno!",
+      "ideas": [
+        {
+          "text": "Venus tiene una atmósfera muy densa de dióxido de carbono que atrapa el calor como un invernadero.",
+          "visual": "screen",
+          "label": "Efecto invernadero",
+          "key": "Atmósfera"
+        },
+        {
+          "text": "Por eso su superficie llega a unos cuatrocientos setenta grados, más caliente que Mercurio.",
+          "visual": "planets",
+          "label": "Un horno",
+          "key": "Temperatura"
+        },
+        {
+          "text": "Venus es casi del tamaño de mi Tierra y gira al revés que los demás planetas.",
+          "visual": "orbit",
+          "label": "Gira al revés",
+          "key": "Gemelo raro"
+        }
+      ],
+      "closing": "Venus es el planeta más caliente y el gemelo extraño de la Tierra. Sígueme para más curiosidades del espacio."
+    },
+    {
+      "id": "por-que-la-luna-se-aleja",
+      "category": "ciencia",
+      "subject": "Por qué la Luna se aleja de la Tierra",
+      "title": "Por qué la Luna se aleja de la Tierra unos centímetros por año",
+      "hook": "¿Sabías que la luna se aleja de mí cada año? ¡Mi noche se está quedando sin compañera!",
+      "ideas": [
+        {
+          "text": "La Luna se aleja de mi planeta unos tres coma ocho centímetros por año.",
+          "visual": "orbit",
+          "label": "Se aleja despacio",
+          "key": "Distancia"
+        },
+        {
+          "text": "Las mareas de los océanos frenan la rotación de la Tierra y empujan a la Luna hacia afuera.",
+          "visual": "wave",
+          "label": "Las mareas la empujan",
+          "key": "Mareas"
+        },
+        {
+          "text": "Al principio, la Luna estaba mucho más cerca y los días en la Tierra eran más cortos.",
+          "visual": "clock",
+          "label": "Días más cortos",
+          "key": "Pasado"
+        }
+      ],
+      "closing": "La Luna se va muy despacio, pero algún día se verá más pequeña. Sígueme para más curiosidades del espacio."
+    },
+    {
+      "id": "que-es-una-estrella-de-neutrones",
+      "category": "ciencia",
+      "subject": "Qué es una estrella de neutrones",
+      "title": "Qué es una estrella de neutrones y por qué es tan pesada",
+      "hook": "¿Sabías que una cucharadita de estrella de neutrones pesa millones de toneladas? ¡Mi universo es más raro de lo que creés!",
+      "ideas": [
+        {
+          "text": "Cuando una estrella enorme explota, su centro puede quedar aplastado en una bola diminuta.",
+          "visual": "blackhole",
+          "label": "Centro aplastado",
+          "key": "Formación"
+        },
+        {
+          "text": "Esa bola se llama estrella de neutrones y gira cientos de veces por segundo.",
+          "visual": "orbit",
+          "label": "Gira rapidísimo",
+          "key": "Púlsar"
+        },
+        {
+          "text": "Es tan densa que una cucharadita de su materia pesaría millones de toneladas en mi planeta.",
+          "visual": "scale",
+          "label": "Densidad extrema",
+          "key": "Peso"
+        }
+      ],
+      "closing": "El universo tiene objetos que parecen de ciencia ficción. Sígueme para más curiosidades del espacio."
+    },
+    {
+      "id": "que-es-la-materia-oscura",
+      "category": "ciencia",
+      "subject": "Qué es la materia oscura",
+      "title": "Qué es la materia oscura y por qué no podemos verla",
+      "hook": "¿Sabías que casi todo mi universo es invisible? ¡La materia oscura me rodea ahora mismo!",
+      "ideas": [
+        {
+          "text": "Las galaxias giran demasiado rápido para la materia que podemos ver, así que debe existir algo más.",
+          "visual": "orbit",
+          "label": "Giro demasiado rápido",
+          "key": "Pista"
+        },
+        {
+          "text": "Ese algo no emite luz ni choca con ella, por eso se llama materia oscura.",
+          "visual": "blackhole",
+          "label": "No brilla",
+          "key": "Materia oscura"
+        },
+        {
+          "text": "Los científicos creen que forma una gran parte de mi universo, pero aún no saben de qué está hecha.",
+          "visual": "telescope",
+          "label": "Misterio abierto",
+          "key": "Ciencia"
+        }
+      ],
+      "closing": "El universo guarda secretos que todavía no entendemos. Sígueme para más curiosidades del espacio."
+    },
+    {
+      "id": "por-que-hay-lluvias-de-meteoros",
+      "category": "ciencia",
+      "subject": "Por qué hay lluvias de meteoros",
+      "title": "Por qué hay lluvias de estrellas fugaces cada año",
+      "hook": "¿Viste la lluvia de estrellas fugaces? ¡Mi cielo me regala espectáculos cada año!",
+      "ideas": [
+        {
+          "text": "Las estrellas fugaces son pequeños fragmentos de roca o hielo que entran en mi atmósfera y se queman.",
+          "visual": "screen",
+          "label": "Rocas que brillan",
+          "key": "Meteoros"
+        },
+        {
+          "text": "La Tierra cruza todos los años las huellas de polvo que dejan los cometas al pasar.",
+          "visual": "orbit",
+          "label": "Cruce de órbitas",
+          "key": "Cometas"
+        },
+        {
+          "text": "Por eso las lluvias de meteoros aparecen casi siempre en las mismas fechas.",
+          "visual": "clock",
+          "label": "Cada año",
+          "key": "Calendario"
+        }
+      ],
+      "closing": "Mira el cielo en la fecha correcta y verás llover estrellas. Sígueme para más curiosidades del espacio."
+    },
+    {
+      "id": "por-que-hay-volcanes-en-io",
+      "category": "ciencia",
+      "subject": "Por qué hay volcanes en Ío",
+      "title": "Por qué la luna Ío tiene volcanes y escupe azufre al espacio",
+      "hook": "¿Sabías que hay volcanes que escupen azufre en una luna de Júpiter? ¡Mi sistema solar tiene un mundo de fuego!",
+      "ideas": [
+        {
+          "text": "Ío es una luna de Júpiter que tiene cientos de volcanes activos.",
+          "visual": "planets",
+          "label": "Cientos de volcanes",
+          "key": "Ío"
+        },
+        {
+          "text": "Júpiter y las otras lunas lo estiran y lo aprietan con su gravedad, y eso genera mucho calor interno.",
+          "visual": "orbit",
+          "label": "La gravedad lo estira",
+          "key": "Calor"
+        },
+        {
+          "text": "Por eso escupe columnas de azufre y lava que llegan hasta cientos de kilómetros de altura.",
+          "visual": "rocket",
+          "label": "Columnas enormes",
+          "key": "Erupciones"
+        }
+      ],
+      "closing": "Ío es el lugar más volcánico de mi sistema solar. Sígueme para más curiosidades del espacio."
     }
   ]
 }

@@ -1,36 +1,81 @@
 {
-  "version": 2,
-  "description": "Plantillas editables para temas libres (--topic 'frase libre'), con estilo de historia en primera persona y giro final. Usa {tema} y {Tema} como marcadores. Cada opción es un guion completo.",
+  "version": 3,
+  "description": "Plantillas editables para temas libres (--topic 'frase libre'), siempre sobre el espacio y la astronomia. Usa {tema} y {Tema} como marcadores. Cada opcion es un guion completo.",
   "custom": [
     {
-      "title": "{Tema}: la historia que nadie te contó",
-      "hook": "¡Nadie me creyó cuando conté lo que viví con {tema}!",
+      "title": "{Tema}: el misterio del espacio",
+      "hook": "¿Sabías que {tema} esconde un secreto que casi nadie conoce? ¡A mí me sorprendió!",
       "ideas": [
-        {"text": "Todo empezó como una broma entre amigos, hasta que la cosa se puso seria de verdad.", "visual": "heart", "label": "Empezó como una broma", "key": "Todo cambió"},
-        {"text": "Cuando quise reaccionar, ya era tarde y todos me miraban esperando que dijera algo.", "visual": "clock", "label": "Ya era tarde", "key": "Todos miraban"},
-        {"text": "Entonces recordé lo que me había enseñado mi abuela: la verdad siempre encuentra su momento.", "visual": "scale", "label": "La verdad aparece", "key": "Mi abuela"}
+        {
+          "text": "Los científicos estudian {tema} con telescopios y naves que viajan por el espacio.",
+          "visual": "screen",
+          "label": "Con telescopios",
+          "key": "Estudio"
+        },
+        {
+          "text": "Cada descubrimiento sobre {tema} cambia un poco lo que creíamos saber del universo.",
+          "visual": "telescope",
+          "label": "Todo cambia",
+          "key": "Descubrimiento"
+        },
+        {
+          "text": "Por eso, cuando miro el cielo, pienso en {tema} y en todo lo que falta por descubrir.",
+          "visual": "orbit",
+          "label": "Mirar el cielo",
+          "key": "Curiosidad"
+        }
       ],
-      "closing": "Al final, {tema} me dio una lección que nunca voy a olvidar. Sígueme para más historias."
+      "closing": "El universo siempre tiene algo nuevo para mostrarnos. Sígueme para más curiosidades del espacio."
     },
     {
-      "title": "Lo que me pasó con {tema}",
-      "hook": "¿Alguna vez viviste algo raro con {tema}? ¡Porque a mí me pasó algo increíble!",
+      "title": "Lo que descubrí sobre {tema}",
+      "hook": "¿Alguna vez te preguntaste por {tema}? ¡Porque a mí me dejó pensando toda la noche!",
       "ideas": [
-        {"text": "Era un día común hasta que una persona que no conocía me habló de {tema}.", "visual": "screen", "label": "Un día común", "key": "Alguien me habló"},
-        {"text": "Lo que me contó sonaba imposible, pero cada palabra encajaba con lo que yo había vivido.", "visual": "clock", "label": "Sonaba imposible", "key": "Todo encajaba"},
-        {"text": "Cuando por fin entendí todo, no pude evitar reírme de lo que había pensado al principio.", "visual": "heart", "label": "Entendí todo", "key": "Me reí"}
+        {
+          "text": "Todo empezó cuando leí que {tema} funciona de una forma muy distinta a lo que imaginaba.",
+          "visual": "screen",
+          "label": "No es como creía",
+          "key": "Sorpresa"
+        },
+        {
+          "text": "Mientras más buscaba información, más entendía que el espacio está lleno de cosas asombrosas.",
+          "visual": "telescope",
+          "label": "Más asombro",
+          "key": "Investigación"
+        },
+        {
+          "text": "Al final entendí que {tema} es una parte más del universo donde vivimos.",
+          "visual": "planets",
+          "label": "Parte del universo",
+          "key": "Conclusión"
+        }
       ],
-      "closing": "Desde ese día, {tema} es mi historia favorita para contar. Sígueme para más historias."
+      "closing": "Eso es lo que aprendí sobre {tema}. Sígueme para más curiosidades del espacio."
     },
     {
       "title": "{Tema} en menos de un minuto",
       "hook": "¡Lo que descubrí sobre {tema} me dejó sin palabras!",
       "ideas": [
-        {"text": "Todo comenzó cuando alguien me dijo que no era lo que yo creía.", "visual": "screen", "label": "No era lo que creía", "key": "Una sorpresa"},
-        {"text": "Le seguí la pista, hice preguntas y encontré una historia que nadie me había contado.", "visual": "clock", "label": "Le seguí la pista", "key": "Muchas preguntas"},
-        {"text": "Y al final, la verdad resultó mucho más increíble que cualquier mentira.", "visual": "heart", "label": "La verdad increíble", "key": "Al final"}
+        {
+          "text": "Todo comenzó cuando alguien me dijo que {tema} no era lo que yo creía.",
+          "visual": "screen",
+          "label": "No era lo que creía",
+          "key": "Sorpresa"
+        },
+        {
+          "text": "Le seguí la pista con libros y videos, y encontré una explicación que nadie me había contado.",
+          "visual": "telescope",
+          "label": "Le seguí la pista",
+          "key": "Respuestas"
+        },
+        {
+          "text": "Y al final, la verdad resultó mucho más increíble que cualquier historia de ciencia ficción.",
+          "visual": "orbit",
+          "label": "Más increíble",
+          "key": "Verdad"
+        }
       ],
-      "closing": "Eso es lo que aprendí con {tema}. Sígueme para más historias."
+      "closing": "Eso es lo que aprendí sobre {tema}. Sígueme para más curiosidades del espacio."
     }
   ]
 }
