@@ -383,7 +383,7 @@ def make_thumbnail(
         brand_w = d.textlength(brand_text, font=brand_font) + 2 * 22
         draw_pill(d, 640, 46, brand_text, brand_font, fill=brand_fill, fg=INK, pad_x=22, pad_y=10)
         title_font, lines = fit_lines(
-            title_text, fonts_dir / "Bangers-Regular.ttf", max_width=420, max_lines=4,
+            title_text, fonts_dir / "Bangers-Regular.ttf", max_width=380, max_lines=4,
             sizes=[86, 78, 70, 64, 58, 52, 46, 40], max_chars=52,
         )
         line_height = title_font.size * 0.98
