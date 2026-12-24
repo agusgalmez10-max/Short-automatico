@@ -4,7 +4,7 @@ from __future__ import annotations
 from PIL import Image
 
 from shorts.thumbnail import (
-    PLANET_KINDS, THEME_KEYS, THUMB_H, THUMB_W, POSES, _scene_plan, default_art_path, make_thumbnail,
+    PLANET_KINDS, SCENES, THEME_KEYS, THUMB_H, THUMB_W, POSES, _scene_plan, default_art_path, make_thumbnail,
 )
 
 
@@ -46,6 +46,29 @@ def test_two_thumbnails_look_different(settings, tmp_path):
     a = make_thumbnail(settings, title="La luna desaparece", out_path=tmp_path / "a.jpg", seed=1, topic_id="luna")
     b = make_thumbnail(settings, title="Viaje al agujero negro", out_path=tmp_path / "b.jpg", seed=2, topic_id="agujero")
     assert a.read_bytes() != b.read_bytes()
+
+
+def test_scene_matches_the_topic():
+    # Cada tema usa una escena acorde (luna, agujero negro, astronautas, etc.).
+    assert _scene_plan("vid|luna|LA LUNA DESAPARECE")["scene"] == "moon"
+    assert _scene_plan("vid|por-que-hay-agujeros-negros|QUÉ SON LOS AGUJEROS NEGROS")["scene"] == "blackhole"
+    assert _scene_plan("vid|astronautas|¿POR QUÉ FLOTAN LOS ASTRONAUTAS?")["scene"] == "orbit"
+    assert _scene_plan("vid|por-que-saturno-tiene-anillos|SATURNO")["scene"] == "saturn"
+    assert _scene_plan("vid|por-que-marte-es-rojo|MARTE")["scene"] == "planets"
+
+
+def test_no_scene_or_fondo_se_repite_en_40_videos():
+    # 40 videos sin pista de tema: las escenas, poses y fondos salen variados.
+    keys = [f"run-{i}|tema-{i}|TITULO {i}" for i in range(40)]
+    plans = [_scene_plan(k) for k in keys]
+    assert len({p["scene"] for p in plans}) >= 6
+    assert len({p["pose"] for p in plans}) == len(POSES)
+    assert all(p["scene"] in SCENES for p in plans)
+
+
+def test_wide_thumbnail_can_put_the_text_on_either_side():
+    sides = {_scene_plan(f"vid-{i}|x|TITULO {i}")["text_side"] for i in range(20)}
+    assert sides == {"left", "right"}
 
 
 def test_short_layout_is_1280x720_jpeg_and_centered(settings, tmp_path):
