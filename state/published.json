@@ -112,6 +112,38 @@
       "processing_status": "processing",
       "published_at": "2026-12-22T14:32:18+00:00",
       "uploaded_at": "2026-12-22T14:32:18+00:00"
+    },
+    "bff73d0cfd92c98de0132740755863322c9166abd89833ef41131682298aca85": {
+      "sha256": "bff73d0cfd92c98de0132740755863322c9166abd89833ef41131682298aca85",
+      "video_id": "2_TwOgxRyJ4",
+      "url": "https://youtube.com/shorts/2_TwOgxRyJ4",
+      "topic_id": "la-isla-desierta-teaser-1",
+      "run_id": "2026-12-22_la-isla-desierta-3",
+      "title": "La isla desierta: lo que nadie te cuenta (parte 1) #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-24T15:48:52+00:00",
+      "uploaded_at": "2026-12-24T15:48:52+00:00"
+    },
+    "d06ef7ed6788854bd75619653f61cd3aaff18f90a860b5ac814e14e08586dd9c": {
+      "sha256": "d06ef7ed6788854bd75619653f61cd3aaff18f90a860b5ac814e14e08586dd9c",
+      "video_id": "9oNW7EMTR9E",
+      "url": "https://youtube.com/shorts/9oNW7EMTR9E",
+      "topic_id": "que-pasaria-si-la-luna-desapareciera-teaser-1",
+      "run_id": "2026-12-24_la-luna-desaparece",
+      "title": "La luna desaparece: lo que nadie te cuenta (parte 1) #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-24T15:49:01+00:00",
+      "uploaded_at": "2026-12-24T15:49:01+00:00"
     }
   },
   "topics": {
@@ -309,8 +341,8 @@
     },
     "la-isla-desierta-teaser-1": {
       "sha256": "bff73d0cfd92c98de0132740755863322c9166abd89833ef41131682298aca85",
-      "video_id": "wChAjdn2PXA",
-      "url": "https://youtube.com/shorts/wChAjdn2PXA",
+      "video_id": "2_TwOgxRyJ4",
+      "url": "https://youtube.com/shorts/2_TwOgxRyJ4",
       "topic_id": "la-isla-desierta-teaser-1",
       "run_id": "2026-12-22_la-isla-desierta-3",
       "title": "La isla desierta: lo que nadie te cuenta (parte 1) #Shorts",
@@ -320,8 +352,8 @@
       "state": "processing",
       "upload_status": "uploaded",
       "processing_status": "processing",
-      "published_at": "2026-12-22T14:00:06+00:00",
-      "uploaded_at": "2026-12-22T14:00:06+00:00"
+      "published_at": "2026-12-24T15:48:52+00:00",
+      "uploaded_at": "2026-12-24T15:48:52+00:00"
     },
     "agujero-negro-cerca-tierra-teaser-1": {
       "sha256": "923f47b08f365cf90fd45343b71fb9039f7e0d645f0a9df2b28cafc966173211",
@@ -356,11 +388,11 @@
       "uploaded_at": "2026-12-22T16:18:39+00:00"
     },
     "que-pasaria-si-la-luna-desapareciera-teaser-1": {
-      "sha256": "7288112e15ad91ebbcdd39f127117b3348db7fc3cc51e73f39a2842e7d796c2a",
-      "video_id": "aQImOVV1QMI",
-      "url": "https://youtube.com/shorts/aQImOVV1QMI",
+      "sha256": "d06ef7ed6788854bd75619653f61cd3aaff18f90a860b5ac814e14e08586dd9c",
+      "video_id": "9oNW7EMTR9E",
+      "url": "https://youtube.com/shorts/9oNW7EMTR9E",
       "topic_id": "que-pasaria-si-la-luna-desapareciera-teaser-1",
-      "run_id": "2026-12-22_la-luna-desaparece",
+      "run_id": "2026-12-24_la-luna-desaparece",
       "title": "La luna desaparece: lo que nadie te cuenta (parte 1) #Shorts",
       "visibility": "public",
       "privacy_status": "public",
@@ -368,8 +400,8 @@
       "state": "processing",
       "upload_status": "uploaded",
       "processing_status": "processing",
-      "published_at": "2026-12-22T16:21:13+00:00",
-      "uploaded_at": "2026-12-22T16:21:13+00:00"
+      "published_at": "2026-12-24T15:49:01+00:00",
+      "uploaded_at": "2026-12-24T15:49:01+00:00"
     }
   }
 }
