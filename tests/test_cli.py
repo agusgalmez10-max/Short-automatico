@@ -47,7 +47,7 @@ def test_topics_json_lists_bank_and_rotation(tmp_path):
     assert data["rotation"]["total_topics"] == len(data["topics"])
     assert data["rotation"]["cycle"] == 1
     ids = {t["id"] for t in data["topics"]}
-    assert {"por-que-cielo-azul", "por-que-la-luna-cambia-de-forma", "por-que-hay-agujeros-negros"} <= ids
+    assert {"por-que-marte-es-rojo", "por-que-la-luna-cambia-de-forma", "por-que-hay-agujeros-negros"} <= ids
 
 
 def test_history_empty_and_after_manual_record(tmp_path, capsys, monkeypatch):
@@ -73,7 +73,7 @@ def test_topics_text_output(tmp_path):
     proc = _run_cli(["topics"], tmp_path)
     assert proc.returncode == 0, proc.stderr
     assert "Banco local: 25 temas" in proc.stdout
-    assert "por-que-cielo-azul" in proc.stdout
+    assert "por-que-marte-es-rojo" in proc.stdout
 
 
 def test_publish_parser_accepts_visibility_and_schedule():
