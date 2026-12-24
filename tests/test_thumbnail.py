@@ -3,7 +3,9 @@ from __future__ import annotations
 
 from PIL import Image
 
-from shorts.thumbnail import THUMB_H, THUMB_W, default_art_path, make_thumbnail
+from shorts.thumbnail import (
+    PLANET_KINDS, THEME_KEYS, THUMB_H, THUMB_W, POSES, _scene_plan, default_art_path, make_thumbnail,
+)
 
 
 def test_thumbnail_is_valid_1280x720_jpeg(settings, tmp_path):
@@ -27,3 +29,20 @@ def test_thumbnail_falls_back_without_art(settings, tmp_path):
 def test_thumbnail_uses_stickman_2d_without_external_art(settings):
     # El canal dibuja stickman 2D por código: no usa imágenes 3D ni personas.
     assert default_art_path(settings) is None
+
+
+def test_each_thumbnail_gets_a_different_scene():
+    # Con temas, planetas y poses variados, cada miniatura es original.
+    plans = [_scene_plan(f"run-{i}|tema-{i}|TITULO {i}") for i in range(40)]
+    assert len({p["theme_key"] for p in plans}) >= 3
+    assert len({p["kind"] for p in plans}) >= 5
+    assert len({p["pose"] for p in plans}) >= 3
+    assert len({p["planet"] for p in plans}) >= 4
+    assert any(p["ground"] for p in plans) and any(not p["ground"] for p in plans)
+    assert THEME_KEYS and PLANET_KINDS and POSES
+
+
+def test_two_thumbnails_look_different(settings, tmp_path):
+    a = make_thumbnail(settings, title="La luna desaparece", out_path=tmp_path / "a.jpg", seed=1, topic_id="luna")
+    b = make_thumbnail(settings, title="Viaje al agujero negro", out_path=tmp_path / "b.jpg", seed=2, topic_id="agujero")
+    assert a.read_bytes() != b.read_bytes()

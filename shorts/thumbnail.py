@@ -7,6 +7,8 @@ en los videos largos sí, y una buena miniatura hace que entren más clics.
 from __future__ import annotations
 
 import hashlib
+import math
+import random
 from pathlib import Path
 from typing import Any
 
@@ -14,8 +16,9 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 from .art import (
-    INK, THEMES, WHITE, draw_pill, draw_stickman, draw_text_lines, draw_twinkle_stars,
-    fit_lines, load_font, make_background, make_twinkle_stars,
+    INK, THEMES, WHITE, draw_ground_arc, draw_pill, draw_planet, draw_stickman,
+    draw_text_lines, draw_twinkle_stars, fit_lines, load_font, make_background,
+    make_twinkle_stars, mix,
 )
 
 THUMB_W = 1280
@@ -26,6 +29,19 @@ TITLE_MAX_BYTES = 2_000_000
 LEFT_X = 54
 STICKMAN_ACCENT = "#FF8A1E"
 POSES = ("wave", "point", "cheer", "jump")
+THEME_KEYS = ("cosmos", "ocean", "violet", "ember")
+# (base, luz, sombra) de cada planeta posible.
+PLANET_SETS = (
+    ("#FF8A3D", "#FFC27A", "#A8431E"),
+    ("#3D7BFF", "#8FBDFF", "#16379E"),
+    ("#36D98A", "#98F5C3", "#0E7A4C"),
+    ("#FFD43B", "#FFF2A6", "#B07E0A"),
+    ("#E86BFF", "#FFB8FF", "#7A1F9C"),
+    ("#38C9DE", "#A2EFF8", "#136878"),
+    ("#F2F5FF", "#FFFFFF", "#9AA6C8"),
+    ("#FF5F6D", "#FFA3A9", "#8C1F2B"),
+)
+PLANET_KINDS = ("ringed", "earth", "bands", "plain", "moon", "sun", "comet", "blackhole")
 
 # Paletas de color para que cada miniatura sea distinta y llamativa.
 # (color de marca, color del título, color de la etiqueta inferior, tinte del fondo)
@@ -66,6 +82,114 @@ def _seed_int(seed: Any) -> int:
     return int(hashlib.md5(str(seed or "Mundo Stickman").encode("utf-8")).hexdigest(), 16) % 100_000
 
 
+def _scene_plan(key: str) -> dict[str, Any]:
+    """Elige de forma determinista una escena distinta para cada miniatura."""
+    rng = random.Random(int(hashlib.md5(key.encode("utf-8")).hexdigest(), 16))
+    kind = PLANET_KINDS[rng.randrange(len(PLANET_KINDS))]
+    radius = rng.uniform(105.0, 190.0)
+    # El planeta grande vive en la mitad derecha para no tapar el título.
+    cx = rng.uniform(720.0 + radius, THUMB_W - radius * 0.35)
+    cy = rng.uniform(110.0 + radius * 0.35, 350.0)
+    moons = []
+    for _ in range(rng.randint(0, 2)):
+        ang = rng.uniform(-0.9, 0.9)
+        dist = radius * rng.uniform(1.55, 2.25)
+        mx = min(THUMB_W - 40.0, max(740.0, cx + math.cos(ang) * dist))
+        my = min(THUMB_H - 120.0, max(50.0, cy - abs(math.sin(ang)) * dist * 0.6))
+        moons.append((mx, my, rng.uniform(16.0, 34.0), rng.choice(PLANET_SETS)))
+    return {
+        "theme_key": THEME_KEYS[rng.randrange(len(THEME_KEYS))],
+        "kind": kind,
+        "planet": PLANET_SETS[rng.randrange(len(PLANET_SETS))],
+        "cx": cx,
+        "cy": cy,
+        "radius": radius,
+        "ring_tilt": rng.uniform(0.22, 0.5),
+        "tilt": rng.uniform(0.0, math.tau),
+        "pose": POSES[rng.randrange(len(POSES))],
+        "facing": 1 if rng.random() < 0.35 else -1,
+        "stickman_scale": rng.uniform(1.85, 2.2),
+        "stickman_cx": rng.uniform(THUMB_W - 250.0, THUMB_W - 165.0),
+        "moons": moons,
+        "ground": rng.random() < 0.55,
+        "ground_cx": rng.uniform(520.0, 780.0),
+        "ground_radius": rng.uniform(640.0, 860.0),
+    }
+
+
+def _draw_scene(d: ImageDraw.ImageDraw, plan: dict[str, Any], theme: dict[str, str]) -> None:
+    """Dibuja el planeta protagonista, lunas y el horizonte: cada miniatura queda distinta."""
+    cx, cy, r = plan["cx"], plan["cy"], plan["radius"]
+    base, light, dark = plan["planet"]
+    kind = plan["kind"]
+
+    if plan["ground"]:
+        draw_ground_arc(
+            d, plan["ground_cx"], THUMB_H + 420.0, plan["ground_radius"], THUMB_H - 150.0,
+            theme["ground"], theme["ground_rim"], rim_width=9, height=THUMB_H + 400,
+        )
+
+    if kind == "blackhole":
+        for scale, color, width in ((1.62, "#FFB347", 18), (1.34, "#FF6B35", 12), (1.12, "#FFD43B", 7)):
+            rx, ry = r * scale, r * scale * 0.55
+            d.arc((cx - rx, cy - ry, cx + rx, cy + ry), 0, 360, fill=color, width=width)
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill="#04040E")
+        d.ellipse((cx - r * 0.88, cy - r * 0.88, cx + r * 0.88, cy + r * 0.88), outline="#3A1A6B", width=10)
+    elif kind == "sun":
+        for i in range(20):
+            ang = i * math.tau / 20 + plan["tilt"]
+            spread = 0.09
+            far = r * (1.42 if i % 2 == 0 else 1.24)
+            p1 = (cx + math.cos(ang - spread) * r, cy + math.sin(ang - spread) * r)
+            p2 = (cx + math.cos(ang + spread) * r, cy + math.sin(ang + spread) * r)
+            tip = (cx + math.cos(ang) * far, cy + math.sin(ang) * far)
+            d.polygon((p1, tip, p2), fill=light)
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=base)
+        d.ellipse((cx - r * 0.72, cy - r * 0.72, cx + r * 0.72, cy + r * 0.72), fill=light)
+        d.ellipse((cx - r * 0.42, cy - r * 0.42, cx + r * 0.42, cy + r * 0.42), fill="#FFFFFF")
+    elif kind == "comet":
+        # Núcleo brillante abajo a la derecha y cola larga hacia arriba.
+        head = (cx, cy)
+        tail_end = (min(THUMB_W - 20.0, cx + r * 2.1), max(20.0, cy - r * 3.0))
+        dx, dy = tail_end[0] - head[0], tail_end[1] - head[1]
+        length = math.hypot(dx, dy) or 1.0
+        nx, ny = -dy / length, dx / length
+        for width, color in ((r * 0.55, mix(base, "#FFFFFF", 0.25)), (r * 0.28, light), (r * 0.12, "#FFFFFF")):
+            d.polygon(
+                (
+                    (head[0] + nx * r * 0.5, head[1] + ny * r * 0.5),
+                    (tail_end[0] + nx * width, tail_end[1] + ny * width),
+                    (tail_end[0] - nx * width, tail_end[1] - ny * width),
+                    (head[0] - nx * r * 0.5, head[1] - ny * r * 0.5),
+                ),
+                fill=color,
+            )
+        d.ellipse((cx - r * 0.62, cy - r * 0.62, cx + r * 0.62, cy + r * 0.62), fill=base)
+        d.ellipse((cx - r * 0.34, cy - r * 0.34, cx + r * 0.34, cy + r * 0.34), fill=light)
+    else:
+        draw_planet(
+            d, cx, cy, r, base, light, dark,
+            ring=light if kind == "ringed" else None,
+            ring_light="#FFFFFF" if kind == "ringed" else None,
+            ring_tilt=plan["ring_tilt"],
+            bands=kind == "bands",
+            earth=kind == "earth",
+        )
+        if kind == "moon":
+            crng = random.Random(int(plan["tilt"] * 1000))
+            for _ in range(6):
+                ang = crng.uniform(0.0, math.tau)
+                dist = r * crng.uniform(0.15, 0.72)
+                cr = r * crng.uniform(0.08, 0.19)
+                px, py = cx + math.cos(ang) * dist, cy + math.sin(ang) * dist
+                d.ellipse((px - cr, py - cr * 0.8, px + cr, py + cr * 0.8), fill=mix(base, dark, 0.35))
+
+    for mx, my, mr, (mb, ml, md) in plan["moons"]:
+        d.ellipse((mx - mr, my - mr, mx + mr, my + mr), fill=mb)
+        d.arc((mx - mr * 0.95, my - mr * 0.95, mx + mr * 0.95, my + mr * 0.95), 15, 130, fill=md, width=max(3, int(mr * 0.18)))
+        d.arc((mx - mr * 0.72, my - mr * 0.72, mx + mr * 0.72, my + mr * 0.72), 200, 260, fill=ml, width=max(2, int(mr * 0.1)))
+
+
 def _left_gradient(width: int, height: int) -> Image.Image:
     """Máscara alfa: opaca a la izquierda (detrás del texto) y transparente hacia la derecha."""
     xs = np.linspace(0.0, 1.0, width, dtype=np.float32)
@@ -101,26 +225,32 @@ def make_thumbnail(
         brand_fill, title_fill, subtitle_fill, tint = PALETTES[variant % len(PALETTES)]
 
     # Fondo espacial y stickman 2D dibujados por código (sin imágenes ni personas).
+    # Cada miniatura usa tema, planeta, pose y horizonte propios para ser original.
     key = f"{seed if seed is not None else ''}|{topic_id or ''}|{title_text}"
     rng = _seed_int(key)
-    theme = THEMES["cosmos"]
+    plan = _scene_plan(key)
+    theme = THEMES[plan["theme_key"]]
     canvas = _cover(make_background(theme, rng % 9973), THUMB_W, THUMB_H).convert("RGBA")
     d = ImageDraw.Draw(canvas)
     draw_twinkle_stars(d, make_twinkle_stars(rng % 9973, 46), 0.6, theme)
-    pose = POSES[rng % len(POSES)]
-    draw_stickman(
-        d, cx=THUMB_W - 210, feet_y=THUMB_H + 26, t=0.35, pose=pose, facing=-1,
-        accent=STICKMAN_ACCENT, scale=2.05,
-    )
 
     # Tinte de color por paleta: hace cada miniatura más distinta y atractiva.
     tint_layer = Image.new("RGBA", (THUMB_W, THUMB_H), (*tint, 58))
     canvas.alpha_composite(tint_layer)
 
+    # Escena única (planeta, lunas, horizonte) detrás del stickman.
+    _draw_scene(d, plan, theme)
+
     # Oscurece la mitad izquierda para que el texto se lea sí o sí.
     shade = Image.new("RGBA", (THUMB_W, THUMB_H), (4, 8, 24, 255))
     shade.putalpha(_left_gradient(THUMB_W, THUMB_H))
     canvas.alpha_composite(shade)
+
+    d = ImageDraw.Draw(canvas)
+    draw_stickman(
+        d, cx=plan["stickman_cx"], feet_y=THUMB_H + 26, t=0.35, pose=plan["pose"],
+        facing=plan["facing"], accent=STICKMAN_ACCENT, scale=plan["stickman_scale"],
+    )
 
     d = ImageDraw.Draw(canvas)
     brand_font = load_font(str(fonts_dir / "Lato-Black.ttf"), 34)
