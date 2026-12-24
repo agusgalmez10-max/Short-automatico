@@ -2,6 +2,849 @@
   "version": 1,
   "entries": [
     {
+      "run_id": "2026-12-24_la-luna-desaparece",
+      "created_at": "2026-12-24T06:54:34+00:00",
+      "updated_at": "2026-12-24T06:55:06+00:00",
+      "finished_at": "2026-12-24T06:55:06+00:00",
+      "status": "success",
+      "mode": "teaser",
+      "topic_id": "que-pasaria-si-la-luna-desapareciera-teaser-1",
+      "topic": "La luna desaparece",
+      "category": "ciencia",
+      "title": "La luna desaparece: lo que nadie te cuenta (parte 1)",
+      "video_path": "output/2026-12-24_la-luna-desaparece/2026-12-24_la-luna-desaparece.mp4",
+      "run_dir": "output/2026-12-24_la-luna-desaparece",
+      "duration_seconds": 34.3,
+      "script": {
+        "topic_id": "que-pasaria-si-la-luna-desapareciera-teaser-1",
+        "topic": "La luna desaparece",
+        "category": "ciencia",
+        "title": "La luna desaparece: lo que nadie te cuenta (parte 1)",
+        "hook": "¡Anoche la luna brillaba en el cielo y hoy no está! Miré el cielo y no.",
+        "ideas": [
+          "Anoche, antes de dormir, miré por la ventana y vi la luna llena, brillante y redonda. Esta mañana.",
+          "Al segundo día, las mareas se volvieron aún más erráticas. En algunas costas el agua subió varios metros.",
+          "Al tercer día, los científicos anunciaron algo aún más grave: sin la luna, el eje de la Tierra."
+        ],
+        "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman.",
+        "scenes": [
+          {
+            "index": 0,
+            "kind": "hook",
+            "text": "¡Anoche la luna brillaba en el cielo y hoy no está! Miré el cielo y no.",
+            "visual": "hook",
+            "label": "",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 1,
+            "kind": "idea",
+            "text": "Anoche, antes de dormir, miré por la ventana y vi la luna llena, brillante y redonda. Esta mañana.",
+            "visual": "orbit",
+            "label": "La noche sin luna",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 2,
+            "kind": "idea",
+            "text": "Al segundo día, las mareas se volvieron aún más erráticas. En algunas costas el agua subió varios metros.",
+            "visual": "wave",
+            "label": "Las mareas se vuelven locas",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 3,
+            "kind": "idea",
+            "text": "Al tercer día, los científicos anunciaron algo aún más grave: sin la luna, el eje de la Tierra.",
+            "visual": "orbit",
+            "label": "El eje de la Tierra se tambale",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 4,
+            "kind": "outro",
+            "text": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman.",
+            "visual": "outro",
+            "label": "",
+            "key": "",
+            "title": ""
+          }
+        ],
+        "full_text": "¡Anoche la luna brillaba en el cielo y hoy no está! Miré el cielo y no. Anoche, antes de dormir, miré por la ventana y vi la luna llena, brillante y redonda. Esta mañana. Al segundo día, las mareas se volvieron aún más erráticas. En algunas costas el agua subió varios metros. Al tercer día, los científicos anunciaron algo aún más grave: sin la luna, el eje de la Tierra. ¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman.",
+        "word_count": 95,
+        "created_at": "2026-12-24T06:54:34+00:00",
+        "generator": "teaser-automatico",
+        "topic_source": "teaser",
+        "notes": "Short avance del video largo 'La luna desaparece'."
+      },
+      "generator": "teaser-automatico",
+      "tts": {
+        "engine": "edge-tts",
+        "model": "edge-tts",
+        "voice": "es-AR-TomasNeural",
+        "language": "es-419 (es-MX)",
+        "license": "Voz neuronal de Microsoft Edge via edge-tts (gratuita, en línea)",
+        "fallback": "es_MX-ald-medium"
+      },
+      "music_license": {
+        "license": "CC0-1.0",
+        "title": "Fondo cósmico sintetizado",
+        "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros."
+      },
+      "subtitles_path": "output/2026-12-24_la-luna-desaparece/subtitles.srt",
+      "verification": {
+        "duration_seconds": 34.3,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "video_codec": "h264",
+        "pix_fmt": "yuv420p",
+        "video_profile": "High",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_duration_seconds": 34.3,
+        "has_audio": true,
+        "size_bytes": 5063412,
+        "bit_rate": 1180970,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "audio_mean_volume_db": -20.9
+      },
+      "errors": [],
+      "app_version": "1.0.0"
+    },
+    {
+      "run_id": "2026-12-24_que-pasaria-si-la-luna-desapareciera",
+      "created_at": "2026-12-24T06:43:51+00:00",
+      "updated_at": "2026-12-24T06:54:34+00:00",
+      "finished_at": "2026-12-24T06:54:34+00:00",
+      "status": "success",
+      "mode": "long",
+      "topic_id": "que-pasaria-si-la-luna-desapareciera",
+      "topic": "La luna desaparece",
+      "category": "ciencia",
+      "title": "¿Qué pasaría si la luna desapareciera de un día para el otro?",
+      "video_path": "output/2026-12-24_que-pasaria-si-la-luna-desapareciera/2026-12-24_que-pasaria-si-la-luna-desapareciera.mp4",
+      "run_dir": "output/2026-12-24_que-pasaria-si-la-luna-desapareciera",
+      "duration_seconds": 912.467,
+      "script": {
+        "topic_id": "que-pasaria-si-la-luna-desapareciera",
+        "topic": "La luna desaparece",
+        "category": "ciencia",
+        "title": "¿Qué pasaría si la luna desapareciera de un día para el otro?",
+        "hook": "¡Anoche la luna brillaba en el cielo y hoy no está! Miré el cielo y no hay nada, solo estrellas.",
+        "ideas": [
+          "Anoche, antes de dormir, miré por la ventana y vi la luna llena, brillante y redonda. Esta mañana, cuando salí de casa, miré el cielo y no estaba. No había luna. Pensé que era un eclipse, pero en la radio dijeron que la luna había desaparecido por completo. Los astrónomos no tenían explicación. Era como si alguien la hubiera borrado del cielo. El primer efecto que notamos fue que las mareas cambiaron: el mar subió y bajó de forma extraña, y en algunas costas hubo inundaciones. Los científicos explicaron que la luna controla las mareas, y sin ella el océano se comportaba de forma impredecible. En la ciudad no veíamos el mar, pero sentíamos el cambio en el aire: estaba más húmedo y más frío. Mi mamá estaba preocupada porque el perro no quería salir: se quedaba en la puerta, mirando el cielo, como si extrañara algo.",
+          "Al segundo día, las mareas se volvieron aún más erráticas. En algunas costas el agua subió varios metros y arrasó con casas y pueblos. En otras, el mar se retiró tanto que dejó al descubierto el fondo oceánico. Los científicos explicaron que sin la luna, las mareas dependían solo del sol, que es mucho más débil. Esto causaba mareas más pequeñas pero también más impredecibles. En nuestra ciudad, que está lejos del mar, no veíamos el océano, pero sentíamos los efectos: el clima cambió, las lluvias eran más intensas y el viento era más fuerte. En la radio decían que los ecosistemas marinos estaban colapsando: los peces no sabían cuándo migrar ni dónde desovar. Las tortugas marinas, que usan la luna para orientarse, se perdían. El perro seguía sin querer salir de noche. Era como si supiera que algo faltaba.",
+          "Al tercer día, los científicos anunciaron algo aún más grave: sin la luna, el eje de la Tierra empezaba a tambalearse. La luna actúa como un estabilizador del eje terrestre, y sin ella, el eje empezaba a inclinarse de forma irregular. Esto causaba cambios climáticos extremos: en algunos lugares hacía un calor insoportable y en otros un frío polar. En nuestra ciudad, el clima era cada vez más inestable: un día hacía calor y al siguiente frío. Las plantas no sabían cómo adaptarse. Mi mamá, que tiene un jardín, notó que las flores se abrían y cerraban a horarios extraños. En la radio explicaban que el tambaleo del eje podía durar miles de años y que la Tierra podría inclinarse tanto que los polos se convirtieran en desiertos y los desiertos en polos. Era aterrador. El perro se ponía nervioso cada vez que el viento cambiaba de dirección.",
+          "Al cuarto día, notamos que los animales se comportaban de forma extraña. Las aves migratorias volaban en círculos, sin saber hacia dónde ir. Las tortugas marinas se perdían en las playas. Los lobos aullaban más de lo normal, como si extrañaran la luna. En la radio explicaban que muchos animales usan la luna para orientarse, cazar o reproducirse. Sin ella, sus ritmos biológicos se alteraban. En nuestra ciudad, los perros aullaban de noche y los gatos se escondían. El perro de mi mamá, que siempre dormía tranquilo, ahora se despertaba aullando a las tres de la mañana. Los científicos decían que la desaparición de la luna estaba afectando a toda la vida en la Tierra, desde los microorganismos hasta los mamíferos. Era como si el planeta hubiera perdido su reloj interno.",
+          "Al quinto día, la noche se volvió completamente oscura. Sin la luna, no había luz nocturna, y las estrellas parecían más brillantes pero también más lejanas. En la ciudad, la iluminación artificial era la única fuente de luz, y la gente empezó a tener miedo de salir de noche. Los accidentes de tránsito aumentaron porque los conductores no estaban acostumbrados a conducir en total oscuridad. En nuestra casa, mi mamá dejaba las luces encendidas toda la noche. El perro dormía con nosotros, vigilando. En la radio decían que en las zonas rurales la situación era peor: sin luz lunar, los depredadores nocturnos atacaban con más frecuencia. Los científicos explicaban que la luna no solo ilumina la noche, sino que también regula el comportamiento de muchos animales. Sin ella, el equilibrio de los ecosistemas nocturnos se rompía.",
+          "Al sexto día, el clima enloqueció por completo. En un mismo día podía haber sol, lluvia, granizo y viento huracanado. Los meteorólogos no podían predecir nada porque los patrones atmosféricos se habían vuelto caóticos. En nuestra ciudad, una tormenta de granizo destruyó los techos de varias casas. Mi mamá y yo nos quedamos en el baño, que era la habitación más segura. El perro temblaba de miedo. En la radio decían que en otras partes del mundo había tornados, inundaciones y sequías extremas. Los científicos explicaban que sin la luna, la atmósfera terrestre se volvía inestable porque el eje del planeta tambaleaba. Esto alteraba las corrientes de aire y la distribución del calor. El mundo estaba perdiendo su estabilidad, y nadie sabía cómo detenerlo.",
+          "Al séptimo día, la gente empezó a entrar en pánico. En la ciudad hubo saqueos en los supermercados porque la gente temía que la comida se acabara. Los gobiernos intentaron calmar a la población, pero la desinformación se propagaba rápidamente. En la radio, los científicos explicaban que la desaparición de la luna era un fenómeno sin precedentes y que no había forma de predecir qué pasaría. Algunos decían que la luna volvería, otros que se había destruido. En nuestro barrio, los vecinos se reunieron para compartir recursos y protegerse. Mi mamá organizó una despensa comunitaria. El perro se convirtió en el guardián del barrio: ladraba cuando alguien desconocido se acercaba. Por las noches, la oscuridad total hacía que la gente se sintiera vulnerable. Pero la solidaridad y la unión nos mantenían fuertes.",
+          "Al octavo día, el gobierno anunció que estaba evacuando a la gente a refugios seguros, lejos de las costas y de las zonas de tormentas. En nuestra ciudad, el refugio más cercano estaba en una escuela subterránea, a unos diez kilómetros. Decidimos ir. Mi mamá preparó una mochila con comida, agua, ropa de abrigo y la radio. Yo llevé al perro en brazos porque el suelo estaba cubierto de hielo y escombros. Salimos al amanecer, cuando el viento era un poco menos fuerte. El camino estaba lleno de gente que iba hacia el mismo lugar. Caminamos juntos, compartiendo el calor y la comida. El perro caminaba entre nosotros y nos avisaba cuando había peligro. Después de cuatro horas de caminata llegamos a la escuela. Estaba lleno de gente, pero había lugar para todos. Los voluntarios nos recibieron con comida caliente y mantas.",
+          "La escuela subterránea era un laberinto de aulas y pasillos. El gobierno había instalado generadores, estufas y camas. Había médicos, maestros y voluntarios. Todos trabajaban juntos para que el refugio funcionara. Mi mamá se ofreció a cocinar y yo ayudaba a repartir la comida. El perro se hizo amigo de todos los niños y los cuidaba. En la radio del refugio se escuchaba que en otros lugares la situación era peor: había ciudades enteras destruidas por tornados e inundaciones. Los científicos decían que si la luna no volvía, la Tierra podría volverse inhabitable en pocos meses. Pero también decían que había una posibilidad: la luna podría reaparecer si el fenómeno que la hizo desaparecer se revertía. Nadie sabía cuándo. Solo podíamos esperar y cuidarnos unos a otros.",
+          "Los primeros días en el refugio fueron difíciles. El espacio era reducido y había mucha gente. Pero la gente se organizó: cada familia tenía un espacio para dormir, y había turnos para cocinar, limpiar y cuidar a los enfermos. Los niños iban a una escuela improvisada donde los maestros enseñaban y jugaban con ellos. El perro se convirtió en la mascota oficial del refugio. En la radio del refugio se transmitían noticias de todo el mundo. Los científicos decían que la temperatura del planeta era cada vez más extrema y que los ecosistemas estaban colapsando. Pero también había noticias de esperanza: en algunos lugares, la luna parecía brillar un poco, como si estuviera tratando de volver. Nadie sabía si era verdad o solo un deseo. El perro, sin embargo, parecía más tranquilo, como si supiera algo que nosotros no.",
+          "En el refugio había una radio potente que podía comunicarse con otros refugios del mundo. Todas las noches se hacía una reunión para escuchar las noticias. Los científicos explicaban que la luna no se había destruido, sino que algo la había ocultado, como una nube gigante de polvo y gas. Si esa nube se disipaba, la luna volvería a brillar. El problema era que nadie sabía cuánto tiempo tardaría. Mientras tanto, teníamos que cuidar la comida, el agua y la energía. Mi mamá y yo nos turnábamos para ayudar en la cocina. El perro siempre estaba cerca, vigilando. A veces, cuando el silencio era total, se oía un llanto de algún niño o el murmullo de la gente rezando. Pero también se oían risas cuando los niños jugaban con el perro. Esa era la señal de que todavía había esperanza.",
+          "Los científicos del refugio diseñaron un plan para sobrevivir a largo plazo. Primero, cultivar alimentos con luces artificiales en las aulas más profundas. Segundo, reciclar el agua con filtros hechos de arena y carbón. Tercero, generar energía con bicicletas y turbinas de viento en el patio de la escuela. Cuarto, mantener la comunicación con otros refugios para compartir recursos e información. Yo me uní al equipo de cultivo: aprendí a plantar semillas bajo luces LED y a cuidar las plantas. Mi mamá se unió al equipo de cocina. El perro era el encargado de vigilar las plantas: si algo se movía en la oscuridad, ladraba. Poco a poco, el refugio se convirtió en una pequeña ciudad subterránea. La gente trabajaba, estudiaba y se ayudaba. La radio decía que en otros refugios estaban haciendo lo mismo. La humanidad no se había rendido.",
+          "Pasaron semanas y la oscuridad no se levantó. El clima seguía siendo caótico y la comida era cada vez más escasa. Pero la gente no se rendía. Los cultivos bajo luces artificiales empezaron a dar frutos: lechuga, tomate, papas. El agua se reciclaba y se purificaba. La energía se generaba con esfuerzo humano y viento. En la escuela del refugio los niños aprendían sobre la luna, las estrellas y el universo. Mi mamá me contaba que antes, cuando era chica, la luna salía todas las noches y nadie pensaba en eso. Ahora sabíamos lo importante que era. El perro envejecía, pero seguía siendo el mismo: fiel, cariñoso y siempre alerta. A veces, por la noche, salíamos al patio de la escuela y mirábamos el cielo. No se veía la luna. Solo oscuridad. Pero en el fondo de nuestro corazón, sabíamos que la luna estaba ahí, detrás de la nube, esperando para volver.",
+          "Un día, un científico del refugio anunció que la nube de polvo estaba empezando a disiparse. En el patio de la escuela, mirando hacia el este, se veía una línea muy fina de luz, como si la luna estuviera tratando de salir. La gente lloró de alegría. Pasaron varios días y la línea de luz se hizo más gruesa. El cielo empezó a cambiar de negro a gris oscuro, y luego a gris claro. La temperatura se estabilizó. En la radio confirmaron que la nube se estaba disipando en todo el mundo. Los científicos explicaron que el fenómeno había sido causado por una erupción volcánica gigante que lanzó polvo y gas a la atmósfera, bloqueando la luna. Ahora el polvo estaba cayendo y la luna volvía a brillar. El perro ladró cuando vio la primera luz: era como si supiera que todo iba a estar bien.",
+          "El día que la luna volvió a aparecer fue el más feliz de mi vida. Anocheció lentamente, con un cielo rojizo que se fue aclarando hasta que apareció la luna, enorme y brillante. La gente salió del refugio llorando y riendo. El perro corrió por el patio, ladrando y moviendo la cola. Las mareas volvieron a la normalidad y el clima se estabilizó. Los animales regresaron a sus ritmos naturales. Mi mamá y yo volvimos a casa. Nos abrazamos durante mucho tiempo. La radio dijo que en todo el mundo la gente estaba celebrando. Pero también decía que el mundo había cambiado: ahora todos sabíamos lo importante que era la luna para la vida en la Tierra. La luna no era solo un adorno en el cielo: era un regulador del clima, las mareas y los ritmos biológicos. Sin ella, la vida tal como la conocíamos estaba en peligro.",
+          "Hoy, años después, todavía recuerdo aquella noche sin luna. El perro ya no está, pero su recuerdo me acompaña. Cada noche, cuando la luna sale por la ventana, me detengo un momento y la miro. A veces pienso en todo lo que pasó y en todo lo que aprendimos. Aprendimos a valorar lo que tenemos y a no dar por sentado las cosas. La luna sigue ahí, brillando, y cada noche es un regalo. Si alguna vez desaparece otra vez, sabemos que podemos sobrevivir si estamos juntos. Pero también sabemos que no podemos esperar a que pase: tenemos que cuidar la Tierra ahora, para que la luna y la vida sigan brillando por siempre. Y cada noche, cuando veo la luna, le doy las gracias por estar ahí. Porque ahora sé que no es para siempre, y eso la hace aún más valiosa."
+        ],
+        "closing": "Si te gustó esta historia, sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+        "scenes": [
+          {
+            "index": 0,
+            "kind": "hook",
+            "text": "¡Anoche la luna brillaba en el cielo y hoy no está! Miré el cielo y no hay nada, solo estrellas.",
+            "visual": "hook",
+            "label": "",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 1,
+            "kind": "idea",
+            "text": "Anoche, antes de dormir, miré por la ventana y vi la luna llena, brillante y redonda. Esta mañana, cuando salí de casa, miré el cielo y no estaba. No había luna.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La noche sin luna"
+          },
+          {
+            "index": 2,
+            "kind": "idea",
+            "text": "Pensé que era un eclipse, pero en la radio dijeron que la luna había desaparecido por completo. Los astrónomos no tenían explicación. Era como si alguien la hubiera borrado del cielo.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La noche sin luna"
+          },
+          {
+            "index": 3,
+            "kind": "idea",
+            "text": "El primer efecto que notamos fue que las mareas cambiaron: el mar subió y bajó de forma extraña, y en algunas costas hubo inundaciones. Los científicos explicaron que la luna controla las mareas, y sin ella el océano se comportaba de forma impredecible.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La noche sin luna"
+          },
+          {
+            "index": 4,
+            "kind": "idea",
+            "text": "En la ciudad no veíamos el mar, pero sentíamos el cambio en el aire: estaba más húmedo y más frío. Mi mamá estaba preocupada porque el perro no quería salir: se quedaba en la puerta, mirando el cielo, como si extrañara algo.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La noche sin luna"
+          },
+          {
+            "index": 5,
+            "kind": "idea",
+            "text": "Al segundo día, las mareas se volvieron aún más erráticas. En algunas costas el agua subió varios metros y arrasó con casas y pueblos. En otras, el mar se retiró tanto que dejó al descubierto el fondo oceánico.",
+            "visual": "wave",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Las mareas se vuelven locas"
+          },
+          {
+            "index": 6,
+            "kind": "idea",
+            "text": "Los científicos explicaron que sin la luna, las mareas dependían solo del sol, que es mucho más débil. Esto causaba mareas más pequeñas pero también más impredecibles.",
+            "visual": "wave",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Las mareas se vuelven locas"
+          },
+          {
+            "index": 7,
+            "kind": "idea",
+            "text": "En nuestra ciudad, que está lejos del mar, no veíamos el océano, pero sentíamos los efectos: el clima cambió, las lluvias eran más intensas y el viento era más fuerte.",
+            "visual": "wave",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Las mareas se vuelven locas"
+          },
+          {
+            "index": 8,
+            "kind": "idea",
+            "text": "En la radio decían que los ecosistemas marinos estaban colapsando: los peces no sabían cuándo migrar ni dónde desovar. Las tortugas marinas, que usan la luna para orientarse, se perdían.",
+            "visual": "wave",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Las mareas se vuelven locas"
+          },
+          {
+            "index": 9,
+            "kind": "idea",
+            "text": "El perro seguía sin querer salir de noche. Era como si supiera que algo faltaba.",
+            "visual": "wave",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Las mareas se vuelven locas"
+          },
+          {
+            "index": 10,
+            "kind": "idea",
+            "text": "Al tercer día, los científicos anunciaron algo aún más grave: sin la luna, el eje de la Tierra empezaba a tambalearse. La luna actúa como un estabilizador del eje terrestre, y sin ella, el eje empezaba a inclinarse de forma irregular.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El eje de la Tierra se tambalea"
+          },
+          {
+            "index": 11,
+            "kind": "idea",
+            "text": "Esto causaba cambios climáticos extremos: en algunos lugares hacía un calor insoportable y en otros un frío polar. En nuestra ciudad, el clima era cada vez más inestable: un día hacía calor y al siguiente frío.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El eje de la Tierra se tambalea"
+          },
+          {
+            "index": 12,
+            "kind": "idea",
+            "text": "Las plantas no sabían cómo adaptarse. Mi mamá, que tiene un jardín, notó que las flores se abrían y cerraban a horarios extraños.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El eje de la Tierra se tambalea"
+          },
+          {
+            "index": 13,
+            "kind": "idea",
+            "text": "En la radio explicaban que el tambaleo del eje podía durar miles de años y que la Tierra podría inclinarse tanto que los polos se convirtieran en desiertos y los desiertos en polos.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El eje de la Tierra se tambalea"
+          },
+          {
+            "index": 14,
+            "kind": "idea",
+            "text": "Era aterrador. El perro se ponía nervioso cada vez que el viento cambiaba de dirección.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El eje de la Tierra se tambalea"
+          },
+          {
+            "index": 15,
+            "kind": "idea",
+            "text": "Al cuarto día, notamos que los animales se comportaban de forma extraña. Las aves migratorias volaban en círculos, sin saber hacia dónde ir. Las tortugas marinas se perdían en las playas.",
+            "visual": "dna",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Los animales se desorientan"
+          },
+          {
+            "index": 16,
+            "kind": "idea",
+            "text": "Los lobos aullaban más de lo normal, como si extrañaran la luna. En la radio explicaban que muchos animales usan la luna para orientarse, cazar o reproducirse. Sin ella, sus ritmos biológicos se alteraban.",
+            "visual": "dna",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Los animales se desorientan"
+          },
+          {
+            "index": 17,
+            "kind": "idea",
+            "text": "En nuestra ciudad, los perros aullaban de noche y los gatos se escondían. El perro de mi mamá, que siempre dormía tranquilo, ahora se despertaba aullando a las tres de la mañana.",
+            "visual": "dna",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Los animales se desorientan"
+          },
+          {
+            "index": 18,
+            "kind": "idea",
+            "text": "Los científicos decían que la desaparición de la luna estaba afectando a toda la vida en la Tierra, desde los microorganismos hasta los mamíferos. Era como si el planeta hubiera perdido su reloj interno.",
+            "visual": "dna",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Los animales se desorientan"
+          },
+          {
+            "index": 19,
+            "kind": "idea",
+            "text": "Al quinto día, la noche se volvió completamente oscura. Sin la luna, no había luz nocturna, y las estrellas parecían más brillantes pero también más lejanas.",
+            "visual": "satellite",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La noche se vuelve más oscura"
+          },
+          {
+            "index": 20,
+            "kind": "idea",
+            "text": "En la ciudad, la iluminación artificial era la única fuente de luz, y la gente empezó a tener miedo de salir de noche. Los accidentes de tránsito aumentaron porque los conductores no estaban acostumbrados a conducir en total oscuridad.",
+            "visual": "satellite",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La noche se vuelve más oscura"
+          },
+          {
+            "index": 21,
+            "kind": "idea",
+            "text": "En nuestra casa, mi mamá dejaba las luces encendidas toda la noche. El perro dormía con nosotros, vigilando. En la radio decían que en las zonas rurales la situación era peor: sin luz lunar, los depredadores nocturnos atacaban con más frecuencia.",
+            "visual": "satellite",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La noche se vuelve más oscura"
+          },
+          {
+            "index": 22,
+            "kind": "idea",
+            "text": "Los científicos explicaban que la luna no solo ilumina la noche, sino que también regula el comportamiento de muchos animales. Sin ella, el equilibrio de los ecosistemas nocturnos se rompía.",
+            "visual": "satellite",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La noche se vuelve más oscura"
+          },
+          {
+            "index": 23,
+            "kind": "idea",
+            "text": "Al sexto día, el clima enloqueció por completo. En un mismo día podía haber sol, lluvia, granizo y viento huracanado. Los meteorólogos no podían predecir nada porque los patrones atmosféricos se habían vuelto caóticos.",
+            "visual": "wave",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El clima enloquece"
+          },
+          {
+            "index": 24,
+            "kind": "idea",
+            "text": "En nuestra ciudad, una tormenta de granizo destruyó los techos de varias casas. Mi mamá y yo nos quedamos en el baño, que era la habitación más segura. El perro temblaba de miedo.",
+            "visual": "wave",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El clima enloquece"
+          },
+          {
+            "index": 25,
+            "kind": "idea",
+            "text": "En la radio decían que en otras partes del mundo había tornados, inundaciones y sequías extremas. Los científicos explicaban que sin la luna, la atmósfera terrestre se volvía inestable porque el eje del planeta tambaleaba.",
+            "visual": "wave",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El clima enloquece"
+          },
+          {
+            "index": 26,
+            "kind": "idea",
+            "text": "Esto alteraba las corrientes de aire y la distribución del calor. El mundo estaba perdiendo su estabilidad, y nadie sabía cómo detenerlo.",
+            "visual": "wave",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El clima enloquece"
+          },
+          {
+            "index": 27,
+            "kind": "idea",
+            "text": "Al séptimo día, la gente empezó a entrar en pánico. En la ciudad hubo saqueos en los supermercados porque la gente temía que la comida se acabara. Los gobiernos intentaron calmar a la población, pero la desinformación se propagaba rápidamente.",
+            "visual": "screen",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La gente entra en pánico"
+          },
+          {
+            "index": 28,
+            "kind": "idea",
+            "text": "En la radio, los científicos explicaban que la desaparición de la luna era un fenómeno sin precedentes y que no había forma de predecir qué pasaría. Algunos decían que la luna volvería, otros que se había destruido.",
+            "visual": "screen",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La gente entra en pánico"
+          },
+          {
+            "index": 29,
+            "kind": "idea",
+            "text": "En nuestro barrio, los vecinos se reunieron para compartir recursos y protegerse. Mi mamá organizó una despensa comunitaria. El perro se convirtió en el guardián del barrio: ladraba cuando alguien desconocido se acercaba.",
+            "visual": "screen",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La gente entra en pánico"
+          },
+          {
+            "index": 30,
+            "kind": "idea",
+            "text": "Por las noches, la oscuridad total hacía que la gente se sintiera vulnerable. Pero la solidaridad y la unión nos mantenían fuertes.",
+            "visual": "screen",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La gente entra en pánico"
+          },
+          {
+            "index": 31,
+            "kind": "idea",
+            "text": "Al octavo día, el gobierno anunció que estaba evacuando a la gente a refugios seguros, lejos de las costas y de las zonas de tormentas. En nuestra ciudad, el refugio más cercano estaba en una escuela subterránea, a unos diez kilómetros.",
+            "visual": "rocket",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Buscando refugio"
+          },
+          {
+            "index": 32,
+            "kind": "idea",
+            "text": "Decidimos ir. Mi mamá preparó una mochila con comida, agua, ropa de abrigo y la radio. Yo llevé al perro en brazos porque el suelo estaba cubierto de hielo y escombros.",
+            "visual": "rocket",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Buscando refugio"
+          },
+          {
+            "index": 33,
+            "kind": "idea",
+            "text": "Salimos al amanecer, cuando el viento era un poco menos fuerte. El camino estaba lleno de gente que iba hacia el mismo lugar. Caminamos juntos, compartiendo el calor y la comida.",
+            "visual": "rocket",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Buscando refugio"
+          },
+          {
+            "index": 34,
+            "kind": "idea",
+            "text": "El perro caminaba entre nosotros y nos avisaba cuando había peligro. Después de cuatro horas de caminata llegamos a la escuela. Estaba lleno de gente, pero había lugar para todos.",
+            "visual": "rocket",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Buscando refugio"
+          },
+          {
+            "index": 35,
+            "kind": "idea",
+            "text": "Los voluntarios nos recibieron con comida caliente y mantas.",
+            "visual": "rocket",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Buscando refugio"
+          },
+          {
+            "index": 36,
+            "kind": "idea",
+            "text": "La escuela subterránea era un laberinto de aulas y pasillos. El gobierno había instalado generadores, estufas y camas. Había médicos, maestros y voluntarios. Todos trabajaban juntos para que el refugio funcionara.",
+            "visual": "satellite",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El refugio subterráneo"
+          },
+          {
+            "index": 37,
+            "kind": "idea",
+            "text": "Mi mamá se ofreció a cocinar y yo ayudaba a repartir la comida. El perro se hizo amigo de todos los niños y los cuidaba.",
+            "visual": "satellite",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El refugio subterráneo"
+          },
+          {
+            "index": 38,
+            "kind": "idea",
+            "text": "En la radio del refugio se escuchaba que en otros lugares la situación era peor: había ciudades enteras destruidas por tornados e inundaciones. Los científicos decían que si la luna no volvía, la Tierra podría volverse inhabitable en pocos meses.",
+            "visual": "satellite",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El refugio subterráneo"
+          },
+          {
+            "index": 39,
+            "kind": "idea",
+            "text": "Pero también decían que había una posibilidad: la luna podría reaparecer si el fenómeno que la hizo desaparecer se revertía. Nadie sabía cuándo. Solo podíamos esperar y cuidarnos unos a otros.",
+            "visual": "satellite",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El refugio subterráneo"
+          },
+          {
+            "index": 40,
+            "kind": "idea",
+            "text": "Los primeros días en el refugio fueron difíciles. El espacio era reducido y había mucha gente. Pero la gente se organizó: cada familia tenía un espacio para dormir, y había turnos para cocinar, limpiar y cuidar a los enfermos.",
+            "visual": "clock",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Los primeros días en el refugio"
+          },
+          {
+            "index": 41,
+            "kind": "idea",
+            "text": "Los niños iban a una escuela improvisada donde los maestros enseñaban y jugaban con ellos. El perro se convirtió en la mascota oficial del refugio. En la radio del refugio se transmitían noticias de todo el mundo.",
+            "visual": "clock",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Los primeros días en el refugio"
+          },
+          {
+            "index": 42,
+            "kind": "idea",
+            "text": "Los científicos decían que la temperatura del planeta era cada vez más extrema y que los ecosistemas estaban colapsando. Pero también había noticias de esperanza: en algunos lugares, la luna parecía brillar un poco, como si estuviera tratando de volver.",
+            "visual": "clock",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Los primeros días en el refugio"
+          },
+          {
+            "index": 43,
+            "kind": "idea",
+            "text": "Nadie sabía si era verdad o solo un deseo. El perro, sin embargo, parecía más tranquilo, como si supiera algo que nosotros no.",
+            "visual": "clock",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Los primeros días en el refugio"
+          },
+          {
+            "index": 44,
+            "kind": "idea",
+            "text": "En el refugio había una radio potente que podía comunicarse con otros refugios del mundo. Todas las noches se hacía una reunión para escuchar las noticias.",
+            "visual": "screen",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La radio del refugio"
+          },
+          {
+            "index": 45,
+            "kind": "idea",
+            "text": "Los científicos explicaban que la luna no se había destruido, sino que algo la había ocultado, como una nube gigante de polvo y gas. Si esa nube se disipaba, la luna volvería a brillar.",
+            "visual": "screen",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La radio del refugio"
+          },
+          {
+            "index": 46,
+            "kind": "idea",
+            "text": "El problema era que nadie sabía cuánto tiempo tardaría. Mientras tanto, teníamos que cuidar la comida, el agua y la energía. Mi mamá y yo nos turnábamos para ayudar en la cocina.",
+            "visual": "screen",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La radio del refugio"
+          },
+          {
+            "index": 47,
+            "kind": "idea",
+            "text": "El perro siempre estaba cerca, vigilando. A veces, cuando el silencio era total, se oía un llanto de algún niño o el murmullo de la gente rezando. Pero también se oían risas cuando los niños jugaban con el perro.",
+            "visual": "screen",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La radio del refugio"
+          },
+          {
+            "index": 48,
+            "kind": "idea",
+            "text": "Esa era la señal de que todavía había esperanza.",
+            "visual": "screen",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La radio del refugio"
+          },
+          {
+            "index": 49,
+            "kind": "idea",
+            "text": "Los científicos del refugio diseñaron un plan para sobrevivir a largo plazo. Primero, cultivar alimentos con luces artificiales en las aulas más profundas. Segundo, reciclar el agua con filtros hechos de arena y carbón.",
+            "visual": "rocket",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El plan para sobrevivir"
+          },
+          {
+            "index": 50,
+            "kind": "idea",
+            "text": "Tercero, generar energía con bicicletas y turbinas de viento en el patio de la escuela. Cuarto, mantener la comunicación con otros refugios para compartir recursos e información. Yo me uní al equipo de cultivo: aprendí a plantar semillas bajo luces LED y a cuidar las plantas.",
+            "visual": "rocket",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El plan para sobrevivir"
+          },
+          {
+            "index": 51,
+            "kind": "idea",
+            "text": "Mi mamá se unió al equipo de cocina. El perro era el encargado de vigilar las plantas: si algo se movía en la oscuridad, ladraba. Poco a poco, el refugio se convirtió en una pequeña ciudad subterránea.",
+            "visual": "rocket",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El plan para sobrevivir"
+          },
+          {
+            "index": 52,
+            "kind": "idea",
+            "text": "La gente trabajaba, estudiaba y se ayudaba. La radio decía que en otros refugios estaban haciendo lo mismo. La humanidad no se había rendido.",
+            "visual": "rocket",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El plan para sobrevivir"
+          },
+          {
+            "index": 53,
+            "kind": "idea",
+            "text": "Pasaron semanas y la oscuridad no se levantó. El clima seguía siendo caótico y la comida era cada vez más escasa. Pero la gente no se rendía. Los cultivos bajo luces artificiales empezaron a dar frutos: lechuga, tomate, papas.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La oscuridad total"
+          },
+          {
+            "index": 54,
+            "kind": "idea",
+            "text": "El agua se reciclaba y se purificaba. La energía se generaba con esfuerzo humano y viento. En la escuela del refugio los niños aprendían sobre la luna, las estrellas y el universo.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La oscuridad total"
+          },
+          {
+            "index": 55,
+            "kind": "idea",
+            "text": "Mi mamá me contaba que antes, cuando era chica, la luna salía todas las noches y nadie pensaba en eso. Ahora sabíamos lo importante que era. El perro envejecía, pero seguía siendo el mismo: fiel, cariñoso y siempre alerta.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La oscuridad total"
+          },
+          {
+            "index": 56,
+            "kind": "idea",
+            "text": "A veces, por la noche, salíamos al patio de la escuela y mirábamos el cielo. No se veía la luna. Solo oscuridad. Pero en el fondo de nuestro corazón, sabíamos que la luna estaba ahí, detrás de la nube, esperando para volver.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La oscuridad total"
+          },
+          {
+            "index": 57,
+            "kind": "idea",
+            "text": "Un día, un científico del refugio anunció que la nube de polvo estaba empezando a disiparse. En el patio de la escuela, mirando hacia el este, se veía una línea muy fina de luz, como si la luna estuviera tratando de salir.",
+            "visual": "satellite",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Un rayo de esperanza"
+          },
+          {
+            "index": 58,
+            "kind": "idea",
+            "text": "La gente lloró de alegría. Pasaron varios días y la línea de luz se hizo más gruesa. El cielo empezó a cambiar de negro a gris oscuro, y luego a gris claro.",
+            "visual": "satellite",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Un rayo de esperanza"
+          },
+          {
+            "index": 59,
+            "kind": "idea",
+            "text": "La temperatura se estabilizó. En la radio confirmaron que la nube se estaba disipando en todo el mundo. Los científicos explicaron que el fenómeno había sido causado por una erupción volcánica gigante que lanzó polvo y gas a la atmósfera, bloqueando la luna.",
+            "visual": "satellite",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Un rayo de esperanza"
+          },
+          {
+            "index": 60,
+            "kind": "idea",
+            "text": "Ahora el polvo estaba cayendo y la luna volvía a brillar. El perro ladró cuando vio la primera luz: era como si supiera que todo iba a estar bien.",
+            "visual": "satellite",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "Un rayo de esperanza"
+          },
+          {
+            "index": 61,
+            "kind": "idea",
+            "text": "El día que la luna volvió a aparecer fue el más feliz de mi vida. Anocheció lentamente, con un cielo rojizo que se fue aclarando hasta que apareció la luna, enorme y brillante.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La luna vuelve"
+          },
+          {
+            "index": 62,
+            "kind": "idea",
+            "text": "La gente salió del refugio llorando y riendo. El perro corrió por el patio, ladrando y moviendo la cola. Las mareas volvieron a la normalidad y el clima se estabilizó.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La luna vuelve"
+          },
+          {
+            "index": 63,
+            "kind": "idea",
+            "text": "Los animales regresaron a sus ritmos naturales. Mi mamá y yo volvimos a casa. Nos abrazamos durante mucho tiempo. La radio dijo que en todo el mundo la gente estaba celebrando.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La luna vuelve"
+          },
+          {
+            "index": 64,
+            "kind": "idea",
+            "text": "Pero también decía que el mundo había cambiado: ahora todos sabíamos lo importante que era la luna para la vida en la Tierra. La luna no era solo un adorno en el cielo: era un regulador del clima, las mareas y los ritmos biológicos.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La luna vuelve"
+          },
+          {
+            "index": 65,
+            "kind": "idea",
+            "text": "Sin ella, la vida tal como la conocíamos estaba en peligro.",
+            "visual": "orbit",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "La luna vuelve"
+          },
+          {
+            "index": 66,
+            "kind": "idea",
+            "text": "Hoy, años después, todavía recuerdo aquella noche sin luna. El perro ya no está, pero su recuerdo me acompaña. Cada noche, cuando la luna sale por la ventana, me detengo un momento y la miro.",
+            "visual": "heart",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El final"
+          },
+          {
+            "index": 67,
+            "kind": "idea",
+            "text": "A veces pienso en todo lo que pasó y en todo lo que aprendimos. Aprendimos a valorar lo que tenemos y a no dar por sentado las cosas. La luna sigue ahí, brillando, y cada noche es un regalo.",
+            "visual": "heart",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El final"
+          },
+          {
+            "index": 68,
+            "kind": "idea",
+            "text": "Si alguna vez desaparece otra vez, sabemos que podemos sobrevivir si estamos juntos. Pero también sabemos que no podemos esperar a que pase: tenemos que cuidar la Tierra ahora, para que la luna y la vida sigan brillando por siempre.",
+            "visual": "heart",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El final"
+          },
+          {
+            "index": 69,
+            "kind": "idea",
+            "text": "Y cada noche, cuando veo la luna, le doy las gracias por estar ahí. Porque ahora sé que no es para siempre, y eso la hace aún más valiosa.",
+            "visual": "heart",
+            "label": "La luna desaparece",
+            "key": "",
+            "title": "El final"
+          },
+          {
+            "index": 70,
+            "kind": "outro",
+            "text": "Si te gustó esta historia, sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+            "visual": "outro",
+            "label": "",
+            "key": "",
+            "title": ""
+          }
+        ],
+        "full_text": "¡Anoche la luna brillaba en el cielo y hoy no está! Miré el cielo y no hay nada, solo estrellas. Anoche, antes de dormir, miré por la ventana y vi la luna llena, brillante y redonda. Esta mañana, cuando salí de casa, miré el cielo y no estaba. No había luna. Pensé que era un eclipse, pero en la radio dijeron que la luna había desaparecido por completo. Los astrónomos no tenían explicación. Era como si alguien la hubiera borrado del cielo. El primer efecto que notamos fue que las mareas cambiaron: el mar subió y bajó de forma extraña, y en algunas costas hubo inundaciones. Los científicos explicaron que la luna controla las mareas, y sin ella el océano se comportaba de forma impredecible. En la ciudad no veíamos el mar, pero sentíamos el cambio en el aire: estaba más húmedo y más frío. Mi mamá estaba preocupada porque el perro no quería salir: se quedaba en la puerta, mirando el cielo, como si extrañara algo. Al segundo día, las mareas se volvieron aún más erráticas. En algunas costas el agua subió varios metros y arrasó con casas y pueblos. En otras, el mar se retiró tanto que dejó al descubierto el fondo oceánico. Los científicos explicaron que sin la luna, las mareas dependían solo del sol, que es mucho más débil. Esto causaba mareas más pequeñas pero también más impredecibles. En nuestra ciudad, que está lejos del mar, no veíamos el océano, pero sentíamos los efectos: el clima cambió, las lluvias eran más intensas y el viento era más fuerte. En la radio decían que los ecosistemas marinos estaban colapsando: los peces no sabían cuándo migrar ni dónde desovar. Las tortugas marinas, que usan la luna para orientarse, se perdían. El perro seguía sin querer salir de noche. Era como si supiera que algo faltaba. Al tercer día, los científicos anunciaron algo aún más grave: sin la luna, el eje de la Tierra empezaba a tambalearse. La luna actúa como un estabilizador del eje terrestre, y sin ella, el eje empezaba a inclinarse de forma irregular. Esto causaba cambios climáticos extremos: en algunos lugares hacía un calor insoportable y en otros un frío polar. En nuestra ciudad, el clima era cada vez más inestable: un día hacía calor y al siguiente frío. Las plantas no sabían cómo adaptarse. Mi mamá, que tiene un jardín, notó que las flores se abrían y cerraban a horarios extraños. En la radio explicaban que el tambaleo del eje podía durar miles de años y que la Tierra podría inclinarse tanto que los polos se convirtieran en desiertos y los desiertos en polos. Era aterrador. El perro se ponía nervioso cada vez que el viento cambiaba de dirección. Al cuarto día, notamos que los animales se comportaban de forma extraña. Las aves migratorias volaban en círculos, sin saber hacia dónde ir. Las tortugas marinas se perdían en las playas. Los lobos aullaban más de lo normal, como si extrañaran la luna. En la radio explicaban que muchos animales usan la luna para orientarse, cazar o reproducirse. Sin ella, sus ritmos biológicos se alteraban. En nuestra ciudad, los perros aullaban de noche y los gatos se escondían. El perro de mi mamá, que siempre dormía tranquilo, ahora se despertaba aullando a las tres de la mañana. Los científicos decían que la desaparición de la luna estaba afectando a toda la vida en la Tierra, desde los microorganismos hasta los mamíferos. Era como si el planeta hubiera perdido su reloj interno. Al quinto día, la noche se volvió completamente oscura. Sin la luna, no había luz nocturna, y las estrellas parecían más brillantes pero también más lejanas. En la ciudad, la iluminación artificial era la única fuente de luz, y la gente empezó a tener miedo de salir de noche. Los accidentes de tránsito aumentaron porque los conductores no estaban acostumbrados a conducir en total oscuridad. En nuestra casa, mi mamá dejaba las luces encendidas toda la noche. El perro dormía con nosotros, vigilando. En la radio decían que en las zonas rurales la situación era peor: sin luz lunar, los depredadores nocturnos atacaban con más frecuencia. Los científicos explicaban que la luna no solo ilumina la noche, sino que también regula el comportamiento de muchos animales. Sin ella, el equilibrio de los ecosistemas nocturnos se rompía. Al sexto día, el clima enloqueció por completo. En un mismo día podía haber sol, lluvia, granizo y viento huracanado. Los meteorólogos no podían predecir nada porque los patrones atmosféricos se habían vuelto caóticos. En nuestra ciudad, una tormenta de granizo destruyó los techos de varias casas. Mi mamá y yo nos quedamos en el baño, que era la habitación más segura. El perro temblaba de miedo. En la radio decían que en otras partes del mundo había tornados, inundaciones y sequías extremas. Los científicos explicaban que sin la luna, la atmósfera terrestre se volvía inestable porque el eje del planeta tambaleaba. Esto alteraba las corrientes de aire y la distribución del calor. El mundo estaba perdiendo su estabilidad, y nadie sabía cómo detenerlo. Al séptimo día, la gente empezó a entrar en pánico. En la ciudad hubo saqueos en los supermercados porque la gente temía que la comida se acabara. Los gobiernos intentaron calmar a la población, pero la desinformación se propagaba rápidamente. En la radio, los científicos explicaban que la desaparición de la luna era un fenómeno sin precedentes y que no había forma de predecir qué pasaría. Algunos decían que la luna volvería, otros que se había destruido. En nuestro barrio, los vecinos se reunieron para compartir recursos y protegerse. Mi mamá organizó una despensa comunitaria. El perro se convirtió en el guardián del barrio: ladraba cuando alguien desconocido se acercaba. Por las noches, la oscuridad total hacía que la gente se sintiera vulnerable. Pero la solidaridad y la unión nos mantenían fuertes. Al octavo día, el gobierno anunció que estaba evacuando a la gente a refugios seguros, lejos de las costas y de las zonas de tormentas. En nuestra ciudad, el refugio más cercano estaba en una escuela subterránea, a unos diez kilómetros. Decidimos ir. Mi mamá preparó una mochila con comida, agua, ropa de abrigo y la radio. Yo llevé al perro en brazos porque el suelo estaba cubierto de hielo y escombros. Salimos al amanecer, cuando el viento era un poco menos fuerte. El camino estaba lleno de gente que iba hacia el mismo lugar. Caminamos juntos, compartiendo el calor y la comida. El perro caminaba entre nosotros y nos avisaba cuando había peligro. Después de cuatro horas de caminata llegamos a la escuela. Estaba lleno de gente, pero había lugar para todos. Los voluntarios nos recibieron con comida caliente y mantas. La escuela subterránea era un laberinto de aulas y pasillos. El gobierno había instalado generadores, estufas y camas. Había médicos, maestros y voluntarios. Todos trabajaban juntos para que el refugio funcionara. Mi mamá se ofreció a cocinar y yo ayudaba a repartir la comida. El perro se hizo amigo de todos los niños y los cuidaba. En la radio del refugio se escuchaba que en otros lugares la situación era peor: había ciudades enteras destruidas por tornados e inundaciones. Los científicos decían que si la luna no volvía, la Tierra podría volverse inhabitable en pocos meses. Pero también decían que había una posibilidad: la luna podría reaparecer si el fenómeno que la hizo desaparecer se revertía. Nadie sabía cuándo. Solo podíamos esperar y cuidarnos unos a otros. Los primeros días en el refugio fueron difíciles. El espacio era reducido y había mucha gente. Pero la gente se organizó: cada familia tenía un espacio para dormir, y había turnos para cocinar, limpiar y cuidar a los enfermos. Los niños iban a una escuela improvisada donde los maestros enseñaban y jugaban con ellos. El perro se convirtió en la mascota oficial del refugio. En la radio del refugio se transmitían noticias de todo el mundo. Los científicos decían que la temperatura del planeta era cada vez más extrema y que los ecosistemas estaban colapsando. Pero también había noticias de esperanza: en algunos lugares, la luna parecía brillar un poco, como si estuviera tratando de volver. Nadie sabía si era verdad o solo un deseo. El perro, sin embargo, parecía más tranquilo, como si supiera algo que nosotros no. En el refugio había una radio potente que podía comunicarse con otros refugios del mundo. Todas las noches se hacía una reunión para escuchar las noticias. Los científicos explicaban que la luna no se había destruido, sino que algo la había ocultado, como una nube gigante de polvo y gas. Si esa nube se disipaba, la luna volvería a brillar. El problema era que nadie sabía cuánto tiempo tardaría. Mientras tanto, teníamos que cuidar la comida, el agua y la energía. Mi mamá y yo nos turnábamos para ayudar en la cocina. El perro siempre estaba cerca, vigilando. A veces, cuando el silencio era total, se oía un llanto de algún niño o el murmullo de la gente rezando. Pero también se oían risas cuando los niños jugaban con el perro. Esa era la señal de que todavía había esperanza. Los científicos del refugio diseñaron un plan para sobrevivir a largo plazo. Primero, cultivar alimentos con luces artificiales en las aulas más profundas. Segundo, reciclar el agua con filtros hechos de arena y carbón. Tercero, generar energía con bicicletas y turbinas de viento en el patio de la escuela. Cuarto, mantener la comunicación con otros refugios para compartir recursos e información. Yo me uní al equipo de cultivo: aprendí a plantar semillas bajo luces LED y a cuidar las plantas. Mi mamá se unió al equipo de cocina. El perro era el encargado de vigilar las plantas: si algo se movía en la oscuridad, ladraba. Poco a poco, el refugio se convirtió en una pequeña ciudad subterránea. La gente trabajaba, estudiaba y se ayudaba. La radio decía que en otros refugios estaban haciendo lo mismo. La humanidad no se había rendido. Pasaron semanas y la oscuridad no se levantó. El clima seguía siendo caótico y la comida era cada vez más escasa. Pero la gente no se rendía. Los cultivos bajo luces artificiales empezaron a dar frutos: lechuga, tomate, papas. El agua se reciclaba y se purificaba. La energía se generaba con esfuerzo humano y viento. En la escuela del refugio los niños aprendían sobre la luna, las estrellas y el universo. Mi mamá me contaba que antes, cuando era chica, la luna salía todas las noches y nadie pensaba en eso. Ahora sabíamos lo importante que era. El perro envejecía, pero seguía siendo el mismo: fiel, cariñoso y siempre alerta. A veces, por la noche, salíamos al patio de la escuela y mirábamos el cielo. No se veía la luna. Solo oscuridad. Pero en el fondo de nuestro corazón, sabíamos que la luna estaba ahí, detrás de la nube, esperando para volver. Un día, un científico del refugio anunció que la nube de polvo estaba empezando a disiparse. En el patio de la escuela, mirando hacia el este, se veía una línea muy fina de luz, como si la luna estuviera tratando de salir. La gente lloró de alegría. Pasaron varios días y la línea de luz se hizo más gruesa. El cielo empezó a cambiar de negro a gris oscuro, y luego a gris claro. La temperatura se estabilizó. En la radio confirmaron que la nube se estaba disipando en todo el mundo. Los científicos explicaron que el fenómeno había sido causado por una erupción volcánica gigante que lanzó polvo y gas a la atmósfera, bloqueando la luna. Ahora el polvo estaba cayendo y la luna volvía a brillar. El perro ladró cuando vio la primera luz: era como si supiera que todo iba a estar bien. El día que la luna volvió a aparecer fue el más feliz de mi vida. Anocheció lentamente, con un cielo rojizo que se fue aclarando hasta que apareció la luna, enorme y brillante. La gente salió del refugio llorando y riendo. El perro corrió por el patio, ladrando y moviendo la cola. Las mareas volvieron a la normalidad y el clima se estabilizó. Los animales regresaron a sus ritmos naturales. Mi mamá y yo volvimos a casa. Nos abrazamos durante mucho tiempo. La radio dijo que en todo el mundo la gente estaba celebrando. Pero también decía que el mundo había cambiado: ahora todos sabíamos lo importante que era la luna para la vida en la Tierra. La luna no era solo un adorno en el cielo: era un regulador del clima, las mareas y los ritmos biológicos. Sin ella, la vida tal como la conocíamos estaba en peligro. Hoy, años después, todavía recuerdo aquella noche sin luna. El perro ya no está, pero su recuerdo me acompaña. Cada noche, cuando la luna sale por la ventana, me detengo un momento y la miro. A veces pienso en todo lo que pasó y en todo lo que aprendimos. Aprendimos a valorar lo que tenemos y a no dar por sentado las cosas. La luna sigue ahí, brillando, y cada noche es un regalo. Si alguna vez desaparece otra vez, sabemos que podemos sobrevivir si estamos juntos. Pero también sabemos que no podemos esperar a que pase: tenemos que cuidar la Tierra ahora, para que la luna y la vida sigan brillando por siempre. Y cada noche, cuando veo la luna, le doy las gracias por estar ahí. Porque ahora sé que no es para siempre, y eso la hace aún más valiosa. Si te gustó esta historia, sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+        "word_count": 2273,
+        "created_at": "2026-12-24T06:43:51+00:00",
+        "generator": "historia-larga-banco-local",
+        "topic_source": "banco-historias-largas",
+        "notes": "Historia larga de un solo tema: La luna desaparece (16 capítulos)."
+      },
+      "generator": "historia-larga-banco-local",
+      "tts": {
+        "engine": "edge-tts",
+        "model": "edge-tts",
+        "voice": "es-AR-TomasNeural",
+        "language": "es-419 (es-MX)",
+        "license": "Voz neuronal de Microsoft Edge via edge-tts (gratuita, en línea)",
+        "fallback": "es_MX-ald-medium"
+      },
+      "music_license": {
+        "license": "CC0-1.0",
+        "title": "Fondo cósmico sintetizado",
+        "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros."
+      },
+      "subtitles_path": "output/2026-12-24_que-pasaria-si-la-luna-desapareciera/subtitles.srt",
+      "verification": {
+        "duration_seconds": 912.467,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "video_codec": "h264",
+        "pix_fmt": "yuv420p",
+        "video_profile": "High",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_duration_seconds": 912.466,
+        "has_audio": true,
+        "size_bytes": 127483689,
+        "bit_rate": 1117706,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "audio_mean_volume_db": -20.5
+      },
+      "errors": [],
+      "app_version": "1.0.0",
+      "story": {
+        "id": "que-pasaria-si-la-luna-desapareciera",
+        "chapters": 16
+      }
+    },
+    {
       "run_id": "2026-12-24_agujero-negro-cerca-de-la-tierra",
       "created_at": "2026-12-24T00:08:08+00:00",
       "updated_at": "2026-12-24T00:08:38+00:00",
