@@ -613,12 +613,35 @@ def test_dedupe_by_hash_and_topic_never_uploads_twice(settings):
     from_history_topic = publish_video(settings, fresh_hipo, transport=fake2, sleep=lambda s: None)
     assert from_history_topic["status"] == "duplicate" and from_history_topic["matched_by"] == "history_topic_id"
     assert from_history_topic["video_id"] == "VID123"
-    assert fake2.calls == []
+    # Para un duplicado por tema se consulta una vez si el video anterior sigue en YouTube.
+    assert [c["stage"] for c in fake2.calls] == ["token", "status"]
+    status_call = fake2.stage_calls("status")[0]
+    assert parse_qs(urlparse(status_call["url"]).query)["id"] == ["VID123"]
     # El historial tiene una entrada por video (la del primer video se actualizó, no se duplicó).
     entries = HistoryStore(settings.history_path).entries()
     assert len(entries) == 5
     assert all(e["youtube"]["status"] in ("uploaded", "duplicate") for e in entries)
     assert len([e for e in entries if e["topic_id"] == "hipo" and e["youtube"]["status"] == "uploaded"]) == 1
+
+
+def test_deleted_previous_video_by_topic_allows_publishing_the_new_one(settings):
+    """Si el video anterior de un tema fue borrado de YouTube, un video nuevo del mismo tema se publica."""
+    configure(settings)
+    video, _ = make_run(settings, "luna-teaser")
+    first = publish_video(settings, video, transport=FakeTransport(), sleep=lambda s: None)
+    assert first["status"] == "uploaded"
+
+    fresh, _ = make_run(
+        settings, "luna-teaser", data=b"video-nuevo-del-mismo-tema" * 60, run_name="2026-12-24_luna-teaser",
+    )
+    fake = FakeTransport(video_id="VID999")
+    # videos.list no devuelve el video viejo (VID123): fue borrado del canal.
+    fake.queue("status", jresp(200, {"items": []}))
+    second = publish_video(settings, fresh, transport=fake, sleep=lambda s: None)
+    assert second["status"] == "uploaded" and second["duplicate"] is False
+    assert second["video_id"] == "VID999"
+    assert len(fake.stage_calls("init")) == 1
+    assert PublishedRegistry(settings.state_dir).find(topic_id="luna-teaser")["video_id"] == "VID999"
 
 
 def test_retry_after_verification_failure_does_not_resubmit_inflight(settings):

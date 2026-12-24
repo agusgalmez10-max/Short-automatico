@@ -523,6 +523,20 @@ class YouTubeApi:
             )
         return summarize_video_resource(items[0])
 
+    def video_exists(self, video_id: str) -> bool:
+        """True si el video sigue en YouTube; False si videos.list no lo devuelve (fue borrado)."""
+        context = "videos.list (verificar video ya publicado)"
+        params = urlencode({"part": "status", "id": video_id})
+        resp = self._authed_request("GET", f"{YOUTUBE_API_URL}?{params}", context=context)
+        if resp.status != 200:
+            raise _api_error_from_response(resp, context)
+        try:
+            data = resp.json()
+        except Exception as exc:
+            raise YouTubeApiError(f"{context}: respuesta JSON inválida.") from exc
+        items = data.get("items") if isinstance(data, dict) else None
+        return bool(items)
+
     def set_thumbnail(self, video_id: str, image_path: Path | str) -> None:
         """Sube la miniatura personalizada de un video (thumbnails.set, JPEG o PNG de hasta 2 MB)."""
         path = Path(image_path)
@@ -667,6 +681,34 @@ class YouTubePublisher(Publisher):
                 }
         return None
 
+    def _topic_duplicate_was_deleted(self, existing: Mapping[str, Any]) -> bool:
+        """True si el duplicado es por tema y el video anterior ya no existe en YouTube (fue borrado).
+
+        Un video borrado no debe bloquear la publicación de un video nuevo del mismo tema.
+        El duplicado por hash del MP4 nunca pasa por acá: el mismo archivo no se sube dos veces.
+        Si la consulta a la API falla, se mantiene la deduplicación por seguridad.
+        """
+        if "topic" not in str(existing.get("matched_by") or ""):
+            return False
+        video_id = str(existing.get("video_id") or "")
+        if not video_id:
+            return False
+        try:
+            still_exists = self.api.video_exists(video_id)
+        except Exception as exc:
+            self.log.warning(
+                "No se pudo verificar si el video %s del registro sigue en YouTube (%s). Se mantiene la deduplicación.",
+                video_id, exc,
+            )
+            return False
+        if still_exists:
+            return False
+        self.log.info(
+            "El video %s del tema '%s' ya no existe en YouTube (borrado). Se publica de nuevo.",
+            video_id, existing.get("topic_id"),
+        )
+        return True
+
     def _duplicate_result(self, existing: Mapping[str, Any], sha256: str, metadata: PublishMetadata) -> PublishResult:
         video_id = str(existing.get("video_id") or "")
         result = PublishResult(
@@ -711,6 +753,8 @@ class YouTubePublisher(Publisher):
         existing = self.registry.find(sha256=sha256, topic_id=topic_id or None)
         if existing is None:
             existing = self._existing_from_history(sha256, topic_id or None)
+        if existing is not None and self._topic_duplicate_was_deleted(existing):
+            existing = None
         if existing is not None:
             self.log.info(
                 "Video ya publicado: no se sube de nuevo (coincide por %s; video_id=%s).",
