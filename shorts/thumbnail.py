@@ -1,9 +1,12 @@
 """Miniatura 1280x720 con stickman 2D dibujado por código.
 
-Cada miniatura es una escena completa distinta: el fondo, los colores, el tipo de
-escena (luna, agujero negro, cohete, galaxia, sol, cometa, Saturno, satélite,
-Tierra o planetas), la posición del título y la pose del stickman se eligen de
-forma determinista según el tema. No usa fotos, imágenes 3D ni personas.
+Cada miniatura se arma con una combinación propia por video: una de 16 escenas
+(luna, agujero negro, cohete, galaxia, sol, cometa, Saturno, satélite, Tierra,
+planetas, eclipse, aurora, lluvia de meteoros, constelación, despegue o túnel),
+uno de 9 fondos (nebulosa, aurora, líneas de velocidad, rejilla, bandas, bokeh,
+estelas, halo o liso), un tipo de suelo (arco, plano, colinas o rocas), un
+encuadre, una pose del stickman y un lado del título. No usa fotos, imágenes 3D
+ni personas.
 """
 from __future__ import annotations
 
@@ -19,7 +22,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 from .art import (
-    INK, THEMES, WHITE, draw_ground_arc, draw_pill, draw_planet, draw_stickman,
+    INK, WHITE, draw_ground_arc, draw_pill, draw_planet, draw_stickman,
     draw_text_lines, draw_twinkle_stars, fit_lines, load_font, make_background,
     make_twinkle_stars, mix,
 )
@@ -31,7 +34,7 @@ TITLE_MAX_BYTES = 2_000_000
 
 LEFT_X = 54
 STICKMAN_ACCENT = "#FF8A1E"
-POSES = ("wave", "point", "cheer", "jump")
+POSES = ("wave", "point", "cheer", "jump", "walk", "idle")
 THEME_KEYS = ("cosmos", "ocean", "violet", "ember")
 # (base, luz, sombra) de cada planeta posible.
 PLANET_SETS = (
@@ -49,15 +52,43 @@ PLANET_KINDS = ("ringed", "earth", "bands", "plain", "moon", "sun", "comet", "bl
 SCENES = (
     "moon", "blackhole", "rocket", "galaxy", "sun",
     "comet", "saturn", "orbit", "earth", "planets",
+    "eclipse", "aurora", "meteor", "constellation", "launch", "wormhole",
 )
-GROUND_SCENES = {"moon", "galaxy", "sun", "saturn", "earth", "planets"}
+GROUND_SCENES = {
+    "moon", "galaxy", "sun", "saturn", "earth", "planets",
+    "aurora", "meteor", "constellation", "launch",
+}
+BG_STYLES = ("plain", "nebula", "aurora", "warp", "grid", "bands", "bokeh", "streaks", "halo")
+GROUND_STYLES = ("arc", "flat", "hills", "rocks")
+# Encuadres distintos por formato (x0, y0, x1, y1). El dibujo se espeja al lado
+# libre cuando el título va a la derecha.
+STAGE_STYLES = {
+    "wide": (
+        (660.0, 30.0, 1250.0, 720.0),
+        (540.0, 10.0, 1272.0, 720.0),
+        (730.0, 130.0, 1240.0, 715.0),
+        (620.0, 70.0, 1260.0, 650.0),
+    ),
+    "short": (
+        (430.0, 405.0, 850.0, 695.0),
+        (60.0, 385.0, 1220.0, 695.0),
+        (280.0, 395.0, 1000.0, 695.0),
+        (380.0, 360.0, 900.0, 700.0),
+    ),
+}
 
 # Palabras del tema que deciden la escena de la miniatura.
 SCENE_KEYWORDS: tuple[tuple[str, set[str]], ...] = (
+    ("wormhole", {"gusano", "gusanos", "wormhole", "portal", "portales", "dimension", "dimensiones", "teletransporte"}),
+    ("eclipse", {"eclipse", "eclipses", "corona"}),
+    ("aurora", {"aurora", "auroras", "polares", "polar", "luces"}),
+    ("meteor", {"meteoro", "meteoros", "meteorito", "meteoritos", "lluvia", "lluvias", "fugaces", "fugaz"}),
+    ("constellation", {"constelacion", "constelaciones", "signo", "signos", "zodiaco", "zodiacal"}),
+    ("launch", {"despega", "despegue", "lanzamiento", "lanzar", "despegan"}),
     ("blackhole", {"agujero", "agujeros", "negro", "negros", "materia", "oscura", "nebulosa", "nebulosas"}),
     ("moon", {"luna", "eclipse", "eclipses", "moon"}),
     ("sun", {"sol", "solar", "amarillo", "apagara", "apagar"}),
-    ("comet", {"cometa", "cometas", "meteoro", "meteoros", "meteorito", "meteoritos", "lluvia", "lluvias", "cola"}),
+    ("comet", {"cometa", "cometas", "cola"}),
     ("galaxy", {"galaxia", "galaxias", "lactea", "espiral", "universo", "estrella", "estrellas", "neutrones", "parpadean", "nacen"}),
     ("saturn", {"saturno", "anillos", "anillo", "pluton"}),
     ("orbit", {"astronauta", "astronautas", "flotan", "satelite", "satelites", "estacion", "cohete", "cohetes"}),
@@ -145,15 +176,16 @@ def _scene_plan(key: str, layout: str = "wide") -> dict[str, Any]:
     text_side = "left" if rng.random() < 0.5 else "right"
     flip = (not short) and text_side == "right"
     scene = _scene_name(key, rng)
-    # Zona del dibujo: centro para Shorts (debajo del título) y lado libre para largos.
-    stage = (430.0, 400.0, 850.0, 690.0) if short else (660.0, 30.0, 1250.0, 720.0)
+    stages = STAGE_STYLES["short" if short else "wide"]
+    stage = stages[rng.randrange(len(stages))]
     sx0, sy0, sx1, sy1 = stage
+    sw = sx1 - sx0
     if short:
         stick_cx = 640.0 + rng.uniform(-75.0, 75.0)
     elif rng.random() < 0.5:
-        stick_cx = rng.uniform(sx0 + 60.0, sx0 + (sx1 - sx0) * 0.42)
+        stick_cx = rng.uniform(sx0 + 60.0, sx0 + sw * 0.42)
     else:
-        stick_cx = rng.uniform(sx0 + (sx1 - sx0) * 0.62, sx1 - 96.0)
+        stick_cx = rng.uniform(sx0 + sw * 0.62, sx1 - 96.0)
     radius = rng.uniform(100.0, 132.0) if short else rng.uniform(110.0, 175.0)
     # El objeto principal va del lado opuesto al stickman para que no se tapen.
     cx = (
@@ -167,12 +199,16 @@ def _scene_plan(key: str, layout: str = "wide") -> dict[str, Any]:
             rng.uniform(sx0 + 20.0, sx1 - 20.0), rng.uniform(sy0 + 20.0, sy1 - 200.0),
             rng.uniform(14.0, 30.0), PLANET_SETS[rng.randrange(len(PLANET_SETS))],
         ))
+    ground = scene in GROUND_SCENES
     return {
         "scene": scene,
         "layout": "short" if short else "wide",
         "text_side": text_side,
         "flip": flip,
         "stage": stage,
+        "bg_style": BG_STYLES[rng.randrange(len(BG_STYLES))],
+        "ground_style": GROUND_STYLES[rng.randrange(len(GROUND_STYLES))] if ground else "none",
+        "title_dy": rng.uniform(0.0, 150.0),
         "theme_key": THEME_KEYS[rng.randrange(len(THEME_KEYS))],
         "kind": PLANET_KINDS[rng.randrange(len(PLANET_KINDS))],
         "planet": PLANET_SETS[rng.randrange(len(PLANET_SETS))],
@@ -188,7 +224,7 @@ def _scene_plan(key: str, layout: str = "wide") -> dict[str, Any]:
         "stickman_feet_y": 702.0,
         "stickman_pose": "idle",
         "moons": moons,
-        "ground": scene in GROUND_SCENES,
+        "ground": ground,
         "ground_cx": rng.uniform(500.0, 780.0),
         "ground_radius": rng.uniform(600.0, 860.0),
     }
@@ -273,8 +309,150 @@ def _add_sparkles(
 def _draw_stickman(canvas: Image.Image, plan: dict[str, Any], *, feet_y: float, pose: str | None = None) -> None:
     """Anota dónde va el stickman; se dibuja al final para que el sombreado no lo tape."""
     plan["stickman_feet_y"] = feet_y
-    if pose:
-        plan["stickman_pose"] = pose
+    plan["stickman_pose"] = pose or plan.get("pose", "idle")
+
+
+# --------------------------------------------------------------------------- #
+# Fondos: un estilo distinto por video, detrás de la escena.
+# --------------------------------------------------------------------------- #
+def _paint_bg(canvas: Image.Image, plan: dict[str, Any], theme: dict[str, str], rng: random.Random) -> None:
+    style = plan.get("bg_style", "plain")
+    if style == "plain":
+        return
+    layer = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    if style == "nebula":
+        for _ in range(4):
+            cx, cy, r = rng.uniform(0, THUMB_W), rng.uniform(0, THUMB_H), rng.uniform(150, 330)
+            color = rng.choice((theme["glow1"], theme["glow2"], theme["accent"], theme["accent2"]))
+            d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=_rgba(color, rng.randint(50, 90)))
+        layer = layer.filter(ImageFilter.GaussianBlur(70))
+    elif style == "aurora":
+        for _ in range(3):
+            color = rng.choice((theme["accent"], theme["accent2"], "#7CFC9A", "#B388FF"))
+            base_x = rng.uniform(120.0, THUMB_W - 120.0)
+            top_y, bottom_y = rng.uniform(-40.0, 120.0), rng.uniform(380.0, 660.0)
+            phase, amp, freq = rng.uniform(0.0, math.tau), rng.uniform(50.0, 130.0), rng.uniform(0.006, 0.012)
+            bw = rng.uniform(46.0, 110.0)
+            left_pts, right_pts = [], []
+            for i in range(25):
+                t = i / 24.0
+                y = top_y + (bottom_y - top_y) * t
+                x = base_x + math.sin(phase + y * freq) * amp
+                w = bw * (1.0 - 0.55 * t)
+                left_pts.append((x - w, y))
+                right_pts.append((x + w, y))
+            d.polygon(left_pts + right_pts[::-1], fill=_rgba(color, 74))
+        layer = layer.filter(ImageFilter.GaussianBlur(26))
+    elif style == "warp":
+        vx, vy = rng.uniform(THUMB_W * 0.25, THUMB_W * 0.75), rng.uniform(THUMB_H * 0.15, THUMB_H * 0.45)
+        for _ in range(95):
+            ang, d0, ln = rng.uniform(0.0, math.tau), rng.uniform(120.0, 520.0), rng.uniform(50.0, 230.0)
+            color = rng.choice(("#FFFFFF", theme["star_dim"], theme["accent"], theme["accent2"]))
+            d.line(
+                (vx + math.cos(ang) * d0, vy + math.sin(ang) * d0, vx + math.cos(ang) * (d0 + ln), vy + math.sin(ang) * (d0 + ln)),
+                fill=_rgba(color, rng.randint(50, 150)), width=rng.choice((2, 3, 4)),
+            )
+        layer = layer.filter(ImageFilter.GaussianBlur(1.2))
+    elif style == "grid":
+        horizon, vx = rng.uniform(THUMB_H * 0.5, THUMB_H * 0.68), rng.uniform(THUMB_W * 0.3, THUMB_W * 0.7)
+        color = theme["accent2"]
+        d.line((0, horizon, THUMB_W, horizon), fill=_rgba(color, 200), width=5)
+        for i in range(-12, 13):
+            d.line((vx + i * 26, horizon, vx + i * 260, THUMB_H), fill=_rgba(color, 120), width=3)
+        y, step = horizon + 8.0, 14.0
+        while y < THUMB_H:
+            d.line((0, y, THUMB_W, y), fill=_rgba(color, 110), width=3)
+            step *= 1.34
+            y += step
+        layer = layer.filter(ImageFilter.GaussianBlur(1.0))
+    elif style == "bands":
+        step, tilt = rng.uniform(90.0, 160.0), rng.uniform(-0.55, 0.55)
+        color = rng.choice((theme["accent"], theme["accent2"], theme["glow1"]))
+        y, k = -THUMB_H * 1.0, 0
+        while y < THUMB_H + THUMB_W * abs(tilt) + 200:
+            if k % 2 == 0:
+                d.polygon(
+                    ((0, y), (THUMB_W, y + THUMB_W * tilt), (THUMB_W, y + THUMB_W * tilt + step), (0, y + step)),
+                    fill=_rgba(color, 34),
+                )
+            y += step
+            k += 1
+        layer = layer.filter(ImageFilter.GaussianBlur(8))
+    elif style == "bokeh":
+        for _ in range(22):
+            cx, cy, r = rng.uniform(0, THUMB_W), rng.uniform(0, THUMB_H), rng.uniform(30, 110)
+            color = rng.choice((theme["accent"], theme["accent2"], "#FFFFFF", theme["star_dim"]))
+            d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=_rgba(color, rng.randint(26, 66)))
+        layer = layer.filter(ImageFilter.GaussianBlur(10))
+    elif style == "streaks":
+        ang = math.radians(rng.uniform(25.0, 65.0)) * rng.choice((1, -1))
+        for _ in range(rng.randint(10, 16)):
+            sx, sy, ln = rng.uniform(-100, THUMB_W), rng.uniform(-40, THUMB_H * 0.55), rng.uniform(120, 420)
+            ex, ey = sx + math.cos(ang) * ln, sy + math.sin(ang) * ln
+            color = rng.choice(("#FFFFFF", theme["accent2"], theme["star_dim"]))
+            for w, a in ((7, 30), (3, 90), (1, 200)):
+                d.line((sx, sy, ex, ey), fill=_rgba(color, a), width=w)
+        layer = layer.filter(ImageFilter.GaussianBlur(1.5))
+    elif style == "halo":
+        x0, y0, x1, y1, sw, sh, _ = _stage(plan)
+        cx, cy = (x0 + x1) / 2 + rng.uniform(-60, 60), (y0 + y1) / 2 + rng.uniform(-30, 30)
+        r = rng.uniform(240, 360)
+        for k, a in ((1.35, 40), (1.0, 80), (0.62, 150)):
+            d.ellipse((cx - r * k, cy - r * k, cx + r * k, cy + r * k), fill=_rgba(theme["accent2"], a))
+        layer = layer.filter(ImageFilter.GaussianBlur(40))
+    canvas.alpha_composite(layer)
+
+
+# --------------------------------------------------------------------------- #
+# Suelos: arco de planeta, superficie plana, colinas o rocas.
+# --------------------------------------------------------------------------- #
+def _ground(
+    fd: ImageDraw.ImageDraw, plan: dict[str, Any], theme: dict[str, str],
+    x0: float, x1: float, y1: float, horizon: float, *,
+    base: str | None = None, rim: str | None = None, rim_width: int = 8,
+) -> None:
+    style = plan.get("ground_style", "arc")
+    base = base or theme["ground"]
+    rim = rim or theme["ground_rim"]
+    sw = x1 - x0
+    rng = random.Random(int(plan["ground_cx"] * 97 + plan["ground_radius"] * 31 + plan["tilt"] * 1000))
+    if style == "arc":
+        rad = plan["ground_radius"]
+        draw_ground_arc(fd, plan["ground_cx"], horizon + rad, rad, horizon, base, rim, rim_width=rim_width)
+        return
+    if style == "flat":
+        fd.rectangle((x0 - 80, horizon, x1 + 80, y1 + 600), fill=base)
+        fd.rectangle((x0 - 80, horizon - rim_width / 2, x1 + 80, horizon + rim_width), fill=rim)
+        for _ in range(9):
+            cr = rng.uniform(9, 30)
+            px, py = rng.uniform(x0 + 10, x1 - 10), rng.uniform(horizon + cr + 16, y1 - 2)
+            fd.ellipse((px - cr, py - cr * 0.42, px + cr, py + cr * 0.42), fill=mix(base, "#000000", 0.22))
+            fd.arc((px - cr, py - cr * 0.42, px + cr, py + cr * 0.42), 200, 340, fill=rim, width=3)
+        return
+    if style == "hills":
+        dark = mix(base, "#000000", 0.3)
+        for depth, color, hgt, phase in ((0, dark, 34.0, rng.uniform(0, math.tau)), (1, base, 48.0, rng.uniform(0, math.tau))):
+            pts = [(x0 - 80.0, y1 + 600.0)]
+            for i in range(41):
+                x = x0 - 80.0 + (sw + 160.0) * i / 40.0
+                y = horizon + depth * 22.0 + hgt * (0.55 + 0.45 * math.sin((x - x0) / sw * math.tau * (1.2 + depth * 0.5) + phase))
+                pts.append((x, y))
+            pts.append((x1 + 80.0, y1 + 600.0))
+            top = pts[1:-1]
+            fd.polygon(pts, fill=color)
+            if depth == 1:
+                fd.line(top, fill=rim, width=rim_width, joint="curve")
+        return
+    # rocas: silueta quebrada
+    pts = [(x0 - 80.0, y1 + 600.0)]
+    for i in range(17):
+        x = x0 - 80.0 + (sw + 160.0) * i / 16.0
+        y = horizon + rng.uniform(-6.0, 58.0) + (16.0 if i % 2 else 0.0)
+        pts.append((x, y))
+    pts.append((x1 + 80.0, y1 + 600.0))
+    fd.polygon(pts, fill=base)
+    fd.line(pts[1:-1], fill=rim, width=rim_width, joint="curve")
 
 
 def _flag(d: ImageDraw.ImageDraw, x: float, base_y: float, h: float, color: str) -> None:
@@ -285,6 +463,19 @@ def _flag(d: ImageDraw.ImageDraw, x: float, base_y: float, h: float, color: str)
         ((x + 6, top + 4), (x + 6 + h * 0.62, top + h * 0.2), (x + 6, top + h * 0.38)),
         fill=color, outline=INK, width=4,
     )
+
+
+def _telescope(d: ImageDraw.ImageDraw, x: float, base_y: float, h: float, tilt: float = -0.5) -> None:
+    """Telescopio simple de trípode, dibujado por código."""
+    ty = base_y - h * 0.62
+    for dx in (-h * 0.2, 0.0, h * 0.2):
+        d.line((x, ty, x + dx, base_y), fill=INK, width=11)
+        d.line((x, ty, x + dx, base_y), fill="#D9DEEA", width=5)
+    dx, dy = math.cos(tilt) * h * 0.55, math.sin(tilt) * h * 0.55
+    p0, p1 = (x - dx, ty - dy), (x + dx, ty + dy)
+    d.line((p0[0], p0[1], p1[0], p1[1]), fill=INK, width=int(h * 0.26) + 8)
+    d.line((p0[0], p0[1], p1[0], p1[1]), fill="#3D7BFF", width=int(h * 0.26))
+    d.ellipse((p1[0] - h * 0.14, p1[1] - h * 0.14, p1[0] + h * 0.14, p1[1] + h * 0.14), fill="#8FE3FF", outline=INK, width=4)
 
 
 def _rocket_layer(width: int, height: int, *, base: str, light: str, dark: str, window: str) -> Image.Image:
@@ -346,14 +537,7 @@ def _scene_moon(canvas: Image.Image, plan: dict[str, Any], theme: dict[str, str]
     fd = ImageDraw.Draw(fx)
     draw_planet(fd, ex, ey, er, "#2E6BFF", "#4CD98A", "#12307A", earth=True)
     horizon = y1 - (4.0 if short else 132.0)
-    rad = sw * 0.95
-    draw_ground_arc(fd, x0 + sw * 0.5, horizon + rad, rad, horizon, "#C9CFE0", "#FFFFFF", rim_width=9)
-    for _ in range(6):
-        cr = rng.uniform(11.0, 28.0)
-        px = rng.uniform(x0 + sw * 0.06, x1 - sw * 0.06)
-        py = rng.uniform(horizon + 24.0, y1 - 6.0)
-        fd.ellipse((px - cr, py - cr * 0.45, px + cr, py + cr * 0.45), fill="#9AA6C8")
-        fd.arc((px - cr, py - cr * 0.45, px + cr, py + cr * 0.45), 200, 340, fill="#E8ECF8", width=4)
+    _ground(fd, plan, theme, x0, x1, y1, horizon, base="#C9CFE0", rim="#FFFFFF", rim_width=9)
     flag_x = _other_side(plan, x0, sw, 0.12, 0.9)
     _flag(fd, flag_x, horizon + 12.0, 96.0 if not short else 64.0, "#FF5F6D")
     _add_sparkles(fd, rng, x0, x1, y0 - 100.0, y1 - 200.0, 12, ("#FFFFFF", "#FFE066", "#9BD8FF"))
@@ -456,7 +640,7 @@ def _scene_galaxy(canvas: Image.Image, plan: dict[str, Any], theme: dict[str, st
     fd.ellipse((cx - r * 0.15, cy - r * 0.13, cx + r * 0.15, cy + r * 0.13), fill=_rgba("#FFFFFF", 255))
     fd.ellipse((cx - r * 0.075, cy - r * 0.065, cx + r * 0.075, cy + r * 0.065), fill=_rgba("#FFF6C7", 255))
     horizon = y1 - (4.0 if short else 90.0)
-    draw_ground_arc(fd, x0 + sw * 0.5, horizon + sw, sw, horizon, "#120B33", "#9B8CFF", rim_width=8)
+    _ground(fd, plan, theme, x0, x1, y1, horizon, base="#120B33", rim="#9B8CFF")
     _add_sparkles(fd, rng, x0, x1, y0 - 100.0, y1 - 120.0, 10, ("#FFFFFF", "#FFE066", "#C9B8FF"))
     canvas.alpha_composite(fx)
     _draw_stickman(canvas, plan, feet_y=horizon + 16.0)
@@ -491,7 +675,7 @@ def _scene_sun(canvas: Image.Image, plan: dict[str, Any], theme: dict[str, str],
             pb, pl, pd = PLANET_SETS[(k * 3 + int(plan["tilt"] * 10)) % len(PLANET_SETS)]
             draw_planet(fd, px, py, 16.0 + 5.0 * k, pb, pl, pd)
     horizon = y1 - (4.0 if short else 92.0)
-    draw_ground_arc(fd, x0 + sw * 0.5, horizon + sw, sw, horizon, "#3A1440", "#FF8A1E", rim_width=9)
+    _ground(fd, plan, theme, x0, x1, y1, horizon, base="#3A1440", rim="#FF8A1E", rim_width=9)
     _add_sparkles(fd, rng, x0, x1, y0 - 100.0, y1 - 160.0, 10, ("#FFFFFF", "#FFE066", "#FFB347"))
     canvas.alpha_composite(fx)
     _draw_stickman(canvas, plan, feet_y=horizon + 16.0)
@@ -556,7 +740,7 @@ def _scene_saturn(canvas: Image.Image, plan: dict[str, Any], theme: dict[str, st
         mb, ml, md = PLANET_SETS[rng.randrange(len(PLANET_SETS))]
         draw_planet(fd, mx, my, rng.uniform(14.0, 26.0), mb, ml, md)
     horizon = y1 - (4.0 if short else 86.0)
-    draw_ground_arc(fd, x0 + sw * 0.5, horizon + sw, sw, horizon, theme["ground"], theme["ground_rim"], rim_width=8)
+    _ground(fd, plan, theme, x0, x1, y1, horizon)
     _add_sparkles(fd, rng, x0, x1, y0 - 100.0, y1 - 120.0, 10, ("#FFFFFF", "#FFE066", light))
     canvas.alpha_composite(fx)
     _draw_stickman(canvas, plan, feet_y=horizon + 16.0)
@@ -599,7 +783,7 @@ def _scene_earth(canvas: Image.Image, plan: dict[str, Any], theme: dict[str, str
     my = cy + math.sin(plan["tilt"]) * r * 0.8
     draw_planet(fd, mx, my, r * 0.24, "#F2F5FF", "#FFFFFF", "#9AA6C8")
     horizon = y1 - (4.0 if short else 88.0)
-    draw_ground_arc(fd, x0 + sw * 0.5, horizon + sw, sw, horizon, theme["ground"], theme["ground_rim"], rim_width=8)
+    _ground(fd, plan, theme, x0, x1, y1, horizon)
     _add_sparkles(fd, rng, x0, x1, y0 - 100.0, y1 - 130.0, 10, ("#FFFFFF", "#FFE066", "#9BD8FF"))
     canvas.alpha_composite(fx)
     _draw_stickman(canvas, plan, feet_y=horizon + 16.0)
@@ -630,10 +814,199 @@ def _scene_planets(canvas: Image.Image, plan: dict[str, Any], theme: dict[str, s
             ring_tilt=plan["ring_tilt"], bands=kind == "bands", earth=kind == "earth",
         )
     horizon = y1 - (4.0 if short else 84.0)
-    draw_ground_arc(fd, x0 + sw * 0.5, horizon + sw, sw, horizon, theme["ground"], theme["ground_rim"], rim_width=8)
+    _ground(fd, plan, theme, x0, x1, y1, horizon)
     _add_sparkles(fd, rng, x0, x1, y0 - 100.0, y1 - 120.0, 12, ("#FFFFFF", "#FFE066", plan["planet"][1]))
     canvas.alpha_composite(fx)
     _draw_stickman(canvas, plan, feet_y=horizon + 16.0)
+
+
+def _scene_eclipse(canvas: Image.Image, plan: dict[str, Any], theme: dict[str, str], rng: random.Random) -> None:
+    x0, y0, x1, y1, sw, sh, r0 = _stage(plan)
+    short = plan["layout"] == "short"
+    cx = _other_side(plan, x0, sw, 0.34, 0.66)
+    cy = y0 + sh * (0.34 if short else 0.36)
+    r = r0 * (0.3 if short else 0.25)
+    _add_glow(canvas, cx, cy, r * 2.4, "#BFE0FF", 170)
+    fx = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    fd = ImageDraw.Draw(fx)
+    # Corona solar: rayos finos alrededor del disco oscuro.
+    for i in range(56):
+        ang = i * math.tau / 56.0 + plan["tilt"] * 0.2
+        spread = 0.045
+        inner = r * 1.02
+        outer = r * (1.9 if i % 2 == 0 else 1.42) * rng.uniform(0.9, 1.08)
+        p1 = (cx + math.cos(ang - spread) * inner, cy + math.sin(ang - spread) * inner)
+        p2 = (cx + math.cos(ang + spread) * inner, cy + math.sin(ang + spread) * inner)
+        tip = (cx + math.cos(ang) * outer, cy + math.sin(ang) * outer)
+        fd.polygon((p1, tip, p2), fill=_rgba("#FFFFFF" if i % 2 == 0 else "#CFE8FF", 190))
+    fd.ellipse((cx - r * 1.34, cy - r * 1.34, cx + r * 1.34, cy + r * 1.34), outline=_rgba("#FFE9A8", 110), width=10)
+    fd.ellipse((cx - r, cy - r, cx + r, cy + r), fill="#06070F")
+    fd.ellipse((cx - r * 0.96, cy - r * 0.96, cx + r * 0.96, cy + r * 0.96), outline=_rgba("#FFE9A8", 220), width=6)
+    # Anillo de diamante.
+    ang = plan["tilt"]
+    dx, dy = cx + math.cos(ang) * r * 1.04, cy + math.sin(ang) * r * 1.04
+    _sparkle(fd, dx, dy, r * 0.42, _rgba("#FFFFFF", 255))
+    _add_sparkles(fd, rng, x0, x1, y0 - 120.0, y1 - 160.0, 8, ("#FFFFFF", "#CFE8FF", "#FFE9A8"))
+    canvas.alpha_composite(fx)
+    _draw_stickman(canvas, plan, feet_y=y1 + (12.0 if short else 16.0))
+
+
+def _scene_aurora(canvas: Image.Image, plan: dict[str, Any], theme: dict[str, str], rng: random.Random) -> None:
+    x0, y0, x1, y1, sw, sh, r0 = _stage(plan)
+    short = plan["layout"] == "short"
+    horizon = y1 - (4.0 if short else 92.0)
+    fx = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    fd = ImageDraw.Draw(fx)
+    palette = ("#4CFFA8", "#48E0FF", "#B388FF", "#7CFF6B")
+    for k in range(4):
+        color = palette[(k + int(plan["tilt"] * 3)) % len(palette)]
+        base_x = x0 + sw * (0.16 + 0.22 * k) + rng.uniform(-20.0, 20.0)
+        top_y = y0 - 60.0 + rng.uniform(-20.0, 60.0)
+        bot_y = horizon - rng.uniform(0.0, 60.0)
+        phase, amp, freq = rng.uniform(0.0, math.tau), rng.uniform(30.0, 80.0), rng.uniform(0.008, 0.016)
+        bw = rng.uniform(26.0, 64.0)
+        for i in range(22):
+            t = i / 21.0
+            ya, yb = top_y + (bot_y - top_y) * t, top_y + (bot_y - top_y) * (t + 0.06)
+            xa = base_x + math.sin(phase + ya * freq) * amp
+            xb = base_x + math.sin(phase + yb * freq) * amp
+            wa, wb = bw * (1.0 - 0.5 * t), bw * (1.0 - 0.5 * min(1.0, t + 0.06))
+            fd.polygon(
+                ((xa - wa, ya), (xa + wa, ya), (xb + wb, yb), (xb - wb, yb)),
+                fill=_rgba(color, int(60 + 90 * (0.4 + 0.6 * t))),
+            )
+    # Montañas de fondo y suelo.
+    draw_planet(fd, _other_side(plan, x0, sw, 0.2, 0.8), y0 + sh * 0.16, r0 * (0.14 if short else 0.09), "#F2F5FF", "#FFFFFF", "#9AA6C8")
+    _ground(fd, plan, theme, x0, x1, y1, horizon, base="#0B1430", rim="#4CFFA8", rim_width=9)
+    _add_sparkles(fd, rng, x0, x1, y0 - 110.0, y1 - 200.0, 14, ("#FFFFFF", "#BFF6FF", "#E8FFD9"))
+    canvas.alpha_composite(fx)
+    _draw_stickman(canvas, plan, feet_y=horizon + 16.0)
+
+
+def _scene_meteor(canvas: Image.Image, plan: dict[str, Any], theme: dict[str, str], rng: random.Random) -> None:
+    x0, y0, x1, y1, sw, sh, r0 = _stage(plan)
+    short = plan["layout"] == "short"
+    horizon = y1 - (4.0 if short else 96.0)
+    fx = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    fd = ImageDraw.Draw(fx)
+    _ground(fd, plan, theme, x0, x1, y1, horizon, base="#1A1330", rim="#FFB347", rim_width=9)
+    # Lluvia de meteoros en diagonal, con una roca grande al frente.
+    ang = math.radians(rng.uniform(115.0, 150.0))
+    for _ in range(rng.randint(12, 18)):
+        sx, sy = rng.uniform(x0 + sw * 0.18, x1 + 40.0), rng.uniform(y0 - 80.0, horizon - 90.0)
+        ln = rng.uniform(60.0, 190.0)
+        ex, ey = sx + math.cos(ang) * ln, sy + math.sin(ang) * ln
+        color = rng.choice(("#FFFFFF", "#FFE066", "#9BE8FF", "#FFB347"))
+        for w, a in ((9, 50), (5, 130), (2, 240)):
+            fd.line((sx, sy, ex, ey), fill=_rgba(color, a), width=w)
+        _sparkle(fd, sx, sy, rng.uniform(7.0, 14.0), _rgba("#FFFFFF", 255))
+    bx = _other_side(plan, x0, sw, 0.22, 0.78)
+    by = y0 + sh * (0.3 if short else 0.32)
+    br = r0 * (0.17 if short else 0.13)
+    _add_glow(canvas, bx, by, br * 2.0, "#FFB347", 190)
+    tx, ty = bx + math.cos(ang) * br * 4.2, by + math.sin(ang) * br * 4.2
+    for w, color, a in ((br * 0.9, "#FF8A1E", 120), (br * 0.5, "#FFD43B", 190), (br * 0.2, "#FFFFFF", 255)):
+        fd.line((bx, by, tx, ty), fill=_rgba(color, a), width=int(w))
+    fd.ellipse((bx - br, by - br, bx + br, by + br), fill="#8A6A4A", outline=INK, width=5)
+    fd.ellipse((bx - br * 0.5, by - br * 0.5, bx - br * 0.05, by - br * 0.05), fill="#C9A06E")
+    fd.ellipse((bx + br * 0.1, by + br * 0.15, bx + br * 0.55, by + br * 0.5), fill="#5C4530")
+    _add_sparkles(fd, rng, x0, x1, y0 - 100.0, horizon - 120.0, 10, ("#FFFFFF", "#FFE066"))
+    canvas.alpha_composite(fx)
+    _draw_stickman(canvas, plan, feet_y=horizon + 16.0, pose="point")
+
+
+def _scene_constellation(canvas: Image.Image, plan: dict[str, Any], theme: dict[str, str], rng: random.Random) -> None:
+    x0, y0, x1, y1, sw, sh, r0 = _stage(plan)
+    short = plan["layout"] == "short"
+    horizon = y1 - (4.0 if short else 96.0)
+    fx = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    fd = ImageDraw.Draw(fx)
+    _ground(fd, plan, theme, x0, x1, y1, horizon, rim_width=8)
+    draw_planet(fd, x0 + sw * (0.14 if plan["stickman_cx"] >= x0 + sw * 0.5 else 0.86), y0 + sh * 0.16,
+                r0 * (0.13 if short else 0.085), "#E8ECF8", "#FFFFFF", "#9AA6C8")
+    # Constelación: camino de estrellas unidas por líneas.
+    nodes = []
+    px, py = rng.uniform(x0 + sw * 0.22, x0 + sw * 0.78), rng.uniform(y0 + sh * 0.12, y0 + sh * 0.3)
+    for _ in range(rng.randint(7, 9)):
+        nodes.append((px, py))
+        px = min(x1 - 24.0, max(x0 + 24.0, px + rng.uniform(-sw * 0.2, sw * 0.2)))
+        py = min(horizon - 70.0, max(y0 + 20.0, py + rng.uniform(-sh * 0.12, sh * 0.2)))
+    for a, b in zip(nodes, nodes[1:]):
+        fd.line((a[0], a[1], b[0], b[1]), fill=_rgba("#8FD4FF", 170), width=4)
+    for nx, ny in nodes:
+        _sparkle(fd, nx, ny, rng.uniform(13.0, 20.0), _rgba("#FFFFFF", 255))
+        fd.ellipse((nx - 4, ny - 4, nx + 4, ny + 4), fill="#FFE066")
+    _add_sparkles(fd, rng, x0, x1, y0 - 110.0, horizon - 120.0, 14, ("#FFFFFF", "#9BD8FF", "#FFE066"))
+    # Telescopio junto al stickman.
+    tx = plan["stickman_cx"] + (rng.uniform(86.0, 118.0) if plan["stickman_cx"] < 640 else -rng.uniform(86.0, 118.0))
+    tx = min(x1 - 20.0, max(x0 + 20.0, tx))
+    _telescope(fd, tx, horizon + 14.0, 62.0 if short else 100.0, tilt=-0.75 if tx > plan["stickman_cx"] else -2.4)
+    canvas.alpha_composite(fx)
+    _draw_stickman(canvas, plan, feet_y=horizon + 16.0, pose="point")
+
+
+def _scene_launch(canvas: Image.Image, plan: dict[str, Any], theme: dict[str, str], rng: random.Random) -> None:
+    x0, y0, x1, y1, sw, sh, r0 = _stage(plan)
+    short = plan["layout"] == "short"
+    horizon = y1 - (4.0 if short else 88.0)
+    fx = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    fd = ImageDraw.Draw(fx)
+    _ground(fd, plan, theme, x0, x1, y1, horizon, base="#2A2030", rim="#FFB347", rim_width=9)
+    rx = _other_side(plan, x0, sw, 0.36, 0.64)
+    # Torre de lanzamiento.
+    tower_x = rx - (r0 * 0.36 if rx >= 640 else -r0 * 0.36)
+    fd.rectangle((tower_x - 14, horizon - r0 * 0.95, tower_x + 14, horizon + 6), fill="#3A4460", outline=INK, width=5)
+    for k in range(5):
+        ty = horizon - r0 * 0.2 - k * r0 * 0.18
+        fd.line((tower_x - 14, ty, rx, ty), fill="#3A4460", width=6)
+    fd.rectangle((rx - r0 * 0.42, horizon - 14, rx + r0 * 0.42, horizon + 8), fill="#4A5470", outline=INK, width=5)
+    # Humo y fuego en la base.
+    for _ in range(14):
+        sr = rng.uniform(20.0, 52.0)
+        sx = rx + rng.uniform(-r0 * 0.55, r0 * 0.55)
+        sy = horizon - rng.uniform(0.0, 46.0)
+        fd.ellipse((sx - sr, sy - sr, sx + sr, sy + sr), fill=_rgba(rng.choice(("#F2F5FF", "#D9DEEA", "#FFE066")), rng.randint(120, 210)))
+    canvas.alpha_composite(fx.filter(ImageFilter.GaussianBlur(1.5)))
+
+    rw = int(r0 * (0.5 if short else 0.46))
+    rocket = _rocket_layer(rw, int(rw * 1.55), base="#F2F5FF", light="#FF5F6D", dark="#8C1F2B", window="#8FE3FF")
+    rocket = rocket.rotate(rng.uniform(-7.0, 7.0), expand=True, resample=Image.Resampling.BICUBIC)
+    rx_i = int(rx - rocket.width / 2.0)
+    ry_i = int(horizon - rocket.height * 0.9)
+    canvas.alpha_composite(rocket, (rx_i, ry_i))
+    _draw_stickman(canvas, plan, feet_y=horizon + 16.0, pose="point")
+
+
+def _scene_wormhole(canvas: Image.Image, plan: dict[str, Any], theme: dict[str, str], rng: random.Random) -> None:
+    x0, y0, x1, y1, sw, sh, r0 = _stage(plan)
+    short = plan["layout"] == "short"
+    cx = _other_side(plan, x0, sw, 0.34, 0.66)
+    cy = y0 + sh * (0.34 if short else 0.36)
+    r = r0 * (0.5 if short else 0.36)
+    _add_glow(canvas, cx, cy, r * 1.2, "#B388FF", 170)
+    fx = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    fd = ImageDraw.Draw(fx)
+    ring_colors = ("#B388FF", "#7C6BFF", "#4CD4F0", "#CFF6FF", "#FFFFFF")
+    for i in range(18):
+        t = i / 17.0
+        rx = r * (1.05 - 0.9 * t)
+        ry = rx * 0.78
+        ox = cx + math.sin(i * 0.7 + plan["tilt"]) * r * 0.07 * (1.0 - t)
+        oy = cy + math.cos(i * 0.9 + plan["tilt"]) * r * 0.06 * (1.0 - t)
+        color = ring_colors[min(len(ring_colors) - 1, i // 4)]
+        fd.ellipse((ox - rx, oy - ry, ox + rx, oy + ry), outline=_rgba(color, int(90 + 150 * t)),
+                   width=max(3, int(r * 0.06 * (1.0 - 0.3 * t))))
+    # Puntitos de materia viajando por el túnel.
+    for _ in range(40):
+        ang = rng.uniform(0.0, math.tau)
+        dist = rng.uniform(0.1, 0.95) * r
+        px, py = cx + math.cos(ang) * dist, cy + math.sin(ang) * dist * 0.78
+        pr = rng.uniform(1.5, 4.0)
+        fd.ellipse((px - pr, py - pr, px + pr, py + pr), fill=_rgba(rng.choice(("#FFFFFF", "#CFF6FF", "#FFB8FF")), rng.randint(140, 250)))
+    fd.ellipse((cx - r * 0.09, cy - r * 0.07, cx + r * 0.09, cy + r * 0.07), fill="#FFFFFF")
+    _add_sparkles(fd, rng, x0, x1, y0 - 120.0, y1 - 160.0, 10, ("#FFFFFF", "#CFF6FF", "#FFB8FF"))
+    canvas.alpha_composite(fx)
+    _draw_stickman(canvas, plan, feet_y=y1 + (12.0 if short else 16.0))
 
 
 _SCENE_FUNCS = {
@@ -647,6 +1020,12 @@ _SCENE_FUNCS = {
     "orbit": _scene_orbit,
     "earth": _scene_earth,
     "planets": _scene_planets,
+    "eclipse": _scene_eclipse,
+    "aurora": _scene_aurora,
+    "meteor": _scene_meteor,
+    "constellation": _scene_constellation,
+    "launch": _scene_launch,
+    "wormhole": _scene_wormhole,
 }
 
 
@@ -684,7 +1063,10 @@ def make_thumbnail(
     canvas = _cover(make_background(theme, rng % 9973), THUMB_W, THUMB_H).convert("RGBA")
     draw_twinkle_stars(ImageDraw.Draw(canvas), make_twinkle_stars(rng % 9973, 46), 0.6, theme)
 
-    # Escena única (objetos + fondo temático) dibujada en una capa aparte.
+    # Fondo propio del video (nebulosa, aurora, estelas, rejilla, etc.).
+    _paint_bg(canvas, plan, theme, random.Random(int(hashlib.md5((key + "|layer").encode("utf-8")).hexdigest(), 16)))
+
+    # Escena única (objetos + suelo) dibujada en una capa aparte.
     layer = Image.new("RGBA", (THUMB_W, THUMB_H), (0, 0, 0, 0))
     scene_rng = random.Random(int(hashlib.md5((key + "|scene").encode("utf-8")).hexdigest(), 16))
     _SCENE_FUNCS[plan["scene"]](layer, plan, theme, scene_rng)
@@ -706,10 +1088,15 @@ def make_thumbnail(
     # El stickman va encima del sombreado para que siempre se vea brillante.
     d = ImageDraw.Draw(canvas)
     stick_cx = (THUMB_W - plan["stickman_cx"]) if flip else plan["stickman_cx"]
+    feet_y = min(float(plan["stickman_feet_y"]), THUMB_H - 10.0)
+    # El stickman nunca se sale del cuadro: se achica si la cabeza pasa del borde.
+    scale = min(float(plan["stickman_scale"]), max(0.7, (feet_y - 22.0) / 345.0))
+    half_w = 200.0 * scale
+    stick_cx = min(THUMB_W - half_w - 6.0, max(half_w + 6.0, stick_cx))
     draw_stickman(
-        d, cx=stick_cx, feet_y=plan["stickman_feet_y"], t=0.35, pose=plan["stickman_pose"],
+        d, cx=stick_cx, feet_y=feet_y, t=0.35, pose=plan["stickman_pose"],
         facing=(-plan["facing"] if flip else plan["facing"]), accent=STICKMAN_ACCENT,
-        scale=plan["stickman_scale"],
+        scale=scale,
     )
 
     d = ImageDraw.Draw(canvas)
@@ -742,6 +1129,9 @@ def make_thumbnail(
         line_height = title_font.size * 1.0
         block_h = line_height * len(lines)
         top = 132 + max(0.0, (390 - block_h) / 2.0)
+        # Con 1 o 2 renglones el título puede ir más abajo, distinto en cada video.
+        if len(lines) <= 2:
+            top += plan.get("title_dy", 0.0) * 0.8
         end_y = draw_text_lines(
             d, lines, title_font, cx=anchor_x, top=top, line_height=line_height, fill=title_fill,
             stroke_width=max(8, title_font.size // 11), shadow=(6, 9), align=align,
@@ -771,4 +1161,7 @@ def make_thumbnail(
     return out
 
 
-__all__ = ["THUMB_W", "THUMB_H", "THUMB_NAME", "SCENES", "default_art_path", "make_thumbnail"]
+__all__ = [
+    "THUMB_W", "THUMB_H", "THUMB_NAME", "SCENES", "BG_STYLES", "GROUND_STYLES",
+    "STAGE_STYLES", "default_art_path", "make_thumbnail",
+]

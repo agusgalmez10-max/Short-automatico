@@ -4,7 +4,8 @@ from __future__ import annotations
 from PIL import Image
 
 from shorts.thumbnail import (
-    PLANET_KINDS, SCENES, THEME_KEYS, THUMB_H, THUMB_W, POSES, _scene_plan, default_art_path, make_thumbnail,
+    BG_STYLES, GROUND_STYLES, PLANET_KINDS, SCENES, STAGE_STYLES, THEME_KEYS, THUMB_H, THUMB_W, POSES,
+    _scene_plan, default_art_path, make_thumbnail,
 )
 
 
@@ -69,6 +70,28 @@ def test_no_scene_or_fondo_se_repite_en_40_videos():
 def test_wide_thumbnail_can_put_the_text_on_either_side():
     sides = {_scene_plan(f"vid-{i}|x|TITULO {i}")["text_side"] for i in range(20)}
     assert sides == {"left", "right"}
+
+
+def test_cada_video_arma_una_composicion_distinta():
+    # Mismo tipo de escena (luna) pero cada video cambia fondo, suelo, encuadre y pose.
+    plans = [_scene_plan(f"run-{i}|luna|LA LUNA DESAPARECE {i}") for i in range(16)]
+    assert all(p["scene"] == "moon" for p in plans)
+    combos = {(p["bg_style"], p["ground_style"], p["stage"], p["pose"]) for p in plans}
+    assert len(combos) >= 13
+    assert len({p["bg_style"] for p in plans}) >= 5
+    assert len({p["ground_style"] for p in plans}) >= 3
+
+
+def test_no_se_repiten_combinaciones_en_60_notas():
+    plans = [_scene_plan(f"run-{i}|tema-{i}|TITULO {i}") for i in range(60)]
+    combos = [(p["scene"], p["bg_style"], p["stage"], p["ground_style"], p["pose"], p["text_side"]) for p in plans]
+    assert len(set(combos)) >= 54
+
+
+def test_dos_miniaturas_del_mismo_tema_se_ven_distintas(settings, tmp_path):
+    a = make_thumbnail(settings, title="La luna desaparece", out_path=tmp_path / "a.jpg", seed="run-1", topic_id="luna")
+    b = make_thumbnail(settings, title="La luna desaparece", out_path=tmp_path / "b.jpg", seed="run-2", topic_id="luna")
+    assert a.read_bytes() != b.read_bytes()
 
 
 def test_short_layout_is_1280x720_jpeg_and_centered(settings, tmp_path):
