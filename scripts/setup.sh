@@ -85,12 +85,12 @@ fetch "$FONT_BASE/bangers/Bangers-Regular.ttf" assets/fonts/Bangers-Regular.ttf
 # --------------------------------------------------------------------------- #
 # 3) Voz Piper en español latino (es_MX, dialecto espeak es-419)
 # --------------------------------------------------------------------------- #
-# Voz fija de Nico: es_MX-ald-medium (voz masculina joven; dataset "Aldo", licencia Unlicense).
+# Voz de respaldo fija: es_MX-ald-medium (voz masculina joven; dataset "Aldo", licencia Unlicense).
 VOICE_BASE="https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_MX/ald/medium"
 fetch "$VOICE_BASE/es_MX-ald-medium.onnx" models/piper/es_MX-ald-medium.onnx
 fetch "$VOICE_BASE/es_MX-ald-medium.onnx.json" models/piper/es_MX-ald-medium.onnx.json
 fetch "$VOICE_BASE/MODEL_CARD" models/piper/ALD_MODEL_CARD
-echo "[OK] Voz: es_MX-ald-medium (es-419, voz de Nico)"
+echo "[OK] Voz: es_MX-ald-medium (es-419, voz de respaldo)"
 
 # --------------------------------------------------------------------------- #
 # 4) Comprobación de dependencias Python

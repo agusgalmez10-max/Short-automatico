@@ -55,7 +55,7 @@ def build_parser() -> argparse.ArgumentParser:
     group.add_argument("--teaser", action="store_true", help="Genera un Short avance de una historia larga (usa --story ID).")
     group.add_argument("--teaser-of-last", action="store_true", help="Genera un Short avance de la última historia larga publicada (para las 13:00/20:00).")
     p_make.add_argument("--provider", choices=["auto", "local"], default="auto", help="Guion: 'auto' usa el LLM gratuito si está configurado; si no, plantillas locales.")
-    p_make.add_argument("--long", action="store_true", help="Genera el video largo diario (14-20 min): una historia completa de un solo tema (shorts/data/long_stories.json) con Nico en 3D animado.")
+    p_make.add_argument("--long", action="store_true", help="Genera el video largo diario (14-20 min): una historia completa de un solo tema (shorts/data/long_stories.json) con stickman 2D.")
     p_make.add_argument("--teasers", action="store_true", help="Con --long: genera y (si --publish) publica 2-3 Shorts avance de la misma historia.")
     p_make.add_argument("--story", metavar="ID", default="", help="ID de la historia larga para --teaser (ej. agujero-negro-cerca-tierra).")
     p_make.add_argument("--teaser-index", type=int, default=0, help="Índice del avance a generar (0, 1 o 2).")
@@ -82,14 +82,6 @@ def build_parser() -> argparse.ArgumentParser:
     p_batch.add_argument("--provider", choices=["auto", "local"], default="auto")
     p_batch.add_argument("--stop-on-error", action="store_true", help="Detente en el primer fallo (por defecto continúa).")
     p_batch.add_argument("-v", "--verbose", action="store_true")
-
-    p_clips = sub.add_parser("clips", help="Genera con IA (PixVerse) los clips animados 3D que faltan a partir de las imágenes de assets/nico.")
-    p_clips.add_argument("--topic", metavar="ID", default="", help="Genera solo los clips de esta historia (usa 'generico' para el set genérico).")
-    p_clips.add_argument("--all", action="store_true", help="Genera los clips de todas las historias del banco y del set genérico.")
-    p_clips.add_argument("--long-stories", action="store_true", help="Incluye las carpetas de las historias largas del banco (genérico + historia del día).")
-    p_clips.add_argument("--generic", action="store_true", help="Genera solo el set genérico de clips (gancho, ideas, cierre).")
-    p_clips.add_argument("--force", action="store_true", help="Regenera los clips aunque ya existan.")
-    p_clips.add_argument("-v", "--verbose", action="store_true")
 
     sub.add_parser("doctor", help="Comprueba FFmpeg, ffprobe, paquetes, fuentes, voz, temas y carpetas.")
     return parser
@@ -334,46 +326,6 @@ def _cmd_history(args: argparse.Namespace) -> int:
     return 0
 
 
-def _cmd_clips(args: argparse.Namespace) -> int:
-    settings = Settings.from_env()
-    log = setup_logging(settings, verbose=getattr(args, "verbose", False))
-    from . import alex
-    from .ai_video import generate_missing_clips
-
-    topic = str(getattr(args, "topic", "") or "").strip()
-    use_all = bool(getattr(args, "all", False))
-    use_generic = bool(getattr(args, "generic", False)) or topic == alex.GENERIC_DIR
-    use_long = bool(getattr(args, "long_stories", False))
-    include_generic = use_all or use_generic or topic == alex.GENERIC_DIR
-    include_long_stories = use_all or use_long
-    if not use_all and not topic and not use_generic and not use_long:
-        print("ERROR: indica --topic ID, --generic, --long-stories o --all.", file=sys.stderr)
-        return 2
-    if use_all:
-        topic_ids = None
-    elif topic and topic != alex.GENERIC_DIR:
-        topic_ids = [topic]
-    else:
-        topic_ids = []
-    log.info(
-        "Comando: clips %s",
-        "--all" if use_all else ("--generic" if use_generic else ("--long-stories" if use_long else f"--topic {topic!r}")),
-    )
-    try:
-        created = generate_missing_clips(
-            settings, topic_ids=topic_ids, include_generic=include_generic,
-            include_long_stories=include_long_stories,
-            force=bool(getattr(args, "force", False)), logger=log,
-        )
-    except Exception as exc:
-        print(f"\nERROR: {exc}", file=sys.stderr)
-        return 1
-    print(f"Clips animados generados: {len(created)}")
-    for path in created:
-        print(f"  {path}")
-    return 0
-
-
 def _cmd_doctor(_args: argparse.Namespace) -> int:
     from .doctor import format_doctor, run_doctor
 
@@ -392,7 +344,6 @@ def main(argv: Sequence[str] | None = None) -> int:
         "batch": _cmd_batch,
         "topics": _cmd_topics,
         "history": _cmd_history,
-        "clips": _cmd_clips,
         "doctor": _cmd_doctor,
     }
     try:

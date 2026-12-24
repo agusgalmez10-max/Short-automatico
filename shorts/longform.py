@@ -1,7 +1,7 @@
 """Historias largas de un solo tema (14-20 min) para el video largo diario.
 
 Cada historia del banco `shorts/data/long_stories.json` es un relato completo en primera
-persona (Nico) con gancho, capítulos y cierre. Un video largo = una sola historia = un solo
+persona con gancho, capítulos y cierre. Un video largo = una sola historia = un solo
 tema (por ejemplo «Apocalipsis zombi»). Los capítulos se parten en escenas cortas para la voz
 y el render.
 """

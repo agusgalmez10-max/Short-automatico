@@ -1,9 +1,9 @@
 # Bit Curioso — Videos automáticos (FASE 1 + FASE 2)
 
-Sistema automático que crea videos verticales en español latino (`es-419`) con **historias adictivas en primera persona al estilo de «La Historia de Él»**: alguien común cuenta lo que le pasó, con un giro final que sorprende. Hay de todo: trabajo, amor, familia, escuela, dinero, vecinos, amistad y misterio. Todos los días (hora de Argentina) hace **tres publicaciones**: un **Short** a las **13:00**, un **video largo de 14 a 20 minutos** a las **17:00** (una **historia completa de un solo tema**, en capítulos, por ejemplo «Apocalipsis zombi») y otro **Short** a las **20:00**. Todo lo protagoniza **Nico**, un **joven 3D estilo película animada** (cara, pelo castaño, remera azul; no es stickman), que se ve igual en todas las historias y escenas, con la misma voz neural (`es-AR-TomasNeural`) en todos los videos. Las escenas son **clips de video animado 3D** (movimiento real: el personaje respira, parpadea, mueve la cabeza y las manos) generados con IA a partir de las imágenes de Nico y guardados en `assets/nico/`. Los **publica de verdad en YouTube** con OAuth 2.0 y la YouTube Data API v3. Incluye un workflow de GitHub Actions para generar y publicar solo, con `schedule` y `workflow_dispatch`.
+Sistema automático que crea videos verticales en español latino (`es-419`) sobre el espacio y la astronomía, con **stickman 2D blanco dibujado por código** (zapatillas naranjas, fondo espacial azul, textos amarillos) y voz neural (`es-AR-TomasNeural`) en todos los videos. Todos los días (hora de Argentina) hace **tres publicaciones**: un **Short** a las **13:00**, un **video largo de 14 a 20 minutos** a las **17:00** (una historia completa de un solo tema, en capítulos) y otro **Short** a las **20:00**. No se usan personas reales, personajes 3D ni clips generados con IA: las escenas son transiciones y dibujos 2D hechos por código. Los **publica de verdad en YouTube** con OAuth 2.0 y la YouTube Data API v3. Incluye un workflow de GitHub Actions para generar y publicar solo, con `schedule` y `workflow_dispatch`.
 
 - Formato de salida: **MP4 vertical 1080x1920, 30 fps, H.264 (yuv420p) + AAC estéreo 48 kHz**, de **14 a 20 minutos** en el video largo diario (y de **20 a 40 segundos** si se genera un Short suelto).
-- La generación de videos no necesita APIs de pago: los clips animados 3D se generan una sola vez con PixVerse (clave `PIXVERSE_API_KEY` opcional, con créditos) y quedan versionados en `assets/nico/`. Si falta un clip, el render usa la imagen 3D de esa escena. La publicación solo necesita las credenciales OAuth.
+- La generación de videos no necesita APIs de pago ni servicios externos de imagen o video: todo el arte 2D se dibuja por código. La publicación solo necesita las credenciales OAuth.
 - Guion, voz, subtítulos, música, animaciones, edición, subida y registro se hacen solos.
 
 ## 1. Estado de la entrega
@@ -12,9 +12,9 @@ Sistema automático que crea videos verticales en español latino (`es-419`) con
 |---|---|
 | Historia automática con banco local y rotación sin repeticiones (32 historias en 8 categorías) | Hecho (`shorts/data/topics.json`, estado en `state/topics.json`) |
 | Video largo de **un solo tema**: una historia completa en capítulos (14-20 min) con rotación | Hecho (`shorts/data/long_stories.json`, `shorts/longform.py`, estado en `state/long_stories.json`) |
-| **Tres videos por día** (hora de Argentina): Short a las 13:00, video largo de 14–20 min a las 17:00 y Short a las 20:00, todos con Nico y la misma voz | Hecho: crons `0 16 * * *`, `0 20 * * *` y `0 23 * * *` en Actions; `python -m shorts make --auto --publish` (Short) y `make --auto --long --publish` (largo) |
+| **Tres videos por día** (hora de Argentina): Short a las 13:00, video largo de 14–20 min a las 17:00 y Short a las 20:00, todos con stickman 2D y la misma voz | Hecho: crons `0 16 * * *`, `0 20 * * *` y `0 23 * * *` en Actions; `python -m shorts make --auto --publish` (Short) y `make --auto --long --publish` (largo) |
 | Guion original de 20–40 s en primera persona (gancho, 3–4 ideas, giro final) | Hecho: banco de historias + plantillas locales editables + LLM gratuito opcional por `.env` |
-| Personaje fijo: **Nico**, joven 3D estilo película animada con clips de video animado 3D por escena o set genérico (`assets/nico/`), voz neural Edge `es-AR-TomasNeural` (masculina, es-419; respaldo automático Piper `es_MX-ald-medium`), subtítulos quemados, música CC0 y render verificado | Hecho |
+| Personaje fijo: **stickman 2D** blanco dibujado por código (zapatillas naranjas, fondo espacial azul, textos amarillos), voz neural Edge `es-AR-TomasNeural` (masculina, es-419; respaldo automático Piper `es_MX-ald-medium`), subtítulos quemados, música CC0 y render verificado | Hecho |
 | **Publicación real en YouTube** (OAuth 2.0 + Data API v3, REST propio sin SDK de Google) | Hecho: `shorts/publish/`; comando `python -m shorts publish --video ...` y `make --auto --long --publish` |
 | Dedupe por hash SHA-256 del MP4 y por tema/ID ya publicado; reintentos sin volver a subir | Hecho: `state/published.json`, `state/publish_inflight.json` y `state/history.json` |
 | Reintentos con backoff (5xx, 429, cuota, red) y mensajes claros si faltan variables | Hecho |
@@ -38,7 +38,7 @@ Sistema automático que crea videos verticales en español latino (`es-419`) con
 │   ├── doctor.py                # diagnóstico del entorno y de la configuración de publicación
 │   ├── topics.py, script.py, voice.py, subtitles.py, timeline.py
 │   ├── music.py, audio.py, art.py, scenes.py, render.py
-│   ├── alex.py                  # personaje Alex: aspecto fijo y búsqueda de sus imágenes por historia
+│   ├── scenes.py, art.py       # dibujo stickman 2D y fondos espaciales por código
 │   ├── history.py               # state/history.json
 │   ├── pipeline.py              # orquestador de generación
 │   ├── publish/
@@ -57,7 +57,7 @@ Sistema automático que crea videos verticales en español latino (`es-419`) con
 ├── deploy/systemd/, deploy/cron/
 ├── tests/                       # unitarias + end-to-end y publicación real opcionales
 ├── assets/fonts/                # Bangers y Lato (OFL); se descargan con setup.sh
-├── assets/alex/                 # Alex: alex_base.png, character.json y una carpeta por historia
+├── assets/stickman/             # imágenes viejas de referencia; el render dibuja el stickman por código
 │   └── <topic_id>/escena_01.png, escena_02.png, ...  # gancho, ideas y cierre en orden
 ├── models/piper/                # voz es_MX-ald-medium.onnx (+ .json y MODEL_CARD); no se versiona
 ├── state/                       # SÍ se versiona: history.json, topics.json, published.json, publish_inflight.json
@@ -90,14 +90,6 @@ python -m shorts doctor
 
 **Voz:** Edge TTS (`edge-tts`, gratuito y en línea) con la voz neuronal `es-AR-TomasNeural`: voz masculina de narrador en español latino (`es-419`), más humana que la anterior. Si Edge falla, el pipeline usa como respaldo la voz local Piper `es_MX-ald-medium` (`piper-tts`, GPL-3.0-or-later) en la misma escena. Se elige con `SHORTS_TTS_ENGINE` (`edge` por defecto, o `piper`) y `SHORTS_EDGE_VOICE`. Si ninguna voz funciona, el pipeline falla de forma clara y no genera audio falso.
 
-### Personaje fijo: Nico, el joven 3D animado
-
-- **Todos los videos y Shorts usan al mismo Nico 3D**, un joven de 22 años estilo película animada (pelo castaño, ojos grandes, remera azul, jeans), como los personajes de «La Historia de Él». La imagen de referencia es `assets/nico/nico_base.png` y la descripción fija está en `assets/nico/character.json` y `shorts/alex.py`.
-- Cada historia puede tener su propio arte en `assets/nico/<topic_id>/`: `escena_01.mp4` ... `escena_05.mp4` (clips animados 3D) y `escena_01.png` ... `escena_05.png` (imagen 3D de la que sale el clip). Si le falta algo, se completa escena por escena con el set genérico (`assets/nico/generico/`: `gancho`, `idea_01` a `idea_03` y `cierre`, en `.mp4` y `.png`).
-- **Clips animados 3D (video IA):** `python -m shorts clips --all` (o `--topic <id>`, o `--topic generico`) manda cada imagen a PixVerse (`shorts/ai_video.py`, API oficial, clave `PIXVERSE_API_KEY`) y guarda el MP4 del clip. El render (`shorts/render.py`, clase `ClipPlayer`) reproduce esos clips a pantalla completa 1080x1920 a 30 fps, los repite si la escena dura más y dibuja encima títulos y marca. Prioridad por escena: clip propio > clip genérico > imagen propia > imagen genérica.
-- Sin clips generados, el render usa las imágenes 3D fijas de `assets/nico/` con zoom y paneo suave; solo si no hay arte 3D cae al dibujo 2D por código (`shorts/art.py`, modo `stickman`). El manifiesto registra `"art": {"character": "Nico", "mode": "video-ia" | "imagenes-3d", "images": [...]}`.
-- El **video largo diario** (`make --auto --long`) arma un solo guion con varias historias del banco y un solo render: cada historia muestra su título en el gancho, Nico 3D animado aparece en todas las escenas y la voz es la misma. Los cierres intermedios no repiten «Sígueme»: solo el final del video invita a seguir. El manifiesto lo registra con `"format": "long"` y la lista `compilation.topics`.
-- Las imágenes del stickman anterior (`assets/stickman/`) y las de Alex (`assets/alex/`) siguen en el repo como referencia, pero el render ya no las usa.
 
 ## 4. Uso de la CLI
 
@@ -298,7 +290,7 @@ output/AAAA-MM-DD_slug/       # en el video largo: AAAA-MM-DD_apocalipsis-zombi 
 └── render/                  # video silencioso y log de FFmpeg
 ```
 
-- `manifest.json` del video largo lleva `"format": "long"`, `"story": {"id", "subject", "chapters", "chapter_titles"}` y el `"art"` de Nico; el video se publica sin `#Shorts` y con URL `https://www.youtube.com/watch?v=<id>`.
+- `manifest.json` del video largo lleva `"format": "long"`, `"story": {"id", "subject", "chapters", "chapter_titles"}`; el video se publica sin `#Shorts` y con URL `https://www.youtube.com/watch?v=<id>`.
 - `state/history.json`: ejecuciones (más reciente primero) con `run_id`, tema, título, guion, ruta del video, duración, verificación, estado de generación (`running`/`success`/`failed`), errores y `youtube` (`status`, `video_id`, `url`, `state`, `verification`, `error`...). En el video largo la entrada guarda además `"mode": "long"` y la lista `topics` de las historias usadas.
 - `state/topics.json`: ciclo y temas usados (se marca usado solo si el video termina bien).
 - `state/published.json` y `state/publish_inflight.json`: registro de publicados y subidas en curso.
@@ -306,14 +298,14 @@ output/AAAA-MM-DD_slug/       # en el video largo: AAAA-MM-DD_apocalipsis-zombi 
 
 ## 10. Video de muestra (FASE 1)
 
-**Video largo diario de muestra:** `output/2026-12-19_compilado-32-historias/2026-12-19_compilado-32-historias.mp4` — «32 historias con giro final que te van a sorprender»: **942.17 s (15.70 min)**, 32 historias, 160 escenas, 691 subtítulos, 1080x1920, 30 fps, H.264 + AAC, 121.2 MB, volumen medio **-15.0 dB**, manifiesto `"format": "long"` y `"art": {"character": "Nico", "mode": "stickman"}`. Cada historia muestra su título en el gancho y el stickman Nico; los cierres intermedios no dicen «Sígueme» y la escena final (160/160) tiene el único «¡SÍGUEME!». Se generó con `python -m shorts make --auto --long` (~18 min en 2 núcleos: voz 5 min, música 45 s, render 17 min). Los MP4 locales no se versionan (los crea el pipeline o el workflow).
+**Video largo diario de muestra:** `output/2026-12-19_compilado-32-historias/2026-12-19_compilado-32-historias.mp4` — «32 historias con giro final que te van a sorprender»: **942.17 s (15.70 min)**, 32 historias, 160 escenas, 691 subtítulos, 1080x1920, 30 fps, H.264 + AAC, 121.2 MB, volumen medio **-15.0 dB**, manifiesto `"format": "long"` y `"art": {"mode": "stickman"}`. Cada historia muestra su título en el gancho y el stickman 2D; los cierres intermedios no dicen «Sígueme» y la escena final (160/160) tiene el único «¡SÍGUEME!». Se generó con `python -m shorts make --auto --long` (~18 min en 2 núcleos: voz 5 min, música 45 s, render 17 min). Los MP4 locales no se versionan (los crea el pipeline o el workflow).
 
 ```text
 output/2026-12-19_jefe-no-sabia-quien-era/2026-12-19_jefe-no-sabia-quien-era.mp4
 output/2026-12-19_mi-novia-y-mi-auto-viejo/2026-12-19_mi-novia-y-mi-auto-viejo.mp4
 ```
 
-Muestras nuevas (hechas con el arte 3D de Alex antes del cambio a stickman; el render actual usa siempre a Nico): `jefe-no-sabia-quien-era` — «Mi jefe me despidió frente a todos, pero no sabía quién era mi abuela»: **33.50 s**, 1080x1920, 30 fps, H.264 + AAC, imagen de Alex en las 5 escenas; `mi-novia-y-mi-auto-viejo` — «Mi novia se burló de mi auto viejo frente a todos sus amigos»: **32.87 s**, igual formato y arte. Los MP4 locales no se versionan (los crea el pipeline o el workflow).
+Muestras: `jefe-no-sabia-quien-era` — «Mi jefe me despidió frente a todos, pero no sabía quién era mi abuela»: **33.50 s**, 1080x1920, 30 fps, H.264 + AAC; `mi-novia-y-mi-auto-viejo` — «Mi novia se burló de mi auto viejo frente a todos sus amigos»: **32.87 s**, igual formato. Los MP4 locales no se versionan (los crea el pipeline o el workflow).
 
 Muestra anterior (datos curiosos, arte 2D):
 
@@ -332,8 +324,8 @@ Muestras de la versión anterior (datos curiosos): tema `hipo` — «¿Para qué
 - **Límite de 15 minutos de YouTube:** las cuentas sin verificar por teléfono no pueden subir videos de más de 15 minutos. Si el canal está verificado, los 14–20 min funcionan; si no, verifícalo o baja `SHORTS_LONG_TARGET_DURATION` (p. ej. `870` = 14:30) para quedar por debajo de 15 min.
 - **Temas libres:** las plantillas de historia son genéricas; para relatos más ricos hace falta el LLM opcional.
 - **Duración:** Shorts sueltos: guiones de 52–100 palabras; fuera de 20–40 s se alarga el cierre, se acelera la voz (hasta 1,35x) o se falla con mensaje claro. Video largo: se eligen historias hasta cerca de los 16:40; si queda entre 14 y 20 min se acepta, si no se alarga el cierre, se acelera levemente (hasta 1,15x) o se falla con mensaje claro.
-- **Voz y música:** una sola voz sintética fija (la de Nico) y una pista CC0 sencilla y repetitiva pensada como fondo.
-- **Nico (3D animado):** es un personaje 3D generado con IA; los clips animados salen de PixVerse a partir de las imágenes de `assets/nico/`. Si todavía no hay clips para una escena, se ve la imagen 3D fija con zoom y paneo.
+- **Voz y música:** una sola voz sintética fija y una pista CC0 sencilla y repetitiva pensada como fondo.
+- **Dibujo:** todas las escenas son stickman 2D dibujado por código (fondo espacial, textos y transiciones). No hay imágenes 3D, clips de IA ni personas.
 - **Rendimiento:** render en un proceso y un núcleo (~35–60 s por Short; el video largo de ~16 min tiene 160 escenas y ~29 000 fotogramas: unos 15–25 min de render, por eso el workflow tiene `timeout-minutes: 120`). La música y los pintores se generan por bloques para no agotar la memoria.
 - **`batch` y estado:** no hay bloqueo dentro del pipeline (sí en `run_auto.sh` con `flock` y en Actions con `concurrency`); no lances dos `make`/`publish` manuales simultáneos sobre el mismo `state/`.
 - **LLM externo:** latencia, cuota y calidad dependen del proveedor; revisa los datos de un guion generado por LLM antes de publicar.
@@ -361,7 +353,6 @@ Muestras de la versión anterior (datos curiosos): tema `hipo` — «¿Para qué
 - Fuentes **Bangers** y **Lato**: SIL Open Font License 1.1.
 - **Piper TTS**: GPL-3.0-or-later; modelo `es_MX-ald-medium`: Unlicense según su `MODEL_CARD`.
 - **Edge TTS (`edge-tts`)**: voz neuronal gratuita de Microsoft Edge; se usa en línea solo para la narración.
-- **Imágenes de Alex** (`assets/alex/`): generadas con IA para este proyecto; detalle en `MUSIC_LICENSES.md`.
 - **FFmpeg**: software libre (paquete de Ubuntu o compilación estática GPL).
 - **Música**: CC0 1.0, generada por código; detalle en `MUSIC_LICENSES.md`.
 - **YouTube Data API v3 / OAuth 2.0**: se usan según sus términos; las credenciales son del dueño del canal y no se guardan en el repositorio.

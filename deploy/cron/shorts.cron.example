@@ -5,7 +5,7 @@
 # Verifica el horario del servidor con: date ; timedatectl
 #
 # Un Short a la 1 de la tarde (13:00), el video largo a las 5 de la tarde (17:00)
-# y otro Short a las 8 de la noche (20:00). Todos con el stickman Nico y la misma voz.
+# y otro Short a las 8 de la noche (20:00). Todos con el stickman 2D y la misma voz.
 #
 # min  hora  día  mes  día_semana  comando
 0      13    *    *    *            /home/ubuntu/bit-curioso-shorts/scripts/run_auto.sh short

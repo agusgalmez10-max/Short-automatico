@@ -254,19 +254,19 @@ class OpenAICompatibleGenerator:
 
     def _prompt(self, topic: Topic) -> tuple[str, str]:
         system = (
-            "Eres guionista de Shorts de historias en primera persona al estilo de 'La Historia de Él': relatos "
-            "adictivos, cotidianos, con un giro final que sorprende. El narrador se llama Nico, un chico común, "
-            "y cuenta sus propias vivencias. Escribes en español latino (es-419), claro y directo. "
+            "Eres guionista de Shorts de curiosidades del espacio y la astronomía: relatos adictivos, "
+            "con un giro final que sorprende. El narrador es un stickman 2D curioso. "
+            "Escribes en español latino (es-419), claro y directo. "
             "Escribes guiones ORIGINALES, sin copiar frases ni personajes de otros canales. "
             "Responde SOLO con un objeto JSON válido, sin markdown."
         )
         user = (
             f"Idea base: {topic.title}\nAsunto: {topic.subject}\nCategoría: {topic.category}\n"
             f"Puntos de apoyo que puedes usar: {topic.hook} {' '.join(i['text'] for i in topic.ideas)} {topic.closing}\n\n"
-            "Escribe una historia ORIGINAL en PRIMERA PERSONA de 25 a 35 segundos para un Short vertical, en español latino (es-419).\n"
-            "El protagonista y narrador es Nico, un chico común; todas las escenas lo muestran a él.\n"
-            "Estilo: Nico cuenta en primera persona algo que le pasó, con un conflicto claro y un giro final "
-            "(venganza justa, revelación o emoción) que deje al espectador con ganas de más.\n"
+            "Escribe una historia ORIGINAL sobre el espacio de 25 a 35 segundos para un Short vertical, en español latino (es-419).\n"
+            "El narrador es un stickman 2D; todas las escenas lo muestran a él.\n"
+            "Estilo: cuenta un dato del espacio con un conflicto claro y un giro final "
+            "(revelación o asombro) que deje al espectador con ganas de más.\n"
             "Estructura: un gancho inicial que atrape (exclamación o pregunta en primera persona), exactamente 3 ideas "
             "que avancen la historia y un cierre con el giro final y la invitación a seguir (incluye 'Sígueme').\n"
             "Extension total: entre 60 y 85 palabras. Frases cortas. No uses emojis ni hashtags.\n"

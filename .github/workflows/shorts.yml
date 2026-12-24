@@ -124,7 +124,7 @@ jobs:
             echo "state/ y assets/ no tienen cambios que guardar."
             exit 0
           fi
-          git commit -m "chore: actualizar estado y clips del canal [skip ci]" || { echo "commit falló, se omite la persistencia."; exit 0; }
+          git commit -m "chore: actualizar estado del canal [skip ci]" || { echo "commit falló, se omite la persistencia."; exit 0; }
           git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git push origin "HEAD:${GITHUB_REF_NAME}" || { echo "push falló, se omite la persistencia."; exit 0; }
         env:

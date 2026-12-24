@@ -422,7 +422,7 @@ def select_long_topics(
 
 
 def make_long_video(settings: Settings, *, logger: logging.Logger | None = None) -> dict[str, Any]:
-    """Genera el video largo diario (14-20 min): una historia completa de un solo tema (con Nico 3D)."""
+    """Genera el video largo diario (14-20 min): una historia completa de un solo tema (con stickman 2D)."""
     log = _log(settings, logger)
     settings.ensure_dirs()
     stories = load_long_stories(settings.long_stories_path)
@@ -563,7 +563,7 @@ def make_long_video(settings: Settings, *, logger: logging.Logger | None = None)
             }
         )
         history.upsert(entry)
-        # Miniatura personalizada del video largo: Nico 3D + tema en grande (más clics).
+        # Miniatura personalizada del video largo: stickman 2D + tema en grande (más clics).
         thumb_name = "thumbnail.jpg"
         try:
             from .thumbnail import make_thumbnail
