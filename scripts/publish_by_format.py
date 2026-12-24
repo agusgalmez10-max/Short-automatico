@@ -10,6 +10,7 @@ de personas). Evita republicar videos viejos que queden en output/.
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -61,6 +62,45 @@ def latest(fmt: str, root: Path | None = None) -> Path | None:
     return items[-1] if items else None
 
 
+def refresh_thumbnail(mp4: Path, fmt: str) -> Path | None:
+    """Regenera la miniatura con el codigo actual antes de publicar (cada una original)."""
+    manifest_path = mp4.parent / "manifest.json"
+    try:
+        data = json.loads(manifest_path.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+    topic = data.get("topic") if isinstance(data.get("topic"), dict) else {}
+    script = data.get("script") if isinstance(data.get("script"), dict) else {}
+    script_title = str(script.get("title") or topic.get("title") or "").strip()
+    if fmt == "long":
+        title = str(topic.get("subject") or script_title).strip()
+        subtitle = script_title if script_title and script_title != title else ""
+    else:
+        title = re.sub(r"\s*#Shorts\s*$", "", script_title, flags=re.IGNORECASE).strip() or script_title
+        subtitle = ""
+    if not title:
+        return None
+    try:
+        sys.path.insert(0, str(ROOT))
+        from shorts.config import Settings
+        from shorts.thumbnail import make_thumbnail
+
+        out = mp4.parent / "thumbnail.jpg"
+        make_thumbnail(
+            Settings.from_env(ROOT),
+            title=title,
+            subtitle=subtitle,
+            out_path=out,
+            layout="short" if fmt == "short" else "wide",
+            seed=str(data.get("run_id") or mp4.parent.name),
+            topic_id=str(topic.get("id") or ""),
+        )
+        return out
+    except Exception as exc:  # la miniatura es opcional: no frena la publicacion
+        print(f"No se pudo regenerar la miniatura: {exc}", flush=True)
+        return None
+
+
 def main() -> int:
     if len(sys.argv) < 2 or sys.argv[1] not in WANTED:
         print("Uso: publish_by_format.py {short|long}", file=sys.stderr)
@@ -71,6 +111,7 @@ def main() -> int:
         print(f"No hay MP4 con formato '{fmt}' y arte stickman 2D en output/.")
         return 0
     print(f"Publicando ({fmt}): {mp4}", flush=True)
+    refresh_thumbnail(mp4, fmt)
     result = subprocess.run(
         [sys.executable, "-m", "shorts", "publish", "--video", str(mp4), "--visibility", "public"],
         cwd=ROOT,

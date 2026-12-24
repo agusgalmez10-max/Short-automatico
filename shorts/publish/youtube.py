@@ -837,7 +837,7 @@ class YouTubePublisher(Publisher):
 
     def _apply_thumbnail(self, result: PublishResult, metadata: PublishMetadata, thumbnail_path: Any) -> None:
         """Sube la miniatura personalizada si corresponde. Nunca hace fallar la publicación."""
-        if result.status != "uploaded" or metadata.is_short or not thumbnail_path:
+        if result.status != "uploaded" or not thumbnail_path:
             return
         path = Path(str(thumbnail_path))
         if not path.is_file():

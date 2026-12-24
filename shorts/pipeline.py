@@ -298,6 +298,20 @@ def make_video(
             }
         )
         history.upsert(entry)
+        # Miniatura personalizada del Short: stickman 2D centrado + título grande.
+        thumb_name = "thumbnail.jpg"
+        try:
+            from .thumbnail import make_thumbnail
+
+            short_title = re.sub(r"\s*#Shorts\s*$", "", script.title, flags=re.IGNORECASE).strip() or script.title
+            make_thumbnail(
+                settings, title=short_title, out_path=run_dir / thumb_name, layout="short",
+                seed=run_id, topic_id=topic.id,
+            )
+            log.info("Miniatura lista: %s.", thumb_name)
+        except Exception as exc:  # la miniatura es opcional: no frena la publicación
+            log.warning("No se pudo crear la miniatura: %s.", exc)
+            thumb_name = ""
         art_images, art_mode = art_for_render(settings, script, timeline.scenes)
         art_character = ART_CHARACTER_3D if art_mode != STICKMAN_ART_MODE else STICKMAN_CHARACTER
         manifest = {
@@ -327,6 +341,7 @@ def make_video(
                 "guion": "guion.json", "timeline": "timeline.json", "probe": "probe.json",
                 "music_license": "music_license.json", "subtitles": "subtitles.srt",
                 "silent_video": "render/video_silencioso.mp4",
+                **({"thumbnail": thumb_name} if thumb_name else {}),
             },
             "publish": {"status": "pending", "phase": 2},
         }

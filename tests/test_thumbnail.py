@@ -46,3 +46,14 @@ def test_two_thumbnails_look_different(settings, tmp_path):
     a = make_thumbnail(settings, title="La luna desaparece", out_path=tmp_path / "a.jpg", seed=1, topic_id="luna")
     b = make_thumbnail(settings, title="Viaje al agujero negro", out_path=tmp_path / "b.jpg", seed=2, topic_id="agujero")
     assert a.read_bytes() != b.read_bytes()
+
+
+def test_short_layout_is_1280x720_jpeg_and_centered(settings, tmp_path):
+    out = tmp_path / "short_thumbnail.jpg"
+    path = make_thumbnail(settings, title="La luna desaparece", out_path=out, seed=5, topic_id="luna", layout="short")
+    assert path == out and out.stat().st_size <= 2_000_000
+    with Image.open(out) as img:
+        assert img.format == "JPEG" and img.size == (THUMB_W, THUMB_H)
+    plan = _scene_plan("5|luna|LA LUNA DESAPARECE", layout="short")
+    assert 400 <= plan["stickman_cx"] <= 880
+    assert 380 <= plan["cx"] <= 880
