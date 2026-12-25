@@ -131,7 +131,7 @@ class EdgeVoice:
 
     engine = "edge-tts"
 
-    def __init__(self, voice_name: str = "es-AR-TomasNeural", *, ffmpeg: str | None = None, python_executable: str | None = None) -> None:
+    def __init__(self, voice_name: str = "es-AR-ElenaNeural", *, ffmpeg: str | None = None, python_executable: str | None = None) -> None:
         self.voice = voice_name
         self.ffmpeg = ffmpeg
         self.python = python_executable or sys.executable
@@ -245,7 +245,7 @@ def make_voice(settings, *, logger: logging.Logger | None = None):
     piper = PiperVoice(settings.piper_model)
     engine = str(getattr(settings, "tts_engine", "edge") or "edge").lower()
     if engine in ("edge", "neural", "auto"):
-        edge = EdgeVoice(getattr(settings, "edge_voice", "es-AR-TomasNeural"), ffmpeg=settings.ffmpeg)
+        edge = EdgeVoice(getattr(settings, "edge_voice", "es-AR-ElenaNeural"), ffmpeg=settings.ffmpeg)
         try:
             edge.check_available()
             log.info("Voz neural Edge: %s (respaldo: Piper %s).", edge.voice_name, piper.voice_name)

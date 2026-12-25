@@ -87,7 +87,7 @@ class Settings:
     piper_voice: str = "es_MX-ald-medium"
     # Voz de narración: 'edge' = voz neural más humana (con respaldo Piper) o 'piper'.
     tts_engine: str = "edge"
-    edge_voice: str = "es-AR-TomasNeural"
+    edge_voice: str = "es-AR-ElenaNeural"
     tts_length_scale: float = 1.0
     brand: str = "Mundo Stickman"
     width: int = 1080
@@ -171,7 +171,7 @@ class Settings:
             piper_model=model_path,
             piper_voice=model_path.stem,
             tts_engine=(_env("SHORTS_TTS_ENGINE", "edge") or "edge").lower(),
-            edge_voice=_env("SHORTS_EDGE_VOICE", "es-AR-TomasNeural") or "es-AR-TomasNeural",
+            edge_voice=_env("SHORTS_EDGE_VOICE", "es-AR-ElenaNeural") or "es-AR-ElenaNeural",
             tts_length_scale=float(_env("SHORTS_TTS_LENGTH_SCALE", "1.0") or 1.0),
             long_min_duration=float(_env("SHORTS_LONG_MIN_DURATION", "840") or 840.0),
             long_max_duration=float(_env("SHORTS_LONG_MAX_DURATION", "1200") or 1200.0),

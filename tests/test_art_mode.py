@@ -30,7 +30,7 @@ def _scenes(kind_count: int, idea_count: int) -> list[SimpleNamespace]:
 def test_voice_settings(settings):
     assert settings.piper_voice == "es_MX-ald-medium"
     assert settings.tts_engine == "edge"
-    assert settings.edge_voice == "es-AR-TomasNeural"
+    assert settings.edge_voice == "es-AR-ElenaNeural"
 
 
 def test_all_videos_use_stickman_2d_art(settings):
