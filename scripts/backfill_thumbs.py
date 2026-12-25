@@ -19,9 +19,9 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-THUMB_VERSION = "v3"
+THUMB_VERSION = "v4"
 STATE_PATH = ROOT / "state" / "thumbs_applied.json"
-RECENT_HOURS = 20
+RECENT_HOURS = 1
 MAX_VIDEOS = 40
 
 YOUTUBE = "https://www.googleapis.com/youtube/v3"
@@ -62,11 +62,11 @@ def _list_uploads(token: str, playlist: str) -> list[dict]:
 def _video_meta(token: str, ids: list[str]) -> dict[str, dict]:
     out: dict[str, dict] = {}
     for i in range(0, len(ids), 50):
-        url = f"{YOUTUBE}/videos?part=snippet,contentDetails&id=" + ",".join(ids[i:i + 50])
+        url = f"{YOUTUBE}/videos?part=snippet,contentDetails,status&id=" + ",".join(ids[i:i + 50])
         for it in _get(url, token).get("items", []):
             out[str(it["id"])] = {
                 "title": str(it.get("snippet", {}).get("title") or ""),
-                "privacy": str(it.get("snippet", {}).get("privacyStatus") or ""),
+                "privacy": str(it.get("status", {}).get("privacyStatus") or ""),
                 "duration": str(it.get("contentDetails", {}).get("duration") or ""),
             }
     return out
