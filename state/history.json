@@ -2,6 +2,876 @@
   "version": 1,
   "entries": [
     {
+      "run_id": "2026-12-25_el-sol-se-apaga",
+      "created_at": "2026-12-25T06:54:12+00:00",
+      "updated_at": "2026-12-25T06:54:37+00:00",
+      "finished_at": "2026-12-25T06:54:37+00:00",
+      "status": "success",
+      "mode": "teaser",
+      "topic_id": "que-pasaria-si-el-sol-se-apagara-teaser-1",
+      "topic": "El sol se apaga",
+      "category": "ciencia",
+      "title": "El sol se apaga: lo que nadie te cuenta (parte 1)",
+      "video_path": "output/2026-12-25_el-sol-se-apaga/2026-12-25_el-sol-se-apaga.mp4",
+      "run_dir": "output/2026-12-25_el-sol-se-apaga",
+      "duration_seconds": 39.2,
+      "script": {
+        "topic_id": "que-pasaria-si-el-sol-se-apagara-teaser-1",
+        "topic": "El sol se apaga",
+        "category": "ciencia",
+        "title": "El sol se apaga: lo que nadie te cuenta (parte 1)",
+        "hook": "¡Hoy el sol no salió y el cielo se quedó negro como si fuera de noche.",
+        "ideas": [
+          "Me desperté con el despertador como todos los días, pero al abrir la cortina no había sol. Solo.",
+          "A las diez de la mañana la temperatura ya había bajado diez grados. La gente empezó a salir.",
+          "Al segundo día la heladera ya no enfriaba y la comida empezó a pudrirse. Mi mamá cocinó todo."
+        ],
+        "closing": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman.",
+        "scenes": [
+          {
+            "index": 0,
+            "kind": "hook",
+            "text": "¡Hoy el sol no salió y el cielo se quedó negro como si fuera de noche.",
+            "visual": "hook",
+            "label": "",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 1,
+            "kind": "idea",
+            "text": "Me desperté con el despertador como todos los días, pero al abrir la cortina no había sol. Solo.",
+            "visual": "orbit",
+            "label": "La mañana sin sol",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 2,
+            "kind": "idea",
+            "text": "A las diez de la mañana la temperatura ya había bajado diez grados. La gente empezó a salir.",
+            "visual": "clock",
+            "label": "El frío empieza",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 3,
+            "kind": "idea",
+            "text": "Al segundo día la heladera ya no enfriaba y la comida empezó a pudrirse. Mi mamá cocinó todo.",
+            "visual": "battery",
+            "label": "La comida se acaba",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 4,
+            "kind": "outro",
+            "text": "¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman.",
+            "visual": "outro",
+            "label": "",
+            "key": "",
+            "title": ""
+          }
+        ],
+        "full_text": "¡Hoy el sol no salió y el cielo se quedó negro como si fuera de noche. Me desperté con el despertador como todos los días, pero al abrir la cortina no había sol. Solo. A las diez de la mañana la temperatura ya había bajado diez grados. La gente empezó a salir. Al segundo día la heladera ya no enfriaba y la comida empezó a pudrirse. Mi mamá cocinó todo. ¡Y esto es solamente una parte de lo que descubrimos! Si querés conocer la explicación completa, mirá el vídeo completo en nuestro canal Mundo Stickman.",
+        "word_count": 95,
+        "created_at": "2026-12-25T06:54:12+00:00",
+        "generator": "teaser-automatico",
+        "topic_source": "teaser",
+        "notes": "Short avance del video largo 'El sol se apaga'."
+      },
+      "generator": "teaser-automatico",
+      "tts": {
+        "engine": "edge-tts",
+        "model": "edge-tts",
+        "voice": "es-AR-TomasNeural",
+        "language": "es-419 (es-MX)",
+        "license": "Voz neuronal de Microsoft Edge via edge-tts (gratuita, en línea)",
+        "fallback": "es_MX-ald-medium"
+      },
+      "music_license": {
+        "license": "CC0-1.0",
+        "title": "Fondo cósmico sintetizado",
+        "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros."
+      },
+      "subtitles_path": "output/2026-12-25_el-sol-se-apaga/subtitles.srt",
+      "verification": {
+        "duration_seconds": 39.2,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "video_codec": "h264",
+        "pix_fmt": "yuv420p",
+        "video_profile": "High",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_duration_seconds": 39.2,
+        "has_audio": true,
+        "size_bytes": 5011513,
+        "bit_rate": 1022757,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "audio_mean_volume_db": -20.7
+      },
+      "errors": [],
+      "app_version": "1.0.0"
+    },
+    {
+      "run_id": "2026-12-25_que-pasaria-si-el-sol-se-apagara",
+      "created_at": "2026-12-25T06:46:23+00:00",
+      "updated_at": "2026-12-25T06:54:12+00:00",
+      "finished_at": "2026-12-25T06:54:12+00:00",
+      "status": "success",
+      "mode": "long",
+      "topic_id": "que-pasaria-si-el-sol-se-apagara",
+      "topic": "El sol se apaga",
+      "category": "ciencia",
+      "title": "¿Qué pasaría si el sol se apagara de un día para el otro?",
+      "video_path": "output/2026-12-25_que-pasaria-si-el-sol-se-apagara/2026-12-25_que-pasaria-si-el-sol-se-apagara.mp4",
+      "run_dir": "output/2026-12-25_que-pasaria-si-el-sol-se-apagara",
+      "duration_seconds": 932.7,
+      "script": {
+        "topic_id": "que-pasaria-si-el-sol-se-apagara",
+        "topic": "El sol se apaga",
+        "category": "ciencia",
+        "title": "¿Qué pasaría si el sol se apagara de un día para el otro?",
+        "hook": "¡Hoy el sol no salió y el cielo se quedó negro como si fuera de noche a las ocho de la mañana!",
+        "ideas": [
+          "Me desperté con el despertador como todos los días, pero al abrir la cortina no había sol. Solo un cielo gris oscuro, como si todavía fuera de noche. Miré el reloj: eran las siete y media de la mañana. Pensé que era una tormenta, pero no había nubes, solo oscuridad. Mi mamá estaba en la cocina con una vela encendida, porque la luz eléctrica se había cortado. Me dijo que el sol no había salido y que toda la ciudad estaba igual. Salí al patio y el aire era frío, mucho más frío que un día normal de invierno. Las aves no cantaban. El perro estaba acurrucado contra la pared, temblando. En el celular no había señal, pero en la radio vieja del vecino se escuchaba una voz que repetía lo mismo: el sol se había apagado. Nadie sabía por qué. Solo sabíamos que el mundo había cambiado para siempre.",
+          "A las diez de la mañana la temperatura ya había bajado diez grados. La gente empezó a salir a la calle con camperas y bufandas, preguntándose qué pasaba. Los comercios cerraron porque no había luz. En el supermercado la gente compraba velas, abrigos y comida que no necesitara heladera. Yo ayudé a mi mamá a juntar leña del patio y a tapar las ventanas con frazadas para que no se escape el calor. En la radio decían que el sol se había apagado por completo y que la temperatura iba a seguir bajando. Los científicos no tenían explicación. Algunos decían que era un fenómeno natural, otros que era el fin del mundo. Lo único seguro era que teníamos que prepararnos. Esa noche dormimos todos en el living, cerca de la estufa a leña, con varios colchones juntos. El perro se metió entre nosotros y no se movió en toda la noche.",
+          "Al segundo día la heladera ya no enfriaba y la comida empezó a pudrirse. Mi mamá cocinó todo lo que pudo en la olla a leña: carne, verduras, arroz. Guardamos lo que sobró en frascos. En el supermercado ya no quedaba casi nada, porque la gente había comprado todo en el primer día. Los camiones de reparto no llegaban porque las rutas estaban cortadas por el hielo. En la radio decían que los gobiernos estaban repartiendo comida y abrigo, pero que no alcanzaba para todos. Mi papá, que estaba de viaje, no pudo volver porque los aviones no podían volar: el combustible se congelaba y los aeropuertos estaban cerrados. Lo único que podíamos hacer era cuidar lo que teníamos. Aprendí a comer menos y a compartir. El perro también comía menos, pero nunca se quejó. Era como si entendiera que todos estábamos en el mismo problema.",
+          "Al tercer día las plantas del patio empezaron a marchitarse. Sin sol, la fotosíntesis se detuvo y las hojas se pusieron amarillas y luego negras. Los árboles de la calle perdieron sus hojas en pocas horas, como si fuera otoño acelerado. En la radio explicaron que sin sol las plantas no podían producir su propio alimento y que morirían en pocos días. Los bosques y los campos se secarían, y con ellos los animales que se alimentan de plantas. Mi mamá lloró cuando vio que su jardín se había muerto. Era el único lugar verde que teníamos. Intentamos salvar algunas plantas llevándolas cerca de la estufa, pero no fue suficiente. El mundo se estaba volviendo gris y silencioso. Los pájaros ya no cantaban. Los insectos desaparecieron. Solo quedaban el frío y la oscuridad, y el sonido de la radio que seguía hablando de lo mismo.",
+          "Al cuarto día la radio dijo que el océano se estaba congelando desde los polos hacia el ecuador. El hielo avanzaba varios kilómetros por día. Los barcos que estaban en alta mar quedaron atrapados. Los científicos explicaron que sin el sol el agua del mar perdía calor rápidamente y se congelaba. Esto era terrible porque el océano regula la temperatura del planeta. Sin océano líquido, el clima se volvía aún más extremo. En nuestra ciudad, que está lejos del mar, no lo veíamos, pero sentíamos el frío que venía del sur. El viento era cada vez más fuerte y más helado. Las ventanas se empañaban por dentro con el vapor de nuestra respiración. Dormíamos con toda la ropa puesta y con mantas encima. El perro dormía entre nosotros para darnos calor. Mi mamá decía que teníamos que ser fuertes y que el sol iba a volver. Yo quería creerle, pero en el fondo tenía miedo.",
+          "Al quinto día la red eléctrica colapsó. Las plantas de energía que funcionaban con carbón o gas se apagaron porque no había combustible. Las centrales hidroeléctricas dejaron de funcionar porque los ríos se congelaron. La única energía que quedaba era la de los generadores a diésel, pero el combustible se estaba acabando. Sin electricidad no había calefacción, ni agua caliente, ni comunicaciones. La radio seguía funcionando con pilas, pero cada vez era más difícil encontrar pilas nuevas. Mi mamá y yo juntábamos madera del parque cercano, que estaba lleno de árboles caídos. El perro nos acompañaba y ladraba cuando veía algo moverse en la oscuridad. Por las noches, el cielo estaba completamente negro, sin estrellas, porque las nubes de polvo y hielo cubrían todo. Era como vivir dentro de una caja negra y fría.",
+          "Al sexto día la gente empezó a entrar en pánico. En el centro de la ciudad hubo saqueos en los supermercados que todavía tenían comida. La policía no podía controlar a todos. Muchas familias decidieron irse hacia el sur, donde decían que hacía menos frío, pero las rutas estaban intransitables. En nuestro barrio nos organizamos: los vecinos se reunieron en la plaza y decidieron compartir lo que tenían. Mi mamá donó las conservas que había guardado. Un vecino que tenía un pozo de agua compartió el agua con todos. Otro vecino que sabía de electricidad armó un generador con una bicicleta y una batería de auto. Con eso podíamos cargar celulares y escuchar la radio por un rato. El perro se convirtió en la mascota del barrio: todos lo querían porque era el único que todavía movía la cola. En medio del caos, la solidaridad nos mantenía vivos.",
+          "Al séptimo día la temperatura bajó a menos cuarenta grados. Ya no se podía estar afuera por más de unos minutos. La radio dijo que el gobierno estaba evacuando a la gente a refugios subterráneos, en minas y cuevas. En nuestra ciudad el refugio más cercano estaba en una mina abandonada a unos veinte kilómetros. Decidimos ir. Mi mamá preparó una mochila con comida, ropa de abrigo y la radio. Yo llevé al perro en brazos porque el suelo estaba congelado y le lastimaba las patas. Salimos al amanecer, cuando el viento era un poco menos fuerte. El camino estaba cubierto de hielo y nieve. En el camino encontramos a otras familias que iban hacia el mismo lugar. Caminamos juntos, compartiendo el calor y la comida. El perro caminaba entre nosotros y nos avisaba cuando había hielo fino en el suelo. Después de seis horas de caminata llegamos a la mina. Estaba lleno de gente, pero había lugar para todos.",
+          "La mina era un laberinto de túneles y galerías. El gobierno había instalado generadores, estufas y camas. Había médicos, maestros y voluntarios. Todos trabajaban juntos para que el refugio funcionara. Mi mamá se ofreció a cocinar y yo ayudaba a repartir la comida. El perro se hizo amigo de todos y dormía con los niños. En la radio del refugio se escuchaba que en otros lugares la situación era peor: había ciudades enteras enterradas bajo el hielo. Los científicos decían que si el sol no volvía en un mes, la Tierra se congelaría por completo y la vida tal como la conocíamos desaparecería. Pero también decían que había una posibilidad: el sol podría volver a encenderse si el fenómeno que lo apagó se revertía. Nadie sabía cuándo. Solo podíamos esperar y cuidarnos unos a otros.",
+          "Los primeros días en la mina fueron difíciles. El espacio era reducido y había mucha gente. Pero la gente se organizó: cada familia tenía un espacio para dormir, y había turnos para cocinar, limpiar y cuidar a los enfermos. Los niños iban a una escuela improvisada donde los maestros enseñaban y jugaban con ellos. El perro se convirtió en la mascota oficial del refugio: los niños lo adoraban y él los cuidaba como si fuera un pastor. En la radio del refugio se transmitían noticias de todo el mundo. Los científicos decían que la temperatura del planeta había bajado a menos cincuenta grados en promedio y que el hielo cubría casi toda la superficie. Pero también había noticias de esperanza: en algunos lugares el sol parecía brillar un poco más, como si estuviera tratando de volver. Nadie sabía si era verdad o solo un deseo.",
+          "En la mina había una radio potente que podía comunicarse con otros refugios del mundo. Todas las noches se hacía una reunión para escuchar las noticias. Los científicos explicaban que el sol no se había apagado por completo, sino que algo había bloqueado su luz, como una nube gigante de polvo y gas. Si esa nube se disipaba, el sol volvería a brillar. El problema era que nadie sabía cuánto tiempo tardaría. Mientras tanto, teníamos que cuidar la comida, el agua y la energía. Mi mamá y yo nos turnábamos para ayudar en la cocina. El perro siempre estaba cerca, vigilando. A veces, cuando el silencio era total, se oía un llanto de algún niño o el murmullo de la gente rezando. Pero también se oían risas cuando los niños jugaban con el perro. Esa era la señal de que todavía había esperanza.",
+          "Los científicos del refugio diseñaron un plan para sobrevivir a largo plazo. Primero, cultivar alimentos con luces artificiales en las galerías más profundas. Segundo, reciclar el agua con filtros hechos de arena y carbón. Tercero, generar energía con bicicletas y turbinas de viento en la entrada de la mina. Cuarto, mantener la comunicación con otros refugios para compartir recursos e información. Yo me uní al equipo de cultivo: aprendí a plantar semillas bajo luces LED y a cuidar las plantas. Mi mamá se unió al equipo de cocina. El perro era el encargado de vigilar las plantas: si algo se movía en la oscuridad, ladraba. Poco a poco, el refugio se convirtió en una pequeña ciudad subterránea. La gente trabajaba, estudiaba y se ayudaba. La radio decía que en otros refugios estaban haciendo lo mismo. La humanidad no se había rendido.",
+          "Pasaron semanas y la oscuridad no se levantó. La temperatura seguía bajando y la comida era cada vez más escasa. Pero la gente no se rendía. Los cultivos bajo luces artificiales empezaron a dar frutos: lechuga, tomate, papas. El agua se reciclaba y se purificaba. La energía se generaba con esfuerzo humano y viento. En la escuela de la mina los niños aprendían sobre el sol, las estrellas y el universo. Mi mamá me contaba que antes, cuando era chica, el sol salía todos los días y nadie pensaba en eso. Ahora sabíamos lo importante que era. El perro envejecía, pero seguía siendo el mismo: fiel, cariñoso y siempre alerta. A veces, por la noche, salíamos a la entrada de la mina y mirábamos el cielo. No se veía nada. Solo oscuridad. Pero en el fondo de nuestro corazón, sabíamos que el sol estaba ahí, detrás de la nube, esperando para volver.",
+          "Un día, un científico del refugio anunció que la nube de polvo estaba empezando a disiparse. En la entrada de la mina, mirando hacia el este, se veía una línea muy fina de luz, como si el sol estuviera tratando de salir. La gente lloró de alegría. Pasaron varios días y la línea de luz se hizo más gruesa. El cielo empezó a cambiar de negro a gris oscuro, y luego a gris claro. La temperatura subió un grado, luego dos. En la radio confirmaron que la nube se estaba disipando en todo el mundo. Los científicos explicaron que el fenómeno había sido causado por una erupción volcánica gigante que lanzó polvo y gas a la atmósfera, bloqueando el sol. Ahora el polvo estaba cayendo y el sol volvía a brillar. El perro ladró cuando vio la primera luz: era como si supiera que todo iba a estar bien.",
+          "El día que el sol volvió a salir fue el más feliz de mi vida. Amaneció lentamente, con un cielo rojizo que se fue aclarando hasta que apareció el sol, enorme y brillante. La gente salió de la mina llorando y riendo. El perro corrió por el campo, ladrando y moviendo la cola. Las plantas empezaron a reverdecer en pocos días. El hielo se derritió y los ríos volvieron a correr. Los pájaros regresaron y el mundo volvió a tener color. Mi papá finalmente pudo volver a casa. Nos abrazamos durante mucho tiempo. La radio dijo que en todo el mundo la gente estaba celebrando. Pero también decía que el mundo había cambiado: ahora todos sabíamos lo frágil que era la vida y lo importante que era cuidar el planeta. El sol no era eterno, y nosotros tampoco. Pero mientras estuviera ahí, teníamos una oportunidad.",
+          "Hoy, años después, todavía recuerdo aquellos días de oscuridad. El perro ya no está, pero su recuerdo me acompaña. Cada mañana, cuando el sol sale por la ventana, me detengo un momento y lo miro. A veces pienso en todo lo que pasó y en todo lo que aprendimos. Aprendimos a compartir, a cuidar el planeta y a no dar por sentado lo que tenemos. El sol sigue ahí, brillando, y cada día es un regalo. Si alguna vez se apaga otra vez, sabemos que podemos sobrevivir si estamos juntos. Pero también sabemos que no podemos esperar a que pase: tenemos que cuidar la Tierra ahora, para que el sol y la vida sigan brillando por siempre. Y cada mañana, cuando veo el sol, le doy las gracias por estar ahí. Porque ahora sé que no es para siempre, y eso lo hace aún más valioso."
+        ],
+        "closing": "Si te gustó esta historia, sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+        "scenes": [
+          {
+            "index": 0,
+            "kind": "hook",
+            "text": "¡Hoy el sol no salió y el cielo se quedó negro como si fuera de noche a las ocho de la mañana!",
+            "visual": "hook",
+            "label": "",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 1,
+            "kind": "idea",
+            "text": "Me desperté con el despertador como todos los días, pero al abrir la cortina no había sol. Solo un cielo gris oscuro, como si todavía fuera de noche. Miré el reloj: eran las siete y media de la mañana.",
+            "visual": "orbit",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La mañana sin sol"
+          },
+          {
+            "index": 2,
+            "kind": "idea",
+            "text": "Pensé que era una tormenta, pero no había nubes, solo oscuridad. Mi mamá estaba en la cocina con una vela encendida, porque la luz eléctrica se había cortado. Me dijo que el sol no había salido y que toda la ciudad estaba igual.",
+            "visual": "orbit",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La mañana sin sol"
+          },
+          {
+            "index": 3,
+            "kind": "idea",
+            "text": "Salí al patio y el aire era frío, mucho más frío que un día normal de invierno. Las aves no cantaban. El perro estaba acurrucado contra la pared, temblando.",
+            "visual": "orbit",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La mañana sin sol"
+          },
+          {
+            "index": 4,
+            "kind": "idea",
+            "text": "En el celular no había señal, pero en la radio vieja del vecino se escuchaba una voz que repetía lo mismo: el sol se había apagado. Nadie sabía por qué.",
+            "visual": "orbit",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La mañana sin sol"
+          },
+          {
+            "index": 5,
+            "kind": "idea",
+            "text": "Solo sabíamos que el mundo había cambiado para siempre.",
+            "visual": "orbit",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La mañana sin sol"
+          },
+          {
+            "index": 6,
+            "kind": "idea",
+            "text": "A las diez de la mañana la temperatura ya había bajado diez grados. La gente empezó a salir a la calle con camperas y bufandas, preguntándose qué pasaba. Los comercios cerraron porque no había luz.",
+            "visual": "clock",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El frío empieza"
+          },
+          {
+            "index": 7,
+            "kind": "idea",
+            "text": "En el supermercado la gente compraba velas, abrigos y comida que no necesitara heladera. Yo ayudé a mi mamá a juntar leña del patio y a tapar las ventanas con frazadas para que no se escape el calor.",
+            "visual": "clock",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El frío empieza"
+          },
+          {
+            "index": 8,
+            "kind": "idea",
+            "text": "En la radio decían que el sol se había apagado por completo y que la temperatura iba a seguir bajando. Los científicos no tenían explicación. Algunos decían que era un fenómeno natural, otros que era el fin del mundo.",
+            "visual": "clock",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El frío empieza"
+          },
+          {
+            "index": 9,
+            "kind": "idea",
+            "text": "Lo único seguro era que teníamos que prepararnos. Esa noche dormimos todos en el living, cerca de la estufa a leña, con varios colchones juntos. El perro se metió entre nosotros y no se movió en toda la noche.",
+            "visual": "clock",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El frío empieza"
+          },
+          {
+            "index": 10,
+            "kind": "idea",
+            "text": "Al segundo día la heladera ya no enfriaba y la comida empezó a pudrirse. Mi mamá cocinó todo lo que pudo en la olla a leña: carne, verduras, arroz. Guardamos lo que sobró en frascos.",
+            "visual": "battery",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La comida se acaba"
+          },
+          {
+            "index": 11,
+            "kind": "idea",
+            "text": "En el supermercado ya no quedaba casi nada, porque la gente había comprado todo en el primer día. Los camiones de reparto no llegaban porque las rutas estaban cortadas por el hielo.",
+            "visual": "battery",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La comida se acaba"
+          },
+          {
+            "index": 12,
+            "kind": "idea",
+            "text": "En la radio decían que los gobiernos estaban repartiendo comida y abrigo, pero que no alcanzaba para todos. Mi papá, que estaba de viaje, no pudo volver porque los aviones no podían volar: el combustible se congelaba y los aeropuertos estaban cerrados.",
+            "visual": "battery",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La comida se acaba"
+          },
+          {
+            "index": 13,
+            "kind": "idea",
+            "text": "Lo único que podíamos hacer era cuidar lo que teníamos. Aprendí a comer menos y a compartir. El perro también comía menos, pero nunca se quejó. Era como si entendiera que todos estábamos en el mismo problema.",
+            "visual": "battery",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La comida se acaba"
+          },
+          {
+            "index": 14,
+            "kind": "idea",
+            "text": "Al tercer día las plantas del patio empezaron a marchitarse. Sin sol, la fotosíntesis se detuvo y las hojas se pusieron amarillas y luego negras. Los árboles de la calle perdieron sus hojas en pocas horas, como si fuera otoño acelerado.",
+            "visual": "dna",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "Las plantas se mueren"
+          },
+          {
+            "index": 15,
+            "kind": "idea",
+            "text": "En la radio explicaron que sin sol las plantas no podían producir su propio alimento y que morirían en pocos días. Los bosques y los campos se secarían, y con ellos los animales que se alimentan de plantas.",
+            "visual": "dna",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "Las plantas se mueren"
+          },
+          {
+            "index": 16,
+            "kind": "idea",
+            "text": "Mi mamá lloró cuando vio que su jardín se había muerto. Era el único lugar verde que teníamos. Intentamos salvar algunas plantas llevándolas cerca de la estufa, pero no fue suficiente.",
+            "visual": "dna",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "Las plantas se mueren"
+          },
+          {
+            "index": 17,
+            "kind": "idea",
+            "text": "El mundo se estaba volviendo gris y silencioso. Los pájaros ya no cantaban. Los insectos desaparecieron. Solo quedaban el frío y la oscuridad, y el sonido de la radio que seguía hablando de lo mismo.",
+            "visual": "dna",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "Las plantas se mueren"
+          },
+          {
+            "index": 18,
+            "kind": "idea",
+            "text": "Al cuarto día la radio dijo que el océano se estaba congelando desde los polos hacia el ecuador. El hielo avanzaba varios kilómetros por día. Los barcos que estaban en alta mar quedaron atrapados.",
+            "visual": "wave",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El océano se congela"
+          },
+          {
+            "index": 19,
+            "kind": "idea",
+            "text": "Los científicos explicaron que sin el sol el agua del mar perdía calor rápidamente y se congelaba. Esto era terrible porque el océano regula la temperatura del planeta. Sin océano líquido, el clima se volvía aún más extremo.",
+            "visual": "wave",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El océano se congela"
+          },
+          {
+            "index": 20,
+            "kind": "idea",
+            "text": "En nuestra ciudad, que está lejos del mar, no lo veíamos, pero sentíamos el frío que venía del sur. El viento era cada vez más fuerte y más helado. Las ventanas se empañaban por dentro con el vapor de nuestra respiración.",
+            "visual": "wave",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El océano se congela"
+          },
+          {
+            "index": 21,
+            "kind": "idea",
+            "text": "Dormíamos con toda la ropa puesta y con mantas encima. El perro dormía entre nosotros para darnos calor. Mi mamá decía que teníamos que ser fuertes y que el sol iba a volver.",
+            "visual": "wave",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El océano se congela"
+          },
+          {
+            "index": 22,
+            "kind": "idea",
+            "text": "Yo quería creerle, pero en el fondo tenía miedo.",
+            "visual": "wave",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El océano se congela"
+          },
+          {
+            "index": 23,
+            "kind": "idea",
+            "text": "Al quinto día la red eléctrica colapsó. Las plantas de energía que funcionaban con carbón o gas se apagaron porque no había combustible. Las centrales hidroeléctricas dejaron de funcionar porque los ríos se congelaron.",
+            "visual": "cable",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La electricidad se va"
+          },
+          {
+            "index": 24,
+            "kind": "idea",
+            "text": "La única energía que quedaba era la de los generadores a diésel, pero el combustible se estaba acabando. Sin electricidad no había calefacción, ni agua caliente, ni comunicaciones. La radio seguía funcionando con pilas, pero cada vez era más difícil encontrar pilas nuevas.",
+            "visual": "cable",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La electricidad se va"
+          },
+          {
+            "index": 25,
+            "kind": "idea",
+            "text": "Mi mamá y yo juntábamos madera del parque cercano, que estaba lleno de árboles caídos. El perro nos acompañaba y ladraba cuando veía algo moverse en la oscuridad.",
+            "visual": "cable",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La electricidad se va"
+          },
+          {
+            "index": 26,
+            "kind": "idea",
+            "text": "Por las noches, el cielo estaba completamente negro, sin estrellas, porque las nubes de polvo y hielo cubrían todo. Era como vivir dentro de una caja negra y fría.",
+            "visual": "cable",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La electricidad se va"
+          },
+          {
+            "index": 27,
+            "kind": "idea",
+            "text": "Al sexto día la gente empezó a entrar en pánico. En el centro de la ciudad hubo saqueos en los supermercados que todavía tenían comida. La policía no podía controlar a todos.",
+            "visual": "screen",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La gente entra en pánico"
+          },
+          {
+            "index": 28,
+            "kind": "idea",
+            "text": "Muchas familias decidieron irse hacia el sur, donde decían que hacía menos frío, pero las rutas estaban intransitables. En nuestro barrio nos organizamos: los vecinos se reunieron en la plaza y decidieron compartir lo que tenían.",
+            "visual": "screen",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La gente entra en pánico"
+          },
+          {
+            "index": 29,
+            "kind": "idea",
+            "text": "Mi mamá donó las conservas que había guardado. Un vecino que tenía un pozo de agua compartió el agua con todos. Otro vecino que sabía de electricidad armó un generador con una bicicleta y una batería de auto.",
+            "visual": "screen",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La gente entra en pánico"
+          },
+          {
+            "index": 30,
+            "kind": "idea",
+            "text": "Con eso podíamos cargar celulares y escuchar la radio por un rato. El perro se convirtió en la mascota del barrio: todos lo querían porque era el único que todavía movía la cola.",
+            "visual": "screen",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La gente entra en pánico"
+          },
+          {
+            "index": 31,
+            "kind": "idea",
+            "text": "En medio del caos, la solidaridad nos mantenía vivos.",
+            "visual": "screen",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La gente entra en pánico"
+          },
+          {
+            "index": 32,
+            "kind": "idea",
+            "text": "Al séptimo día la temperatura bajó a menos cuarenta grados. Ya no se podía estar afuera por más de unos minutos. La radio dijo que el gobierno estaba evacuando a la gente a refugios subterráneos, en minas y cuevas.",
+            "visual": "rocket",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "Buscando refugio"
+          },
+          {
+            "index": 33,
+            "kind": "idea",
+            "text": "En nuestra ciudad el refugio más cercano estaba en una mina abandonada a unos veinte kilómetros. Decidimos ir. Mi mamá preparó una mochila con comida, ropa de abrigo y la radio.",
+            "visual": "rocket",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "Buscando refugio"
+          },
+          {
+            "index": 34,
+            "kind": "idea",
+            "text": "Yo llevé al perro en brazos porque el suelo estaba congelado y le lastimaba las patas. Salimos al amanecer, cuando el viento era un poco menos fuerte. El camino estaba cubierto de hielo y nieve.",
+            "visual": "rocket",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "Buscando refugio"
+          },
+          {
+            "index": 35,
+            "kind": "idea",
+            "text": "En el camino encontramos a otras familias que iban hacia el mismo lugar. Caminamos juntos, compartiendo el calor y la comida. El perro caminaba entre nosotros y nos avisaba cuando había hielo fino en el suelo.",
+            "visual": "rocket",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "Buscando refugio"
+          },
+          {
+            "index": 36,
+            "kind": "idea",
+            "text": "Después de seis horas de caminata llegamos a la mina. Estaba lleno de gente, pero había lugar para todos.",
+            "visual": "rocket",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "Buscando refugio"
+          },
+          {
+            "index": 37,
+            "kind": "idea",
+            "text": "La mina era un laberinto de túneles y galerías. El gobierno había instalado generadores, estufas y camas. Había médicos, maestros y voluntarios. Todos trabajaban juntos para que el refugio funcionara.",
+            "visual": "satellite",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El refugio subterráneo"
+          },
+          {
+            "index": 38,
+            "kind": "idea",
+            "text": "Mi mamá se ofreció a cocinar y yo ayudaba a repartir la comida. El perro se hizo amigo de todos y dormía con los niños.",
+            "visual": "satellite",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El refugio subterráneo"
+          },
+          {
+            "index": 39,
+            "kind": "idea",
+            "text": "En la radio del refugio se escuchaba que en otros lugares la situación era peor: había ciudades enteras enterradas bajo el hielo.",
+            "visual": "satellite",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El refugio subterráneo"
+          },
+          {
+            "index": 40,
+            "kind": "idea",
+            "text": "Los científicos decían que si el sol no volvía en un mes, la Tierra se congelaría por completo y la vida tal como la conocíamos desaparecería.",
+            "visual": "satellite",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El refugio subterráneo"
+          },
+          {
+            "index": 41,
+            "kind": "idea",
+            "text": "Pero también decían que había una posibilidad: el sol podría volver a encenderse si el fenómeno que lo apagó se revertía. Nadie sabía cuándo. Solo podíamos esperar y cuidarnos unos a otros.",
+            "visual": "satellite",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El refugio subterráneo"
+          },
+          {
+            "index": 42,
+            "kind": "idea",
+            "text": "Los primeros días en la mina fueron difíciles. El espacio era reducido y había mucha gente. Pero la gente se organizó: cada familia tenía un espacio para dormir, y había turnos para cocinar, limpiar y cuidar a los enfermos.",
+            "visual": "clock",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "Los primeros días en la mina"
+          },
+          {
+            "index": 43,
+            "kind": "idea",
+            "text": "Los niños iban a una escuela improvisada donde los maestros enseñaban y jugaban con ellos. El perro se convirtió en la mascota oficial del refugio: los niños lo adoraban y él los cuidaba como si fuera un pastor.",
+            "visual": "clock",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "Los primeros días en la mina"
+          },
+          {
+            "index": 44,
+            "kind": "idea",
+            "text": "En la radio del refugio se transmitían noticias de todo el mundo. Los científicos decían que la temperatura del planeta había bajado a menos cincuenta grados en promedio y que el hielo cubría casi toda la superficie.",
+            "visual": "clock",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "Los primeros días en la mina"
+          },
+          {
+            "index": 45,
+            "kind": "idea",
+            "text": "Pero también había noticias de esperanza: en algunos lugares el sol parecía brillar un poco más, como si estuviera tratando de volver. Nadie sabía si era verdad o solo un deseo.",
+            "visual": "clock",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "Los primeros días en la mina"
+          },
+          {
+            "index": 46,
+            "kind": "idea",
+            "text": "En la mina había una radio potente que podía comunicarse con otros refugios del mundo. Todas las noches se hacía una reunión para escuchar las noticias.",
+            "visual": "screen",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La radio del refugio"
+          },
+          {
+            "index": 47,
+            "kind": "idea",
+            "text": "Los científicos explicaban que el sol no se había apagado por completo, sino que algo había bloqueado su luz, como una nube gigante de polvo y gas. Si esa nube se disipaba, el sol volvería a brillar.",
+            "visual": "screen",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La radio del refugio"
+          },
+          {
+            "index": 48,
+            "kind": "idea",
+            "text": "El problema era que nadie sabía cuánto tiempo tardaría. Mientras tanto, teníamos que cuidar la comida, el agua y la energía. Mi mamá y yo nos turnábamos para ayudar en la cocina.",
+            "visual": "screen",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La radio del refugio"
+          },
+          {
+            "index": 49,
+            "kind": "idea",
+            "text": "El perro siempre estaba cerca, vigilando. A veces, cuando el silencio era total, se oía un llanto de algún niño o el murmullo de la gente rezando. Pero también se oían risas cuando los niños jugaban con el perro.",
+            "visual": "screen",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La radio del refugio"
+          },
+          {
+            "index": 50,
+            "kind": "idea",
+            "text": "Esa era la señal de que todavía había esperanza.",
+            "visual": "screen",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La radio del refugio"
+          },
+          {
+            "index": 51,
+            "kind": "idea",
+            "text": "Los científicos del refugio diseñaron un plan para sobrevivir a largo plazo. Primero, cultivar alimentos con luces artificiales en las galerías más profundas. Segundo, reciclar el agua con filtros hechos de arena y carbón.",
+            "visual": "rocket",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El plan para sobrevivir"
+          },
+          {
+            "index": 52,
+            "kind": "idea",
+            "text": "Tercero, generar energía con bicicletas y turbinas de viento en la entrada de la mina. Cuarto, mantener la comunicación con otros refugios para compartir recursos e información. Yo me uní al equipo de cultivo: aprendí a plantar semillas bajo luces LED y a cuidar las plantas.",
+            "visual": "rocket",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El plan para sobrevivir"
+          },
+          {
+            "index": 53,
+            "kind": "idea",
+            "text": "Mi mamá se unió al equipo de cocina. El perro era el encargado de vigilar las plantas: si algo se movía en la oscuridad, ladraba. Poco a poco, el refugio se convirtió en una pequeña ciudad subterránea.",
+            "visual": "rocket",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El plan para sobrevivir"
+          },
+          {
+            "index": 54,
+            "kind": "idea",
+            "text": "La gente trabajaba, estudiaba y se ayudaba. La radio decía que en otros refugios estaban haciendo lo mismo. La humanidad no se había rendido.",
+            "visual": "rocket",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El plan para sobrevivir"
+          },
+          {
+            "index": 55,
+            "kind": "idea",
+            "text": "Pasaron semanas y la oscuridad no se levantó. La temperatura seguía bajando y la comida era cada vez más escasa. Pero la gente no se rendía. Los cultivos bajo luces artificiales empezaron a dar frutos: lechuga, tomate, papas.",
+            "visual": "orbit",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La oscuridad total"
+          },
+          {
+            "index": 56,
+            "kind": "idea",
+            "text": "El agua se reciclaba y se purificaba. La energía se generaba con esfuerzo humano y viento. En la escuela de la mina los niños aprendían sobre el sol, las estrellas y el universo.",
+            "visual": "orbit",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La oscuridad total"
+          },
+          {
+            "index": 57,
+            "kind": "idea",
+            "text": "Mi mamá me contaba que antes, cuando era chica, el sol salía todos los días y nadie pensaba en eso. Ahora sabíamos lo importante que era. El perro envejecía, pero seguía siendo el mismo: fiel, cariñoso y siempre alerta.",
+            "visual": "orbit",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La oscuridad total"
+          },
+          {
+            "index": 58,
+            "kind": "idea",
+            "text": "A veces, por la noche, salíamos a la entrada de la mina y mirábamos el cielo. No se veía nada. Solo oscuridad. Pero en el fondo de nuestro corazón, sabíamos que el sol estaba ahí, detrás de la nube, esperando para volver.",
+            "visual": "orbit",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "La oscuridad total"
+          },
+          {
+            "index": 59,
+            "kind": "idea",
+            "text": "Un día, un científico del refugio anunció que la nube de polvo estaba empezando a disiparse. En la entrada de la mina, mirando hacia el este, se veía una línea muy fina de luz, como si el sol estuviera tratando de salir.",
+            "visual": "satellite",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "Un rayo de esperanza"
+          },
+          {
+            "index": 60,
+            "kind": "idea",
+            "text": "La gente lloró de alegría. Pasaron varios días y la línea de luz se hizo más gruesa. El cielo empezó a cambiar de negro a gris oscuro, y luego a gris claro.",
+            "visual": "satellite",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "Un rayo de esperanza"
+          },
+          {
+            "index": 61,
+            "kind": "idea",
+            "text": "La temperatura subió un grado, luego dos. En la radio confirmaron que la nube se estaba disipando en todo el mundo. Los científicos explicaron que el fenómeno había sido causado por una erupción volcánica gigante que lanzó polvo y gas a la atmósfera, bloqueando el sol.",
+            "visual": "satellite",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "Un rayo de esperanza"
+          },
+          {
+            "index": 62,
+            "kind": "idea",
+            "text": "Ahora el polvo estaba cayendo y el sol volvía a brillar. El perro ladró cuando vio la primera luz: era como si supiera que todo iba a estar bien.",
+            "visual": "satellite",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "Un rayo de esperanza"
+          },
+          {
+            "index": 63,
+            "kind": "idea",
+            "text": "El día que el sol volvió a salir fue el más feliz de mi vida. Amaneció lentamente, con un cielo rojizo que se fue aclarando hasta que apareció el sol, enorme y brillante.",
+            "visual": "orbit",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El sol vuelve"
+          },
+          {
+            "index": 64,
+            "kind": "idea",
+            "text": "La gente salió de la mina llorando y riendo. El perro corrió por el campo, ladrando y moviendo la cola. Las plantas empezaron a reverdecer en pocos días. El hielo se derritió y los ríos volvieron a correr.",
+            "visual": "orbit",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El sol vuelve"
+          },
+          {
+            "index": 65,
+            "kind": "idea",
+            "text": "Los pájaros regresaron y el mundo volvió a tener color. Mi papá finalmente pudo volver a casa. Nos abrazamos durante mucho tiempo. La radio dijo que en todo el mundo la gente estaba celebrando.",
+            "visual": "orbit",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El sol vuelve"
+          },
+          {
+            "index": 66,
+            "kind": "idea",
+            "text": "Pero también decía que el mundo había cambiado: ahora todos sabíamos lo frágil que era la vida y lo importante que era cuidar el planeta. El sol no era eterno, y nosotros tampoco.",
+            "visual": "orbit",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El sol vuelve"
+          },
+          {
+            "index": 67,
+            "kind": "idea",
+            "text": "Pero mientras estuviera ahí, teníamos una oportunidad.",
+            "visual": "orbit",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El sol vuelve"
+          },
+          {
+            "index": 68,
+            "kind": "idea",
+            "text": "Hoy, años después, todavía recuerdo aquellos días de oscuridad. El perro ya no está, pero su recuerdo me acompaña. Cada mañana, cuando el sol sale por la ventana, me detengo un momento y lo miro.",
+            "visual": "heart",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El final"
+          },
+          {
+            "index": 69,
+            "kind": "idea",
+            "text": "A veces pienso en todo lo que pasó y en todo lo que aprendimos. Aprendimos a compartir, a cuidar el planeta y a no dar por sentado lo que tenemos.",
+            "visual": "heart",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El final"
+          },
+          {
+            "index": 70,
+            "kind": "idea",
+            "text": "El sol sigue ahí, brillando, y cada día es un regalo. Si alguna vez se apaga otra vez, sabemos que podemos sobrevivir si estamos juntos.",
+            "visual": "heart",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El final"
+          },
+          {
+            "index": 71,
+            "kind": "idea",
+            "text": "Pero también sabemos que no podemos esperar a que pase: tenemos que cuidar la Tierra ahora, para que el sol y la vida sigan brillando por siempre. Y cada mañana, cuando veo el sol, le doy las gracias por estar ahí.",
+            "visual": "heart",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El final"
+          },
+          {
+            "index": 72,
+            "kind": "idea",
+            "text": "Porque ahora sé que no es para siempre, y eso lo hace aún más valioso.",
+            "visual": "heart",
+            "label": "El sol se apaga",
+            "key": "",
+            "title": "El final"
+          },
+          {
+            "index": 73,
+            "kind": "outro",
+            "text": "Si te gustó esta historia, sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+            "visual": "outro",
+            "label": "",
+            "key": "",
+            "title": ""
+          }
+        ],
+        "full_text": "¡Hoy el sol no salió y el cielo se quedó negro como si fuera de noche a las ocho de la mañana! Me desperté con el despertador como todos los días, pero al abrir la cortina no había sol. Solo un cielo gris oscuro, como si todavía fuera de noche. Miré el reloj: eran las siete y media de la mañana. Pensé que era una tormenta, pero no había nubes, solo oscuridad. Mi mamá estaba en la cocina con una vela encendida, porque la luz eléctrica se había cortado. Me dijo que el sol no había salido y que toda la ciudad estaba igual. Salí al patio y el aire era frío, mucho más frío que un día normal de invierno. Las aves no cantaban. El perro estaba acurrucado contra la pared, temblando. En el celular no había señal, pero en la radio vieja del vecino se escuchaba una voz que repetía lo mismo: el sol se había apagado. Nadie sabía por qué. Solo sabíamos que el mundo había cambiado para siempre. A las diez de la mañana la temperatura ya había bajado diez grados. La gente empezó a salir a la calle con camperas y bufandas, preguntándose qué pasaba. Los comercios cerraron porque no había luz. En el supermercado la gente compraba velas, abrigos y comida que no necesitara heladera. Yo ayudé a mi mamá a juntar leña del patio y a tapar las ventanas con frazadas para que no se escape el calor. En la radio decían que el sol se había apagado por completo y que la temperatura iba a seguir bajando. Los científicos no tenían explicación. Algunos decían que era un fenómeno natural, otros que era el fin del mundo. Lo único seguro era que teníamos que prepararnos. Esa noche dormimos todos en el living, cerca de la estufa a leña, con varios colchones juntos. El perro se metió entre nosotros y no se movió en toda la noche. Al segundo día la heladera ya no enfriaba y la comida empezó a pudrirse. Mi mamá cocinó todo lo que pudo en la olla a leña: carne, verduras, arroz. Guardamos lo que sobró en frascos. En el supermercado ya no quedaba casi nada, porque la gente había comprado todo en el primer día. Los camiones de reparto no llegaban porque las rutas estaban cortadas por el hielo. En la radio decían que los gobiernos estaban repartiendo comida y abrigo, pero que no alcanzaba para todos. Mi papá, que estaba de viaje, no pudo volver porque los aviones no podían volar: el combustible se congelaba y los aeropuertos estaban cerrados. Lo único que podíamos hacer era cuidar lo que teníamos. Aprendí a comer menos y a compartir. El perro también comía menos, pero nunca se quejó. Era como si entendiera que todos estábamos en el mismo problema. Al tercer día las plantas del patio empezaron a marchitarse. Sin sol, la fotosíntesis se detuvo y las hojas se pusieron amarillas y luego negras. Los árboles de la calle perdieron sus hojas en pocas horas, como si fuera otoño acelerado. En la radio explicaron que sin sol las plantas no podían producir su propio alimento y que morirían en pocos días. Los bosques y los campos se secarían, y con ellos los animales que se alimentan de plantas. Mi mamá lloró cuando vio que su jardín se había muerto. Era el único lugar verde que teníamos. Intentamos salvar algunas plantas llevándolas cerca de la estufa, pero no fue suficiente. El mundo se estaba volviendo gris y silencioso. Los pájaros ya no cantaban. Los insectos desaparecieron. Solo quedaban el frío y la oscuridad, y el sonido de la radio que seguía hablando de lo mismo. Al cuarto día la radio dijo que el océano se estaba congelando desde los polos hacia el ecuador. El hielo avanzaba varios kilómetros por día. Los barcos que estaban en alta mar quedaron atrapados. Los científicos explicaron que sin el sol el agua del mar perdía calor rápidamente y se congelaba. Esto era terrible porque el océano regula la temperatura del planeta. Sin océano líquido, el clima se volvía aún más extremo. En nuestra ciudad, que está lejos del mar, no lo veíamos, pero sentíamos el frío que venía del sur. El viento era cada vez más fuerte y más helado. Las ventanas se empañaban por dentro con el vapor de nuestra respiración. Dormíamos con toda la ropa puesta y con mantas encima. El perro dormía entre nosotros para darnos calor. Mi mamá decía que teníamos que ser fuertes y que el sol iba a volver. Yo quería creerle, pero en el fondo tenía miedo. Al quinto día la red eléctrica colapsó. Las plantas de energía que funcionaban con carbón o gas se apagaron porque no había combustible. Las centrales hidroeléctricas dejaron de funcionar porque los ríos se congelaron. La única energía que quedaba era la de los generadores a diésel, pero el combustible se estaba acabando. Sin electricidad no había calefacción, ni agua caliente, ni comunicaciones. La radio seguía funcionando con pilas, pero cada vez era más difícil encontrar pilas nuevas. Mi mamá y yo juntábamos madera del parque cercano, que estaba lleno de árboles caídos. El perro nos acompañaba y ladraba cuando veía algo moverse en la oscuridad. Por las noches, el cielo estaba completamente negro, sin estrellas, porque las nubes de polvo y hielo cubrían todo. Era como vivir dentro de una caja negra y fría. Al sexto día la gente empezó a entrar en pánico. En el centro de la ciudad hubo saqueos en los supermercados que todavía tenían comida. La policía no podía controlar a todos. Muchas familias decidieron irse hacia el sur, donde decían que hacía menos frío, pero las rutas estaban intransitables. En nuestro barrio nos organizamos: los vecinos se reunieron en la plaza y decidieron compartir lo que tenían. Mi mamá donó las conservas que había guardado. Un vecino que tenía un pozo de agua compartió el agua con todos. Otro vecino que sabía de electricidad armó un generador con una bicicleta y una batería de auto. Con eso podíamos cargar celulares y escuchar la radio por un rato. El perro se convirtió en la mascota del barrio: todos lo querían porque era el único que todavía movía la cola. En medio del caos, la solidaridad nos mantenía vivos. Al séptimo día la temperatura bajó a menos cuarenta grados. Ya no se podía estar afuera por más de unos minutos. La radio dijo que el gobierno estaba evacuando a la gente a refugios subterráneos, en minas y cuevas. En nuestra ciudad el refugio más cercano estaba en una mina abandonada a unos veinte kilómetros. Decidimos ir. Mi mamá preparó una mochila con comida, ropa de abrigo y la radio. Yo llevé al perro en brazos porque el suelo estaba congelado y le lastimaba las patas. Salimos al amanecer, cuando el viento era un poco menos fuerte. El camino estaba cubierto de hielo y nieve. En el camino encontramos a otras familias que iban hacia el mismo lugar. Caminamos juntos, compartiendo el calor y la comida. El perro caminaba entre nosotros y nos avisaba cuando había hielo fino en el suelo. Después de seis horas de caminata llegamos a la mina. Estaba lleno de gente, pero había lugar para todos. La mina era un laberinto de túneles y galerías. El gobierno había instalado generadores, estufas y camas. Había médicos, maestros y voluntarios. Todos trabajaban juntos para que el refugio funcionara. Mi mamá se ofreció a cocinar y yo ayudaba a repartir la comida. El perro se hizo amigo de todos y dormía con los niños. En la radio del refugio se escuchaba que en otros lugares la situación era peor: había ciudades enteras enterradas bajo el hielo. Los científicos decían que si el sol no volvía en un mes, la Tierra se congelaría por completo y la vida tal como la conocíamos desaparecería. Pero también decían que había una posibilidad: el sol podría volver a encenderse si el fenómeno que lo apagó se revertía. Nadie sabía cuándo. Solo podíamos esperar y cuidarnos unos a otros. Los primeros días en la mina fueron difíciles. El espacio era reducido y había mucha gente. Pero la gente se organizó: cada familia tenía un espacio para dormir, y había turnos para cocinar, limpiar y cuidar a los enfermos. Los niños iban a una escuela improvisada donde los maestros enseñaban y jugaban con ellos. El perro se convirtió en la mascota oficial del refugio: los niños lo adoraban y él los cuidaba como si fuera un pastor. En la radio del refugio se transmitían noticias de todo el mundo. Los científicos decían que la temperatura del planeta había bajado a menos cincuenta grados en promedio y que el hielo cubría casi toda la superficie. Pero también había noticias de esperanza: en algunos lugares el sol parecía brillar un poco más, como si estuviera tratando de volver. Nadie sabía si era verdad o solo un deseo. En la mina había una radio potente que podía comunicarse con otros refugios del mundo. Todas las noches se hacía una reunión para escuchar las noticias. Los científicos explicaban que el sol no se había apagado por completo, sino que algo había bloqueado su luz, como una nube gigante de polvo y gas. Si esa nube se disipaba, el sol volvería a brillar. El problema era que nadie sabía cuánto tiempo tardaría. Mientras tanto, teníamos que cuidar la comida, el agua y la energía. Mi mamá y yo nos turnábamos para ayudar en la cocina. El perro siempre estaba cerca, vigilando. A veces, cuando el silencio era total, se oía un llanto de algún niño o el murmullo de la gente rezando. Pero también se oían risas cuando los niños jugaban con el perro. Esa era la señal de que todavía había esperanza. Los científicos del refugio diseñaron un plan para sobrevivir a largo plazo. Primero, cultivar alimentos con luces artificiales en las galerías más profundas. Segundo, reciclar el agua con filtros hechos de arena y carbón. Tercero, generar energía con bicicletas y turbinas de viento en la entrada de la mina. Cuarto, mantener la comunicación con otros refugios para compartir recursos e información. Yo me uní al equipo de cultivo: aprendí a plantar semillas bajo luces LED y a cuidar las plantas. Mi mamá se unió al equipo de cocina. El perro era el encargado de vigilar las plantas: si algo se movía en la oscuridad, ladraba. Poco a poco, el refugio se convirtió en una pequeña ciudad subterránea. La gente trabajaba, estudiaba y se ayudaba. La radio decía que en otros refugios estaban haciendo lo mismo. La humanidad no se había rendido. Pasaron semanas y la oscuridad no se levantó. La temperatura seguía bajando y la comida era cada vez más escasa. Pero la gente no se rendía. Los cultivos bajo luces artificiales empezaron a dar frutos: lechuga, tomate, papas. El agua se reciclaba y se purificaba. La energía se generaba con esfuerzo humano y viento. En la escuela de la mina los niños aprendían sobre el sol, las estrellas y el universo. Mi mamá me contaba que antes, cuando era chica, el sol salía todos los días y nadie pensaba en eso. Ahora sabíamos lo importante que era. El perro envejecía, pero seguía siendo el mismo: fiel, cariñoso y siempre alerta. A veces, por la noche, salíamos a la entrada de la mina y mirábamos el cielo. No se veía nada. Solo oscuridad. Pero en el fondo de nuestro corazón, sabíamos que el sol estaba ahí, detrás de la nube, esperando para volver. Un día, un científico del refugio anunció que la nube de polvo estaba empezando a disiparse. En la entrada de la mina, mirando hacia el este, se veía una línea muy fina de luz, como si el sol estuviera tratando de salir. La gente lloró de alegría. Pasaron varios días y la línea de luz se hizo más gruesa. El cielo empezó a cambiar de negro a gris oscuro, y luego a gris claro. La temperatura subió un grado, luego dos. En la radio confirmaron que la nube se estaba disipando en todo el mundo. Los científicos explicaron que el fenómeno había sido causado por una erupción volcánica gigante que lanzó polvo y gas a la atmósfera, bloqueando el sol. Ahora el polvo estaba cayendo y el sol volvía a brillar. El perro ladró cuando vio la primera luz: era como si supiera que todo iba a estar bien. El día que el sol volvió a salir fue el más feliz de mi vida. Amaneció lentamente, con un cielo rojizo que se fue aclarando hasta que apareció el sol, enorme y brillante. La gente salió de la mina llorando y riendo. El perro corrió por el campo, ladrando y moviendo la cola. Las plantas empezaron a reverdecer en pocos días. El hielo se derritió y los ríos volvieron a correr. Los pájaros regresaron y el mundo volvió a tener color. Mi papá finalmente pudo volver a casa. Nos abrazamos durante mucho tiempo. La radio dijo que en todo el mundo la gente estaba celebrando. Pero también decía que el mundo había cambiado: ahora todos sabíamos lo frágil que era la vida y lo importante que era cuidar el planeta. El sol no era eterno, y nosotros tampoco. Pero mientras estuviera ahí, teníamos una oportunidad. Hoy, años después, todavía recuerdo aquellos días de oscuridad. El perro ya no está, pero su recuerdo me acompaña. Cada mañana, cuando el sol sale por la ventana, me detengo un momento y lo miro. A veces pienso en todo lo que pasó y en todo lo que aprendimos. Aprendimos a compartir, a cuidar el planeta y a no dar por sentado lo que tenemos. El sol sigue ahí, brillando, y cada día es un regalo. Si alguna vez se apaga otra vez, sabemos que podemos sobrevivir si estamos juntos. Pero también sabemos que no podemos esperar a que pase: tenemos que cuidar la Tierra ahora, para que el sol y la vida sigan brillando por siempre. Y cada mañana, cuando veo el sol, le doy las gracias por estar ahí. Porque ahora sé que no es para siempre, y eso lo hace aún más valioso. Si te gustó esta historia, sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+        "word_count": 2383,
+        "created_at": "2026-12-25T06:46:23+00:00",
+        "generator": "historia-larga-banco-local",
+        "topic_source": "banco-historias-largas",
+        "notes": "Historia larga de un solo tema: El sol se apaga (16 capítulos)."
+      },
+      "generator": "historia-larga-banco-local",
+      "tts": {
+        "engine": "edge-tts",
+        "model": "edge-tts",
+        "voice": "es-AR-TomasNeural",
+        "language": "es-419 (es-MX)",
+        "license": "Voz neuronal de Microsoft Edge via edge-tts (gratuita, en línea)",
+        "fallback": "es_MX-ald-medium"
+      },
+      "music_license": {
+        "license": "CC0-1.0",
+        "title": "Fondo cósmico sintetizado",
+        "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros."
+      },
+      "subtitles_path": "output/2026-12-25_que-pasaria-si-el-sol-se-apagara/subtitles.srt",
+      "verification": {
+        "duration_seconds": 932.7,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "video_codec": "h264",
+        "pix_fmt": "yuv420p",
+        "video_profile": "High",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_duration_seconds": 932.7,
+        "has_audio": true,
+        "size_bytes": 129501633,
+        "bit_rate": 1110767,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "audio_mean_volume_db": -20.4
+      },
+      "errors": [],
+      "app_version": "1.0.0",
+      "story": {
+        "id": "que-pasaria-si-el-sol-se-apagara",
+        "chapters": 16
+      }
+    },
+    {
       "run_id": "2026-12-24_la-luna-desaparece",
       "created_at": "2026-12-24T06:54:34+00:00",
       "updated_at": "2026-12-24T15:49:01+00:00",
