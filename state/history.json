@@ -4,7 +4,7 @@
     {
       "run_id": "2026-12-25_el-sol-se-apaga",
       "created_at": "2026-12-25T06:54:12+00:00",
-      "updated_at": "2026-12-25T06:54:37+00:00",
+      "updated_at": "2026-12-25T15:32:24+00:00",
       "finished_at": "2026-12-25T06:54:37+00:00",
       "status": "success",
       "mode": "teaser",
@@ -115,7 +115,48 @@
         "audio_mean_volume_db": -20.7
       },
       "errors": [],
-      "app_version": "1.0.0"
+      "app_version": "1.0.0",
+      "youtube": {
+        "status": "uploaded",
+        "video_id": "H7YT7c7vPYQ",
+        "url": "https://youtube.com/shorts/H7YT7c7vPYQ",
+        "title": "El sol se apaga: lo que nadie te cuenta (parte 1) #Shorts",
+        "visibility": "public",
+        "privacy_status": "public",
+        "publish_at": null,
+        "state": "processing",
+        "sha256": "7048fa103729a330cb18be94c3f9bdc5f3de1cecc0d6509b6f5f5b29e0acb97d",
+        "duplicate": false,
+        "matched_by": null,
+        "attempts": 1,
+        "verification": {
+          "video_id": "H7YT7c7vPYQ",
+          "title": "El sol se apaga: lo que nadie te cuenta (parte 1) #Shorts",
+          "privacy_status": "public",
+          "upload_status": "uploaded",
+          "publish_at": null,
+          "self_declared_made_for_kids": false,
+          "made_for_kids": null,
+          "failure_reason": null,
+          "rejection_reason": null,
+          "processing_status": "processing",
+          "processing_progress": null,
+          "processing_failure_reason": null,
+          "snippet_published_at": "2026-12-25T15:31:44Z",
+          "channel_title": "mundo stickman",
+          "channel_id": "UCPj4rKEXDauKfOq2U9fI_iw",
+          "category_id": "24",
+          "default_language": "es-419",
+          "default_audio_language": "es-419",
+          "checked_at": "2026-12-25T15:31:51+00:00",
+          "state": "processing",
+          "url": "https://youtube.com/shorts/H7YT7c7vPYQ",
+          "poll_attempts": 3,
+          "thumbnail": "error: thumbnails.set (miniatura) falló (HTTP 429): The user has uploaded too many thumbnails recently. Please try the request again later. [códigos: uploadRateLimitExceeded]"
+        },
+        "error": null,
+        "updated_at": "2026-12-25T15:32:24+00:00"
+      }
     },
     {
       "run_id": "2026-12-25_que-pasaria-si-el-sol-se-apagara",

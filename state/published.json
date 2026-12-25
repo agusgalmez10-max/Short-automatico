@@ -160,6 +160,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-24T21:27:27+00:00",
       "uploaded_at": "2026-12-24T21:27:27+00:00"
+    },
+    "7048fa103729a330cb18be94c3f9bdc5f3de1cecc0d6509b6f5f5b29e0acb97d": {
+      "sha256": "7048fa103729a330cb18be94c3f9bdc5f3de1cecc0d6509b6f5f5b29e0acb97d",
+      "video_id": "H7YT7c7vPYQ",
+      "url": "https://youtube.com/shorts/H7YT7c7vPYQ",
+      "topic_id": "que-pasaria-si-el-sol-se-apagara-teaser-1",
+      "run_id": "2026-12-25_el-sol-se-apaga",
+      "title": "El sol se apaga: lo que nadie te cuenta (parte 1) #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-25T15:31:51+00:00",
+      "uploaded_at": "2026-12-25T15:31:51+00:00"
     }
   },
   "topics": {
@@ -434,6 +450,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-24T21:27:27+00:00",
       "uploaded_at": "2026-12-24T21:27:27+00:00"
+    },
+    "que-pasaria-si-el-sol-se-apagara-teaser-1": {
+      "sha256": "7048fa103729a330cb18be94c3f9bdc5f3de1cecc0d6509b6f5f5b29e0acb97d",
+      "video_id": "H7YT7c7vPYQ",
+      "url": "https://youtube.com/shorts/H7YT7c7vPYQ",
+      "topic_id": "que-pasaria-si-el-sol-se-apagara-teaser-1",
+      "run_id": "2026-12-25_el-sol-se-apaga",
+      "title": "El sol se apaga: lo que nadie te cuenta (parte 1) #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-25T15:31:51+00:00",
+      "uploaded_at": "2026-12-25T15:31:51+00:00"
     }
   }
 }
