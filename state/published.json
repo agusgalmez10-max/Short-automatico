@@ -192,6 +192,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-25T21:26:59+00:00",
       "uploaded_at": "2026-12-25T21:26:59+00:00"
+    },
+    "051683bd61cf5af16443553804ce7c5decc9a4f7aa39320cccc1e391615473d2": {
+      "sha256": "051683bd61cf5af16443553804ce7c5decc9a4f7aa39320cccc1e391615473d2",
+      "video_id": "064bmaJ2oFE",
+      "url": "https://youtube.com/shorts/064bmaJ2oFE",
+      "topic_id": "agujero-negro-cerca-tierra-teaser-1",
+      "run_id": "2026-12-26_agujero-negro-cerca-de-la-tierra",
+      "title": "Agujero negro cerca de la Tierra: lo que nadie te cuenta (parte 1) #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-26T15:21:58+00:00",
+      "uploaded_at": "2026-12-26T15:21:58+00:00"
     }
   },
   "topics": {
@@ -404,11 +420,11 @@
       "uploaded_at": "2026-12-24T15:48:52+00:00"
     },
     "agujero-negro-cerca-tierra-teaser-1": {
-      "sha256": "923f47b08f365cf90fd45343b71fb9039f7e0d645f0a9df2b28cafc966173211",
-      "video_id": "ZUy655EDyKw",
-      "url": "https://youtube.com/shorts/ZUy655EDyKw",
+      "sha256": "051683bd61cf5af16443553804ce7c5decc9a4f7aa39320cccc1e391615473d2",
+      "video_id": "064bmaJ2oFE",
+      "url": "https://youtube.com/shorts/064bmaJ2oFE",
       "topic_id": "agujero-negro-cerca-tierra-teaser-1",
-      "run_id": "2026-12-22_agujero-negro-cerca-de-la-tierra-2",
+      "run_id": "2026-12-26_agujero-negro-cerca-de-la-tierra",
       "title": "Agujero negro cerca de la Tierra: lo que nadie te cuenta (parte 1) #Shorts",
       "visibility": "public",
       "privacy_status": "public",
@@ -416,8 +432,8 @@
       "state": "processing",
       "upload_status": "uploaded",
       "processing_status": "processing",
-      "published_at": "2026-12-22T14:56:47+00:00",
-      "uploaded_at": "2026-12-22T14:56:47+00:00"
+      "published_at": "2026-12-26T15:21:58+00:00",
+      "uploaded_at": "2026-12-26T15:21:58+00:00"
     },
     "que-pasaria-si-la-luna-desapareciera-2026-12-22-que-pasaria-si-la-luna-desapareciera": {
       "sha256": "798354c26f1f193960c565eea3843c01c34a2778181557454dd112352f3b6fd6",
