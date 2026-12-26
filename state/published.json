@@ -208,6 +208,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-26T15:21:58+00:00",
       "uploaded_at": "2026-12-26T15:21:58+00:00"
+    },
+    "a17b86afba90a0d59f724c789041c77ea9852da0c521d4e3744768e2efe19470": {
+      "sha256": "a17b86afba90a0d59f724c789041c77ea9852da0c521d4e3744768e2efe19470",
+      "video_id": "zYU7jQy9Tl8",
+      "url": "https://www.youtube.com/watch?v=zYU7jQy9Tl8",
+      "topic_id": "agujero-negro-cerca-tierra-2026-12-26-agujero-negro-cerca-tierra",
+      "run_id": "2026-12-26_agujero-negro-cerca-tierra",
+      "title": "¿Qué pasaría si un agujero negro pasa cerca de la Tierra?",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-26T21:24:23+00:00",
+      "uploaded_at": "2026-12-26T21:24:23+00:00"
     }
   },
   "topics": {
@@ -514,6 +530,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-25T21:26:59+00:00",
       "uploaded_at": "2026-12-25T21:26:59+00:00"
+    },
+    "agujero-negro-cerca-tierra-2026-12-26-agujero-negro-cerca-tierra": {
+      "sha256": "a17b86afba90a0d59f724c789041c77ea9852da0c521d4e3744768e2efe19470",
+      "video_id": "zYU7jQy9Tl8",
+      "url": "https://www.youtube.com/watch?v=zYU7jQy9Tl8",
+      "topic_id": "agujero-negro-cerca-tierra-2026-12-26-agujero-negro-cerca-tierra",
+      "run_id": "2026-12-26_agujero-negro-cerca-tierra",
+      "title": "¿Qué pasaría si un agujero negro pasa cerca de la Tierra?",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-26T21:24:23+00:00",
+      "uploaded_at": "2026-12-26T21:24:23+00:00"
     }
   }
 }
