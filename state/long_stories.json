@@ -1,6 +1,8 @@
 {
   "version": 1,
-  "used_in_cycle": [],
+  "used_in_cycle": [
+    "agujero-negro-cerca-tierra"
+  ],
   "history": {
     "que-pasaria-si-el-sol-se-apagara": {
       "uses": 2,
@@ -11,8 +13,8 @@
       "last_used": "2026-12-24T06:54:34+00:00"
     },
     "agujero-negro-cerca-tierra": {
-      "uses": 2,
-      "last_used": "2026-12-26T06:48:14+00:00"
+      "uses": 3,
+      "last_used": "2026-12-27T06:49:24+00:00"
     }
   }
 }
