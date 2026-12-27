@@ -142,7 +142,7 @@
     {
       "run_id": "2026-12-27_agujero-negro-cerca-tierra",
       "created_at": "2026-12-27T06:32:35+00:00",
-      "updated_at": "2026-12-27T06:49:24+00:00",
+      "updated_at": "2026-12-27T21:24:13+00:00",
       "finished_at": "2026-12-27T06:49:24+00:00",
       "status": "success",
       "mode": "long",
@@ -1089,6 +1089,47 @@
       "story": {
         "id": "agujero-negro-cerca-tierra",
         "chapters": 16
+      },
+      "youtube": {
+        "status": "uploaded",
+        "video_id": "kP_grU7Lqv4",
+        "url": "https://www.youtube.com/watch?v=kP_grU7Lqv4",
+        "title": "¿Qué pasaría si un agujero negro pasa cerca de la Tierra?",
+        "visibility": "public",
+        "privacy_status": "public",
+        "publish_at": null,
+        "state": "processing",
+        "sha256": "4b590e0961b3b70a315ef0bc74ebc5e42d115a36ca9f4527e62c360d7ca908d3",
+        "duplicate": false,
+        "matched_by": null,
+        "attempts": 1,
+        "verification": {
+          "video_id": "kP_grU7Lqv4",
+          "title": "¿Qué pasaría si un agujero negro pasa cerca de la Tierra?",
+          "privacy_status": "public",
+          "upload_status": "uploaded",
+          "publish_at": null,
+          "self_declared_made_for_kids": false,
+          "made_for_kids": false,
+          "failure_reason": null,
+          "rejection_reason": null,
+          "processing_status": "processing",
+          "processing_progress": null,
+          "processing_failure_reason": null,
+          "snippet_published_at": "2026-12-27T21:24:01Z",
+          "channel_title": "mundo stickman",
+          "channel_id": "UCPj4rKEXDauKfOq2U9fI_iw",
+          "category_id": "24",
+          "default_language": "es-419",
+          "default_audio_language": "es-419",
+          "checked_at": "2026-12-27T21:24:10+00:00",
+          "state": "processing",
+          "url": "https://www.youtube.com/watch?v=kP_grU7Lqv4",
+          "poll_attempts": 3,
+          "thumbnail": "uploaded"
+        },
+        "error": null,
+        "updated_at": "2026-12-27T21:24:12+00:00"
       }
     },
     {
