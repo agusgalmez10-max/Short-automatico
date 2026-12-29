@@ -1,13 +1,10 @@
 {
   "version": 1,
-  "used_in_cycle": [
-    "agujero-negro-cerca-tierra",
-    "que-pasaria-si-la-luna-desapareciera"
-  ],
+  "used_in_cycle": [],
   "history": {
     "que-pasaria-si-el-sol-se-apagara": {
-      "uses": 2,
-      "last_used": "2026-12-25T06:54:12+00:00"
+      "uses": 3,
+      "last_used": "2026-12-29T07:13:20+00:00"
     },
     "que-pasaria-si-la-luna-desapareciera": {
       "uses": 3,
