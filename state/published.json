@@ -256,6 +256,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-28T21:29:39+00:00",
       "uploaded_at": "2026-12-28T21:29:39+00:00"
+    },
+    "fe38b9e6cab7a1e73e445c76036895a4e11fd54b44a2a697f7580d316d907a54": {
+      "sha256": "fe38b9e6cab7a1e73e445c76036895a4e11fd54b44a2a697f7580d316d907a54",
+      "video_id": "vpCIHaR04uo",
+      "url": "https://www.youtube.com/watch?v=vpCIHaR04uo",
+      "topic_id": "que-pasaria-si-el-sol-se-apagara-2026-12-29-que-pasaria-si-el-sol-se-apagara",
+      "run_id": "2026-12-29_que-pasaria-si-el-sol-se-apagara",
+      "title": "¿Qué pasaría si el sol se apagara de un día para el otro?",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-29T21:30:12+00:00",
+      "uploaded_at": "2026-12-29T21:30:12+00:00"
     }
   },
   "topics": {
@@ -610,6 +626,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-28T21:29:39+00:00",
       "uploaded_at": "2026-12-28T21:29:39+00:00"
+    },
+    "que-pasaria-si-el-sol-se-apagara-2026-12-29-que-pasaria-si-el-sol-se-apagara": {
+      "sha256": "fe38b9e6cab7a1e73e445c76036895a4e11fd54b44a2a697f7580d316d907a54",
+      "video_id": "vpCIHaR04uo",
+      "url": "https://www.youtube.com/watch?v=vpCIHaR04uo",
+      "topic_id": "que-pasaria-si-el-sol-se-apagara-2026-12-29-que-pasaria-si-el-sol-se-apagara",
+      "run_id": "2026-12-29_que-pasaria-si-el-sol-se-apagara",
+      "title": "¿Qué pasaría si el sol se apagara de un día para el otro?",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-29T21:30:12+00:00",
+      "uploaded_at": "2026-12-29T21:30:12+00:00"
     }
   }
 }
