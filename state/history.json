@@ -4,7 +4,7 @@
     {
       "run_id": "2026-12-29_el-sol-se-apaga",
       "created_at": "2026-12-29T07:13:20+00:00",
-      "updated_at": "2026-12-29T07:14:02+00:00",
+      "updated_at": "2026-12-29T15:37:48+00:00",
       "finished_at": "2026-12-29T07:14:02+00:00",
       "status": "success",
       "mode": "teaser",
@@ -115,7 +115,29 @@
         "audio_mean_volume_db": -21.0
       },
       "errors": [],
-      "app_version": "1.0.0"
+      "app_version": "1.0.0",
+      "youtube": {
+        "status": "duplicate",
+        "video_id": "H7YT7c7vPYQ",
+        "url": "https://youtube.com/shorts/H7YT7c7vPYQ",
+        "title": "El sol se apaga: lo que nadie te cuenta (parte 1) #Shorts",
+        "visibility": "public",
+        "privacy_status": "public",
+        "publish_at": null,
+        "state": "processing",
+        "sha256": "d79ae78eae8093ed6ecc659b85c0fe269badb7642a09c06d6389fdace62a553e",
+        "duplicate": true,
+        "matched_by": "topic_id",
+        "attempts": 0,
+        "verification": {
+          "matched_by": "topic_id",
+          "existing_run_id": "2026-12-25_el-sol-se-apaga",
+          "existing_topic_id": "que-pasaria-si-el-sol-se-apagara-teaser-1",
+          "existing_video_id": "H7YT7c7vPYQ"
+        },
+        "error": null,
+        "updated_at": "2026-12-29T15:37:48+00:00"
+      }
     },
     {
       "run_id": "2026-12-29_que-pasaria-si-el-sol-se-apagara",
