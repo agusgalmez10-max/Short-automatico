@@ -1,11 +1,11 @@
 name: Videos automaticos (generar)
 
 # Nueva politica de publicacion:
-#   12:00 ART (15:00 UTC) -> 1 YouTube Short (avance del video largo del dia)
-#   18:00 ART (21:00 UTC) -> 1 video largo
+#   12:00 ART (15:00 UTC) -> 1 YouTube Short de un tema espacial del banco de temas
+#   18:00 ART (21:00 UTC) -> 1 video largo (historia del banco de historias largas)
 # La generacion (sin publicar) se hace a las 03:00 ART (06:00 UTC) para tener
-# listos el video largo y su Short avance antes de publicar.
-# Los Shorts son avances del video largo correspondiente (no independientes).
+# listos el video largo y el Short antes de publicar.
+# Cada Short y cada video largo salen de rotaciones distintas, sin repetir tema.
 on:
   schedule:
     - cron: "0 6 * * *"
@@ -91,14 +91,11 @@ jobs:
       - name: Diagnostico del entorno
         run: python -m shorts doctor
 
-      - name: Generar video largo + Short avance (sin publicar)
-        env:
-          EVENT_NAME: ${{ github.event_name }}
-          SCHEDULE: ${{ github.event.schedule }}
-          INPUT_FORMAT: ${{ inputs.format }}
-        run: |
-          echo "Generando: long (evento: $EVENT_NAME, cron: $SCHEDULE)"
-          python -m shorts make --auto --long --teasers
+      - name: Generar video largo (sin publicar)
+        run: python -m shorts make --auto --long
+
+      - name: Generar Short independiente del tema del dia (sin publicar)
+        run: python -m shorts make --auto
 
       - name: Guardar el MP4 como artefacto (1 dia)
         if: always()
