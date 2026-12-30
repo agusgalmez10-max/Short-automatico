@@ -1,7 +1,8 @@
 {
   "version": 1,
   "used_in_cycle": [
-    "que-pasaria-si-la-luna-desapareciera"
+    "que-pasaria-si-la-luna-desapareciera",
+    "que-pasaria-si-un-cometa-gigante-pasara-cerca-de-la-tierra"
   ],
   "history": {
     "que-pasaria-si-el-sol-se-apagara": {
@@ -15,6 +16,10 @@
     "agujero-negro-cerca-tierra": {
       "uses": 3,
       "last_used": "2026-12-27T06:49:24+00:00"
+    },
+    "que-pasaria-si-un-cometa-gigante-pasara-cerca-de-la-tierra": {
+      "uses": 1,
+      "last_used": "2026-12-30T22:27:29+00:00"
     }
   }
 }

@@ -2,12 +2,18 @@
   "version": 1,
   "cycle": 5,
   "used_in_cycle": [
-    "por-que-el-espacio-es-negro"
+    "por-que-el-espacio-es-negro",
+    "por-que-los-cometas-tienen-cola"
   ],
   "history": {
     "por-que-el-espacio-es-negro": {
       "uses": 1,
       "last_used": "2026-12-22T01:03:34+00:00",
+      "cycle": 5
+    },
+    "por-que-los-cometas-tienen-cola": {
+      "uses": 1,
+      "last_used": "2026-12-30T22:28:07+00:00",
       "cycle": 5
     }
   }

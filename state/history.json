@@ -2,6 +2,937 @@
   "version": 1,
   "entries": [
     {
+      "run_id": "2026-12-30_por-que-los-cometas-tienen-cola",
+      "created_at": "2026-12-30T22:27:29+00:00",
+      "updated_at": "2026-12-30T22:28:07+00:00",
+      "finished_at": "2026-12-30T22:28:07+00:00",
+      "status": "success",
+      "mode": "auto",
+      "topic_id": "por-que-los-cometas-tienen-cola",
+      "topic": "Por qué los cometas tienen cola",
+      "category": "ciencia",
+      "title": "Por qué los cometas tienen cola cuando se acercan al sol",
+      "video_path": "output/2026-12-30_por-que-los-cometas-tienen-cola/2026-12-30_por-que-los-cometas-tienen-cola.mp4",
+      "run_dir": "output/2026-12-30_por-que-los-cometas-tienen-cola",
+      "duration_seconds": 31.966,
+      "script": {
+        "topic_id": "por-que-los-cometas-tienen-cola",
+        "topic": "Por qué los cometas tienen cola",
+        "category": "ciencia",
+        "title": "Por qué los cometas tienen cola cuando se acercan al sol",
+        "hook": "Un cometa crece una cola gigante al acercarse al sol. ¡Mi hielo se evapora en el camino!",
+        "ideas": [
+          "Los cometas son bolas de hielo y polvo que orbitan el sol.",
+          "Al acercarse al sol, el hielo se evapora y forma una cola de gas y polvo.",
+          "El viento solar empuja esa cola, que siempre apunta lejos del sol."
+        ],
+        "closing": "La cola del cometa es hielo que se escapa. Sígueme para más curiosidades.",
+        "scenes": [
+          {
+            "index": 0,
+            "kind": "hook",
+            "text": "Un cometa crece una cola gigante al acercarse al sol. ¡Mi hielo se evapora en el camino!",
+            "visual": "hook",
+            "label": "",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 1,
+            "kind": "idea",
+            "text": "Los cometas son bolas de hielo y polvo que orbitan el sol.",
+            "visual": "screen",
+            "label": "Bolas de hielo",
+            "key": "Composición",
+            "title": ""
+          },
+          {
+            "index": 2,
+            "kind": "idea",
+            "text": "Al acercarse al sol, el hielo se evapora y forma una cola de gas y polvo.",
+            "visual": "chip",
+            "label": "Hielo se evapora",
+            "key": "Calor",
+            "title": ""
+          },
+          {
+            "index": 3,
+            "kind": "idea",
+            "text": "El viento solar empuja esa cola, que siempre apunta lejos del sol.",
+            "visual": "heart",
+            "label": "Viento solar",
+            "key": "Dirección",
+            "title": ""
+          },
+          {
+            "index": 4,
+            "kind": "outro",
+            "text": "La cola del cometa es hielo que se escapa. Sígueme para más curiosidades.",
+            "visual": "outro",
+            "label": "",
+            "key": "",
+            "title": ""
+          }
+        ],
+        "full_text": "Un cometa crece una cola gigante al acercarse al sol. ¡Mi hielo se evapora en el camino! Los cometas son bolas de hielo y polvo que orbitan el sol. Al acercarse al sol, el hielo se evapora y forma una cola de gas y polvo. El viento solar empuja esa cola, que siempre apunta lejos del sol. La cola del cometa es hielo que se escapa. Sígueme para más curiosidades.",
+        "word_count": 70,
+        "created_at": "2026-12-30T22:27:29+00:00",
+        "generator": "local-plantillas",
+        "topic_source": "banco-local",
+        "notes": ""
+      },
+      "generator": "local-plantillas",
+      "tts": {
+        "engine": "edge-tts",
+        "model": "edge-tts",
+        "voice": "es-AR-ElenaNeural",
+        "language": "es-419 (es-MX)",
+        "license": "Voz neuronal de Microsoft Edge via edge-tts (gratuita, en línea)",
+        "fallback": "es_MX-ald-medium"
+      },
+      "music_license": {
+        "license": "CC0-1.0",
+        "title": "Fondo cósmico sintetizado",
+        "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros."
+      },
+      "subtitles_path": "output/2026-12-30_por-que-los-cometas-tienen-cola/subtitles.srt",
+      "verification": {
+        "duration_seconds": 31.966,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "video_codec": "h264",
+        "pix_fmt": "yuv420p",
+        "video_profile": "High",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_duration_seconds": 31.966,
+        "has_audio": true,
+        "size_bytes": 4080142,
+        "bit_rate": 1021119,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "audio_mean_volume_db": -21.0
+      },
+      "errors": [],
+      "app_version": "1.0.0"
+    },
+    {
+      "run_id": "2026-12-30_que-pasaria-si-un-cometa-gigante-pasara-cerc",
+      "created_at": "2026-12-30T22:04:05+00:00",
+      "updated_at": "2026-12-30T22:27:29+00:00",
+      "finished_at": "2026-12-30T22:27:29+00:00",
+      "status": "success",
+      "mode": "long",
+      "topic_id": "que-pasaria-si-un-cometa-gigante-pasara-cerca-de-la-tierra",
+      "topic": "Un cometa gigante pasa cerca",
+      "category": "ciencia",
+      "title": "¿Qué pasaría si un cometa gigante pasara cerca de la Tierra?",
+      "video_path": "output/2026-12-30_que-pasaria-si-un-cometa-gigante-pasara-cerc/2026-12-30_que-pasaria-si-un-cometa-gigante-pasara-cerc.mp4",
+      "run_dir": "output/2026-12-30_que-pasaria-si-un-cometa-gigante-pasara-cerc",
+      "duration_seconds": 1214.533,
+      "script": {
+        "topic_id": "que-pasaria-si-un-cometa-gigante-pasara-cerca-de-la-tierra",
+        "topic": "Un cometa gigante pasa cerca",
+        "category": "ciencia",
+        "title": "¿Qué pasaría si un cometa gigante pasara cerca de la Tierra?",
+        "hook": "¡Un cometa del tamaño de una montaña viene directo hacia la Tierra! Se acerca más y más y su cola ya se ve en el cielo. ¿Nos va a pasar por encima o nos va a dar?",
+        "ideas": [
+          "Lunes a la noche.\nEstás en el patio con Lucía cuando ves una luz con cola en el cielo.\nNo es un avión: se queda quieta entre las estrellas y brilla verde.\nLucía dice que es una estrella fugaz que se quedó dormida.\nEl problema nuevo: es un cometa y viene hacia nosotros.\nLucía te mira con los ojos grandes. «¿Esto es de verdad?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nEstás en el patio con Lucía cuando ves una luz con cola en el cielo. No es un avión: se queda quieta entre las estrellas y brilla verde. Lucía dice que es una estrella fugaz que se quedó dormida. El problema nuevo es este: es un cometa y viene hacia nosotros. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» Los cometas son bolas de hielo y polvo que viajan por el sistema solar. Cuando se acercan al sol, el hielo se evapora y forman una cola enorme.",
+          "Martes.\nEn el celular aparece la alerta: un cometa gigante se acerca a la Tierra.\nRivas entra a clase y dice que es un satélite.\nMarcos dice que él vio uno más grande el año pasado.\nDani le cree.\nTú no.\nEl problema nuevo: los cálculos dicen que va a pasar muy cerca.\nLucía te aprieta la mano. «¿Vamos a estar bien?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las doce.\nEn el celular aparece la alerta: un cometa gigante se acerca a la Tierra. Rivas entra a clase y dice que es un satélite. Marcos dice que él vio uno más grande el año pasado. Dani le cree. Tú no. El problema nuevo es este: los cálculos dicen que va a pasar muy cerca. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. Los astrónomos siguen la órbita de un cometa con telescopios y calculan si va a pasar cerca de la Tierra. La distancia se mide en millones de kilómetros.",
+          "Miércoles.\nEl cometa se ve de día, cosa que nunca pasa.\nTiene una cola larga que cruza media ciudad.\nLa gente saca fotos desde los balcones.\nEl cielo del atardecer se pinta de verde y violeta.\nEl problema nuevo: el cometa ya está cerca de la órbita de la Luna.\nLucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nEl cometa se ve de día, cosa que nunca pasa. Tiene una cola larga que cruza media ciudad. La gente saca fotos desde los balcones. El cielo del atardecer se pinta de verde y violeta. El problema nuevo es este: el cometa ya está cerca de la órbita de la Luna. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. La cola del cometa está hecha de gas y polvo. Los gases brillan con colores distintos según su composición: verde por el cianógeno, azul por el monóxido de carbono.",
+          "Jueves.\nEsa noche el cielo se llena de rayas de luz.\nNo son estrellas: son pedacitos del cometa que entran en la atmósfera y se queman.\nLucía pide un deseo tras otro.\nFermín barre las gradas del observatorio mirando para arriba.\nEl problema nuevo: empiezan a caer meteoros por todos lados.\nLucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las seis.\nEsa noche el cielo se llena de rayas de luz. No son estrellas: son pedacitos del cometa que entran en la atmósfera y se queman. Lucía pide un deseo tras otro. Fermín barre las gradas del observatorio mirando para arriba. El problema nuevo es este: empiezan a caer meteoros por todos lados. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. Cuando la Tierra cruza la órbita de un cometa, choca con las partículas que dejó. Esas partículas se queman al entrar al aire y forman lo que llamamos lluvia de estrellas.",
+          "Viernes.\nA la madrugada escuchás golpes en el techo.\nUn pedacito de roca del tamaño de una nuez cayó en el patio y todavía está caliente.\nTu papá lo guarda en un frasco con una etiqueta: «del cielo».\nEl problema nuevo: algunos fragmentos llegan al suelo.\nLucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nA la madrugada escuchás golpes en el techo. Un pedacito de roca del tamaño de una nuez cayó en el patio y todavía está caliente. Tu papá lo guarda en un frasco con una etiqueta: «del cielo». El problema nuevo es este: algunos fragmentos llegan al suelo. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. Los meteoros que resisten el calor y llegan al suelo se llaman meteoritos. La mayoría son chiquitos, pero pueden romper un techo o caer en un campo.",
+          "Sábado.\nLa plaza está llena de gente con frazadas mirando el cielo.\nHay puestos de choripán y una pantalla gigante con la transmisión del observatorio.\nEl cometa ocupa una parte enorme del cielo y se mueve despacio entre las estrellas.\nEl problema nuevo: el cometa va a pasar a trescientos mil kilómetros.\nLucía te mira con los ojos grandes. «¿Esto es de verdad?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nLa plaza está llena de gente con frazadas mirando el cielo. Hay puestos de choripán y una pantalla gigante con la transmisión del observatorio. El cometa ocupa una parte enorme del cielo y se mueve despacio entre las estrellas. El problema nuevo es este: el cometa va a pasar a trescientos mil kilómetros. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» Trescientos mil kilómetros es más cerca que la Luna, que está a trescientos ochenta mil. Pasar tan cerca es rarísimo: puede no volver a pasar nunca.",
+          "Domingo.\nLa cola del cometa pasa sobre la Tierra y el cielo brilla como si fuera de día.\nNo es peligroso, pero el aire huele raro, como a metal.\nLas radios se llenan de ruido y los celulares se quedan sin señal un rato.\nEl problema nuevo: el polvo del cometa entra en la atmósfera.\nLucía te aprieta la mano. «¿Vamos a estar bien?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las doce.\nLa cola del cometa pasa sobre la Tierra y el cielo brilla como si fuera de día. No es peligroso, pero el aire huele raro, como a metal. Las radios se llenan de ruido y los celulares se quedan sin señal un rato. El problema nuevo es este: el polvo del cometa entra en la atmósfera. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. La cola es muy poco densa: es casi vacío con polvo y gas. Aunque la Tierra la atraviese, no nos golpea. Solo deja un brillo raro y nubes nocturnas.",
+          "Lunes.\nUna roca más grande se desvía y pasa muy cerca de la escuela.\nSe ve como una bola de fuego que cruza el cielo y hace temblar los vidrios.\nDani se tira al piso.\nMarcos se queda quieto con la boca abierta.\nEl problema nuevo: un fragmento grande casi toca el suelo.\nLucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nUna roca más grande se desvía y pasa muy cerca de la escuela. Se ve como una bola de fuego que cruza el cielo y hace temblar los vidrios. Dani se tira al piso. Marcos se queda quieto con la boca abierta. El problema nuevo es este: un fragmento grande casi toca el suelo. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. Los fragmentos grandes pueden entrar a la atmósfera y explotar en el aire. Ese estallido se llama bólido y puede romper ventanas a kilómetros de distancia.",
+          "Martes.\nVas con Lucía al observatorio del barrio.\nEl profe les muestra cómo el cometa va dejando una nube de polvo detrás.\n«La Tierra ya pasó lo más cerca», dice.\nTodos aplauden.\nLucía te pide que lo anotes en el cuaderno.\nEl problema nuevo: el cometa ya se está alejando.\nLucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las seis.\nVas con Lucía al observatorio del barrio. El profe les muestra cómo el cometa va dejando una nube de polvo detrás. «La Tierra ya pasó lo más cerca», dice. Todos aplauden. Lucía te pide que lo anotes en el cuaderno. El problema nuevo es este: el cometa ya se está alejando. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. Los cometas siguen órbitas muy alargadas alrededor del sol. Pueden tardar cientos o miles de años en volver. Algunos se van para siempre del sistema solar.",
+          "Miércoles.\nEn la escuela arman una feria de ciencias con las fotos del cometa y el frasco con la piedrita.\nRivas dice que fue un eclipse.\nMarcos dice que él trajo la piedra.\nDani se ríe.\nTú solo mostrás tu cuaderno.\nEl problema nuevo: la gente empieza a entender lo que pasó.\nLucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nEn la escuela arman una feria de ciencias con las fotos del cometa y el frasco con la piedrita. Rivas dice que fue un eclipse. Marcos dice que él trajo la piedra. Dani se ríe. Tú solo mostrás tu cuaderno. El problema nuevo es este: la gente empieza a entender lo que pasó. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. Los cometas se estudian con sondas espaciales. Una de ellas, Rosetta, aterrizó en un cometa y descubrió que tiene hielo, polvo y moléculas de agua.",
+          "Jueves.\nEl cometa ya es una estrellita lejana con cola chiquita.\nEl cielo vuelve a ser el de siempre.\nPero si mirás con atención, encontrás una mancha tenue en el lugar por donde pasó.\nAhí queda el polvo que dejó.\nEl problema nuevo: el cometa deja una huella de polvo en el espacio.\nLucía te mira con los ojos grandes. «¿Esto es de verdad?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nEl cometa ya es una estrellita lejana con cola chiquita. El cielo vuelve a ser el de siempre. Pero si mirás con atención, encontrás una mancha tenue en el lugar por donde pasó. Ahí queda el polvo que dejó. El problema nuevo es este: el cometa deja una huella de polvo en el espacio. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» Cada año, cuando la Tierra cruza esa huella, vuelven las lluvias de estrellas. Por eso hay fechas fijas en que el cielo se llena de meteoros.",
+          "Viernes.\nEsa noche vuelven a caer estrellas fugaces.\nSon las mismas partículas del cometa que quedaron girando en órbita.\nLucía pide el mismo deseo de la otra vez.\nNo te dice cuál es, pero sonríe mirando el cielo.\nEl problema nuevo: el cometa nos sigue regalando estrellas fugaces.\nLucía te aprieta la mano. «¿Vamos a estar bien?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las doce.\nEsa noche vuelven a caer estrellas fugaces. Son las mismas partículas del cometa que quedaron girando en órbita. Lucía pide el mismo deseo de la otra vez. No te dice cuál es, pero sonríe mirando el cielo. El problema nuevo es este: el cometa nos sigue regalando estrellas fugaces. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. Las lluvias de meteoros más conocidas son las Perseidas, en agosto, y las Gemínidas, en diciembre. Se repiten cada año cuando la Tierra cruza la misma zona.",
+          "Sábado.\nEl diario publica en la tapa la foto del cometa sobre el techo de la escuela.\nTu familia la recorta y la pega en la heladera, al lado del dibujo de Lucía.\nAhí quedaron la cola verde, los chicos mirando y un cielo que nunca vas a olvidar.\nEl problema nuevo: una imagen que queda para siempre.\nLucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nEl diario publica en la tapa la foto del cometa sobre el techo de la escuela. Tu familia la recorta y la pega en la heladera, al lado del dibujo de Lucía. Ahí quedaron la cola verde, los chicos mirando y un cielo que nunca vas a olvidar. El problema nuevo es este: una imagen que queda para siempre. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. Los cometas pueden tardar miles de años en volver. La foto del paso del cometa se guarda como un recuerdo único de un cielo en movimiento.",
+          "Al final.\nTe quedás en el patio mirando el cielo.\nPensás que el cometa trajo polvo, y que ese polvo terminó en el suelo del patio.\nLos cometas también trajeron agua y moléculas a la Tierra cuando era joven.\nQuizás nosotros somos un poco cometa.\nEl problema nuevo: el universo nos tocó con la punta del dedo.\nLucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las seis.\nTe quedás en el patio mirando el cielo. Pensás que el cometa trajo polvo, y que ese polvo terminó en el suelo del patio. Los cometas también trajeron agua y moléculas a la Tierra cuando era joven. Quizás nosotros somos un poco cometa. El problema nuevo es este: el universo nos tocó con la punta del dedo. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. Muchos científicos creen que una parte del agua de la Tierra llegó en cometas y asteroides. Es decir: el cielo que vemos tiene algo que ver con el agua que tomamos."
+        ],
+        "closing": "Si te gustó esta historia, sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+        "scenes": [
+          {
+            "index": 0,
+            "kind": "hook",
+            "text": "¡Un cometa del tamaño de una montaña viene directo hacia la Tierra! Se acerca más y más y su cola ya se ve en el cielo. ¿Nos va a pasar por encima o nos va a dar?",
+            "visual": "hook",
+            "label": "",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 1,
+            "kind": "idea",
+            "text": "Lunes a la noche. Estás en el patio con Lucía cuando ves una luz con cola en el cielo. No es un avión: se queda quieta entre las estrellas y brilla verde.",
+            "visual": "telescope",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "La estrella con cola"
+          },
+          {
+            "index": 2,
+            "kind": "idea",
+            "text": "Lucía dice que es una estrella fugaz que se quedó dormida. El problema nuevo: es un cometa y viene hacia nosotros. Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo.",
+            "visual": "telescope",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "La estrella con cola"
+          },
+          {
+            "index": 3,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las nueve. Estás en el patio con Lucía cuando ves una luz con cola en el cielo. No es un avión: se queda quieta entre las estrellas y brilla verde.",
+            "visual": "telescope",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "La estrella con cola"
+          },
+          {
+            "index": 4,
+            "kind": "idea",
+            "text": "Lucía dice que es una estrella fugaz que se quedó dormida. El problema nuevo es este: es un cometa y viene hacia nosotros. Rivas entra a clase mirando el móvil.",
+            "visual": "telescope",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "La estrella con cola"
+          },
+          {
+            "index": 5,
+            "kind": "idea",
+            "text": "«Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» Los cometas son bolas de hielo y polvo que viajan por el sistema solar.",
+            "visual": "telescope",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "La estrella con cola"
+          },
+          {
+            "index": 6,
+            "kind": "idea",
+            "text": "Cuando se acercan al sol, el hielo se evapora y forman una cola enorme.",
+            "visual": "telescope",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "La estrella con cola"
+          },
+          {
+            "index": 7,
+            "kind": "idea",
+            "text": "Martes. En el celular aparece la alerta: un cometa gigante se acerca a la Tierra. Rivas entra a clase y dice que es un satélite. Marcos dice que él vio uno más grande el año pasado.",
+            "visual": "screen",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día uno: la noticia"
+          },
+          {
+            "index": 8,
+            "kind": "idea",
+            "text": "Dani le cree. Tú no. El problema nuevo: los cálculos dicen que va a pasar muy cerca. Lucía te aprieta la mano. «¿Vamos a estar bien?» Fermín barre el pasillo.",
+            "visual": "screen",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día uno: la noticia"
+          },
+          {
+            "index": 9,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las doce. En el celular aparece la alerta: un cometa gigante se acerca a la Tierra. Rivas entra a clase y dice que es un satélite.",
+            "visual": "screen",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día uno: la noticia"
+          },
+          {
+            "index": 10,
+            "kind": "idea",
+            "text": "Marcos dice que él vio uno más grande el año pasado. Dani le cree. Tú no. El problema nuevo es este: los cálculos dicen que va a pasar muy cerca.",
+            "visual": "screen",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día uno: la noticia"
+          },
+          {
+            "index": 11,
+            "kind": "idea",
+            "text": "Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha.",
+            "visual": "screen",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día uno: la noticia"
+          },
+          {
+            "index": 12,
+            "kind": "idea",
+            "text": "Los astrónomos siguen la órbita de un cometa con telescopios y calculan si va a pasar cerca de la Tierra. La distancia se mide en millones de kilómetros.",
+            "visual": "screen",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día uno: la noticia"
+          },
+          {
+            "index": 13,
+            "kind": "idea",
+            "text": "Miércoles. El cometa se ve de día, cosa que nunca pasa. Tiene una cola larga que cruza media ciudad. La gente saca fotos desde los balcones. El cielo del atardecer se pinta de verde y violeta.",
+            "visual": "planets",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día dos: el cielo se pone verde"
+          },
+          {
+            "index": 14,
+            "kind": "idea",
+            "text": "El problema nuevo: el cometa ya está cerca de la órbita de la Luna. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad. Fermín barre el pasillo.",
+            "visual": "planets",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día dos: el cielo se pone verde"
+          },
+          {
+            "index": 15,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las tres. El cometa se ve de día, cosa que nunca pasa. Tiene una cola larga que cruza media ciudad. La gente saca fotos desde los balcones.",
+            "visual": "planets",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día dos: el cielo se pone verde"
+          },
+          {
+            "index": 16,
+            "kind": "idea",
+            "text": "El cielo del atardecer se pinta de verde y violeta. El problema nuevo es este: el cometa ya está cerca de la órbita de la Luna. Rivas escribe en el pizarrón.",
+            "visual": "planets",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día dos: el cielo se pone verde"
+          },
+          {
+            "index": 17,
+            "kind": "idea",
+            "text": "«Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. La cola del cometa está hecha de gas y polvo.",
+            "visual": "planets",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día dos: el cielo se pone verde"
+          },
+          {
+            "index": 18,
+            "kind": "idea",
+            "text": "Los gases brillan con colores distintos según su composición: verde por el cianógeno, azul por el monóxido de carbono.",
+            "visual": "planets",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día dos: el cielo se pone verde"
+          },
+          {
+            "index": 19,
+            "kind": "idea",
+            "text": "Jueves. Esa noche el cielo se llena de rayas de luz. No son estrellas: son pedacitos del cometa que entran en la atmósfera y se queman. Lucía pide un deseo tras otro.",
+            "visual": "wave",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día tres: la lluvia de estrellas"
+          },
+          {
+            "index": 20,
+            "kind": "idea",
+            "text": "Fermín barre las gradas del observatorio mirando para arriba. El problema nuevo: empiezan a caer meteoros por todos lados. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí.",
+            "visual": "wave",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día tres: la lluvia de estrellas"
+          },
+          {
+            "index": 21,
+            "kind": "idea",
+            "text": "Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. Esa noche el cielo se llena de rayas de luz. No son estrellas: son pedacitos del cometa que entran en la atmósfera y se queman.",
+            "visual": "wave",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día tres: la lluvia de estrellas"
+          },
+          {
+            "index": 22,
+            "kind": "idea",
+            "text": "Lucía pide un deseo tras otro. Fermín barre las gradas del observatorio mirando para arriba. El problema nuevo es este: empiezan a caer meteoros por todos lados. Rivas mira por la ventana un segundo y vuelve al móvil.",
+            "visual": "wave",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día tres: la lluvia de estrellas"
+          },
+          {
+            "index": 23,
+            "kind": "idea",
+            "text": "«Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. Cuando la Tierra cruza la órbita de un cometa, choca con las partículas que dejó.",
+            "visual": "wave",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día tres: la lluvia de estrellas"
+          },
+          {
+            "index": 24,
+            "kind": "idea",
+            "text": "Esas partículas se queman al entrar al aire y forman lo que llamamos lluvia de estrellas.",
+            "visual": "wave",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día tres: la lluvia de estrellas"
+          },
+          {
+            "index": 25,
+            "kind": "idea",
+            "text": "Viernes. A la madrugada escuchás golpes en el techo. Un pedacito de roca del tamaño de una nuez cayó en el patio y todavía está caliente. Tu papá lo guarda en un frasco con una etiqueta: «del cielo».",
+            "visual": "screen",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día cuatro: el ruido en el techo"
+          },
+          {
+            "index": 26,
+            "kind": "idea",
+            "text": "El problema nuevo: algunos fragmentos llegan al suelo. Lucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez.",
+            "visual": "screen",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día cuatro: el ruido en el techo"
+          },
+          {
+            "index": 27,
+            "kind": "idea",
+            "text": "A la madrugada escuchás golpes en el techo. Un pedacito de roca del tamaño de una nuez cayó en el patio y todavía está caliente. Tu papá lo guarda en un frasco con una etiqueta: «del cielo».",
+            "visual": "screen",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día cuatro: el ruido en el techo"
+          },
+          {
+            "index": 28,
+            "kind": "idea",
+            "text": "El problema nuevo es este: algunos fragmentos llegan al suelo. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender.",
+            "visual": "screen",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día cuatro: el ruido en el techo"
+          },
+          {
+            "index": 29,
+            "kind": "idea",
+            "text": "Los meteoros que resisten el calor y llegan al suelo se llaman meteoritos. La mayoría son chiquitos, pero pueden romper un techo o caer en un campo.",
+            "visual": "screen",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día cuatro: el ruido en el techo"
+          },
+          {
+            "index": 30,
+            "kind": "idea",
+            "text": "Sábado. La plaza está llena de gente con frazadas mirando el cielo. Hay puestos de choripán y una pantalla gigante con la transmisión del observatorio. El cometa ocupa una parte enorme del cielo y se mueve despacio entre las estrellas.",
+            "visual": "telescope",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día cinco: todos miran arriba"
+          },
+          {
+            "index": 31,
+            "kind": "idea",
+            "text": "El problema nuevo: el cometa va a pasar a trescientos mil kilómetros. Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las nueve.",
+            "visual": "telescope",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día cinco: todos miran arriba"
+          },
+          {
+            "index": 32,
+            "kind": "idea",
+            "text": "La plaza está llena de gente con frazadas mirando el cielo. Hay puestos de choripán y una pantalla gigante con la transmisión del observatorio. El cometa ocupa una parte enorme del cielo y se mueve despacio entre las estrellas.",
+            "visual": "telescope",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día cinco: todos miran arriba"
+          },
+          {
+            "index": 33,
+            "kind": "idea",
+            "text": "El problema nuevo es este: el cometa va a pasar a trescientos mil kilómetros. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo.",
+            "visual": "telescope",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día cinco: todos miran arriba"
+          },
+          {
+            "index": 34,
+            "kind": "idea",
+            "text": "Marcos: «Lo leí en internet.» Trescientos mil kilómetros es más cerca que la Luna, que está a trescientos ochenta mil. Pasar tan cerca es rarísimo: puede no volver a pasar nunca.",
+            "visual": "telescope",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día cinco: todos miran arriba"
+          },
+          {
+            "index": 35,
+            "kind": "idea",
+            "text": "Domingo. La cola del cometa pasa sobre la Tierra y el cielo brilla como si fuera de día. No es peligroso, pero el aire huele raro, como a metal. Las radios se llenan de ruido y los celulares se quedan sin señal un rato.",
+            "visual": "wave",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día seis: la cola nos roza"
+          },
+          {
+            "index": 36,
+            "kind": "idea",
+            "text": "El problema nuevo: el polvo del cometa entra en la atmósfera. Lucía te aprieta la mano. «¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce.",
+            "visual": "wave",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día seis: la cola nos roza"
+          },
+          {
+            "index": 37,
+            "kind": "idea",
+            "text": "La cola del cometa pasa sobre la Tierra y el cielo brilla como si fuera de día. No es peligroso, pero el aire huele raro, como a metal. Las radios se llenan de ruido y los celulares se quedan sin señal un rato.",
+            "visual": "wave",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día seis: la cola nos roza"
+          },
+          {
+            "index": 38,
+            "kind": "idea",
+            "text": "El problema nuevo es este: el polvo del cometa entra en la atmósfera. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal.",
+            "visual": "wave",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día seis: la cola nos roza"
+          },
+          {
+            "index": 39,
+            "kind": "idea",
+            "text": "Marcos no escucha. La cola es muy poco densa: es casi vacío con polvo y gas. Aunque la Tierra la atraviese, no nos golpea. Solo deja un brillo raro y nubes nocturnas.",
+            "visual": "wave",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día seis: la cola nos roza"
+          },
+          {
+            "index": 40,
+            "kind": "idea",
+            "text": "Lunes. Una roca más grande se desvía y pasa muy cerca de la escuela. Se ve como una bola de fuego que cruza el cielo y hace temblar los vidrios.",
+            "visual": "rocket",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día siete: el susto"
+          },
+          {
+            "index": 41,
+            "kind": "idea",
+            "text": "Dani se tira al piso. Marcos se queda quieto con la boca abierta. El problema nuevo: un fragmento grande casi toca el suelo. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad.",
+            "visual": "rocket",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día siete: el susto"
+          },
+          {
+            "index": 42,
+            "kind": "idea",
+            "text": "Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. Una roca más grande se desvía y pasa muy cerca de la escuela. Se ve como una bola de fuego que cruza el cielo y hace temblar los vidrios.",
+            "visual": "rocket",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día siete: el susto"
+          },
+          {
+            "index": 43,
+            "kind": "idea",
+            "text": "Dani se tira al piso. Marcos se queda quieto con la boca abierta. El problema nuevo es este: un fragmento grande casi toca el suelo. Rivas escribe en el pizarrón.",
+            "visual": "rocket",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día siete: el susto"
+          },
+          {
+            "index": 44,
+            "kind": "idea",
+            "text": "«Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. Los fragmentos grandes pueden entrar a la atmósfera y explotar en el aire.",
+            "visual": "rocket",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día siete: el susto"
+          },
+          {
+            "index": 45,
+            "kind": "idea",
+            "text": "Ese estallido se llama bólido y puede romper ventanas a kilómetros de distancia.",
+            "visual": "rocket",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día siete: el susto"
+          },
+          {
+            "index": 46,
+            "kind": "idea",
+            "text": "Martes. Vas con Lucía al observatorio del barrio. El profe les muestra cómo el cometa va dejando una nube de polvo detrás. «La Tierra ya pasó lo más cerca», dice.",
+            "visual": "telescope",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día ocho: el observatorio de noche"
+          },
+          {
+            "index": 47,
+            "kind": "idea",
+            "text": "Todos aplauden. Lucía te pide que lo anotes en el cuaderno. El problema nuevo: el cometa ya se está alejando. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí.",
+            "visual": "telescope",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día ocho: el observatorio de noche"
+          },
+          {
+            "index": 48,
+            "kind": "idea",
+            "text": "Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. Vas con Lucía al observatorio del barrio. El profe les muestra cómo el cometa va dejando una nube de polvo detrás.",
+            "visual": "telescope",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día ocho: el observatorio de noche"
+          },
+          {
+            "index": 49,
+            "kind": "idea",
+            "text": "«La Tierra ya pasó lo más cerca», dice. Todos aplauden. Lucía te pide que lo anotes en el cuaderno. El problema nuevo es este: el cometa ya se está alejando.",
+            "visual": "telescope",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día ocho: el observatorio de noche"
+          },
+          {
+            "index": 50,
+            "kind": "idea",
+            "text": "Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla.",
+            "visual": "telescope",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día ocho: el observatorio de noche"
+          },
+          {
+            "index": 51,
+            "kind": "idea",
+            "text": "Los cometas siguen órbitas muy alargadas alrededor del sol. Pueden tardar cientos o miles de años en volver. Algunos se van para siempre del sistema solar.",
+            "visual": "telescope",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día ocho: el observatorio de noche"
+          },
+          {
+            "index": 52,
+            "kind": "idea",
+            "text": "Miércoles. En la escuela arman una feria de ciencias con las fotos del cometa y el frasco con la piedrita. Rivas dice que fue un eclipse. Marcos dice que él trajo la piedra.",
+            "visual": "heart",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día nueve: los trofeos del cielo"
+          },
+          {
+            "index": 53,
+            "kind": "idea",
+            "text": "Dani se ríe. Tú solo mostrás tu cuaderno. El problema nuevo: la gente empieza a entender lo que pasó. Lucía te llama por teléfono. No dice nada y tú tampoco.",
+            "visual": "heart",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día nueve: los trofeos del cielo"
+          },
+          {
+            "index": 54,
+            "kind": "idea",
+            "text": "Alcanza con escucharse. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez. En la escuela arman una feria de ciencias con las fotos del cometa y el frasco con la piedrita.",
+            "visual": "heart",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día nueve: los trofeos del cielo"
+          },
+          {
+            "index": 55,
+            "kind": "idea",
+            "text": "Rivas dice que fue un eclipse. Marcos dice que él trajo la piedra. Dani se ríe. Tú solo mostrás tu cuaderno. El problema nuevo es este: la gente empieza a entender lo que pasó.",
+            "visual": "heart",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día nueve: los trofeos del cielo"
+          },
+          {
+            "index": 56,
+            "kind": "idea",
+            "text": "Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. Los cometas se estudian con sondas espaciales.",
+            "visual": "heart",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día nueve: los trofeos del cielo"
+          },
+          {
+            "index": 57,
+            "kind": "idea",
+            "text": "Una de ellas, Rosetta, aterrizó en un cometa y descubrió que tiene hielo, polvo y moléculas de agua.",
+            "visual": "heart",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día nueve: los trofeos del cielo"
+          },
+          {
+            "index": 58,
+            "kind": "idea",
+            "text": "Jueves. El cometa ya es una estrellita lejana con cola chiquita. El cielo vuelve a ser el de siempre. Pero si mirás con atención, encontrás una mancha tenue en el lugar por donde pasó.",
+            "visual": "orbit",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día diez: el cielo queda limpio"
+          },
+          {
+            "index": 59,
+            "kind": "idea",
+            "text": "Ahí queda el polvo que dejó. El problema nuevo: el cometa deja una huella de polvo en el espacio. Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo.",
+            "visual": "orbit",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día diez: el cielo queda limpio"
+          },
+          {
+            "index": 60,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las nueve. El cometa ya es una estrellita lejana con cola chiquita. El cielo vuelve a ser el de siempre. Pero si mirás con atención, encontrás una mancha tenue en el lugar por donde pasó.",
+            "visual": "orbit",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día diez: el cielo queda limpio"
+          },
+          {
+            "index": 61,
+            "kind": "idea",
+            "text": "Ahí queda el polvo que dejó. El problema nuevo es este: el cometa deja una huella de polvo en el espacio. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista.",
+            "visual": "orbit",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día diez: el cielo queda limpio"
+          },
+          {
+            "index": 62,
+            "kind": "idea",
+            "text": "Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» Cada año, cuando la Tierra cruza esa huella, vuelven las lluvias de estrellas.",
+            "visual": "orbit",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día diez: el cielo queda limpio"
+          },
+          {
+            "index": 63,
+            "kind": "idea",
+            "text": "Por eso hay fechas fijas en que el cielo se llena de meteoros.",
+            "visual": "orbit",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día diez: el cielo queda limpio"
+          },
+          {
+            "index": 64,
+            "kind": "idea",
+            "text": "Viernes. Esa noche vuelven a caer estrellas fugaces. Son las mismas partículas del cometa que quedaron girando en órbita. Lucía pide el mismo deseo de la otra vez. No te dice cuál es, pero sonríe mirando el cielo.",
+            "visual": "wave",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día once: la lluvia vuelve"
+          },
+          {
+            "index": 65,
+            "kind": "idea",
+            "text": "El problema nuevo: el cometa nos sigue regalando estrellas fugaces. Lucía te aprieta la mano. «¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce.",
+            "visual": "wave",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día once: la lluvia vuelve"
+          },
+          {
+            "index": 66,
+            "kind": "idea",
+            "text": "Esa noche vuelven a caer estrellas fugaces. Son las mismas partículas del cometa que quedaron girando en órbita. Lucía pide el mismo deseo de la otra vez. No te dice cuál es, pero sonríe mirando el cielo.",
+            "visual": "wave",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día once: la lluvia vuelve"
+          },
+          {
+            "index": 67,
+            "kind": "idea",
+            "text": "El problema nuevo es este: el cometa nos sigue regalando estrellas fugaces. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal.",
+            "visual": "wave",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día once: la lluvia vuelve"
+          },
+          {
+            "index": 68,
+            "kind": "idea",
+            "text": "Marcos no escucha. Las lluvias de meteoros más conocidas son las Perseidas, en agosto, y las Gemínidas, en diciembre. Se repiten cada año cuando la Tierra cruza la misma zona.",
+            "visual": "wave",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día once: la lluvia vuelve"
+          },
+          {
+            "index": 69,
+            "kind": "idea",
+            "text": "Sábado. El diario publica en la tapa la foto del cometa sobre el techo de la escuela. Tu familia la recorta y la pega en la heladera, al lado del dibujo de Lucía.",
+            "visual": "screen",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día doce: la foto del siglo"
+          },
+          {
+            "index": 70,
+            "kind": "idea",
+            "text": "Ahí quedaron la cola verde, los chicos mirando y un cielo que nunca vas a olvidar. El problema nuevo: una imagen que queda para siempre. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad.",
+            "visual": "screen",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día doce: la foto del siglo"
+          },
+          {
+            "index": 71,
+            "kind": "idea",
+            "text": "Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. El diario publica en la tapa la foto del cometa sobre el techo de la escuela. Tu familia la recorta y la pega en la heladera, al lado del dibujo de Lucía.",
+            "visual": "screen",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día doce: la foto del siglo"
+          },
+          {
+            "index": 72,
+            "kind": "idea",
+            "text": "Ahí quedaron la cola verde, los chicos mirando y un cielo que nunca vas a olvidar. El problema nuevo es este: una imagen que queda para siempre. Rivas escribe en el pizarrón.",
+            "visual": "screen",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día doce: la foto del siglo"
+          },
+          {
+            "index": 73,
+            "kind": "idea",
+            "text": "«Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. Los cometas pueden tardar miles de años en volver. La foto del paso del cometa se guarda como un recuerdo único de un cielo en movimiento.",
+            "visual": "screen",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Día doce: la foto del siglo"
+          },
+          {
+            "index": 74,
+            "kind": "idea",
+            "text": "Al final. Te quedás en el patio mirando el cielo. Pensás que el cometa trajo polvo, y que ese polvo terminó en el suelo del patio. Los cometas también trajeron agua y moléculas a la Tierra cuando era joven.",
+            "visual": "heart",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Cierre: polvo de estrellas"
+          },
+          {
+            "index": 75,
+            "kind": "idea",
+            "text": "Quizás nosotros somos un poco cometa. El problema nuevo: el universo nos tocó con la punta del dedo. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí.",
+            "visual": "heart",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Cierre: polvo de estrellas"
+          },
+          {
+            "index": 76,
+            "kind": "idea",
+            "text": "Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. Te quedás en el patio mirando el cielo. Pensás que el cometa trajo polvo, y que ese polvo terminó en el suelo del patio.",
+            "visual": "heart",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Cierre: polvo de estrellas"
+          },
+          {
+            "index": 77,
+            "kind": "idea",
+            "text": "Los cometas también trajeron agua y moléculas a la Tierra cuando era joven. Quizás nosotros somos un poco cometa. El problema nuevo es este: el universo nos tocó con la punta del dedo.",
+            "visual": "heart",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Cierre: polvo de estrellas"
+          },
+          {
+            "index": 78,
+            "kind": "idea",
+            "text": "Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla.",
+            "visual": "heart",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Cierre: polvo de estrellas"
+          },
+          {
+            "index": 79,
+            "kind": "idea",
+            "text": "Muchos científicos creen que una parte del agua de la Tierra llegó en cometas y asteroides. Es decir: el cielo que vemos tiene algo que ver con el agua que tomamos.",
+            "visual": "heart",
+            "label": "Un cometa gigante pasa cerca",
+            "key": "",
+            "title": "Cierre: polvo de estrellas"
+          },
+          {
+            "index": 80,
+            "kind": "outro",
+            "text": "Si te gustó esta historia, sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+            "visual": "outro",
+            "label": "",
+            "key": "",
+            "title": ""
+          }
+        ],
+        "full_text": "¡Un cometa del tamaño de una montaña viene directo hacia la Tierra! Se acerca más y más y su cola ya se ve en el cielo. ¿Nos va a pasar por encima o nos va a dar? Lunes a la noche. Estás en el patio con Lucía cuando ves una luz con cola en el cielo. No es un avión: se queda quieta entre las estrellas y brilla verde. Lucía dice que es una estrella fugaz que se quedó dormida. El problema nuevo: es un cometa y viene hacia nosotros. Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las nueve. Estás en el patio con Lucía cuando ves una luz con cola en el cielo. No es un avión: se queda quieta entre las estrellas y brilla verde. Lucía dice que es una estrella fugaz que se quedó dormida. El problema nuevo es este: es un cometa y viene hacia nosotros. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» Los cometas son bolas de hielo y polvo que viajan por el sistema solar. Cuando se acercan al sol, el hielo se evapora y forman una cola enorme. Martes. En el celular aparece la alerta: un cometa gigante se acerca a la Tierra. Rivas entra a clase y dice que es un satélite. Marcos dice que él vio uno más grande el año pasado. Dani le cree. Tú no. El problema nuevo: los cálculos dicen que va a pasar muy cerca. Lucía te aprieta la mano. «¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce. En el celular aparece la alerta: un cometa gigante se acerca a la Tierra. Rivas entra a clase y dice que es un satélite. Marcos dice que él vio uno más grande el año pasado. Dani le cree. Tú no. El problema nuevo es este: los cálculos dicen que va a pasar muy cerca. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. Los astrónomos siguen la órbita de un cometa con telescopios y calculan si va a pasar cerca de la Tierra. La distancia se mide en millones de kilómetros. Miércoles. El cometa se ve de día, cosa que nunca pasa. Tiene una cola larga que cruza media ciudad. La gente saca fotos desde los balcones. El cielo del atardecer se pinta de verde y violeta. El problema nuevo: el cometa ya está cerca de la órbita de la Luna. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. El cometa se ve de día, cosa que nunca pasa. Tiene una cola larga que cruza media ciudad. La gente saca fotos desde los balcones. El cielo del atardecer se pinta de verde y violeta. El problema nuevo es este: el cometa ya está cerca de la órbita de la Luna. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. La cola del cometa está hecha de gas y polvo. Los gases brillan con colores distintos según su composición: verde por el cianógeno, azul por el monóxido de carbono. Jueves. Esa noche el cielo se llena de rayas de luz. No son estrellas: son pedacitos del cometa que entran en la atmósfera y se queman. Lucía pide un deseo tras otro. Fermín barre las gradas del observatorio mirando para arriba. El problema nuevo: empiezan a caer meteoros por todos lados. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. Esa noche el cielo se llena de rayas de luz. No son estrellas: son pedacitos del cometa que entran en la atmósfera y se queman. Lucía pide un deseo tras otro. Fermín barre las gradas del observatorio mirando para arriba. El problema nuevo es este: empiezan a caer meteoros por todos lados. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. Cuando la Tierra cruza la órbita de un cometa, choca con las partículas que dejó. Esas partículas se queman al entrar al aire y forman lo que llamamos lluvia de estrellas. Viernes. A la madrugada escuchás golpes en el techo. Un pedacito de roca del tamaño de una nuez cayó en el patio y todavía está caliente. Tu papá lo guarda en un frasco con una etiqueta: «del cielo». El problema nuevo: algunos fragmentos llegan al suelo. Lucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez. A la madrugada escuchás golpes en el techo. Un pedacito de roca del tamaño de una nuez cayó en el patio y todavía está caliente. Tu papá lo guarda en un frasco con una etiqueta: «del cielo». El problema nuevo es este: algunos fragmentos llegan al suelo. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. Los meteoros que resisten el calor y llegan al suelo se llaman meteoritos. La mayoría son chiquitos, pero pueden romper un techo o caer en un campo. Sábado. La plaza está llena de gente con frazadas mirando el cielo. Hay puestos de choripán y una pantalla gigante con la transmisión del observatorio. El cometa ocupa una parte enorme del cielo y se mueve despacio entre las estrellas. El problema nuevo: el cometa va a pasar a trescientos mil kilómetros. Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las nueve. La plaza está llena de gente con frazadas mirando el cielo. Hay puestos de choripán y una pantalla gigante con la transmisión del observatorio. El cometa ocupa una parte enorme del cielo y se mueve despacio entre las estrellas. El problema nuevo es este: el cometa va a pasar a trescientos mil kilómetros. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» Trescientos mil kilómetros es más cerca que la Luna, que está a trescientos ochenta mil. Pasar tan cerca es rarísimo: puede no volver a pasar nunca. Domingo. La cola del cometa pasa sobre la Tierra y el cielo brilla como si fuera de día. No es peligroso, pero el aire huele raro, como a metal. Las radios se llenan de ruido y los celulares se quedan sin señal un rato. El problema nuevo: el polvo del cometa entra en la atmósfera. Lucía te aprieta la mano. «¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce. La cola del cometa pasa sobre la Tierra y el cielo brilla como si fuera de día. No es peligroso, pero el aire huele raro, como a metal. Las radios se llenan de ruido y los celulares se quedan sin señal un rato. El problema nuevo es este: el polvo del cometa entra en la atmósfera. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. La cola es muy poco densa: es casi vacío con polvo y gas. Aunque la Tierra la atraviese, no nos golpea. Solo deja un brillo raro y nubes nocturnas. Lunes. Una roca más grande se desvía y pasa muy cerca de la escuela. Se ve como una bola de fuego que cruza el cielo y hace temblar los vidrios. Dani se tira al piso. Marcos se queda quieto con la boca abierta. El problema nuevo: un fragmento grande casi toca el suelo. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. Una roca más grande se desvía y pasa muy cerca de la escuela. Se ve como una bola de fuego que cruza el cielo y hace temblar los vidrios. Dani se tira al piso. Marcos se queda quieto con la boca abierta. El problema nuevo es este: un fragmento grande casi toca el suelo. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. Los fragmentos grandes pueden entrar a la atmósfera y explotar en el aire. Ese estallido se llama bólido y puede romper ventanas a kilómetros de distancia. Martes. Vas con Lucía al observatorio del barrio. El profe les muestra cómo el cometa va dejando una nube de polvo detrás. «La Tierra ya pasó lo más cerca», dice. Todos aplauden. Lucía te pide que lo anotes en el cuaderno. El problema nuevo: el cometa ya se está alejando. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. Vas con Lucía al observatorio del barrio. El profe les muestra cómo el cometa va dejando una nube de polvo detrás. «La Tierra ya pasó lo más cerca», dice. Todos aplauden. Lucía te pide que lo anotes en el cuaderno. El problema nuevo es este: el cometa ya se está alejando. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. Los cometas siguen órbitas muy alargadas alrededor del sol. Pueden tardar cientos o miles de años en volver. Algunos se van para siempre del sistema solar. Miércoles. En la escuela arman una feria de ciencias con las fotos del cometa y el frasco con la piedrita. Rivas dice que fue un eclipse. Marcos dice que él trajo la piedra. Dani se ríe. Tú solo mostrás tu cuaderno. El problema nuevo: la gente empieza a entender lo que pasó. Lucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez. En la escuela arman una feria de ciencias con las fotos del cometa y el frasco con la piedrita. Rivas dice que fue un eclipse. Marcos dice que él trajo la piedra. Dani se ríe. Tú solo mostrás tu cuaderno. El problema nuevo es este: la gente empieza a entender lo que pasó. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. Los cometas se estudian con sondas espaciales. Una de ellas, Rosetta, aterrizó en un cometa y descubrió que tiene hielo, polvo y moléculas de agua. Jueves. El cometa ya es una estrellita lejana con cola chiquita. El cielo vuelve a ser el de siempre. Pero si mirás con atención, encontrás una mancha tenue en el lugar por donde pasó. Ahí queda el polvo que dejó. El problema nuevo: el cometa deja una huella de polvo en el espacio. Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las nueve. El cometa ya es una estrellita lejana con cola chiquita. El cielo vuelve a ser el de siempre. Pero si mirás con atención, encontrás una mancha tenue en el lugar por donde pasó. Ahí queda el polvo que dejó. El problema nuevo es este: el cometa deja una huella de polvo en el espacio. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» Cada año, cuando la Tierra cruza esa huella, vuelven las lluvias de estrellas. Por eso hay fechas fijas en que el cielo se llena de meteoros. Viernes. Esa noche vuelven a caer estrellas fugaces. Son las mismas partículas del cometa que quedaron girando en órbita. Lucía pide el mismo deseo de la otra vez. No te dice cuál es, pero sonríe mirando el cielo. El problema nuevo: el cometa nos sigue regalando estrellas fugaces. Lucía te aprieta la mano. «¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce. Esa noche vuelven a caer estrellas fugaces. Son las mismas partículas del cometa que quedaron girando en órbita. Lucía pide el mismo deseo de la otra vez. No te dice cuál es, pero sonríe mirando el cielo. El problema nuevo es este: el cometa nos sigue regalando estrellas fugaces. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. Las lluvias de meteoros más conocidas son las Perseidas, en agosto, y las Gemínidas, en diciembre. Se repiten cada año cuando la Tierra cruza la misma zona. Sábado. El diario publica en la tapa la foto del cometa sobre el techo de la escuela. Tu familia la recorta y la pega en la heladera, al lado del dibujo de Lucía. Ahí quedaron la cola verde, los chicos mirando y un cielo que nunca vas a olvidar. El problema nuevo: una imagen que queda para siempre. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. El diario publica en la tapa la foto del cometa sobre el techo de la escuela. Tu familia la recorta y la pega en la heladera, al lado del dibujo de Lucía. Ahí quedaron la cola verde, los chicos mirando y un cielo que nunca vas a olvidar. El problema nuevo es este: una imagen que queda para siempre. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. Los cometas pueden tardar miles de años en volver. La foto del paso del cometa se guarda como un recuerdo único de un cielo en movimiento. Al final. Te quedás en el patio mirando el cielo. Pensás que el cometa trajo polvo, y que ese polvo terminó en el suelo del patio. Los cometas también trajeron agua y moléculas a la Tierra cuando era joven. Quizás nosotros somos un poco cometa. El problema nuevo: el universo nos tocó con la punta del dedo. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. Te quedás en el patio mirando el cielo. Pensás que el cometa trajo polvo, y que ese polvo terminó en el suelo del patio. Los cometas también trajeron agua y moléculas a la Tierra cuando era joven. Quizás nosotros somos un poco cometa. El problema nuevo es este: el universo nos tocó con la punta del dedo. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. Muchos científicos creen que una parte del agua de la Tierra llegó en cometas y asteroides. Es decir: el cielo que vemos tiene algo que ver con el agua que tomamos. Si te gustó esta historia, sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+        "word_count": 2673,
+        "created_at": "2026-12-30T22:04:05+00:00",
+        "generator": "historia-larga-banco-local",
+        "topic_source": "banco-historias-largas",
+        "notes": "Historia larga de un solo tema: Un cometa gigante pasa cerca (14 capítulos)."
+      },
+      "generator": "historia-larga-banco-local",
+      "tts": {
+        "engine": "edge-tts",
+        "model": "edge-tts",
+        "voice": "es-AR-ElenaNeural",
+        "language": "es-419 (es-MX)",
+        "license": "Voz neuronal de Microsoft Edge via edge-tts (gratuita, en línea)",
+        "fallback": "es_MX-ald-medium"
+      },
+      "music_license": {
+        "license": "CC0-1.0",
+        "title": "Fondo cósmico sintetizado",
+        "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros."
+      },
+      "subtitles_path": "output/2026-12-30_que-pasaria-si-un-cometa-gigante-pasara-cerc/subtitles.srt",
+      "verification": {
+        "duration_seconds": 1214.533,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "video_codec": "h264",
+        "pix_fmt": "yuv420p",
+        "video_profile": "High",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_duration_seconds": 1214.533,
+        "has_audio": true,
+        "size_bytes": 156606094,
+        "bit_rate": 1031547,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "audio_mean_volume_db": -21.0
+      },
+      "errors": [],
+      "app_version": "1.0.0",
+      "story": {
+        "id": "que-pasaria-si-un-cometa-gigante-pasara-cerca-de-la-tierra",
+        "chapters": 14
+      }
+    },
+    {
       "run_id": "2026-12-30_la-luna-desaparece",
       "created_at": "2026-12-30T06:57:50+00:00",
       "updated_at": "2026-12-30T15:49:52+00:00",
