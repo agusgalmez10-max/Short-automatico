@@ -4,7 +4,7 @@
     {
       "run_id": "2026-12-30_la-luna-desaparece",
       "created_at": "2026-12-30T06:57:50+00:00",
-      "updated_at": "2026-12-30T06:58:23+00:00",
+      "updated_at": "2026-12-30T15:49:52+00:00",
       "finished_at": "2026-12-30T06:58:23+00:00",
       "status": "success",
       "mode": "teaser",
@@ -115,7 +115,29 @@
         "audio_mean_volume_db": -20.7
       },
       "errors": [],
-      "app_version": "1.0.0"
+      "app_version": "1.0.0",
+      "youtube": {
+        "status": "duplicate",
+        "video_id": "9oNW7EMTR9E",
+        "url": "https://youtube.com/shorts/9oNW7EMTR9E",
+        "title": "La luna desaparece: lo que nadie te cuenta (parte 1) #Shorts",
+        "visibility": "public",
+        "privacy_status": "public",
+        "publish_at": null,
+        "state": "processing",
+        "sha256": "c60d0e9ea33a13d93b75a0c9b958f5d98cb24046c2ba26986ed462a36c053406",
+        "duplicate": true,
+        "matched_by": "topic_id",
+        "attempts": 0,
+        "verification": {
+          "matched_by": "topic_id",
+          "existing_run_id": "2026-12-24_la-luna-desaparece",
+          "existing_topic_id": "que-pasaria-si-la-luna-desapareciera-teaser-1",
+          "existing_video_id": "9oNW7EMTR9E"
+        },
+        "error": null,
+        "updated_at": "2026-12-30T15:49:52+00:00"
+      }
     },
     {
       "run_id": "2026-12-30_que-pasaria-si-la-luna-desapareciera",
