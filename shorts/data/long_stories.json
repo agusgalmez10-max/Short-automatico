@@ -790,6 +790,420 @@
         }
       ],
       "teasers": []
+    },
+    {
+      "id": "que-pasaria-si-saturno-perdiera-sus-anillos",
+      "category": "ciencia",
+      "subject": "Saturno pierde sus anillos",
+      "title": "¿Qué pasaría si Saturno perdiera sus anillos de un día para el otro?",
+      "hook": "¡Saturno amaneció sin sus anillos! El planeta más lindo del sistema solar quedó pelado y miles de millones de pedazos de hielo viajan por el espacio. ¿A dónde van a parar?",
+      "closing": "Los anillos de Saturno son hielo de paso, y algún día no van a estar. Sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+      "chapters": [
+        {
+          "title": "El planeta pelado",
+          "visual": "telescope",
+          "text": "Lunes a la noche.\nEstás en el patio con Lucía y el telescopio apunta a Saturno, como siempre.\nPero algo falta.\nEl punto brillante está ahí, pero no tiene corona.\nLos anillos desaparecieron.\nLucía se frota los ojos y mira otra vez. «¿Se rompió el telescopio?»\nNo se rompió nada.\nSaturno amaneció sin sus anillos, y nadie entiende cómo pudo pasar en una sola noche.\nLucía te mira con los ojos grandes. «¿Y ahora qué pasa?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nLos anillos de Saturno no son un disco sólido: son miles de millones de pedazos de hielo y roca que giran alrededor del planeta."
+        },
+        {
+          "title": "Día uno: la noticia",
+          "visual": "screen",
+          "text": "Martes.\nEn el celular aparece la alerta: Saturno perdió sus anillos.\nTu tía manda un mensaje al grupo familiar: «¿Vieron que Saturno está pelado?»\nRivas entra a clase y dice que es un efecto de la luz.\nMarcos dice que él ya lo sabía.\nDani le cree. Tú no.\nEl problema nuevo: los anillos se desarmaron y los pedazos viajan por el espacio.\nLucía te aprieta la mano. «¿Nos puede pasar algo a nosotros?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las doce.\nSaturno está a más de mil trescientos millones de kilómetros de la Tierra. A esa distancia, sus pedazos de hielo no son una amenaza para nosotros."
+        },
+        {
+          "title": "Día uno: qué eran los anillos",
+          "visual": "scale",
+          "text": "Martes a la tarde.\nBuscás información en la compu de la escuela.\nLos anillos miden unos doscientos ochenta mil kilómetros de ancho, pero son finísimos: como mucho, un kilómetro de espesor.\nSon casi todos hielo de agua, con algo de polvo y roca.\nAlgunos pedazos son del tamaño de un grano de arena y otros del tamaño de una casa.\nEl problema nuevo: toda esa masa junta pesa parecido a una luna chica.\nRivas se ajusta los lentes. «Es como una montaña de hielo repartida en un disco enorme.»\nDani dibuja un anillo en el pizarrón.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nSi esos pedazos se escapan, Saturno pierde una parte de su masa, pero el planeta sigue igual de grande."
+        },
+        {
+          "title": "Día dos: los pedazos en el cielo",
+          "visual": "orbit",
+          "text": "Miércoles.\nLos telescopios del mundo entero apuntan a Saturno.\nLos pedazos de hielo giran alrededor del planeta a miles de kilómetros por hora.\nUnos se van para un lado, otros para el otro.\nAlgunos chocan entre sí y se rompen en pedazos más chicos.\nEl problema nuevo: sin los anillos que los sostenían ordenados, cada pedazo toma su propio camino.\nRivas dice que es un desastre.\nMarcos dice que se ve lindo igual.\nDani no dice nada: mira la pantalla con la boca abierta.\nLucía te manda una foto del cielo. «Saturno parece una pelota.»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las ocho.\nLa gravedad de Saturno tira de los pedazos. Los que pierden velocidad empiezan a caer hacia el planeta."
+        },
+        {
+          "title": "Día dos: la lluvia de hielo",
+          "visual": "wave",
+          "text": "Miércoles a la noche.\nLos científicos hablan de un fenómeno que ya conocían: la lluvia de anillos.\nEs material de los anillos que cae despacio hacia Saturno.\nLa sonda Cassini ya había medido esa lluvia antes de que todo pasara.\nEl problema nuevo: ahora cae mucho más hielo que antes.\nEl hielo entra en la atmósfera de Saturno y se destruye por el rozamiento.\nNo llega al suelo como nieve: se convierte en vapor y se mezcla con el gas del planeta.\nLucía pregunta si eso lo hace más pesado.\nLe explicás que sí, pero muy poquito.\nRivas anota la palabra «ring rain» en el pizarrón.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once.\nSaturno está ganando agua en su atmósfera, gota a gota, pedazo a pedazo."
+        },
+        {
+          "title": "Día tres: Saturno sin corona",
+          "visual": "planets",
+          "text": "Jueves.\nEn las fotos se ve a Saturno sin su corona brillante.\nAhora es una esfera beige con franjas suaves y una tormenta blanca en el polo.\nSigue teniendo más de ciento cuarenta lunas conocidas.\nLa más grande es Titán, con aire espeso y lagos de metano líquido.\nEl problema nuevo: sin los anillos, Saturno se ve más chico en el telescopio.\nRivas cuenta que los anillos lo hacían brillar más.\nDani pregunta si se puede visitar.\nMarcos dice que él iría en cohete mañana mismo.\nLucía se ríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca la una.\nLos anillos reflejan luz del sol como un espejo gigante. Sin ellos, Saturno recibe un poquito menos de brillo, aunque su temperatura no cambia casi nada."
+        },
+        {
+          "title": "Día tres: el colegio mira arriba",
+          "visual": "telescope",
+          "text": "Jueves a la noche.\nLa escuela abre el patio para mirar el cielo con el telescopio grande.\nHay una fila de chicos esperando.\nRivas enfoca Saturno y todos hacen silencio.\nSe ve una bolita clara, sin anillos, rodeada de puntitos que se mueven.\nSon los pedazos de hielo que todavía giran cerca.\nEl problema nuevo: algunos pedazos brillan como estrellas que parpadean.\nDani dice que parecen luciérnagas.\nMarcos dice que no ve nada.\nLucía te presta el telescopio y te guiña un ojo.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nSaturno tarda casi treinta años terrestres en dar una vuelta al sol, así que su cielo cambia muy despacio para nosotros."
+        },
+        {
+          "title": "Día cuatro: los números del hielo",
+          "visual": "clock",
+          "text": "Viernes.\nEn la feria de ciencias del colegio presentás un afiche sobre Saturno.\nLos anillos tienen menos de cien millones de años.\nComparados con el planeta, que tiene más de cuatro mil millones, son recién nacidos.\nEl problema nuevo: los anillos siempre estuvieron perdiendo material, y ahora se desarman más rápido.\nRivas dice que en el futuro Saturno va a quedar sin anillos.\nTu afiche muestra una línea de tiempo: hace mil millones de años no había anillos, y dentro de unos cientos de millones puede que tampoco estén.\nMarcos pregunta si los vamos a ver desaparecer.\nDani se ríe. Tú no: pensás en todo lo que cambia aunque no lo veamos.\nLucía pega una foto de Saturno con anillos al lado de una sin anillos.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once."
+        },
+        {
+          "title": "Día cinco: la sonda que mira",
+          "visual": "satellite",
+          "text": "Sábado.\nLas agencias espaciales giran una sonda que pasaba cerca para fotografiar a Saturno.\nLa sonda tarda horas en enviar las imágenes a la Tierra.\nEn las fotos se ven los pedazos de hielo formando nubes alrededor del planeta.\nAlgunos se agrupan y chocan a poca velocidad.\nEl problema nuevo: con el tiempo, esos choques pueden armar cuerpos más grandes.\nDani dice que van a formar una luna nueva.\nRivas explica que puede pasar, pero lleva millones de años.\nMarcos quiere ponerle nombre a esa futura luna.\nLucía propone llamarla «Saturnito».\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las cuatro.\nSi los pedazos se juntan, nacería una luna pequeña y oscura, hecha del mismo hielo que antes brillaba en los anillos."
+        },
+        {
+          "title": "Día seis: el secreto de las lunas",
+          "visual": "planets",
+          "text": "Domingo.\nLucía te pregunta por qué las lunas de Saturno no tienen anillos propios.\nLe contás lo que leíste: las lunas van limpiando su órbita.\nAtraen o empujan los pedazos que encuentran a su paso.\nEl problema nuevo: ahora hay frío y pedazos por todos lados, y las lunas grandes atraviesan esa nube de hielo.\nTitán es tan grande que su gravedad desvía los pedazos.\nDani dice que las lunas actúan como aspiradoras.\nRivas se ríe y dice que es una buena comparación.\nMarcos pregunta quién gana: la luna o el anillo.\nTú respondés que depende del tamaño y de la distancia.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las cinco.\nLos anillos actuales están dentro del límite de Roche: tan cerca de Saturno que las mareas impiden que se junten en una luna."
+        },
+        {
+          "title": "Día siete: la noche más oscura",
+          "visual": "telescope",
+          "text": "Lunes, una semana después.\nVolvés al patio con Lucía y el telescopio.\nSaturno sigue ahí, sin corona, con unos pocos puntos brillantes girando cerca.\nLa noche está más oscura que antes: sin los anillos, Saturno devuelve menos luz.\nEl problema nuevo: los astrónomos dicen que las noches de Saturno también cambiaron.\nSin anillos que reflejen el sol, sus noches son más negras.\nLucía imagina estar parada en una luna de Saturno mirando el cielo.\nCasi no habría nada: una esfera enorme y oscura tapando las estrellas.\nRivas dice que sería un cielo muy triste.\nDani dice que a ella le gustaría verlo.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nEn la Tierra seguimos teniendo la Luna, que también ilumina nuestras noches."
+        },
+        {
+          "title": "Día ocho: la Luna y sus secretos",
+          "visual": "orbit",
+          "text": "Martes.\nEn clase, Rivas cuenta cómo se formó nuestra Luna.\nHace más de cuatro mil millones de años, un cuerpo del tamaño de Marte chocó contra la Tierra.\nLos restos salieron disparados y formaron un disco alrededor del planeta.\nCon el tiempo, ese disco se juntó en una sola luna.\nEl problema nuevo: los anillos de Saturno son un disco parecido, pero no terminan de formar nada.\nDani pregunta por qué a nosotros nos quedó una luna y a Saturno no.\nRivas explica que la distancia y la gravedad lo cambian todo.\nMarcos dice que la Luna es un pedazo de la Tierra.\nLucía se queda pensando.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las dos.\nNuestra Luna se aleja de la Tierra unos tres centímetros por año, así que también se está yendo, muy despacio."
+        },
+        {
+          "title": "Día nueve: lo que queda",
+          "visual": "heart",
+          "text": "Miércoles.\nEn el patio del colegio, Fermín barre las hojas y te mira.\n«¿Y qué pasó con Saturno?», pregunta.\nLe contás que los pedazos caen, otros se van, y que algún día quizás forme una luna chica.\nFermín asiente y sigue barriendo.\nEl problema nuevo: pensás que los anillos parecían eternos, y no lo eran.\nLucía se sienta a tu lado en el escalón.\n«¿Te da tristeza?», te pregunta.\nLe decís que un poco, pero que está bueno saber que el cielo cambia.\nRivas pasa con una pila de carpetas.\nMarcos corre a buscar su mochila.\nDani te manda una foto de Saturno pelado y escribe: «El planeta más fashion del sistema solar».\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca el mediodía.\nLos anillos que vimos toda la vida eran hielo que brilló un rato en la historia del universo."
+        },
+        {
+          "title": "Día diez: el cinturón de chispas",
+          "visual": "orbit",
+          "text": "Viernes, diez días después.\nLos astrónomos enfocan los telescopios en la zona donde estaban los anillos.\nQueda un cinturón de pedazos chicos que brillan como chispas cuando el sol los ilumina de costado.\nCada tanto, uno se apaga: cayó en Saturno o se perdió en el espacio.\nEl problema nuevo: ese cinturón se va a ir apagando de a poco.\nRivas dice que en unos años no va a quedar casi nada visible.\nDani cuenta las chispas en la pantalla.\nMarcos dice que él ya perdió la cuenta.\nLucía te pregunta si vas a extrañar los anillos.\nLe decís que sí, un poco.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once.\nLos pedazos más grandes pueden durar siglos girando cerca de Saturno, pero la mayoría cae mucho antes."
+        },
+        {
+          "title": "Día once: las lunas cambian",
+          "visual": "planets",
+          "text": "Sábado.\nLas lunas de Saturno empiezan a sentir el cambio.\nSin los anillos que las acompañaban, algunas reciben menos polvo y menos hielo.\nTitán sigue igual, con su aire naranja y sus lagos oscuros.\nEncélado, la luna blanca, sigue lanzando chorros de agua desde el polo sur.\nEl problema nuevo: los pedazos que se escapan podrían chocar contra esas lunas.\nRivas explica que cada impacto deja un cráter nuevo.\nDani dice que le gustaría ver uno.\nMarcos dice que los cráteres ya estaban ahí.\nTú pensás que las lunas ahora cuentan otra historia.\nLucía dibuja a Saturno con bigote de hielo.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las cuatro.\nEncélado tiene un océano de agua líquida debajo del hielo, y es uno de los lugares donde los científicos buscan señales de vida."
+        },
+        {
+          "title": "Día doce: el último adiós",
+          "visual": "telescope",
+          "text": "Domingo a la noche.\nVolvés al patio con el telescopio y Lucía trae dos tazas de chocolate caliente.\nSaturno está en el mismo lugar del cielo, sin anillos, con unos pocos puntos brillantes a su alrededor.\nEl problema nuevo ya no es un problema: es una despedida.\nLucía dice que la primera vez que vio los anillos tenía cinco años.\nVos le contás que tu abuelo te los mostró con un telescopio de juguete.\nRivas pasa por la vereda y saluda con la mano.\nMarcos y Dani llegan en bicicleta.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nSaturno tardará casi treinta años en dar una vuelta más al sol, y para entonces los anillos van a ser solo un recuerdo en los libros."
+        },
+        {
+          "title": "Día trece: la pregunta de Fermín",
+          "visual": "heart",
+          "text": "Lunes a la tarde.\nFermín te encuentra en el patio mirando el cielo.\n«¿Y qué pasó al final con los anillos?», pregunta.\nLe contás que se desarmaron, que unos pedazos cayeron en Saturno y otros siguen girando.\nFermín dice que él tenía un llavero con la foto de Saturno con anillos.\nEl problema nuevo: nada, dice. Solo quería saber.\nLucía pasa con la mochila y se sienta en el escalón.\nRivas sale del aula con una caja de libros.\nDani corre a abrirle la puerta.\nMarcos persigue una pelota.\nTú mirás a Fermín y le decís que el cielo siempre tiene historias nuevas.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las cinco.\nSaturno sigue siendo el sexto planeta desde el sol y el segundo más grande del sistema solar."
+        },
+        {
+          "title": "Cierre: anillos de paso",
+          "visual": "orbit",
+          "text": "Jueves a la noche.\nOtra vez el telescopio en el patio, con Lucía al lado.\nSaturno sigue brillando, más simple, más pelado, pero enorme.\nLos anillos se fueron y dejaron un montón de pedazos de hielo que cuentan una historia.\nEl problema nuevo ya no es un problema: es una lección.\nNada en el espacio es para siempre.\nLas estrellas nacen y mueren, las lunas se alejan y los anillos se deshacen.\nLucía te sonríe. «¿Y mañana qué miramos?»\nLe decís que todavía hay mucho cielo.\nFermín barre el pasillo por última vez. «Buenos días, buenos días.»\nEl reloj marca las diez.\nSaturno, sin corona, siguió girando alrededor del sol como si nada."
+        }
+      ],
+      "teasers": []
+    },
+    {
+      "id": "que-pasaria-si-la-tierra-tuviera-dos-lunas",
+      "category": "ciencia",
+      "subject": "La Tierra con dos lunas",
+      "title": "¿Qué pasaría si la Tierra tuviera dos lunas?",
+      "hook": "¡Anoche salió otra luna en el cielo! Ahora hay dos lunas girando alrededor de la Tierra. Las mareas cambian, las noches se iluminan y nadie sabe cómo va a terminar esto.",
+      "closing": "Dos lunas en el cielo nos recuerdan lo enorme y cambiante que es el espacio. Sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+      "chapters": [
+        {
+          "title": "La segunda luna",
+          "visual": "telescope",
+          "text": "Lunes a la noche.\nEstás en el patio con Lucía mirando el cielo.\nLa Luna está ahí, redonda y blanca, como siempre.\nPero un poco más arriba hay otra.\nEs más chica y más pálida, pero también tiene cráteres y sombras.\nLucía se tapa la boca con las dos manos.\n«¿Eso es una luna?», pregunta.\nSí. Es una segunda luna.\nEl problema nuevo: nadie sabe de dónde salió ni cuánto tiempo va a quedarse.\nLucía te mira con los ojos grandes. «¿La Luna va a estar celosa?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nLa Luna que conocemos está a unos trescientos ochenta mil kilómetros de la Tierra. La nueva está un poco más lejos y se mueve distinto."
+        },
+        {
+          "title": "Día uno: la noticia",
+          "visual": "screen",
+          "text": "Martes.\nEn la tele no hablan de otra cosa: la Tierra tiene dos lunas.\nLos noticieros repiten la misma foto del cielo con dos círculos blancos.\nRivas entra al aula y deja la tiza en el pizarrón.\n«Buenos días. Hoy hablamos de astronomía», dice.\nMarcos dice que él ya había visto dos lunas en una película.\nDani le cree. Tú no.\nEl problema nuevo: los científicos todavía están calculando la órbita de la nueva luna.\nLucía te escribe: «¿Y si choca con la Luna?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las doce.\nPor ahora las dos lunas están lejos entre sí. La distancia es enorme, muchísimo más grande que cualquier cosa que podamos imaginar en la Tierra."
+        },
+        {
+          "title": "Día uno: de dónde salió",
+          "visual": "orbit",
+          "text": "Martes a la tarde.\nBuscás información en la biblioteca.\nLa nueva luna parece un asteroide enorme que quedó atrapado por la gravedad de la Tierra.\nLos astrónomos ya habían visto asteroides chiquitos que nos acompañan por un tiempo y después se van.\nEste es mucho más grande.\nEl problema nuevo: si se queda, va a cambiar las mareas y los eclipses.\nRivas dice que el espacio está lleno de piedras que viajan sin rumbo.\nDani dibuja las dos lunas en su carpeta.\nMarcos dice que la nueva es más linda.\nLucía se ríe y te pregunta cuál te gusta más.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nLa gravedad de la Tierra atrapó a este cuerpo cuando pasó cerca, y ahora orbita a nuestro alrededor como un satélite natural más."
+        },
+        {
+          "title": "Día dos: las mareas",
+          "visual": "wave",
+          "text": "Miércoles.\nEn la costa, el agua se comporta raro.\nLa marea sube y baja más de lo normal en algunos lugares.\nEn otros, casi no se mueve.\nLos pescadores dicen que el mar está loco.\nEl problema nuevo: la nueva luna también tira del agua con su gravedad.\nLas mareas son subidas y bajadas del mar que provoca la atracción de la Luna y del sol.\nCon dos lunas, las fuerzas se suman o se cancelan según dónde estén.\nLucía te muestra un video de olas que golpean el muelle.\nRivas explica que las mareas más grandes se van a repetir cuando las dos lunas estén alineadas.\nMarcos dice que va a aprender a surfear.\nDani lo mira dudoso.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca la una.\nEn la Tierra hay dos mareas altas y dos bajas por día, pero con dos lunas el horario se vuelve impredecible."
+        },
+        {
+          "title": "Día dos: la luna chica",
+          "visual": "scale",
+          "text": "Miércoles a la noche.\nLucía te pregunta cuánto pesa una luna.\nLe explicás que la Luna que conocemos es enorme: tiene un cuarto del tamaño de la Tierra.\nLa nueva es mucho más chica, como un asteroide grande.\nEl problema nuevo: aunque sea chica, su gravedad ya se siente en el mar.\nRivas dice que todo lo que tiene masa atrae a todo lo que tiene masa.\nDani pregunta si la nueva luna puede caerse.\nTú le contás que los objetos en órbita no se caen mientras tengan velocidad suficiente.\nMarcos dice que él se caería igual.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las ocho.\nSi la nueva luna se acerca demasiado, la gravedad de la Tierra la podría romper en pedazos, como pasa con los anillos de Saturno."
+        },
+        {
+          "title": "Día tres: noches claras",
+          "visual": "planets",
+          "text": "Jueves.\nLas noches ya no son tan oscuras.\nCon dos lunas en el cielo, las calles se ven más claras y las sombras se duplican.\nHay dos sombras para cada árbol y dos para cada chico en la plaza.\nEl problema nuevo: los animales nocturnos no saben a qué luna seguir.\nRivas cuenta en clase que la luz de la Luna siempre guió a los animales que salen de noche.\nDani dice que vio dos sombras en su ventana.\nMarcos dice que a él le gusta.\nLucía se sienta en la plaza y mira cómo las dos sombras se mueven despacio.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nLa nueva luna refleja menos luz porque es más chica y más oscura, pero igual alcanza para cambiar la noche."
+        },
+        {
+          "title": "Día tres: los animales",
+          "visual": "heart",
+          "text": "Jueves a la noche.\nEn la playa, las tortugas marinas salen del agua.\nLas crías nacen y corren hacia el mar, pero esta noche se desorientan.\nAlgunas van hacia las luces de la ciudad y otras hacia la nueva luna.\nEl problema nuevo: los animales usan la Luna para orientarse, y ahora hay dos.\nLos pájaros que migran también se confunden.\nLos lobos aúllan a la luna nueva como si fuera la de siempre.\nLucía te manda un video de las tortuguitas y te da pena.\nRivas dice que con el tiempo los animales van a aprender.\nDani pregunta cuánto tiempo.\nTú pensás que la naturaleza siempre encuentra la forma.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once.\nMuchos animales del mar se guían por la luz de la Luna para nadar de noche, y dos lunas cambian ese mapa."
+        },
+        {
+          "title": "Día cuatro: los eclipses",
+          "visual": "telescope",
+          "text": "Viernes.\nEn el patio de la escuela arman un telescopio y reparten unos lentes oscuros especiales.\nCon dos lunas, los eclipses de sol son más seguidos.\nCuando una luna tapa al sol, el día se vuelve noche por unos minutos.\nEl problema nuevo: ahora hay dos lunas que pueden taparlo, así que hay más chances de ver el espectáculo.\nRivas explica que un eclipse pasa cuando el sol, la luna y la Tierra quedan alineados.\nDani mira el cielo con la boca abierta.\nMarcos dice que él ya vio uno.\nLucía te presta los lentes y te sonríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once.\nUn eclipse de sol se ve solo desde una franja de la Tierra. La nueva luna, más chica, tapa una parte del sol y deja un anillo de luz."
+        },
+        {
+          "title": "Día cuatro: el baile de las dos lunas",
+          "visual": "orbit",
+          "text": "Viernes a la noche.\nLos científicos hacen cuentas frente a la computadora.\nLas dos lunas se atraen entre sí, además de la Tierra.\nEsa atracción las hace cambiar de órbita muy despacio.\nEl problema nuevo: en algún momento una podría acercarse demasiado a la otra.\nSi eso pasa, pueden chocar o una puede salir disparada y perderse en el espacio.\nRivas dibuja dos círculos y flechas en el pizarrón.\nDani pregunta cuál de las dos va a ganar.\nMarcos dice que la grande.\nTú no estás tan seguro.\nLucía mira el cielo y suspira.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nEn el sistema solar, muchas lunas se empujan de esta manera y mantienen un equilibrio que dura millones de años."
+        },
+        {
+          "title": "Día cinco: el eje de la Tierra",
+          "visual": "clock",
+          "text": "Sábado.\nLucía te pregunta si las dos lunas cambian la inclinación de la Tierra.\nLe contás que la Luna ayuda a mantener estable nuestro eje.\nEse eje es lo que hace que tengamos estaciones: verano, otoño, invierno y primavera.\nCon una segunda luna, el tirón gravitatorio cambia.\nEl problema nuevo: el eje podría tambalearse un poco más.\nRivas dice que un cambio chico alcanza para mover las estaciones.\nDani pregunta si entonces los veranos van a ser más largos.\nTú le decís que podría ser.\nMarcos se pone contento.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las cuatro.\nLa inclinación de la Tierra es de unos veintitrés grados. Si cambia aunque sea un par de grados, los veranos y los inviernos cambian en todo el planeta."
+        },
+        {
+          "title": "Día cinco: la escuela",
+          "visual": "screen",
+          "text": "Sábado a la mañana.\nLa maestra Rivas pone un video de la órbita de las dos lunas.\nEn la pantalla se ven dos puntos blancos dando vueltas alrededor de un punto azul.\nDan vueltas a distintas velocidades.\nLa nueva luna es más rápida porque está más cerca de la Tierra.\nEl problema nuevo: los chicos empiezan a preguntar si la Tierra es plana.\nRivas se ríe y muestra una foto desde el espacio.\nDani anota todo en su cuaderno.\nMarcos dice que quiere ser astronauta.\nLucía te mira de reojo y dibuja una luna chiquita en tu carpeta.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nCuanto más cerca está un objeto de la Tierra, más rápido tiene que girar para no caer. Por eso la nueva luna completa una vuelta en menos tiempo."
+        },
+        {
+          "title": "Día seis: la luna chica se rompe",
+          "visual": "wave",
+          "text": "Domingo.\nLas alarmas de los observatorios empiezan a sonar.\nLa luna nueva se está acercando a la Tierra.\nCada vuelta la trae un poco más cerca.\nEl problema nuevo: hay una distancia límite que nadie puede cruzar sin romperse.\nSe llama límite de Roche.\nSi un cuerpo pasa ese límite, la gravedad lo estira y lo parte en pedazos.\nLucía te llama por teléfono. «¿Se va a romper?»\nTú le decís que sí, que esta noche.\nDani dibuja los pedazos en el pizarrón.\nMarcos se tapa los oídos como si hubiera una explosión.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las ocho.\nLa luna chica se estira como una gota de agua y se parte en miles de pedazos que siguen girando alrededor de la Tierra."
+        },
+        {
+          "title": "Día siete: un anillo nuevo",
+          "visual": "planets",
+          "text": "Lunes.\nLa nueva luna ya no está.\nEn su lugar quedó un anillo finito de polvo y piedras que gira alrededor de la Tierra.\nSe ve como una línea clara que cruza el cielo de noche.\nEl problema nuevo: ahora la Tierra tiene anillos, como Saturno, pero mucho más chicos y tenues.\nRivas dice que la mayoría de los pedazos van a caer en la atmósfera y se van a convertir en estrellas fugaces.\nDani pide un deseo cuando ve una.\nMarcos pide dos.\nLucía te mira y no pide nada: solo sonríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nLos pedazos chicos van a brillar al entrar en el aire como meteoros, y en unas semanas el cielo va a volver a tener una sola luna."
+        },
+        {
+          "title": "Día ocho: el polvo se asienta",
+          "visual": "wave",
+          "text": "Miércoles.\nEl anillo de polvo que dejó la luna chica se va desarmando.\nLos pedazos más grandes caen hacia la atmósfera y se convierten en estrellas fugaces.\nLas noches vuelven a ser oscuras de a poco.\nEl problema nuevo: los pedazos que quedan en órbita todavía tiran un poco del mar.\nRivas dice que las mareas van a tardar semanas en volver a la normalidad.\nDani cuenta estrellas fugaces desde la ventana.\nMarcos pide un deseo por cada una.\nLucía te llama por teléfono y se quedan en silencio escuchando la lluvia de meteoros.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once.\nLos meteoros son pedazos de polvo y hielo que brillan al chocar con el aire a gran velocidad."
+        },
+        {
+          "title": "Día nueve: el club de astronomía",
+          "visual": "telescope",
+          "text": "Jueves a la tarde.\nEn la escuela arman un club de astronomía con Rivas como guía.\nDani lleva un cuaderno lleno de dibujos de las dos lunas.\nMarcos trae un mapa del cielo que imprimió en la biblioteca.\nLucía propone anotar cada noche lo que se ve desde el patio.\nEl problema nuevo: ahora que la segunda luna no está, hay que explicar qué pasó.\nTú escribís la historia para el periódico escolar.\nRivas lo lee y dice que está bien contada.\nMarcos pide aparecer en la foto.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las cinco.\nEl periódico escolar sale el viernes con el título: «La noche en que tuvimos dos lunas»."
+        },
+        {
+          "title": "Día diez: la luna que pudo ser",
+          "visual": "orbit",
+          "text": "Viernes a la noche.\nLucía te pregunta si la segunda luna podría haber durado para siempre.\nLe contás que no: estaba demasiado cerca y la gravedad de la Tierra la terminó rompiendo.\nRivas dice que en el sistema solar pasó algo parecido con algunas lunas de otros planetas.\nDani pregunta si alguna vez va a volver otra.\nTú le decís que el espacio siempre manda visitas, como los asteroides que pasan cerca.\nMarcos dice que él va a estar mirando.\nLucía se ríe y levanta la vista al cielo.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nLa Luna que tenemos sigue ahí, enorme y tranquila, y su luz vuelve a ser la única que alumbra las noches."
+        },
+        {
+          "title": "Día once: la noche de las estrellas",
+          "visual": "heart",
+          "text": "Sábado a la noche.\nEn el patio de la escuela organizan una noche de observación.\nHay mantas, mate cocido y un telescopio grande apuntando al cielo.\nLucía trae su cuaderno con todos los dibujos de la semana.\nEl problema nuevo: ya no hay dos lunas, pero el cielo está lleno de estrellas.\nRivas muestra la constelación de Orión.\nDani busca a simple vista.\nMarcos dice que él ve un dinosaurio.\nTú encontrás las Tres Marías y se las mostrás a Lucía.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nLas Tres Marías son el cinturón de Orión, tres estrellas enormes que están a más de mil años luz de nosotros."
+        },
+        {
+          "title": "Cierre: dos lunas en el recuerdo",
+          "visual": "heart",
+          "text": "Martes a la noche.\nVolvés al patio con Lucía y el telescopio.\nLa Luna está ahí, redonda y blanca, como siempre.\nLa segunda luna ya no está, pero queda su anillo de polvo y algunas estrellas fugaces.\nEl problema nuevo ya no es un problema: es un recuerdo.\nLucía te pregunta si va a volver.\nLe decís que quizás sí, algún día, porque el espacio siempre manda visitas.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nMientras tanto, la Luna de siempre sigue alejándose unos centímetros por año, como si quisiera irse despacio."
+        }
+      ],
+      "teasers": []
+    },
+    {
+      "id": "que-pasaria-si-el-universo-empezara-a-encogerse",
+      "category": "ciencia",
+      "subject": "El universo se encoge",
+      "title": "¿Qué pasaría si el universo empezara a encogerse?",
+      "hook": "¡Las galaxias dejaron de alejarse y empezaron a volver! El universo entero se está encogiendo. ¿Qué pasa con las estrellas, con la Tierra y con nosotros?",
+      "closing": "El universo sigue escribiendo su historia, y nosotros somos parte de ella. Sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+      "chapters": [
+        {
+          "title": "Las galaxias que volvieron",
+          "visual": "telescope",
+          "text": "Lunes a la noche.\nEstás en el patio con Lucía y el telescopio apunta a una mancha borrosa: es la galaxia de Andrómeda.\nLucía tiene una aplicación que muestra cómo se mueven las galaxias.\nDe golpe, todas las flechas cambian de dirección.\nEn lugar de alejarse, las galaxias empiezan a acercarse.\nLucía se quita los auriculares. «¿Esto es un error de la aplicación?»\nNo lo es.\nEl problema nuevo: el universo dejó de expandirse y empezó a encogerse.\nLucía te mira con los ojos grandes. «¿Nos estamos achicando?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nHasta hoy, el universo se expandía: las galaxias lejanas se alejaban porque el espacio entre ellas se estiraba como un globo que se infla."
+        },
+        {
+          "title": "Día uno: la noticia",
+          "visual": "screen",
+          "text": "Martes.\nEn las redes no se habla de otra cosa: el universo se encoge.\nLos científicos publican un informe con miles de galaxias medidas.\nTodas muestran el mismo cambio.\nRivas entra al aula con el diario en la mano.\n«Presten atención: esto es más grande que cualquier examen», dice.\nMarcos dice que si el universo se encoge, el recreo va a ser más corto.\nDani se ríe. Tú no.\nEl problema nuevo: nadie sabe si va a seguir encogiéndose para siempre.\nLucía te escribe: «¿Y nosotros nos achicamos también?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las doce.\nLos científicos creen que el universo empezó con el Big Bang, hace unos trece mil ochocientos millones de años, y desde entonces se expande."
+        },
+        {
+          "title": "Día uno: qué es la expansión",
+          "visual": "orbit",
+          "text": "Martes a la tarde.\nRivas dibuja un globo en el pizarrón y pega unos papelitos.\nCuando el globo se infla, los papelitos se alejan entre sí.\nNo es que las galaxias viajen por el espacio: es el espacio mismo el que se estira.\nEl problema nuevo: si el espacio se puede estirar, también se puede encoger.\nDani pregunta si hay un centro.\nRivas explica que no: todo se aleja de todo, como si estuvieras dentro de la masa de pan que crece.\nMarcos dice que él quiere ser panadero.\nLucía dibuja un globo que se desinfla y se ríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nSi el universo se encoge, el espacio entre las galaxias se hace más chico y la luz de las galaxias lejanas tarda menos en llegar."
+        },
+        {
+          "title": "Día dos: la luz azul",
+          "visual": "scale",
+          "text": "Miércoles.\nEn el laboratorio de la escuela hay un espectroscopio de cartón.\nRivas lo arma y lo apunta a una lámpara.\nLa luz se separa en colores, como un arcoíris.\nCuando una galaxia se aleja, su luz se corre hacia el rojo.\nCuando se acerca, se corre hacia el azul.\nEl problema nuevo: las galaxias lejanas ahora se ven azuladas.\nLucía mira por el tubo y dice que ve rayas violetas.\nDani anota los colores en su cuaderno.\nMarcos dice que el azul es su color favorito.\nTú pensás en lo que significa: el universo está cambiando de dirección.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once.\nEse corrimiento de la luz se llama efecto Doppler: el mismo efecto que hace que una sirena suene más aguda cuando se acerca."
+        },
+        {
+          "title": "Día dos: la luz del fondo",
+          "visual": "wave",
+          "text": "Miércoles a la noche.\nLos telescopios miran el fondo del cielo.\nHay una luz muy antigua que llega de todas partes: el resplandor del Big Bang.\nLos científicos la llaman radiación de fondo.\nHoy se mide a unos dos coma siete grados sobre el cero absoluto.\nEl problema nuevo: con el universo encogiéndose, esa luz empieza a calentarse.\nLas ondas se comprimen y se vuelven más energéticas.\nLucía pregunta si eso es malo.\nLe decís que todavía es muy poquito.\nRivas dice que en miles de millones de años podría cambiar todo.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nEsa luz de fondo es el eco más viejo que existe: viajó casi toda la edad del universo para llegar a nuestros telescopios."
+        },
+        {
+          "title": "Día tres: el cielo se llena",
+          "visual": "planets",
+          "text": "Jueves.\nEn las fotos de larga exposición, el cielo ya no está tan vacío.\nLas galaxias lejanas se ven más grandes y más juntas.\nCon el espacio encogiéndose, la distancia entre ellas se acorta.\nEl problema nuevo: dentro de mucho tiempo, las galaxias podrían empezar a chocar entre sí.\nRivas cuenta que la Vía Láctea y Andrómeda ya van a chocar alguna vez dentro de unos cuatro mil millones de años.\nDani pregunta si eso nos lastima.\nTú le contás que las estrellas están tan lejos que casi nunca chocan.\nMarcos dice que quiere ver el choque.\nLucía lo mira y le dice que va a ser viejo.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca la una.\nLa luz de las galaxias lejanas tarda millones de años en llegar, así que lo que vemos hoy es el pasado de esos mundos."
+        },
+        {
+          "title": "Día tres: las estrellas nuevas",
+          "visual": "clock",
+          "text": "Jueves a la noche.\nEn el observatorio, las computadoras muestran muchas estrellas naciendo juntas.\nCuando el espacio se comprime, las nubes de gas se aprietan y se calientan.\nEso hace que nazcan más estrellas que antes.\nEl problema nuevo: más estrellas significa más galaxias brillantes en el cielo.\nRivas explica que las estrellas se forman cuando el gas se junta por la gravedad.\nDani dice que le gustaría ver una nacer.\nMarcos dice que él ya vio nacer una en la tele.\nLucía se ríe y te pregunta cuánto viven las estrellas.\nLe contás que depende del tamaño: las grandes viven menos.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once.\nEn las guarderías estelares, el gas y el polvo se juntan durante millones de años hasta que encienden la primera luz de una estrella."
+        },
+        {
+          "title": "Día cuatro: la noche se calienta",
+          "visual": "telescope",
+          "text": "Viernes.\nLa noche ya no es tan negra.\nEl fondo del cielo tiene un brillo suave, como si alguien hubiera encendido una lámpara muy lejos.\nEs la radiación de fondo que se está comprimiendo.\nEl problema nuevo: ese brillo va a seguir creciendo.\nLucía mira el cielo y dice que le gustaba más cuando era oscuro.\nRivas explica que las ondas de luz se estiran cuando el espacio se expande y se aprietan cuando se encoge.\nDani pregunta si entonces el cielo se pondrá rojo.\nTú le decís que primero más azul, y después más caliente.\nMarcos se pone protector solar.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nHoy la radiación de fondo es un susurro frío que solo se ve con radiotelescopios, pero dentro de muchísimo tiempo podría volverse visible."
+        },
+        {
+          "title": "Día cuatro: el futuro posible",
+          "visual": "blackhole",
+          "text": "Viernes a la noche.\nEn el noticiero explican una teoría que se llama Big Crunch.\nSi el universo se encoge lo suficiente, toda la materia y la energía pueden volver a juntarse en un punto caliente y denso.\nEl problema nuevo: eso sería como un Big Bang al revés.\nRivas dice que durante décadas los científicos pensaron que iba a pasar algo así, y después descubrieron que la expansión se acelera.\nDani pregunta qué fue lo que cambió.\nRivas responde: la energía oscura, una fuerza misteriosa que empuja el universo hacia afuera.\nLucía se queda callada un rato.\nMarcos dice que todo esto le da vueltas la cabeza.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once.\nNadie sabe qué es la energía oscura. Es uno de los grandes misterios de la ciencia, y podría cambiar el destino de todo el universo."
+        },
+        {
+          "title": "Día cinco: la escuela entiende",
+          "visual": "screen",
+          "text": "Sábado a la mañana.\nRivas pone una animación en la pantalla.\nSe ve un globo que se infla y después se desinfla hasta volverse una pelota diminuta.\nLos papelitos pegados se juntan todos en el centro.\nEl problema nuevo: nadie sabe qué pasa después de ese final.\nDani pregunta si puede volver a empezar.\nRivas dice que algunos científicos piensan que sí: que el universo podría rebotar como un resorte.\nMarcos dice que eso sería un videojuego.\nLucía se ríe y te mira.\nTú pensás en todo lo que aprendiste esta semana.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once.\nLa idea de un universo que rebota se llama universo cíclico: nace, crece, se encoge y vuelve a nacer."
+        },
+        {
+          "title": "Día cinco: nosotros no nos encogemos",
+          "visual": "heart",
+          "text": "Sábado a la noche.\nLucía te pregunta si las sillas se van a achicar.\nLe explicás que no: el espacio entre las galaxias se encoge, pero las cosas unidas por fuerzas, como una silla o tu cuerpo, se mantienen firmes.\nLa gravedad y las fuerzas dentro de los átomos ganan.\nEl problema nuevo: el cielo entero va a cambiar mientras nosotros seguimos igual.\nLucía se mira las manos.\n«¿Entonces todo lo que veo esta noche va a estar más cerca?»\nSí, dentro de muchísimo tiempo.\nRivas dice que lo importante no es el miedo, sino entender.\nDani dibuja un corazón con dos flechas que se acercan.\nMarcos dice que él no piensa achicarse ni un centímetro.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las ocho.\nLas fuerzas que mantienen unidos a los átomos son muchísimo más fuertes que la expansión o la contracción del espacio a gran escala."
+        },
+        {
+          "title": "Día seis: cuánto falta",
+          "visual": "clock",
+          "text": "Domingo.\nBuscás números en internet.\nAunque el universo se esté encogiendo, los científicos calculan que pasarán miles de millones de años antes de que las galaxias se junten del todo.\nEl problema nuevo: no es algo que pase mañana ni en toda nuestra vida.\nRivas dice que es como mirar un reloj que tarda una eternidad en dar una vuelta.\nDani dice que entonces no hay que preocuparse.\nMarcos dice que él se queda tranquilo.\nLucía te pregunta por qué importa entonces.\nLe decís que importa porque entender el universo es entender de dónde venimos.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las cinco.\nLos científicos miden distancias enormes en años luz: la luz de la galaxia más cercana tarda más de dos millones de años en llegar a nosotros."
+        },
+        {
+          "title": "Día siete: la última luz",
+          "visual": "wave",
+          "text": "Lunes.\nEn el observatorio miran las últimas estrellas que van a existir.\nSi el universo se encoge, el gas se va a agotar y las estrellas van a dejar de nacer.\nEl problema nuevo: las que ya existen van a alumbrar cada vez menos tiempo.\nRivas explica que las estrellas más antiguas ya se apagaron hace mucho.\nDani pregunta si el cielo va a quedar negro.\nTú le contás que primero rojo, después oscuro.\nLucía se pone triste.\nMarcos dice que mientras tanto hay que disfrutar.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nCuando las estrellas se apaguen, todo el universo va a quedar frío y oscuro, salvo que vuelva a encenderse con un nuevo Big Bang."
+        },
+        {
+          "title": "Día ocho: las galaxias se acercan",
+          "visual": "telescope",
+          "text": "Miércoles.\nEn el observatorio miran una galaxia lejana que ayer estaba más lejos.\nHoy se ve un poquito más grande y más brillante.\nLos científicos comparan las fotos y confirmaron que se acerca.\nEl problema nuevo: con el espacio encogiéndose, todas las galaxias se van a ir juntando.\nRivas explica que eso no significa que choquen de golpe: el espacio es enorme.\nDani dice que le gustaría ver dos galaxias chocar.\nMarcos dice que eso dura millones de años.\nLucía te pregunta si la Vía Láctea también se acerca.\nTú le decís que sí, pero muy despacio.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once.\nAndrómeda se acerca a la Vía Láctea a más de cuatrocientos mil kilómetros por hora, y dentro de unos cuatro mil millones de años se van a cruzar."
+        },
+        {
+          "title": "Día nueve: la temperatura sube",
+          "visual": "wave",
+          "text": "Jueves a la noche.\nLos radiotelescopios miden la radiación de fondo otra vez.\nEl número subió un poquito, apenas unas milésimas de grado.\nEl problema nuevo: ese número va a seguir subiendo mientras el universo se encoge.\nRivas dice que las ondas de luz se comprimen y se vuelven más energéticas.\nDani pregunta si eso se puede ver a simple vista.\nTú le contás que todavía no, pero en un futuro muy lejano sí.\nMarcos se pone las gafas de sol.\nLucía lo mira y se ríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nLa radiación de fondo se descubrió por accidente en los años sesenta, y hoy es una de las pruebas más fuertes del Big Bang."
+        },
+        {
+          "title": "Día diez: el rebote",
+          "visual": "orbit",
+          "text": "Viernes.\nEn el aula, Rivas dibuja dos flechas en un círculo: una que entra y otra que sale.\nExplica la idea del universo que rebota.\nEl universo se expande, se encoge hasta un punto caliente y vuelve a empezar.\nEl problema nuevo: nadie sabe si eso pasó antes ni si va a pasar de nuevo.\nDani pregunta si entonces hubo otros universos.\nTú le decís que es una posibilidad.\nMarcos dice que él ya vivió en otro universo.\nLucía se ríe y dibuja un círculo con flechas.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca la una.\nLos científicos siguen midiendo la expansión del universo para saber si algún día se va a frenar o va a seguir para siempre."
+        },
+        {
+          "title": "Día once: la pregunta de Lucía",
+          "visual": "heart",
+          "text": "Sábado a la noche.\nLucía te pregunta si te da miedo que el universo se encoja.\nLe decís que no, porque va a pasar dentro de muchísimos años.\nElla dice que igual le da un poco de cosa mirar el cielo.\nEl problema nuevo: pensar en algo tan enorme es difícil.\nRivas dice que los científicos también se hacen esas preguntas.\nDani anota en su cuaderno: «El universo es más grande que mi mochila».\nMarcos se ríe.\nTú mirás las estrellas y te acordás de la galaxia de Andrómeda.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once.\nLa galaxia de Andrómeda está a más de dos millones de años luz y es la galaxia grande más cercana a la nuestra."
+        },
+        {
+          "title": "Cierre: el universo y nosotros",
+          "visual": "orbit",
+          "text": "Martes a la noche.\nVolvés al patio con Lucía y el telescopio.\nLas galaxias de la pantalla siguen acercándose, pero muy despacio.\nEl problema nuevo ya no es un problema: es una pregunta.\nLucía te pregunta qué había antes del Big Bang.\nLe decís que nadie lo sabe.\nRivas dice que las preguntas sin respuesta son las más lindas.\nDani anota la suya en el cuaderno.\nMarcos dice que él quiere viajar a una galaxia.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nMientras tanto, seguimos mirando el cielo desde un planeta chiquito que gira alrededor de una estrella común."
+        }
+      ],
+      "teasers": []
+    },
+    {
+      "id": "que-pasaria-si-la-tierra-fuera-el-doble-de-grande",
+      "category": "ciencia",
+      "subject": "La Tierra del doble de tamaño",
+      "title": "¿Qué pasaría si la Tierra fuera el doble de grande?",
+      "hook": "¡La Tierra creció al doble de tamaño de un día para el otro! Todo pesa más, los saltos son más cortos y el cielo se ve distinto. ¿Se puede vivir en un planeta así?",
+      "closing": "La Tierra que conocemos está justo a nuestra medida, y vale la pena cuidarla. Sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+      "chapters": [
+        {
+          "title": "El patio se siente pesado",
+          "visual": "planets",
+          "text": "Lunes a la mañana.\nTe levantás de la cama y la cama parece más dura.\nEn el patio, Lucía te pasa una pelota y la pelota pesa el doble.\nSaltás y caés antes de lo normal.\nEl problema nuevo: la Tierra es el doble de grande que ayer.\nLucía se agacha y recoge una piedra.\n«¿También pesa más?», pregunta.\nSí. Todo pesa el doble.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las ocho.\nSi un planeta tiene el doble de radio y la misma densidad, su masa crece ocho veces y la gravedad en la superficie se vuelve el doble de fuerte."
+        },
+        {
+          "title": "Día uno: la noticia",
+          "visual": "screen",
+          "text": "Martes.\nEn la tele dicen que los científicos midieron el planeta y no lo pueden creer.\nEl radio de la Tierra se duplicó. Ahora mide unos doce mil setecientos kilómetros.\nEl problema nuevo: la gravedad también se duplicó.\nRivas entra al aula y deja caer un borrador.\nEl borrador cae al piso la mitad de rápido que siempre.\nMarcos dice que él ya lo había notado.\nDani se ríe. Tú no.\nLucía te mira con los ojos grandes. «¿Vamos a estar bien?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las doce.\nLa gravedad es la fuerza que nos tira hacia el centro de la Tierra. Si el planeta tiene más masa, esa fuerza tira más fuerte."
+        },
+        {
+          "title": "Día uno: todo cae más rápido",
+          "visual": "scale",
+          "text": "Martes a la tarde.\nEn la plaza hacen una prueba con una regla y una pelota.\nEn la Tierra de siempre, una pelota tarda medio segundo en caer un metro.\nAhora tarda menos.\nEl problema nuevo: si la gravedad es el doble, los saltos son la mitad de altos y las caídas más peligrosas.\nRivas dice que en la Luna la gravedad es seis veces más débil, y por eso los astronautas saltan como canguros.\nDani dice que ahora entiende.\nMarcos intenta saltar un charco y casi se cae.\nLucía se ríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nEn un planeta con el doble de gravedad, tu peso en la balanza también se duplica, aunque tu cuerpo siga teniendo la misma masa."
+        },
+        {
+          "title": "Día dos: el cuerpo",
+          "visual": "heart",
+          "text": "Miércoles.\nTe despertás cansado.\nSubir la escalera de tu casa cuesta el doble.\nEl corazón late más rápido para llevar sangre a todo el cuerpo.\nEl problema nuevo: nuestro cuerpo está hecho para la gravedad de siempre.\nRivas explica que las personas altas sufren más con la gravedad fuerte.\nDani dice que le duelen las rodillas.\nMarcos dice que él ya no puede correr.\nLucía te pregunta si nos vamos a achicar.\nLe contás que con el tiempo, en muchas generaciones, la vida se adapta: los cuerpos se vuelven más bajos y fornidos.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once.\nLos animales de cuerpo chico y patas cortas se manejan mejor con gravedad fuerte; los insectos casi ni la notan."
+        },
+        {
+          "title": "Día dos: árboles y montañas",
+          "visual": "planets",
+          "text": "Miércoles a la tarde.\nEn el parque, los árboles se ven un poco más bajos.\nLos troncos aguantan su propio peso, y con el doble de gravedad cuesta más sostener ramas altas.\nLas montañas también se achican.\nEl problema nuevo: las montañas que antes medían ocho mil metros ahora no pasan de cuatro mil.\nRivas dice que las montañas son como torres de piedra: la gravedad las empuja hacia abajo.\nDani pregunta si el Everest sigue ahí.\nTú le decís que sí, pero más chico.\nMarcos dice que ahora es más fácil escalarlo.\nLucía se ríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las cuatro.\nEn Marte, con menos gravedad, hay una montaña enorme, el Monte Olimpo, de más de veinte kilómetros de altura."
+        },
+        {
+          "title": "Día tres: el aire",
+          "visual": "wave",
+          "text": "Jueves.\nEl aire se siente más denso.\nCuesta un poco más respirar, como si estuvieras en un día húmedo.\nLa atmósfera, atraída por más gravedad, se aprieta contra el suelo.\nEl problema nuevo: hay más aire encima de nosotros y más presión.\nRivas dice que la presión atmosférica también se duplica.\nDani pregunta si el agua hierve antes.\nTú le explicás que con más presión, el agua hierve a más de cien grados.\nMarcos dice que entonces la sopa va a tardar más.\nLucía se ríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nMás aire también significa más oxígeno en cada respiración y vientos diferentes, porque el aire pesa más."
+        },
+        {
+          "title": "Día tres: aviones y cohetes",
+          "visual": "rocket",
+          "text": "Jueves a la tarde.\nEn el aeropuerto, los aviones despegan apenas.\nLos motores tienen que empujar más y el combustible rinde menos.\nLos cohetes sufren todavía más: la velocidad para escapar de la Tierra casi se duplica.\nEl problema nuevo: salir del planeta se vuelve mucho más caro y difícil.\nRivas dice que la velocidad de escape de la Tierra hoy es de unos once kilómetros por segundo.\nDani pregunta cuánto sería ahora.\nTú le respondés que como unos dieciséis.\nMarcos dice que los cohetes van a necesitar más motores.\nLucía dibuja un cohete gigante en su carpeta.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nLa velocidad de escape depende de la masa y del radio del planeta: cuanto más grande es, más rápido hay que ir para vencer su gravedad."
+        },
+        {
+          "title": "Día cuatro: el día y la noche",
+          "visual": "clock",
+          "text": "Viernes.\nLos relojes siguen marcando veinticuatro horas para un día completo.\nLa Tierra gira a la misma velocidad que antes, pero ahora es más grande.\nEn el ecuador, la superficie se mueve mucho más rápido.\nEl problema nuevo: ese giro más rápido empuja un poco hacia afuera y te hace sentir más liviano en el ecuador que en los polos.\nRivas lo explica con una calesita: cuanto más lejos del centro, más rápido vas.\nDani dice que quiere vivir cerca del ecuador.\nMarcos dice que él quiere vivir en el polo.\nLucía se ríe y te pregunta dónde vivirías vos.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nEn la Tierra actual ya pasa algo parecido: en el ecuador pesás un poquito menos que en los polos por el giro del planeta."
+        },
+        {
+          "title": "Día cuatro: la Luna",
+          "visual": "orbit",
+          "text": "Viernes a la noche.\nLa Luna se ve un poco más chica que antes.\nCon más gravedad, la Tierra tira más fuerte de ella.\nEl problema nuevo: la Luna se está alejando de nosotros, pero ahora más despacio.\nRivas dice que la Luna se aleja unos tres centímetros por año desde hace mucho tiempo.\nDani pregunta si puede caerse.\nTú le contás que no: mientras siga girando, sigue en órbita.\nMarcos dice que él quiere que se quede.\nLucía te mira y sonríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nLas mareas también cambian con el doble de gravedad: el agua se abulta más y las subidas y bajadas del mar son más grandes."
+        },
+        {
+          "title": "Día cinco: la escuela",
+          "visual": "screen",
+          "text": "Sábado a la mañana.\nLa maestra Rivas pone un video sobre planetas parecidos a la Tierra.\nLos astrónomos buscan mundos en la zona habitable: ni muy calientes ni muy fríos.\nEl problema nuevo: un planeta más grande puede tener más gravedad y retener más aire.\nRivas dice que algunos exoplanetas son «supertierras», más grandes que nuestro planeta.\nDani pregunta si se puede vivir en uno.\nTú le decís que depende de muchas cosas.\nMarcos dice que él iría.\nLucía dibuja un planeta con árboles bajitos.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once.\nLa gravedad de un planeta influye en su atmósfera, en sus océanos y en el tamaño de los seres vivos que lo habitan."
+        },
+        {
+          "title": "Día cinco: el fútbol",
+          "visual": "heart",
+          "text": "Sábado a la tarde.\nEn la cancha, la pelota parece de piedra.\nCada pase es más lento y las gambetas cuestan el doble.\nEl problema nuevo: el fútbol ya no es el mismo deporte.\nRivas organiza un partido para probar.\nDani patea y la pelota vuela poco.\nMarcos cabecea y le duele la cabeza.\nLucía ataja dos tiros y se ríe.\nTú hacés un gol de cabeza y te aplauden todos.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las cinco.\nLos deportes de fuerza y de contacto cambian con la gravedad: los saltos son más bajos y las caídas duelen más."
+        },
+        {
+          "title": "Día seis: lluvia y ríos",
+          "visual": "wave",
+          "text": "Domingo.\nEmpieza a llover.\nLas gotas caen más rápido que antes y golpean fuerte contra el techo.\nLos ríos bajan con más fuerza por las laderas.\nEl problema nuevo: con más gravedad, el agua corre más rápido y erosiona más la tierra.\nRivas dice que eso puede cambiar los valles y los deltas.\nDani mira por la ventana.\nTú pensás en las montañas, que ahora son más bajas.\nMarcos dice que el agua le moja los zapatos.\nLucía se ríe y te presta un paraguas.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las dos.\nLa lluvia cae en todas partes, pero con más gravedad las gotas alcanzan más velocidad y el paisaje cambia más rápido."
+        },
+        {
+          "title": "Día siete: la vida se adapta",
+          "visual": "dna",
+          "text": "Lunes.\nEn clase de biología, Rivas habla de la evolución.\nLos seres vivos van cambiando poco a poco según el ambiente.\nEl problema nuevo: con más gravedad, sobreviven mejor los cuerpos fuertes y bajos.\nRivas cuenta que en las islas las aves grandes pierden la capacidad de volar.\nDani pregunta si nosotros también vamos a cambiar.\nTú le respondés que sí, pero en miles o millones de años.\nMarcos dice que él quiere volar igual.\nLucía se ríe y dibuja un pájaro gordito.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca la una.\nLa Tierra tal como es tiene la gravedad justa para que existan árboles altos, aves que vuelan y personas como nosotros."
+        },
+        {
+          "title": "Día ocho: los océanos",
+          "visual": "wave",
+          "text": "Martes.\nEn la playa, las olas son más grandes y pesadas.\nEl agua tarda más en volver al mar después de cada ola.\nEl problema nuevo: con más gravedad, el agua pesa más y las mareas son distintas.\nRivas explica que la Luna tira del agua, y ahora el agua también responde más fuerte a esa atracción.\nDani se moja los pies.\nMarcos quiere meterse a nadar.\nTú le decís que las olas están fuertes.\nLucía mira el horizonte y sonríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nLos océanos cubren más del setenta por ciento de la Tierra, y su profundidad también cambia con la gravedad y la presión."
+        },
+        {
+          "title": "Día nueve: el cielo de noche",
+          "visual": "telescope",
+          "text": "Martes a la noche.\nVolvés al patio con Lucía y el telescopio.\nEl cielo se ve igual de estrellado, pero el aire más denso hace que las estrellas titilen un poco más.\nEl problema nuevo: con más atmósfera, la luz se desvía más y las imágenes se ven más borrosas.\nRivas dice que los astrónomos ya usan telescopios en montañas altas para escapar del aire.\nDani pregunta si se puede ver Saturno igual.\nTú le mostrás el punto brillante con anillos por el telescopio.\nMarcos empuja para mirar.\nLucía se ríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nLa atmósfera de la Tierra es una capa delgada que nos protege y también distorsiona un poco la luz de las estrellas."
+        },
+        {
+          "title": "Día diez: los animales pequeños",
+          "visual": "dna",
+          "text": "Miércoles.\nEn el parque, las hormigas y los escarabajos corren igual que siempre.\nLos pájaros saltan con más cuidado.\nLos perros se cansan más rápido.\nEl problema nuevo: la gravedad fuerte cambia la vida de todos los animales.\nRivas dice que los insectos son tan chicos que casi no la sienten.\nDani observa una hormiga con una lupa.\nMarcos dice que le gustaría ser hormiga.\nLucía se ríe y le dice que barra el patio.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca la una.\nLos animales más grandes necesitan huesos y músculos más fuertes para moverse en un planeta con el doble de gravedad."
+        },
+        {
+          "title": "Día once: el planeta se acomoda",
+          "visual": "planets",
+          "text": "Jueves.\nLos científicos dicen que la Tierra no cambió de golpe para siempre.\nCon el tiempo, el planeta y sus habitantes encuentran un nuevo equilibrio.\nLos árboles crecen más bajos, los ríos cambian de cauce y las montañas se acomodan.\nEl problema nuevo: nosotros también tenemos que adaptarnos.\nRivas dice que la vida es flexible y siempre busca la manera.\nDani dice que va a extrañar saltar alto.\nTú le decís que ahora el doble de gravedad hace que todo caiga más rápido, y eso tiene su lado divertido.\nMarcos deja caer una pelota y la atrapa al vuelo.\nLucía se ríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las cuatro.\nLa Tierra encuentra su forma desde hace más de cuatro mil millones de años, y la gravedad es una de las fuerzas que la modelan."
+        },
+        {
+          "title": "Día doce: la vida sigue",
+          "visual": "heart",
+          "text": "Viernes a la tarde.\nEl club de astronomía se junta en el patio para mirar el cielo.\nYa nadie se queja de que todo pese el doble.\nDani trae galletas, Marcos trae una pelota y Lucía trae el telescopio.\nEl problema nuevo: la Tierra sigue siendo más grande y nosotros seguimos acá.\nRivas dice que adaptarse es lo que mejor hacemos los seres vivos.\nMarcos patea la pelota y vuela apenas.\nDani se ríe.\nTú mirás el horizonte y pensás en todo lo que cambió en dos semanas.\nLucía se sienta a tu lado.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las seis.\nLa vida en la Tierra lleva millones de años cambiando con el planeta, y siempre encuentra la forma de seguir."
+        },
+        {
+          "title": "Día trece: el planeta en la escuela",
+          "visual": "screen",
+          "text": "Lunes siguiente.\nRivas pone un video del sistema solar y compara tamaños.\nLa Tierra ahora se ve más grande en la fila de los planetas.\nJúpiter sigue siendo el gigante, pero nosotros nos acercamos un poco.\nEl problema nuevo: en la escuela hay que actualizar todos los libros de geografía.\nDani ayuda a pegar las láminas nuevas.\nMarcos dice que él ya sabía que la Tierra era grande.\nLucía se ríe y te mira.\nTú pensás que el planeta entero es un aula enorme.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once.\nLa Tierra tiene un radio de unos seis mil trescientos setenta y un kilómetros, y ahora sería el doble."
+        },
+        {
+          "title": "Cierre: nuestro planeta ideal",
+          "visual": "planets",
+          "text": "Lunes a la noche.\nVolvés al patio con Lucía y el telescopio.\nLa Tierra está debajo de tus pies, enorme y pesada.\nEl problema nuevo ya no es un problema: es una idea.\nLucía te pregunta si te gusta más grande o como era antes.\nLe decís que como antes, aunque el doble de gravedad tiene sus ventajas: todo cae más rápido.\nRivas dice que cada planeta es un equilibrio.\nDani mira las estrellas.\nMarcos salta y cae al piso.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nLa Tierra que conocemos está justo a nuestra medida, y vale la pena cuidarla."
+        }
+      ],
+      "teasers": []
     }
   ]
 }

@@ -304,6 +304,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-30T22:29:28+00:00",
       "uploaded_at": "2026-12-30T22:29:28+00:00"
+    },
+    "5747cecec99e838db9aeb38a086de51470421205e96f275093b77f49e9368eb1": {
+      "sha256": "5747cecec99e838db9aeb38a086de51470421205e96f275093b77f49e9368eb1",
+      "video_id": "XU0veMchhT0",
+      "url": "https://youtube.com/shorts/XU0veMchhT0",
+      "topic_id": "por-que-los-cometas-tienen-cola",
+      "run_id": "2026-12-30_por-que-los-cometas-tienen-cola",
+      "title": "Por qué los cometas tienen cola cuando se acercan al sol #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-30T22:29:36+00:00",
+      "uploaded_at": "2026-12-30T22:29:36+00:00"
     }
   },
   "topics": {
@@ -706,6 +722,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-30T22:29:28+00:00",
       "uploaded_at": "2026-12-30T22:29:28+00:00"
+    },
+    "por-que-los-cometas-tienen-cola": {
+      "sha256": "5747cecec99e838db9aeb38a086de51470421205e96f275093b77f49e9368eb1",
+      "video_id": "XU0veMchhT0",
+      "url": "https://youtube.com/shorts/XU0veMchhT0",
+      "topic_id": "por-que-los-cometas-tienen-cola",
+      "run_id": "2026-12-30_por-que-los-cometas-tienen-cola",
+      "title": "Por qué los cometas tienen cola cuando se acercan al sol #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-30T22:29:36+00:00",
+      "uploaded_at": "2026-12-30T22:29:36+00:00"
     }
   }
 }

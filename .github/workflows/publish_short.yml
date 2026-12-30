@@ -11,7 +11,9 @@ permissions:
   actions: read
 
 concurrency:
-  group: publish-short
+  # Mismo grupo que publish_long/shorts/backfill: serializa todo lo que escribe state/
+  # para que dos corridas no pisen el registro de publicados.
+  group: canal-mundo-stickman
   cancel-in-progress: false
 
 jobs:
@@ -66,8 +68,16 @@ jobs:
             exit 0
           fi
           git commit -m "chore: actualizar estado del canal [skip ci]" || { echo "commit fallo, se omite la persistencia."; exit 0; }
-          git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || { git rebase --abort 2>/dev/null || true; echo "rebase fallo, se omite la persistencia."; exit 0; }
           git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          git push origin "HEAD:${GITHUB_REF_NAME}" || { echo "push fallo, se omite la persistencia."; exit 0; }
+          # Reintenta rebase + push por si otra corrida movio origin.
+          for intento in 1 2 3; do
+            if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              echo "state/ guardado (intento ${intento})."
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          echo "No se pudo guardar state/ tras 3 intentos."
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

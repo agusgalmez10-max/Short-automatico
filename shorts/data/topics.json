@@ -701,6 +701,342 @@
         }
       ],
       "closing": "Ío es el lugar más volcánico de mi sistema solar. Sígueme para más curiosidades del espacio."
+    },
+    {
+      "id": "por-que-marte-tiene-dos-lunas",
+      "category": "ciencia",
+      "subject": "Las dos lunas de Marte",
+      "title": "Por qué Marte tiene dos lunas diminutas",
+      "hook": "Anoche vi en mi telescopio dos lunas chiquitas alrededor de Marte. ¡Y una de ellas se acerca cada vez más al planeta!",
+      "ideas": [
+        {
+          "text": "Marte tiene dos lunas llamadas Fobos y Deimos, mucho más pequeñas que la Luna de la Tierra.",
+          "visual": "orbit",
+          "label": "Fobos y Deimos",
+          "key": "Lunas"
+        },
+        {
+          "text": "Los científicos creen que son asteroides que quedaron atrapados por la gravedad de Marte.",
+          "visual": "planets",
+          "label": "Asteroides atrapados",
+          "key": "Origen"
+        },
+        {
+          "text": "Fobos se acerca a Marte y dentro de muchos años se va a romper en un anillo de piedras.",
+          "visual": "telescope",
+          "label": "Fobos se rompe",
+          "key": "Futuro"
+        }
+      ],
+      "closing": "Las dos lunas de Marte son piedras que navegan sin parar. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-el-sol-tiene-manchas",
+      "category": "ciencia",
+      "subject": "Las manchas del sol",
+      "title": "Por qué el sol tiene manchas oscuras",
+      "hook": "Miré al sol con mi telescopio y le vi manchas negras que van y vienen. ¡No se apaga: su campo magnético se retuerce!",
+      "ideas": [
+        {
+          "text": "Las manchas solares son zonas más frías y oscuras en la superficie del sol.",
+          "visual": "screen",
+          "label": "Zonas más frías",
+          "key": "Manchas"
+        },
+        {
+          "text": "Aparecen donde el campo magnético del sol frunce y frena el calor que sube desde adentro.",
+          "visual": "chip",
+          "label": "Campo magnético",
+          "key": "Causa"
+        },
+        {
+          "text": "El número de manchas sube y baja en un ciclo de unos once años.",
+          "visual": "clock",
+          "label": "Ciclo de once años",
+          "key": "Tiempo"
+        }
+      ],
+      "closing": "Las manchas del sol cuentan la historia de su campo magnético. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-los-planetas-son-redondos",
+      "category": "ciencia",
+      "subject": "Por qué los planetas son redondos",
+      "title": "Por qué los planetas son redondos y los asteroides no",
+      "hook": "Me mostraron una foto de planetas redondos y asteroides con forma de papa. ¿Qué hace la diferencia?",
+      "ideas": [
+        {
+          "text": "La gravedad tira de toda la materia hacia el centro del cuerpo con la misma fuerza en todas direcciones.",
+          "visual": "orbit",
+          "label": "Gravedad al centro",
+          "key": "Fuerza"
+        },
+        {
+          "text": "Con el tiempo, esa fuerza moldea al cuerpo hasta dejarlo casi esférico.",
+          "visual": "planets",
+          "label": "Forma de esfera",
+          "key": "Forma"
+        },
+        {
+          "text": "Los asteroides son demasiado pequeños y su gravedad no alcanza para redondearlos.",
+          "visual": "scale",
+          "label": "Muy chicos",
+          "key": "Tamaño"
+        }
+      ],
+      "closing": "La gravedad es la escultora del espacio. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-urano-gira-de-costado",
+      "category": "ciencia",
+      "subject": "Urano gira de costado",
+      "title": "Por qué Urano gira de costado",
+      "hook": "Me contaron que Urano gira acostado como una pelota que rueda. ¡Sus polos reciben el sol durante años seguidos!",
+      "ideas": [
+        {
+          "text": "Urano está inclinado casi noventa grados respecto de los demás planetas.",
+          "visual": "planets",
+          "label": "Inclinado",
+          "key": "Eje"
+        },
+        {
+          "text": "Los científicos creen que un objeto enorme lo chocó cuando el sistema solar era recién nacido.",
+          "visual": "orbit",
+          "label": "Un gran impacto",
+          "key": "Causa"
+        },
+        {
+          "text": "Por eso cada polo tiene luz de día durante cuarenta y dos años y después noche por otros cuarenta y dos.",
+          "visual": "clock",
+          "label": "Días larguísimos",
+          "key": "Estaciones"
+        }
+      ],
+      "closing": "Urano es el planeta que gira acostado. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-la-luna-muestra-una-sola-cara",
+      "category": "ciencia",
+      "subject": "La misma cara de la Luna",
+      "title": "Por qué la Luna siempre nos muestra la misma cara",
+      "hook": "Yo nunca vi la espalda de la Luna por más que miré. ¡Gira sobre sí misma en el mismo tiempo que tarda en dar la vuelta a la Tierra!",
+      "ideas": [
+        {
+          "text": "La Luna tarda lo mismo en girar sobre su eje que en orbitar alrededor de la Tierra.",
+          "visual": "clock",
+          "label": "Dos giros iguales",
+          "key": "Sincronía"
+        },
+        {
+          "text": "La gravedad de la Tierra la frenó hace muchísimo tiempo hasta que quedó sincronizada.",
+          "visual": "orbit",
+          "label": "Gravedad que frena",
+          "key": "Causa"
+        },
+        {
+          "text": "Por eso desde la Tierra siempre vemos la misma mitad de la Luna.",
+          "visual": "telescope",
+          "label": "Siempre la misma cara",
+          "key": "Resultado"
+        }
+      ],
+      "closing": "La Luna tiene una cara secreta que nunca vemos desde acá. Sígueme para más curiosidades."
+    },
+    {
+      "id": "que-es-el-cinturon-de-asteroides",
+      "category": "ciencia",
+      "subject": "El cinturón de asteroides",
+      "title": "Qué es el cinturón de asteroides y qué hay adentro",
+      "hook": "Me imaginaba el cinturón de asteroides como un campo de rocas apretadas. ¡En realidad están separadas por millones de kilómetros!",
+      "ideas": [
+        {
+          "text": "El cinturón de asteroides es una zona entre Marte y Júpiter con millones de rocas de todos los tamaños.",
+          "visual": "orbit",
+          "label": "Entre Marte y Júpiter",
+          "key": "Ubicación"
+        },
+        {
+          "text": "Aunque parecen muchas, están tan separadas que las naves pasan sin tocarlas.",
+          "visual": "scale",
+          "label": "Muy separadas",
+          "key": "Distancia"
+        },
+        {
+          "text": "Son restos de la formación del sistema solar que nunca se juntaron en un planeta por la gravedad de Júpiter.",
+          "visual": "planets",
+          "label": "Restos de la formación",
+          "key": "Origen"
+        }
+      ],
+      "closing": "El cinturón de asteroides es una reliquia del sistema solar. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-la-tierra-tiene-agua",
+      "category": "ciencia",
+      "subject": "El agua de la Tierra",
+      "title": "Por qué la Tierra tiene tanta agua líquida",
+      "hook": "Me dijeron que la Tierra es el único planeta conocido con océanos en la superficie. ¿De dónde salió toda esa agua?",
+      "ideas": [
+        {
+          "text": "La Tierra está en la zona habitable: ni tan cerca del sol para hervir, ni tan lejos para congelarse.",
+          "visual": "planets",
+          "label": "Zona habitable",
+          "key": "Distancia"
+        },
+        {
+          "text": "Gran parte del agua pudo haber llegado en cometas y asteroides que chocaron contra el planeta.",
+          "visual": "orbit",
+          "label": "Agua del espacio",
+          "key": "Origen"
+        },
+        {
+          "text": "La atmósfera y la gravedad ayudan a retener el agua en forma líquida.",
+          "visual": "wave",
+          "label": "Atmósfera que la retiene",
+          "key": "Presión"
+        }
+      ],
+      "closing": "Cada gota de agua en la Tierra viajó por el espacio. Sígueme para más curiosidades."
+    },
+    {
+      "id": "que-es-una-supernova",
+      "category": "ciencia",
+      "subject": "Qué es una supernova",
+      "title": "Qué es una supernova y qué queda después",
+      "hook": "Me mostraron una estrella que explota con más brillo que una galaxia entera. ¡Eso es una supernova!",
+      "ideas": [
+        {
+          "text": "Una supernova es la explosión de una estrella muy grande al final de su vida.",
+          "visual": "screen",
+          "label": "Explosión enorme",
+          "key": "Qué es"
+        },
+        {
+          "text": "Durante unos días brilla tanto que se ve desde otra galaxia.",
+          "visual": "planets",
+          "label": "Brillo gigante",
+          "key": "Luz"
+        },
+        {
+          "text": "De sus restos puede quedar una estrella de neutrones o un agujero negro.",
+          "visual": "blackhole",
+          "label": "Lo que queda",
+          "key": "Restos"
+        }
+      ],
+      "closing": "Las supernovas fabrican los elementos de nuestros cuerpos. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-los-planetas-orbitan-el-sol",
+      "category": "ciencia",
+      "subject": "Por qué los planetas orbitan",
+      "title": "Por qué los planetas giran alrededor del sol",
+      "hook": "Me pregunté por qué los planetas no se caen al sol ni se escapan. ¡Están en un equilibrio perfecto entre gravedad y velocidad!",
+      "ideas": [
+        {
+          "text": "La gravedad del sol tira de los planetas hacia el centro, pero ellos se mueven tan rápido que no caen.",
+          "visual": "orbit",
+          "label": "Gravedad y velocidad",
+          "key": "Equilibrio"
+        },
+        {
+          "text": "Ese equilibrio se llama órbita y hace que los planetas den vueltas sin parar.",
+          "visual": "planets",
+          "label": "Órbita",
+          "key": "Movimiento"
+        },
+        {
+          "text": "Si un planeta frenara de golpe, la gravedad lo haría caer hacia el sol.",
+          "visual": "rocket",
+          "label": "Si frena, cae",
+          "key": "Prueba"
+        }
+      ],
+      "closing": "Las órbitas son como una caída que nunca termina. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-venus-gira-al-reves",
+      "category": "ciencia",
+      "subject": "Venus gira al revés",
+      "title": "Por qué Venus gira al revés que los demás planetas",
+      "hook": "Me contaron que en Venus el sol sale por un lado y se pone por el otro. ¡El planeta gira al revés que casi todos los demás!",
+      "ideas": [
+        {
+          "text": "Venus gira sobre su eje en sentido contrario al de la mayoría de los planetas.",
+          "visual": "orbit",
+          "label": "Giro al revés",
+          "key": "Rotación"
+        },
+        {
+          "text": "Pudo pasar por un gran impacto o por mareas del sol que lo dieron vuelta.",
+          "visual": "planets",
+          "label": "Tal vez un impacto",
+          "key": "Causa"
+        },
+        {
+          "text": "Además gira tan despacio que un día de Venus dura más que un año venusino.",
+          "visual": "clock",
+          "label": "Día más largo que el año",
+          "key": "Tiempo"
+        }
+      ],
+      "closing": "Venus es el planeta más raro del barrio. Sígueme para más curiosidades."
+    },
+    {
+      "id": "cuanto-tarda-la-luz-del-sol",
+      "category": "ciencia",
+      "subject": "Cuánto tarda la luz del sol",
+      "title": "Cuánto tarda la luz del sol en llegar a la Tierra",
+      "hook": "La luz que me calienta la cara salió del sol hace ocho minutos. ¡Siempre vemos el pasado del sol!",
+      "ideas": [
+        {
+          "text": "La luz viaja a trescientos mil kilómetros por segundo, la velocidad más rápida del universo.",
+          "visual": "rocket",
+          "label": "Velocidad de la luz",
+          "key": "Velocidad"
+        },
+        {
+          "text": "La distancia entre el sol y la Tierra es de unos ciento cincuenta millones de kilómetros.",
+          "visual": "scale",
+          "label": "Distancia enorme",
+          "key": "Distancia"
+        },
+        {
+          "text": "Por eso la luz del sol tarda unos ocho minutos y veinte segundos en llegar.",
+          "visual": "clock",
+          "label": "Ocho minutos",
+          "key": "Tiempo"
+        }
+      ],
+      "closing": "Mirar el sol es mirar un poquito al pasado. Sígueme para más curiosidades."
+    },
+    {
+      "id": "por-que-las-estrellas-tienen-colores",
+      "category": "ciencia",
+      "subject": "Los colores de las estrellas",
+      "title": "Por qué las estrellas tienen colores diferentes",
+      "hook": "Miré el cielo con mi telescopio y vi estrellas azules, blancas, amarillas y rojas. ¡El color de una estrella dice cuán caliente está!",
+      "ideas": [
+        {
+          "text": "Las estrellas azules son las más calientes y las rojas las más frías.",
+          "visual": "screen",
+          "label": "Azul caliente, rojo frío",
+          "key": "Temperatura"
+        },
+        {
+          "text": "Nuestro sol es amarillo: está en un punto medio de temperatura.",
+          "visual": "planets",
+          "label": "El sol amarillo",
+          "key": "Ejemplo"
+        },
+        {
+          "text": "El color también depende de los elementos que hay en la estrella.",
+          "visual": "chip",
+          "label": "Elementos",
+          "key": "Composición"
+        }
+      ],
+      "closing": "Cada estrella tiene su color y su historia. Sígueme para más curiosidades."
     }
   ]
 }

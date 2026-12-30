@@ -88,8 +88,8 @@ def test_long_selection_uses_rotation_and_fits_duration_range(settings):
     assert len(ids) == len(set(ids)) and len(ids) >= 20
     estimate = sum(estimate_story_seconds(t) for t in chosen)
     assert estimate >= settings.long_target_duration or len(chosen) == len(bank)
-    # Con el banco actual (solo ciencia) el compilado estimado entra en este rango.
-    assert 500.0 <= estimate <= 800.0
+    # Con el banco actual (solo ciencia) el compilado estimado entra en el rango del video largo.
+    assert settings.long_min_duration < estimate < settings.long_max_duration
     assert settings.long_min_duration == 840.0 and settings.long_max_duration == 1500.0
 
 

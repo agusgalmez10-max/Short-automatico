@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: backfill-thumbs
+  group: canal-mundo-stickman
   cancel-in-progress: false
 
 jobs:

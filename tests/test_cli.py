@@ -72,8 +72,9 @@ def test_history_empty_and_after_manual_record(tmp_path, capsys, monkeypatch):
 def test_topics_text_output(tmp_path):
     proc = _run_cli(["topics"], tmp_path)
     assert proc.returncode == 0, proc.stderr
-    assert "Banco local: 25 temas" in proc.stdout
+    assert "Banco local: 37 temas" in proc.stdout
     assert "por-que-marte-es-rojo" in proc.stdout
+    assert "por-que-marte-tiene-dos-lunas" in proc.stdout
 
 
 def test_publish_parser_accepts_visibility_and_schedule():
