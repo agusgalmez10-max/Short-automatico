@@ -288,6 +288,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-30T21:30:00+00:00",
       "uploaded_at": "2026-12-30T21:30:00+00:00"
+    },
+    "48ee8ae2892b1b0faccb41a912257e2e1fc49475cf77e3a147882a61130eb895": {
+      "sha256": "48ee8ae2892b1b0faccb41a912257e2e1fc49475cf77e3a147882a61130eb895",
+      "video_id": "vGb9P03UETk",
+      "url": "https://www.youtube.com/watch?v=vGb9P03UETk",
+      "topic_id": "que-pasaria-si-un-cometa-gigante-pasara-cerca-de-la-tierra-2026-12-30-que-pasaria-si-un-cometa-gigante-pasa",
+      "run_id": "2026-12-30_que-pasaria-si-un-cometa-gigante-pasara-cerc",
+      "title": "¿Qué pasaría si un cometa gigante pasara cerca de la Tierra?",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-30T22:29:28+00:00",
+      "uploaded_at": "2026-12-30T22:29:28+00:00"
     }
   },
   "topics": {
@@ -674,6 +690,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-30T21:30:00+00:00",
       "uploaded_at": "2026-12-30T21:30:00+00:00"
+    },
+    "que-pasaria-si-un-cometa-gigante-pasara-cerca-de-la-tierra-2026-12-30-que-pasaria-si-un-cometa-gigante-pasa": {
+      "sha256": "48ee8ae2892b1b0faccb41a912257e2e1fc49475cf77e3a147882a61130eb895",
+      "video_id": "vGb9P03UETk",
+      "url": "https://www.youtube.com/watch?v=vGb9P03UETk",
+      "topic_id": "que-pasaria-si-un-cometa-gigante-pasara-cerca-de-la-tierra-2026-12-30-que-pasaria-si-un-cometa-gigante-pasa",
+      "run_id": "2026-12-30_que-pasaria-si-un-cometa-gigante-pasara-cerc",
+      "title": "¿Qué pasaría si un cometa gigante pasara cerca de la Tierra?",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-30T22:29:28+00:00",
+      "uploaded_at": "2026-12-30T22:29:28+00:00"
     }
   }
 }
