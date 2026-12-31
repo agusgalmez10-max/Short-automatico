@@ -3,7 +3,8 @@
   "cycle": 5,
   "used_in_cycle": [
     "por-que-el-espacio-es-negro",
-    "por-que-los-cometas-tienen-cola"
+    "por-que-los-cometas-tienen-cola",
+    "por-que-la-luna-cambia-de-forma"
   ],
   "history": {
     "por-que-el-espacio-es-negro": {
@@ -14,6 +15,11 @@
     "por-que-los-cometas-tienen-cola": {
       "uses": 1,
       "last_used": "2026-12-30T22:28:07+00:00",
+      "cycle": 5
+    },
+    "por-que-la-luna-cambia-de-forma": {
+      "uses": 1,
+      "last_used": "2026-12-31T07:07:34+00:00",
       "cycle": 5
     }
   }

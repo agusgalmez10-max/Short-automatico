@@ -2,6 +2,1047 @@
   "version": 1,
   "entries": [
     {
+      "run_id": "2026-12-31_por-que-la-luna-cambia-de-forma",
+      "created_at": "2026-12-31T07:07:05+00:00",
+      "updated_at": "2026-12-31T07:07:34+00:00",
+      "finished_at": "2026-12-31T07:07:34+00:00",
+      "status": "success",
+      "mode": "auto",
+      "topic_id": "por-que-la-luna-cambia-de-forma",
+      "topic": "Por qué la luna cambia de forma",
+      "category": "ciencia",
+      "title": "Por qué la luna cambia de forma cada noche",
+      "video_path": "output/2026-12-31_por-que-la-luna-cambia-de-forma/2026-12-31_por-que-la-luna-cambia-de-forma.mp4",
+      "run_dir": "output/2026-12-31_por-que-la-luna-cambia-de-forma",
+      "duration_seconds": 32.2,
+      "script": {
+        "topic_id": "por-que-la-luna-cambia-de-forma",
+        "topic": "Por qué la luna cambia de forma",
+        "category": "ciencia",
+        "title": "Por qué la luna cambia de forma cada noche",
+        "hook": "La luna cambia de forma cada noche. ¡Mi sombra la recorta desde la Tierra!",
+        "ideas": [
+          "La luna no produce luz propia, refleja la luz del sol.",
+          "A medida que gira alrededor de la Tierra, vemos más o menos de su lado iluminado.",
+          "Por eso vemos cuarto creciente, luna llena y cuarto menguante."
+        ],
+        "closing": "La luna solo cambia de ángulo, no de forma. Sígueme para más curiosidades.",
+        "scenes": [
+          {
+            "index": 0,
+            "kind": "hook",
+            "text": "La luna cambia de forma cada noche. ¡Mi sombra la recorta desde la Tierra!",
+            "visual": "hook",
+            "label": "",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 1,
+            "kind": "idea",
+            "text": "La luna no produce luz propia, refleja la luz del sol.",
+            "visual": "screen",
+            "label": "Refleja el sol",
+            "key": "Luz",
+            "title": ""
+          },
+          {
+            "index": 2,
+            "kind": "idea",
+            "text": "A medida que gira alrededor de la Tierra, vemos más o menos de su lado iluminado.",
+            "visual": "chip",
+            "label": "Más o menos luz",
+            "key": "Órbita",
+            "title": ""
+          },
+          {
+            "index": 3,
+            "kind": "idea",
+            "text": "Por eso vemos cuarto creciente, luna llena y cuarto menguante.",
+            "visual": "heart",
+            "label": "Fases",
+            "key": "Ciclo",
+            "title": ""
+          },
+          {
+            "index": 4,
+            "kind": "outro",
+            "text": "La luna solo cambia de ángulo, no de forma. Sígueme para más curiosidades.",
+            "visual": "outro",
+            "label": "",
+            "key": "",
+            "title": ""
+          }
+        ],
+        "full_text": "La luna cambia de forma cada noche. ¡Mi sombra la recorta desde la Tierra! La luna no produce luz propia, refleja la luz del sol. A medida que gira alrededor de la Tierra, vemos más o menos de su lado iluminado. Por eso vemos cuarto creciente, luna llena y cuarto menguante. La luna solo cambia de ángulo, no de forma. Sígueme para más curiosidades.",
+        "word_count": 64,
+        "created_at": "2026-12-31T07:07:05+00:00",
+        "generator": "local-plantillas",
+        "topic_source": "banco-local",
+        "notes": ""
+      },
+      "generator": "local-plantillas",
+      "tts": {
+        "engine": "edge-tts",
+        "model": "edge-tts",
+        "voice": "es-AR-ElenaNeural",
+        "language": "es-419 (es-MX)",
+        "license": "Voz neuronal de Microsoft Edge via edge-tts (gratuita, en línea)",
+        "fallback": "es_MX-ald-medium"
+      },
+      "music_license": {
+        "license": "CC0-1.0",
+        "title": "Fondo cósmico sintetizado",
+        "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros."
+      },
+      "subtitles_path": "output/2026-12-31_por-que-la-luna-cambia-de-forma/subtitles.srt",
+      "verification": {
+        "duration_seconds": 32.2,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "video_codec": "h264",
+        "pix_fmt": "yuv420p",
+        "video_profile": "High",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_duration_seconds": 32.2,
+        "has_audio": true,
+        "size_bytes": 4084533,
+        "bit_rate": 1014790,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "audio_mean_volume_db": -21.0
+      },
+      "errors": [],
+      "app_version": "1.0.0"
+    },
+    {
+      "run_id": "2026-12-31_que-pasaria-si-la-tierra-dejara-de-girar",
+      "created_at": "2026-12-31T06:48:19+00:00",
+      "updated_at": "2026-12-31T07:07:04+00:00",
+      "finished_at": "2026-12-31T07:07:04+00:00",
+      "status": "success",
+      "mode": "long",
+      "topic_id": "que-pasaria-si-la-tierra-dejara-de-girar",
+      "topic": "La Tierra deja de girar",
+      "category": "ciencia",
+      "title": "¿Qué pasaría si la Tierra dejara de girar de golpe?",
+      "video_path": "output/2026-12-31_que-pasaria-si-la-tierra-dejara-de-girar/2026-12-31_que-pasaria-si-la-tierra-dejara-de-girar.mp4",
+      "run_dir": "output/2026-12-31_que-pasaria-si-la-tierra-dejara-de-girar",
+      "duration_seconds": 1358.867,
+      "script": {
+        "topic_id": "que-pasaria-si-la-tierra-dejara-de-girar",
+        "topic": "La Tierra deja de girar",
+        "category": "ciencia",
+        "title": "¿Qué pasaría si la Tierra dejara de girar de golpe?",
+        "hook": "¡La Tierra se detuvo de golpe! El cielo quedó quieto, el mar se movió raro y todos miramos hacia arriba sin entender nada.",
+        "ideas": [
+          "Martes a la noche.\nEstás en el patio con Lucía mirando estrellas cuando el suelo da un tirón seco.\nNo es un temblor: es como si el mundo frenara de golpe.\nLos pájaros despegan todos juntos y las estrellas no se mueven.\nEl problema nuevo: la Tierra dejó de girar.\nLucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las seis.\nEstás en el patio con Lucía mirando estrellas cuando el suelo da un tirón seco. No es un temblor: es como si el mundo frenara de golpe. Los pájaros despegan todos juntos y las estrellas no se mueven. El problema nuevo es este: la Tierra dejó de girar. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. En el ecuador, la Tierra gira a mil seiscientos kilómetros por hora. Si se detuviera de golpe, todo lo que no está clavado al suelo seguiría volando a esa velocidad.",
+          "Día uno. Mañana.\nTe despertás y el sol está en el mismo lugar que anoche.\nNo sale ni se pone: está clavado en el cielo.\nTu mamá mira la ventana y pregunta si el reloj está roto.\nNo está roto.\nEl problema nuevo: el día y la noche ya no se turnan.\nLucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nTe despertás y el sol está en el mismo lugar que anoche. No sale ni se pone: está clavado en el cielo. Tu mamá mira la ventana y pregunta si el reloj está roto. No está roto. El problema nuevo es este: el día y la noche ya no se turnan. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. La Tierra tarda veinticuatro horas en dar una vuelta. Si se detiene, un lado queda de cara al sol para siempre y el otro queda en oscuridad permanente.",
+          "Día uno. Mediodía.\nVas al puerto con tu papá y el agua está rara: se fue para un lado y dejó el fondo del mar al descubierto.\nDespués vuelve como una pared y tapa los muelles.\nLa gente corre hacia la parte alta.\nEl problema nuevo: el mar se corre hacia el este.\nLucía te mira con los ojos grandes. «¿Esto es de verdad?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nVas al puerto con tu papá y el agua está rara: se fue para un lado y dejó el fondo del mar al descubierto. Después vuelve como una pared y tapa los muelles. La gente corre hacia la parte alta. El problema nuevo es este: el mar se corre hacia el este. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» El agua también giraba con la Tierra. Al frenar el planeta, los océanos se desbordan hacia el este y forman olas gigantes que avanzan tierra adentro.",
+          "Día uno. Tarde.\nEl viento sopla siempre hacia el mismo lado y no da tregua.\nArranca los carteles del centro y tira los árboles de la plaza.\nEn el instituto, las ventanas tiemblan pero nadie entiende por qué.\nEl problema nuevo: el aire sigue moviéndose a mil seiscientos por hora.\nLucía te aprieta la mano. «¿Vamos a estar bien?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las doce.\nEl viento sopla siempre hacia el mismo lado y no da tregua. Arranca los carteles del centro y tira los árboles de la plaza. En el instituto, las ventanas tiemblan pero nadie entiende por qué. El problema nuevo es este: el aire sigue moviéndose a mil seiscientos por hora. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. La atmósfera gira pegada al planeta. Si la Tierra frena, el aire no frena con ella: se convierte en un viento constante que barre todo a su paso.",
+          "Día dos. Mañana.\nEl horizonte ya no está donde estaba.\nEl sol se ve un poco más bajo y las sombras cambiaron de lugar.\nRivas dibuja un círculo en el pizarrón y dice que es un eclipse.\nNo es un eclipse.\nEl problema nuevo: el eje de la Tierra se está acomodando.\nLucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nEl horizonte ya no está donde estaba. El sol se ve un poco más bajo y las sombras cambiaron de lugar. Rivas dibuja un círculo en el pizarrón y dice que es un eclipse. No es un eclipse. El problema nuevo es este: el eje de la Tierra se está acomodando. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. La Tierra es una pelota que gira como un trompo. Si pierde el giro, el trompo se cae de costado y los polos cambian de lugar.",
+          "Día dos. Mediodía.\nEn tu barrio el calor es insoportable y no hay sombra que alcance.\nTu tía llama desde la costa y dice que ahí es de noche cerrada y hace un frío que corta.\nEn el mismo país, dos mundos distintos.\nEl problema nuevo: el sol pega siempre en el mismo lado.\nLucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las seis.\nEn tu barrio el calor es insoportable y no hay sombra que alcance. Tu tía llama desde la costa y dice que ahí es de noche cerrada y hace un frío que corta. En el mismo país, dos mundos distintos. El problema nuevo es este: el sol pega siempre en el mismo lado. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. Sin rotación no hay tardes ni noches. Donde el sol queda fijo, el suelo se cocina. Del otro lado, el hielo empieza a crecer.",
+          "Día dos. Tarde.\nEl instituto quedó justo en el borde entre la luz y la sombra.\nUn pasillo es de día y el otro es de noche.\nFermín barre con una linterna y dice que ya se acostumbró.\nEl problema nuevo: la mitad de la escuela está congelada.\nLucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nEl instituto quedó justo en el borde entre la luz y la sombra. Un pasillo es de día y el otro es de noche. Fermín barre con una linterna y dice que ya se acostumbró. El problema nuevo es este: la mitad de la escuela está congelada. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. La línea entre el día y la noche se llama terminador. Queda quieta en el cielo y marca una pared invisible entre el calor y el hielo.",
+          "Día tres. Mañana.\nDel lado de la noche, los caños se congelaron y el agua de la canilla sale en trozos.\nTu abuela guarda ollas con agua caliente en la cocina.\nLucía se abriga con tres camperas y todavía tiene frío.\nEl problema nuevo: la temperatura baja sin parar.\nLucía te mira con los ojos grandes. «¿Esto es de verdad?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nDel lado de la noche, los caños se congelaron y el agua de la canilla sale en trozos. Tu abuela guarda ollas con agua caliente en la cocina. Lucía se abriga con tres camperas y todavía tiene frío. El problema nuevo es este: la temperatura baja sin parar. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» A cuarenta grados bajo cero el aire líquido no existe más: el vapor del ambiente se convierte en escarcha y el suelo se agrieta.",
+          "Día tres. Mediodía.\nDel lado del sol el aire cuesta más y los chicos se marean en el recreo.\nDani se sienta en el piso.\nMarcos dice que es casualidad.\nRivas abre la ventana y entra viento caliente.\nEl problema nuevo: el aire caliente se queda quieto.\nLucía te aprieta la mano. «¿Vamos a estar bien?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las doce.\nDel lado del sol el aire cuesta más y los chicos se marean en el recreo. Dani se sienta en el piso. Marcos dice que es casualidad. Rivas abre la ventana y entra viento caliente. El problema nuevo es este: el aire caliente se queda quieto. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. Sin giro, el aire no se mezcla. El calor se apila en el mismo lugar y el oxígeno se vuelve difícil de respirar en el lado iluminado.",
+          "Día cuatro. Mañana.\nTu celular marca las ocho y afuera es de noche.\nEl reloj de la cocina dice otra cosa.\nYa nadie sabe si es lunes o martes.\nTu papá dice que hay que mirar el sol, pero el sol tampoco se mueve.\nEl problema nuevo: el tiempo ya no se puede medir con el cielo.\nLucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nTu celular marca las ocho y afuera es de noche. El reloj de la cocina dice otra cosa. Ya nadie sabe si es lunes o martes. Tu papá dice que hay que mirar el sol, pero el sol tampoco se mueve. El problema nuevo es este: el tiempo ya no se puede medir con el cielo. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. Todos los calendarios y horarios del mundo se apoyan en la rotación. Si el planeta no gira, las horas pierden su referencia y las computadoras se desincronizan.",
+          "Día cuatro. Tarde.\nEn el patio, una pelota cae un poco más rápido y del lado opuesto tarda más en caer.\nLos científicos dicen que la Tierra se está aplastando en los polos y ensanchando en el medio.\nEl problema nuevo: el planeta se deforma como una pelota de plastilina.\nLucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las seis.\nEn el patio, una pelota cae un poco más rápido y del lado opuesto tarda más en caer. Los científicos dicen que la Tierra se está aplastando en los polos y ensanchando en el medio. El problema nuevo es este: el planeta se deforma como una pelota de plastilina. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. La fuerza centrífuga del giro abulta la Tierra en el ecuador. Si el giro desaparece, la roca se reacomoda y los terremotos sacuden todos los continentes.",
+          "Día cinco. Mañana.\nTu familia baja al sótano las frazadas, el agua y la radio a pilas.\nTu papá tapa las ventanas con diarios.\nMamá hace una lista de lo que falta.\nLucía dibuja un sol en la pared para no olvidarse de cómo era.\nEl problema nuevo: el refugio tiene que aguantar los dos extremos.\nLucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nTu familia baja al sótano las frazadas, el agua y la radio a pilas. Tu papá tapa las ventanas con diarios. Mamá hace una lista de lo que falta. Lucía dibuja un sol en la pared para no olvidarse de cómo era. El problema nuevo es este: el refugio tiene que aguantar los dos extremos. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. En el borde entre el día y la noche la temperatura es más tolerable. Mucha gente intenta llegar a esa franja, donde el sol queda justo en el horizonte.",
+          "Día cinco. Tarde.\nSuena el teléfono y es Lucía, que quedó en la casa de la costa.\n«¿Vos me escuchás?»\nLa señal se corta y vuelve.\nLe decís que sí, que aguante.\nElla te dice que el mar se llevó la playa.\nEl problema nuevo: las comunicaciones empiezan a fallar.\nLucía te mira con los ojos grandes. «¿Esto es de verdad?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nSuena el teléfono y es Lucía, que quedó en la casa de la costa. «¿Vos me escuchás?» La señal se corta y vuelve. Le decís que sí, que aguante. Ella te dice que el mar se llevó la playa. El problema nuevo es este: las comunicaciones empiezan a fallar. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» Los satélites siguen girando, pero las antenas de la Tierra se mueven distinto. Las llamadas se cortan y los mensajes llegan tarde.",
+          "Día seis. Amanecer que no termina.\nCaminan hasta la franja donde el sol toca el horizonte.\nAhí no hace ni calor ni frío: el cielo es un atardecer eterno.\nLucía llega con una mochila y una sonrisa cansada.\nSe abrazan sin decir nada.\nEl problema nuevo: hay que aprender a vivir en el borde.\nLucía te aprieta la mano. «¿Vamos a estar bien?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las doce.\nCaminan hasta la franja donde el sol toca el horizonte. Ahí no hace ni calor ni frío: el cielo es un atardecer eterno. Lucía llega con una mochila y una sonrisa cansada. Se abrazan sin decir nada. El problema nuevo es este: hay que aprender a vivir en el borde. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. En esa franja la luz es naranja para siempre. El agua se puede juntar del rocío y las plantas crecen lentas, sin apuro, como si el tiempo hubiera quedado en pausa.",
+          "Día siete.\nLos científicos dibujan un mapa nuevo: una mitad blanca de hielo, una mitad roja de sol y una línea fina en el medio donde se puede vivir.\nTu familia clava una estaca en el borde y dice: «Acá nos quedamos».\nEl problema nuevo: el mundo ya no es el mismo.\nLucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nLos científicos dibujan un mapa nuevo: una mitad blanca de hielo, una mitad roja de sol y una línea fina en el medio donde se puede vivir. Tu familia clava una estaca en el borde y dice: «Acá nos quedamos». El problema nuevo es este: el mundo ya no es el mismo. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. La Tierra detenida tarda un año en dar la vuelta al sol. Cada seis meses el lado iluminado cambia, así que el borde también se mueve despacio.",
+          "Al final.\nTe sentás en el pasto del borde y mirás el cielo naranja.\nPensás en la noche del martes, cuando todo frenó.\nAhora sabés que ese giro invisible que no sentimos es lo que nos da el día, la noche y el mar en su lugar.\nCuidar este planeta es cuidar ese equilibrio enorme.\nEl problema nuevo: todo lo que damos por sentado depende de que la Tierra siga girando.\nLucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las seis.\nTe sentás en el pasto del borde y mirás el cielo naranja. Pensás en la noche del martes, cuando todo frenó. Ahora sabés que ese giro invisible que no sentimos es lo que nos da el día, la noche y el mar en su lugar. Cuidar este planeta es cuidar ese equilibrio enorme. El problema nuevo es este: todo lo que damos por sentado depende de que la Tierra siga girando. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. La rotación se está frenando de a poquito, por la Luna, pero tardará millones de años. Por suerte, hoy todavía podemos ver el sol salir cada mañana."
+        ],
+        "closing": "Si te gustó esta historia, sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+        "scenes": [
+          {
+            "index": 0,
+            "kind": "hook",
+            "text": "¡La Tierra se detuvo de golpe! El cielo quedó quieto, el mar se movió raro y todos miramos hacia arriba sin entender nada.",
+            "visual": "hook",
+            "label": "",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 1,
+            "kind": "idea",
+            "text": "Martes a la noche. Estás en el patio con Lucía mirando estrellas cuando el suelo da un tirón seco. No es un temblor: es como si el mundo frenara de golpe.",
+            "visual": "orbit",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "La noche que todo frenó"
+          },
+          {
+            "index": 2,
+            "kind": "idea",
+            "text": "Los pájaros despegan todos juntos y las estrellas no se mueven. El problema nuevo: la Tierra dejó de girar. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí.",
+            "visual": "orbit",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "La noche que todo frenó"
+          },
+          {
+            "index": 3,
+            "kind": "idea",
+            "text": "Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. Estás en el patio con Lucía mirando estrellas cuando el suelo da un tirón seco.",
+            "visual": "orbit",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "La noche que todo frenó"
+          },
+          {
+            "index": 4,
+            "kind": "idea",
+            "text": "No es un temblor: es como si el mundo frenara de golpe. Los pájaros despegan todos juntos y las estrellas no se mueven. El problema nuevo es este: la Tierra dejó de girar.",
+            "visual": "orbit",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "La noche que todo frenó"
+          },
+          {
+            "index": 5,
+            "kind": "idea",
+            "text": "Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla.",
+            "visual": "orbit",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "La noche que todo frenó"
+          },
+          {
+            "index": 6,
+            "kind": "idea",
+            "text": "En el ecuador, la Tierra gira a mil seiscientos kilómetros por hora. Si se detuviera de golpe, todo lo que no está clavado al suelo seguiría volando a esa velocidad.",
+            "visual": "orbit",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "La noche que todo frenó"
+          },
+          {
+            "index": 7,
+            "kind": "idea",
+            "text": "Día uno. Mañana. Te despertás y el sol está en el mismo lugar que anoche. No sale ni se pone: está clavado en el cielo. Tu mamá mira la ventana y pregunta si el reloj está roto.",
+            "visual": "planets",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día uno: el sol no se mueve"
+          },
+          {
+            "index": 8,
+            "kind": "idea",
+            "text": "No está roto. El problema nuevo: el día y la noche ya no se turnan. Lucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse. Fermín barre el pasillo.",
+            "visual": "planets",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día uno: el sol no se mueve"
+          },
+          {
+            "index": 9,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las diez. Te despertás y el sol está en el mismo lugar que anoche. No sale ni se pone: está clavado en el cielo.",
+            "visual": "planets",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día uno: el sol no se mueve"
+          },
+          {
+            "index": 10,
+            "kind": "idea",
+            "text": "Tu mamá mira la ventana y pregunta si el reloj está roto. No está roto. El problema nuevo es este: el día y la noche ya no se turnan. Rivas entra tarde.",
+            "visual": "planets",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día uno: el sol no se mueve"
+          },
+          {
+            "index": 11,
+            "kind": "idea",
+            "text": "«Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. La Tierra tarda veinticuatro horas en dar una vuelta.",
+            "visual": "planets",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día uno: el sol no se mueve"
+          },
+          {
+            "index": 12,
+            "kind": "idea",
+            "text": "Si se detiene, un lado queda de cara al sol para siempre y el otro queda en oscuridad permanente.",
+            "visual": "planets",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día uno: el sol no se mueve"
+          },
+          {
+            "index": 13,
+            "kind": "idea",
+            "text": "Día uno. Mediodía. Vas al puerto con tu papá y el agua está rara: se fue para un lado y dejó el fondo del mar al descubierto. Después vuelve como una pared y tapa los muelles.",
+            "visual": "wave",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día uno: el mar se desborda"
+          },
+          {
+            "index": 14,
+            "kind": "idea",
+            "text": "La gente corre hacia la parte alta. El problema nuevo: el mar se corre hacia el este. Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo.",
+            "visual": "wave",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día uno: el mar se desborda"
+          },
+          {
+            "index": 15,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las nueve. Vas al puerto con tu papá y el agua está rara: se fue para un lado y dejó el fondo del mar al descubierto.",
+            "visual": "wave",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día uno: el mar se desborda"
+          },
+          {
+            "index": 16,
+            "kind": "idea",
+            "text": "Después vuelve como una pared y tapa los muelles. La gente corre hacia la parte alta. El problema nuevo es este: el mar se corre hacia el este. Rivas entra a clase mirando el móvil.",
+            "visual": "wave",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día uno: el mar se desborda"
+          },
+          {
+            "index": 17,
+            "kind": "idea",
+            "text": "«Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» El agua también giraba con la Tierra.",
+            "visual": "wave",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día uno: el mar se desborda"
+          },
+          {
+            "index": 18,
+            "kind": "idea",
+            "text": "Al frenar el planeta, los océanos se desbordan hacia el este y forman olas gigantes que avanzan tierra adentro.",
+            "visual": "wave",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día uno: el mar se desborda"
+          },
+          {
+            "index": 19,
+            "kind": "idea",
+            "text": "Día uno. Tarde. El viento sopla siempre hacia el mismo lado y no da tregua. Arranca los carteles del centro y tira los árboles de la plaza. En el instituto, las ventanas tiemblan pero nadie entiende por qué.",
+            "visual": "wave",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día uno: el viento no para"
+          },
+          {
+            "index": 20,
+            "kind": "idea",
+            "text": "El problema nuevo: el aire sigue moviéndose a mil seiscientos por hora. Lucía te aprieta la mano. «¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce.",
+            "visual": "wave",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día uno: el viento no para"
+          },
+          {
+            "index": 21,
+            "kind": "idea",
+            "text": "El viento sopla siempre hacia el mismo lado y no da tregua. Arranca los carteles del centro y tira los árboles de la plaza. En el instituto, las ventanas tiemblan pero nadie entiende por qué.",
+            "visual": "wave",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día uno: el viento no para"
+          },
+          {
+            "index": 22,
+            "kind": "idea",
+            "text": "El problema nuevo es este: el aire sigue moviéndose a mil seiscientos por hora. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal.",
+            "visual": "wave",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día uno: el viento no para"
+          },
+          {
+            "index": 23,
+            "kind": "idea",
+            "text": "Marcos no escucha. La atmósfera gira pegada al planeta. Si la Tierra frena, el aire no frena con ella: se convierte en un viento constante que barre todo a su paso.",
+            "visual": "wave",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día uno: el viento no para"
+          },
+          {
+            "index": 24,
+            "kind": "idea",
+            "text": "Día dos. Mañana. El horizonte ya no está donde estaba. El sol se ve un poco más bajo y las sombras cambiaron de lugar. Rivas dibuja un círculo en el pizarrón y dice que es un eclipse.",
+            "visual": "telescope",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día dos: el cielo se inclina"
+          },
+          {
+            "index": 25,
+            "kind": "idea",
+            "text": "No es un eclipse. El problema nuevo: el eje de la Tierra se está acomodando. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad. Fermín barre el pasillo.",
+            "visual": "telescope",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día dos: el cielo se inclina"
+          },
+          {
+            "index": 26,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las tres. El horizonte ya no está donde estaba. El sol se ve un poco más bajo y las sombras cambiaron de lugar.",
+            "visual": "telescope",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día dos: el cielo se inclina"
+          },
+          {
+            "index": 27,
+            "kind": "idea",
+            "text": "Rivas dibuja un círculo en el pizarrón y dice que es un eclipse. No es un eclipse. El problema nuevo es este: el eje de la Tierra se está acomodando.",
+            "visual": "telescope",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día dos: el cielo se inclina"
+          },
+          {
+            "index": 28,
+            "kind": "idea",
+            "text": "Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. La Tierra es una pelota que gira como un trompo.",
+            "visual": "telescope",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día dos: el cielo se inclina"
+          },
+          {
+            "index": 29,
+            "kind": "idea",
+            "text": "Si pierde el giro, el trompo se cae de costado y los polos cambian de lugar.",
+            "visual": "telescope",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día dos: el cielo se inclina"
+          },
+          {
+            "index": 30,
+            "kind": "idea",
+            "text": "Día dos. Mediodía. En tu barrio el calor es insoportable y no hay sombra que alcance. Tu tía llama desde la costa y dice que ahí es de noche cerrada y hace un frío que corta.",
+            "visual": "planets",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día dos: el calor se muda"
+          },
+          {
+            "index": 31,
+            "kind": "idea",
+            "text": "En el mismo país, dos mundos distintos. El problema nuevo: el sol pega siempre en el mismo lado. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí.",
+            "visual": "planets",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día dos: el calor se muda"
+          },
+          {
+            "index": 32,
+            "kind": "idea",
+            "text": "Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. En tu barrio el calor es insoportable y no hay sombra que alcance.",
+            "visual": "planets",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día dos: el calor se muda"
+          },
+          {
+            "index": 33,
+            "kind": "idea",
+            "text": "Tu tía llama desde la costa y dice que ahí es de noche cerrada y hace un frío que corta. En el mismo país, dos mundos distintos. El problema nuevo es este: el sol pega siempre en el mismo lado.",
+            "visual": "planets",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día dos: el calor se muda"
+          },
+          {
+            "index": 34,
+            "kind": "idea",
+            "text": "Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla.",
+            "visual": "planets",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día dos: el calor se muda"
+          },
+          {
+            "index": 35,
+            "kind": "idea",
+            "text": "Sin rotación no hay tardes ni noches. Donde el sol queda fijo, el suelo se cocina. Del otro lado, el hielo empieza a crecer.",
+            "visual": "planets",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día dos: el calor se muda"
+          },
+          {
+            "index": 36,
+            "kind": "idea",
+            "text": "Día dos. Tarde. El instituto quedó justo en el borde entre la luz y la sombra. Un pasillo es de día y el otro es de noche. Fermín barre con una linterna y dice que ya se acostumbró.",
+            "visual": "screen",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día dos: la escuela del lado oscuro"
+          },
+          {
+            "index": 37,
+            "kind": "idea",
+            "text": "El problema nuevo: la mitad de la escuela está congelada. Lucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez.",
+            "visual": "screen",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día dos: la escuela del lado oscuro"
+          },
+          {
+            "index": 38,
+            "kind": "idea",
+            "text": "El instituto quedó justo en el borde entre la luz y la sombra. Un pasillo es de día y el otro es de noche. Fermín barre con una linterna y dice que ya se acostumbró.",
+            "visual": "screen",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día dos: la escuela del lado oscuro"
+          },
+          {
+            "index": 39,
+            "kind": "idea",
+            "text": "El problema nuevo es este: la mitad de la escuela está congelada. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular.",
+            "visual": "screen",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día dos: la escuela del lado oscuro"
+          },
+          {
+            "index": 40,
+            "kind": "idea",
+            "text": "Dani le dice que la cámara no lo va a entender. La línea entre el día y la noche se llama terminador. Queda quieta en el cielo y marca una pared invisible entre el calor y el hielo.",
+            "visual": "screen",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día dos: la escuela del lado oscuro"
+          },
+          {
+            "index": 41,
+            "kind": "idea",
+            "text": "Día tres. Mañana. Del lado de la noche, los caños se congelaron y el agua de la canilla sale en trozos. Tu abuela guarda ollas con agua caliente en la cocina.",
+            "visual": "wave",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día tres: el agua se vuelve hielo"
+          },
+          {
+            "index": 42,
+            "kind": "idea",
+            "text": "Lucía se abriga con tres camperas y todavía tiene frío. El problema nuevo: la temperatura baja sin parar. Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo.",
+            "visual": "wave",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día tres: el agua se vuelve hielo"
+          },
+          {
+            "index": 43,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las nueve. Del lado de la noche, los caños se congelaron y el agua de la canilla sale en trozos. Tu abuela guarda ollas con agua caliente en la cocina.",
+            "visual": "wave",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día tres: el agua se vuelve hielo"
+          },
+          {
+            "index": 44,
+            "kind": "idea",
+            "text": "Lucía se abriga con tres camperas y todavía tiene frío. El problema nuevo es este: la temperatura baja sin parar. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista.",
+            "visual": "wave",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día tres: el agua se vuelve hielo"
+          },
+          {
+            "index": 45,
+            "kind": "idea",
+            "text": "Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» A cuarenta grados bajo cero el aire líquido no existe más: el vapor del ambiente se convierte en escarcha y el suelo se agrieta.",
+            "visual": "wave",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día tres: el agua se vuelve hielo"
+          },
+          {
+            "index": 46,
+            "kind": "idea",
+            "text": "Día tres. Mediodía. Del lado del sol el aire cuesta más y los chicos se marean en el recreo. Dani se sienta en el piso. Marcos dice que es casualidad.",
+            "visual": "float",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día tres: el aire se hace pesado"
+          },
+          {
+            "index": 47,
+            "kind": "idea",
+            "text": "Rivas abre la ventana y entra viento caliente. El problema nuevo: el aire caliente se queda quieto. Lucía te aprieta la mano. «¿Vamos a estar bien?» Fermín barre el pasillo.",
+            "visual": "float",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día tres: el aire se hace pesado"
+          },
+          {
+            "index": 48,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las doce. Del lado del sol el aire cuesta más y los chicos se marean en el recreo. Dani se sienta en el piso.",
+            "visual": "float",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día tres: el aire se hace pesado"
+          },
+          {
+            "index": 49,
+            "kind": "idea",
+            "text": "Marcos dice que es casualidad. Rivas abre la ventana y entra viento caliente. El problema nuevo es este: el aire caliente se queda quieto. Rivas sigue con el móvil en la mano.",
+            "visual": "float",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día tres: el aire se hace pesado"
+          },
+          {
+            "index": 50,
+            "kind": "idea",
+            "text": "«¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. Sin giro, el aire no se mezcla.",
+            "visual": "float",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día tres: el aire se hace pesado"
+          },
+          {
+            "index": 51,
+            "kind": "idea",
+            "text": "El calor se apila en el mismo lugar y el oxígeno se vuelve difícil de respirar en el lado iluminado.",
+            "visual": "float",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día tres: el aire se hace pesado"
+          },
+          {
+            "index": 52,
+            "kind": "idea",
+            "text": "Día cuatro. Mañana. Tu celular marca las ocho y afuera es de noche. El reloj de la cocina dice otra cosa. Ya nadie sabe si es lunes o martes. Tu papá dice que hay que mirar el sol, pero el sol tampoco se mueve.",
+            "visual": "clock",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cuatro: los relojes se rompen"
+          },
+          {
+            "index": 53,
+            "kind": "idea",
+            "text": "El problema nuevo: el tiempo ya no se puede medir con el cielo. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres.",
+            "visual": "clock",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cuatro: los relojes se rompen"
+          },
+          {
+            "index": 54,
+            "kind": "idea",
+            "text": "Tu celular marca las ocho y afuera es de noche. El reloj de la cocina dice otra cosa. Ya nadie sabe si es lunes o martes. Tu papá dice que hay que mirar el sol, pero el sol tampoco se mueve.",
+            "visual": "clock",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cuatro: los relojes se rompen"
+          },
+          {
+            "index": 55,
+            "kind": "idea",
+            "text": "El problema nuevo es este: el tiempo ya no se puede medir con el cielo. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina.",
+            "visual": "clock",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cuatro: los relojes se rompen"
+          },
+          {
+            "index": 56,
+            "kind": "idea",
+            "text": "Marcos: «Que no pasa nada.» Dani suspira. Todos los calendarios y horarios del mundo se apoyan en la rotación. Si el planeta no gira, las horas pierden su referencia y las computadoras se desincronizan.",
+            "visual": "clock",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cuatro: los relojes se rompen"
+          },
+          {
+            "index": 57,
+            "kind": "idea",
+            "text": "Día cuatro. Tarde. En el patio, una pelota cae un poco más rápido y del lado opuesto tarda más en caer. Los científicos dicen que la Tierra se está aplastando en los polos y ensanchando en el medio.",
+            "visual": "scale",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cuatro: la gravedad se siente rara"
+          },
+          {
+            "index": 58,
+            "kind": "idea",
+            "text": "El problema nuevo: el planeta se deforma como una pelota de plastilina. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad. Fermín barre el pasillo.",
+            "visual": "scale",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cuatro: la gravedad se siente rara"
+          },
+          {
+            "index": 59,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las seis. En el patio, una pelota cae un poco más rápido y del lado opuesto tarda más en caer. Los científicos dicen que la Tierra se está aplastando en los polos y ensanchando en el medio.",
+            "visual": "scale",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cuatro: la gravedad se siente rara"
+          },
+          {
+            "index": 60,
+            "kind": "idea",
+            "text": "El problema nuevo es este: el planeta se deforma como una pelota de plastilina. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo.",
+            "visual": "scale",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cuatro: la gravedad se siente rara"
+          },
+          {
+            "index": 61,
+            "kind": "idea",
+            "text": "Dani le pregunta por qué tiembla. Marcos se calla. La fuerza centrífuga del giro abulta la Tierra en el ecuador. Si el giro desaparece, la roca se reacomoda y los terremotos sacuden todos los continentes.",
+            "visual": "scale",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cuatro: la gravedad se siente rara"
+          },
+          {
+            "index": 62,
+            "kind": "idea",
+            "text": "Día cinco. Mañana. Tu familia baja al sótano las frazadas, el agua y la radio a pilas. Tu papá tapa las ventanas con diarios. Mamá hace una lista de lo que falta.",
+            "visual": "battery",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cinco: el plan del sótano"
+          },
+          {
+            "index": 63,
+            "kind": "idea",
+            "text": "Lucía dibuja un sol en la pared para no olvidarse de cómo era. El problema nuevo: el refugio tiene que aguantar los dos extremos. Lucía te llama por teléfono. No dice nada y tú tampoco.",
+            "visual": "battery",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cinco: el plan del sótano"
+          },
+          {
+            "index": 64,
+            "kind": "idea",
+            "text": "Alcanza con escucharse. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez. Tu familia baja al sótano las frazadas, el agua y la radio a pilas.",
+            "visual": "battery",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cinco: el plan del sótano"
+          },
+          {
+            "index": 65,
+            "kind": "idea",
+            "text": "Tu papá tapa las ventanas con diarios. Mamá hace una lista de lo que falta. Lucía dibuja un sol en la pared para no olvidarse de cómo era. El problema nuevo es este: el refugio tiene que aguantar los dos extremos.",
+            "visual": "battery",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cinco: el plan del sótano"
+          },
+          {
+            "index": 66,
+            "kind": "idea",
+            "text": "Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. En el borde entre el día y la noche la temperatura es más tolerable.",
+            "visual": "battery",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cinco: el plan del sótano"
+          },
+          {
+            "index": 67,
+            "kind": "idea",
+            "text": "Mucha gente intenta llegar a esa franja, donde el sol queda justo en el horizonte.",
+            "visual": "battery",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cinco: el plan del sótano"
+          },
+          {
+            "index": 68,
+            "kind": "idea",
+            "text": "Día cinco. Tarde. Suena el teléfono y es Lucía, que quedó en la casa de la costa. «¿Vos me escuchás?» La señal se corta y vuelve. Le decís que sí, que aguante.",
+            "visual": "cable",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cinco: la llamada de Lucía"
+          },
+          {
+            "index": 69,
+            "kind": "idea",
+            "text": "Ella te dice que el mar se llevó la playa. El problema nuevo: las comunicaciones empiezan a fallar. Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo.",
+            "visual": "cable",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cinco: la llamada de Lucía"
+          },
+          {
+            "index": 70,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las nueve. Suena el teléfono y es Lucía, que quedó en la casa de la costa. «¿Vos me escuchás?» La señal se corta y vuelve.",
+            "visual": "cable",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cinco: la llamada de Lucía"
+          },
+          {
+            "index": 71,
+            "kind": "idea",
+            "text": "Le decís que sí, que aguante. Ella te dice que el mar se llevó la playa. El problema nuevo es este: las comunicaciones empiezan a fallar. Rivas entra a clase mirando el móvil.",
+            "visual": "cable",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cinco: la llamada de Lucía"
+          },
+          {
+            "index": 72,
+            "kind": "idea",
+            "text": "«Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» Los satélites siguen girando, pero las antenas de la Tierra se mueven distinto.",
+            "visual": "cable",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cinco: la llamada de Lucía"
+          },
+          {
+            "index": 73,
+            "kind": "idea",
+            "text": "Las llamadas se cortan y los mensajes llegan tarde.",
+            "visual": "cable",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día cinco: la llamada de Lucía"
+          },
+          {
+            "index": 74,
+            "kind": "idea",
+            "text": "Día seis. Amanecer que no termina. Caminan hasta la franja donde el sol toca el horizonte. Ahí no hace ni calor ni frío: el cielo es un atardecer eterno. Lucía llega con una mochila y una sonrisa cansada.",
+            "visual": "rocket",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día seis: la tierra del borde"
+          },
+          {
+            "index": 75,
+            "kind": "idea",
+            "text": "Se abrazan sin decir nada. El problema nuevo: hay que aprender a vivir en el borde. Lucía te aprieta la mano. «¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce.",
+            "visual": "rocket",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día seis: la tierra del borde"
+          },
+          {
+            "index": 76,
+            "kind": "idea",
+            "text": "Caminan hasta la franja donde el sol toca el horizonte. Ahí no hace ni calor ni frío: el cielo es un atardecer eterno. Lucía llega con una mochila y una sonrisa cansada.",
+            "visual": "rocket",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día seis: la tierra del borde"
+          },
+          {
+            "index": 77,
+            "kind": "idea",
+            "text": "Se abrazan sin decir nada. El problema nuevo es este: hay que aprender a vivir en el borde. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde.",
+            "visual": "rocket",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día seis: la tierra del borde"
+          },
+          {
+            "index": 78,
+            "kind": "idea",
+            "text": "Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. En esa franja la luz es naranja para siempre. El agua se puede juntar del rocío y las plantas crecen lentas, sin apuro, como si el tiempo hubiera quedado en pausa.",
+            "visual": "rocket",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día seis: la tierra del borde"
+          },
+          {
+            "index": 79,
+            "kind": "idea",
+            "text": "Día siete. Los científicos dibujan un mapa nuevo: una mitad blanca de hielo, una mitad roja de sol y una línea fina en el medio donde se puede vivir. Tu familia clava una estaca en el borde y dice: «Acá nos quedamos».",
+            "visual": "orbit",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día siete: el nuevo mapa"
+          },
+          {
+            "index": 80,
+            "kind": "idea",
+            "text": "El problema nuevo: el mundo ya no es el mismo. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres.",
+            "visual": "orbit",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día siete: el nuevo mapa"
+          },
+          {
+            "index": 81,
+            "kind": "idea",
+            "text": "Los científicos dibujan un mapa nuevo: una mitad blanca de hielo, una mitad roja de sol y una línea fina en el medio donde se puede vivir. Tu familia clava una estaca en el borde y dice: «Acá nos quedamos».",
+            "visual": "orbit",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día siete: el nuevo mapa"
+          },
+          {
+            "index": 82,
+            "kind": "idea",
+            "text": "El problema nuevo es este: el mundo ya no es el mismo. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina.",
+            "visual": "orbit",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día siete: el nuevo mapa"
+          },
+          {
+            "index": 83,
+            "kind": "idea",
+            "text": "Marcos: «Que no pasa nada.» Dani suspira. La Tierra detenida tarda un año en dar la vuelta al sol. Cada seis meses el lado iluminado cambia, así que el borde también se mueve despacio.",
+            "visual": "orbit",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Día siete: el nuevo mapa"
+          },
+          {
+            "index": 84,
+            "kind": "idea",
+            "text": "Al final. Te sentás en el pasto del borde y mirás el cielo naranja. Pensás en la noche del martes, cuando todo frenó.",
+            "visual": "heart",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Cierre: el planeta que gira"
+          },
+          {
+            "index": 85,
+            "kind": "idea",
+            "text": "Ahora sabés que ese giro invisible que no sentimos es lo que nos da el día, la noche y el mar en su lugar. Cuidar este planeta es cuidar ese equilibrio enorme.",
+            "visual": "heart",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Cierre: el planeta que gira"
+          },
+          {
+            "index": 86,
+            "kind": "idea",
+            "text": "El problema nuevo: todo lo que damos por sentado depende de que la Tierra siga girando. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad.",
+            "visual": "heart",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Cierre: el planeta que gira"
+          },
+          {
+            "index": 87,
+            "kind": "idea",
+            "text": "Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. Te sentás en el pasto del borde y mirás el cielo naranja. Pensás en la noche del martes, cuando todo frenó.",
+            "visual": "heart",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Cierre: el planeta que gira"
+          },
+          {
+            "index": 88,
+            "kind": "idea",
+            "text": "Ahora sabés que ese giro invisible que no sentimos es lo que nos da el día, la noche y el mar en su lugar. Cuidar este planeta es cuidar ese equilibrio enorme.",
+            "visual": "heart",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Cierre: el planeta que gira"
+          },
+          {
+            "index": 89,
+            "kind": "idea",
+            "text": "El problema nuevo es este: todo lo que damos por sentado depende de que la Tierra siga girando. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice.",
+            "visual": "heart",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Cierre: el planeta que gira"
+          },
+          {
+            "index": 90,
+            "kind": "idea",
+            "text": "Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. La rotación se está frenando de a poquito, por la Luna, pero tardará millones de años.",
+            "visual": "heart",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Cierre: el planeta que gira"
+          },
+          {
+            "index": 91,
+            "kind": "idea",
+            "text": "Por suerte, hoy todavía podemos ver el sol salir cada mañana.",
+            "visual": "heart",
+            "label": "La Tierra deja de girar",
+            "key": "",
+            "title": "Cierre: el planeta que gira"
+          },
+          {
+            "index": 92,
+            "kind": "outro",
+            "text": "Si te gustó esta historia, sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+            "visual": "outro",
+            "label": "",
+            "key": "",
+            "title": ""
+          }
+        ],
+        "full_text": "¡La Tierra se detuvo de golpe! El cielo quedó quieto, el mar se movió raro y todos miramos hacia arriba sin entender nada. Martes a la noche. Estás en el patio con Lucía mirando estrellas cuando el suelo da un tirón seco. No es un temblor: es como si el mundo frenara de golpe. Los pájaros despegan todos juntos y las estrellas no se mueven. El problema nuevo: la Tierra dejó de girar. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. Estás en el patio con Lucía mirando estrellas cuando el suelo da un tirón seco. No es un temblor: es como si el mundo frenara de golpe. Los pájaros despegan todos juntos y las estrellas no se mueven. El problema nuevo es este: la Tierra dejó de girar. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. En el ecuador, la Tierra gira a mil seiscientos kilómetros por hora. Si se detuviera de golpe, todo lo que no está clavado al suelo seguiría volando a esa velocidad. Día uno. Mañana. Te despertás y el sol está en el mismo lugar que anoche. No sale ni se pone: está clavado en el cielo. Tu mamá mira la ventana y pregunta si el reloj está roto. No está roto. El problema nuevo: el día y la noche ya no se turnan. Lucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez. Te despertás y el sol está en el mismo lugar que anoche. No sale ni se pone: está clavado en el cielo. Tu mamá mira la ventana y pregunta si el reloj está roto. No está roto. El problema nuevo es este: el día y la noche ya no se turnan. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. La Tierra tarda veinticuatro horas en dar una vuelta. Si se detiene, un lado queda de cara al sol para siempre y el otro queda en oscuridad permanente. Día uno. Mediodía. Vas al puerto con tu papá y el agua está rara: se fue para un lado y dejó el fondo del mar al descubierto. Después vuelve como una pared y tapa los muelles. La gente corre hacia la parte alta. El problema nuevo: el mar se corre hacia el este. Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las nueve. Vas al puerto con tu papá y el agua está rara: se fue para un lado y dejó el fondo del mar al descubierto. Después vuelve como una pared y tapa los muelles. La gente corre hacia la parte alta. El problema nuevo es este: el mar se corre hacia el este. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» El agua también giraba con la Tierra. Al frenar el planeta, los océanos se desbordan hacia el este y forman olas gigantes que avanzan tierra adentro. Día uno. Tarde. El viento sopla siempre hacia el mismo lado y no da tregua. Arranca los carteles del centro y tira los árboles de la plaza. En el instituto, las ventanas tiemblan pero nadie entiende por qué. El problema nuevo: el aire sigue moviéndose a mil seiscientos por hora. Lucía te aprieta la mano. «¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce. El viento sopla siempre hacia el mismo lado y no da tregua. Arranca los carteles del centro y tira los árboles de la plaza. En el instituto, las ventanas tiemblan pero nadie entiende por qué. El problema nuevo es este: el aire sigue moviéndose a mil seiscientos por hora. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. La atmósfera gira pegada al planeta. Si la Tierra frena, el aire no frena con ella: se convierte en un viento constante que barre todo a su paso. Día dos. Mañana. El horizonte ya no está donde estaba. El sol se ve un poco más bajo y las sombras cambiaron de lugar. Rivas dibuja un círculo en el pizarrón y dice que es un eclipse. No es un eclipse. El problema nuevo: el eje de la Tierra se está acomodando. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. El horizonte ya no está donde estaba. El sol se ve un poco más bajo y las sombras cambiaron de lugar. Rivas dibuja un círculo en el pizarrón y dice que es un eclipse. No es un eclipse. El problema nuevo es este: el eje de la Tierra se está acomodando. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. La Tierra es una pelota que gira como un trompo. Si pierde el giro, el trompo se cae de costado y los polos cambian de lugar. Día dos. Mediodía. En tu barrio el calor es insoportable y no hay sombra que alcance. Tu tía llama desde la costa y dice que ahí es de noche cerrada y hace un frío que corta. En el mismo país, dos mundos distintos. El problema nuevo: el sol pega siempre en el mismo lado. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. En tu barrio el calor es insoportable y no hay sombra que alcance. Tu tía llama desde la costa y dice que ahí es de noche cerrada y hace un frío que corta. En el mismo país, dos mundos distintos. El problema nuevo es este: el sol pega siempre en el mismo lado. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. Sin rotación no hay tardes ni noches. Donde el sol queda fijo, el suelo se cocina. Del otro lado, el hielo empieza a crecer. Día dos. Tarde. El instituto quedó justo en el borde entre la luz y la sombra. Un pasillo es de día y el otro es de noche. Fermín barre con una linterna y dice que ya se acostumbró. El problema nuevo: la mitad de la escuela está congelada. Lucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez. El instituto quedó justo en el borde entre la luz y la sombra. Un pasillo es de día y el otro es de noche. Fermín barre con una linterna y dice que ya se acostumbró. El problema nuevo es este: la mitad de la escuela está congelada. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. La línea entre el día y la noche se llama terminador. Queda quieta en el cielo y marca una pared invisible entre el calor y el hielo. Día tres. Mañana. Del lado de la noche, los caños se congelaron y el agua de la canilla sale en trozos. Tu abuela guarda ollas con agua caliente en la cocina. Lucía se abriga con tres camperas y todavía tiene frío. El problema nuevo: la temperatura baja sin parar. Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las nueve. Del lado de la noche, los caños se congelaron y el agua de la canilla sale en trozos. Tu abuela guarda ollas con agua caliente en la cocina. Lucía se abriga con tres camperas y todavía tiene frío. El problema nuevo es este: la temperatura baja sin parar. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» A cuarenta grados bajo cero el aire líquido no existe más: el vapor del ambiente se convierte en escarcha y el suelo se agrieta. Día tres. Mediodía. Del lado del sol el aire cuesta más y los chicos se marean en el recreo. Dani se sienta en el piso. Marcos dice que es casualidad. Rivas abre la ventana y entra viento caliente. El problema nuevo: el aire caliente se queda quieto. Lucía te aprieta la mano. «¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce. Del lado del sol el aire cuesta más y los chicos se marean en el recreo. Dani se sienta en el piso. Marcos dice que es casualidad. Rivas abre la ventana y entra viento caliente. El problema nuevo es este: el aire caliente se queda quieto. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. Sin giro, el aire no se mezcla. El calor se apila en el mismo lugar y el oxígeno se vuelve difícil de respirar en el lado iluminado. Día cuatro. Mañana. Tu celular marca las ocho y afuera es de noche. El reloj de la cocina dice otra cosa. Ya nadie sabe si es lunes o martes. Tu papá dice que hay que mirar el sol, pero el sol tampoco se mueve. El problema nuevo: el tiempo ya no se puede medir con el cielo. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. Tu celular marca las ocho y afuera es de noche. El reloj de la cocina dice otra cosa. Ya nadie sabe si es lunes o martes. Tu papá dice que hay que mirar el sol, pero el sol tampoco se mueve. El problema nuevo es este: el tiempo ya no se puede medir con el cielo. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. Todos los calendarios y horarios del mundo se apoyan en la rotación. Si el planeta no gira, las horas pierden su referencia y las computadoras se desincronizan. Día cuatro. Tarde. En el patio, una pelota cae un poco más rápido y del lado opuesto tarda más en caer. Los científicos dicen que la Tierra se está aplastando en los polos y ensanchando en el medio. El problema nuevo: el planeta se deforma como una pelota de plastilina. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. En el patio, una pelota cae un poco más rápido y del lado opuesto tarda más en caer. Los científicos dicen que la Tierra se está aplastando en los polos y ensanchando en el medio. El problema nuevo es este: el planeta se deforma como una pelota de plastilina. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. La fuerza centrífuga del giro abulta la Tierra en el ecuador. Si el giro desaparece, la roca se reacomoda y los terremotos sacuden todos los continentes. Día cinco. Mañana. Tu familia baja al sótano las frazadas, el agua y la radio a pilas. Tu papá tapa las ventanas con diarios. Mamá hace una lista de lo que falta. Lucía dibuja un sol en la pared para no olvidarse de cómo era. El problema nuevo: el refugio tiene que aguantar los dos extremos. Lucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez. Tu familia baja al sótano las frazadas, el agua y la radio a pilas. Tu papá tapa las ventanas con diarios. Mamá hace una lista de lo que falta. Lucía dibuja un sol en la pared para no olvidarse de cómo era. El problema nuevo es este: el refugio tiene que aguantar los dos extremos. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. En el borde entre el día y la noche la temperatura es más tolerable. Mucha gente intenta llegar a esa franja, donde el sol queda justo en el horizonte. Día cinco. Tarde. Suena el teléfono y es Lucía, que quedó en la casa de la costa. «¿Vos me escuchás?» La señal se corta y vuelve. Le decís que sí, que aguante. Ella te dice que el mar se llevó la playa. El problema nuevo: las comunicaciones empiezan a fallar. Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las nueve. Suena el teléfono y es Lucía, que quedó en la casa de la costa. «¿Vos me escuchás?» La señal se corta y vuelve. Le decís que sí, que aguante. Ella te dice que el mar se llevó la playa. El problema nuevo es este: las comunicaciones empiezan a fallar. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» Los satélites siguen girando, pero las antenas de la Tierra se mueven distinto. Las llamadas se cortan y los mensajes llegan tarde. Día seis. Amanecer que no termina. Caminan hasta la franja donde el sol toca el horizonte. Ahí no hace ni calor ni frío: el cielo es un atardecer eterno. Lucía llega con una mochila y una sonrisa cansada. Se abrazan sin decir nada. El problema nuevo: hay que aprender a vivir en el borde. Lucía te aprieta la mano. «¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce. Caminan hasta la franja donde el sol toca el horizonte. Ahí no hace ni calor ni frío: el cielo es un atardecer eterno. Lucía llega con una mochila y una sonrisa cansada. Se abrazan sin decir nada. El problema nuevo es este: hay que aprender a vivir en el borde. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. En esa franja la luz es naranja para siempre. El agua se puede juntar del rocío y las plantas crecen lentas, sin apuro, como si el tiempo hubiera quedado en pausa. Día siete. Los científicos dibujan un mapa nuevo: una mitad blanca de hielo, una mitad roja de sol y una línea fina en el medio donde se puede vivir. Tu familia clava una estaca en el borde y dice: «Acá nos quedamos». El problema nuevo: el mundo ya no es el mismo. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. Los científicos dibujan un mapa nuevo: una mitad blanca de hielo, una mitad roja de sol y una línea fina en el medio donde se puede vivir. Tu familia clava una estaca en el borde y dice: «Acá nos quedamos». El problema nuevo es este: el mundo ya no es el mismo. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. La Tierra detenida tarda un año en dar la vuelta al sol. Cada seis meses el lado iluminado cambia, así que el borde también se mueve despacio. Al final. Te sentás en el pasto del borde y mirás el cielo naranja. Pensás en la noche del martes, cuando todo frenó. Ahora sabés que ese giro invisible que no sentimos es lo que nos da el día, la noche y el mar en su lugar. Cuidar este planeta es cuidar ese equilibrio enorme. El problema nuevo: todo lo que damos por sentado depende de que la Tierra siga girando. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. Te sentás en el pasto del borde y mirás el cielo naranja. Pensás en la noche del martes, cuando todo frenó. Ahora sabés que ese giro invisible que no sentimos es lo que nos da el día, la noche y el mar en su lugar. Cuidar este planeta es cuidar ese equilibrio enorme. El problema nuevo es este: todo lo que damos por sentado depende de que la Tierra siga girando. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. La rotación se está frenando de a poquito, por la Luna, pero tardará millones de años. Por suerte, hoy todavía podemos ver el sol salir cada mañana. Si te gustó esta historia, sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+        "word_count": 3018,
+        "created_at": "2026-12-31T06:48:19+00:00",
+        "generator": "historia-larga-banco-local",
+        "topic_source": "banco-historias-largas",
+        "notes": "Historia larga de un solo tema: La Tierra deja de girar (16 capítulos)."
+      },
+      "generator": "historia-larga-banco-local",
+      "tts": {
+        "engine": "edge-tts",
+        "model": "edge-tts",
+        "voice": "es-AR-ElenaNeural",
+        "language": "es-419 (es-MX)",
+        "license": "Voz neuronal de Microsoft Edge via edge-tts (gratuita, en línea)",
+        "fallback": "es_MX-ald-medium"
+      },
+      "music_license": {
+        "license": "CC0-1.0",
+        "title": "Fondo cósmico sintetizado",
+        "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros."
+      },
+      "subtitles_path": "output/2026-12-31_que-pasaria-si-la-tierra-dejara-de-girar/subtitles.srt",
+      "verification": {
+        "duration_seconds": 1358.867,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "video_codec": "h264",
+        "pix_fmt": "yuv420p",
+        "video_profile": "High",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_duration_seconds": 1358.866,
+        "has_audio": true,
+        "size_bytes": 169224116,
+        "bit_rate": 996266,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "audio_mean_volume_db": -21.0
+      },
+      "errors": [],
+      "app_version": "1.0.0",
+      "story": {
+        "id": "que-pasaria-si-la-tierra-dejara-de-girar",
+        "chapters": 16
+      }
+    },
+    {
       "run_id": "2026-12-30_por-que-los-cometas-tienen-cola",
       "created_at": "2026-12-30T22:27:29+00:00",
       "updated_at": "2026-12-30T22:28:07+00:00",

@@ -2,7 +2,8 @@
   "version": 1,
   "used_in_cycle": [
     "que-pasaria-si-la-luna-desapareciera",
-    "que-pasaria-si-un-cometa-gigante-pasara-cerca-de-la-tierra"
+    "que-pasaria-si-un-cometa-gigante-pasara-cerca-de-la-tierra",
+    "que-pasaria-si-la-tierra-dejara-de-girar"
   ],
   "history": {
     "que-pasaria-si-el-sol-se-apagara": {
@@ -20,6 +21,10 @@
     "que-pasaria-si-un-cometa-gigante-pasara-cerca-de-la-tierra": {
       "uses": 1,
       "last_used": "2026-12-30T22:27:29+00:00"
+    },
+    "que-pasaria-si-la-tierra-dejara-de-girar": {
+      "uses": 1,
+      "last_used": "2026-12-31T07:07:04+00:00"
     }
   }
 }
