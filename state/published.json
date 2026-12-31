@@ -320,6 +320,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-30T22:29:36+00:00",
       "uploaded_at": "2026-12-30T22:29:36+00:00"
+    },
+    "060539282161d21ded663f525f41f7ca5c8e968888cfc36c8d01aaea79b1f54f": {
+      "sha256": "060539282161d21ded663f525f41f7ca5c8e968888cfc36c8d01aaea79b1f54f",
+      "video_id": "3ClA791etoU",
+      "url": "https://youtube.com/shorts/3ClA791etoU",
+      "topic_id": "por-que-la-luna-cambia-de-forma",
+      "run_id": "2026-12-31_por-que-la-luna-cambia-de-forma",
+      "title": "Por qué la luna cambia de forma cada noche #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-31T15:38:24+00:00",
+      "uploaded_at": "2026-12-31T15:38:24+00:00"
     }
   },
   "topics": {
@@ -738,6 +754,22 @@
       "processing_status": "processing",
       "published_at": "2026-12-30T22:29:36+00:00",
       "uploaded_at": "2026-12-30T22:29:36+00:00"
+    },
+    "por-que-la-luna-cambia-de-forma": {
+      "sha256": "060539282161d21ded663f525f41f7ca5c8e968888cfc36c8d01aaea79b1f54f",
+      "video_id": "3ClA791etoU",
+      "url": "https://youtube.com/shorts/3ClA791etoU",
+      "topic_id": "por-que-la-luna-cambia-de-forma",
+      "run_id": "2026-12-31_por-que-la-luna-cambia-de-forma",
+      "title": "Por qué la luna cambia de forma cada noche #Shorts",
+      "visibility": "public",
+      "privacy_status": "public",
+      "publish_at": null,
+      "state": "processing",
+      "upload_status": "uploaded",
+      "processing_status": "processing",
+      "published_at": "2026-12-31T15:38:24+00:00",
+      "uploaded_at": "2026-12-31T15:38:24+00:00"
     }
   }
 }

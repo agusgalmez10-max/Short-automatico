@@ -4,7 +4,7 @@
     {
       "run_id": "2026-12-31_por-que-la-luna-cambia-de-forma",
       "created_at": "2026-12-31T07:07:05+00:00",
-      "updated_at": "2026-12-31T07:07:34+00:00",
+      "updated_at": "2026-12-31T15:38:29+00:00",
       "finished_at": "2026-12-31T07:07:34+00:00",
       "status": "success",
       "mode": "auto",
@@ -115,7 +115,48 @@
         "audio_mean_volume_db": -21.0
       },
       "errors": [],
-      "app_version": "1.0.0"
+      "app_version": "1.0.0",
+      "youtube": {
+        "status": "uploaded",
+        "video_id": "3ClA791etoU",
+        "url": "https://youtube.com/shorts/3ClA791etoU",
+        "title": "Por qué la luna cambia de forma cada noche #Shorts",
+        "visibility": "public",
+        "privacy_status": "public",
+        "publish_at": null,
+        "state": "processing",
+        "sha256": "060539282161d21ded663f525f41f7ca5c8e968888cfc36c8d01aaea79b1f54f",
+        "duplicate": false,
+        "matched_by": null,
+        "attempts": 1,
+        "verification": {
+          "video_id": "3ClA791etoU",
+          "title": "Por qué la luna cambia de forma cada noche #Shorts",
+          "privacy_status": "public",
+          "upload_status": "uploaded",
+          "publish_at": null,
+          "self_declared_made_for_kids": false,
+          "made_for_kids": false,
+          "failure_reason": null,
+          "rejection_reason": null,
+          "processing_status": "processing",
+          "processing_progress": null,
+          "processing_failure_reason": null,
+          "snippet_published_at": "2026-12-31T15:38:16Z",
+          "channel_title": "mundo stickman",
+          "channel_id": "UCPj4rKEXDauKfOq2U9fI_iw",
+          "category_id": "24",
+          "default_language": "es-419",
+          "default_audio_language": "es-419",
+          "checked_at": "2026-12-31T15:38:24+00:00",
+          "state": "processing",
+          "url": "https://youtube.com/shorts/3ClA791etoU",
+          "poll_attempts": 3,
+          "thumbnail": "uploaded"
+        },
+        "error": null,
+        "updated_at": "2026-12-31T15:38:29+00:00"
+      }
     },
     {
       "run_id": "2026-12-31_que-pasaria-si-la-tierra-dejara-de-girar",
