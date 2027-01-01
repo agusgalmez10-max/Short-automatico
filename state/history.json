@@ -2,6 +2,992 @@
   "version": 1,
   "entries": [
     {
+      "run_id": "2027-01-01_por-que-saturno-tiene-anillos",
+      "created_at": "2027-01-01T07:11:56+00:00",
+      "updated_at": "2027-01-01T07:12:30+00:00",
+      "finished_at": "2027-01-01T07:12:30+00:00",
+      "status": "success",
+      "mode": "auto",
+      "topic_id": "por-que-saturno-tiene-anillos",
+      "topic": "Por qué Saturno tiene anillos",
+      "category": "ciencia",
+      "title": "Por qué Saturno tiene anillos y los demás planetas no",
+      "video_path": "output/2027-01-01_por-que-saturno-tiene-anillos/2027-01-01_por-que-saturno-tiene-anillos.mp4",
+      "run_dir": "output/2027-01-01_por-que-saturno-tiene-anillos",
+      "duration_seconds": 32.533,
+      "script": {
+        "topic_id": "por-que-saturno-tiene-anillos",
+        "topic": "Por qué Saturno tiene anillos",
+        "category": "ciencia",
+        "title": "Por qué Saturno tiene anillos y los demás planetas no",
+        "hook": "Saturno tiene anillos y no es el único. ¡Mi planeta favorito los muestra con orgullo!",
+        "ideas": [
+          "Los anillos de Saturno están hechos de hielo, roca y polvo.",
+          "Se formaron cuando una luna o cometa se acercó demasiado y se rompió.",
+          "Por eso otros planetas como Júpiter también tienen anillos, aunque más tenues."
+        ],
+        "closing": "Los anillos son restos de cuerpos que se rompieron. Sígueme para más curiosidades.",
+        "scenes": [
+          {
+            "index": 0,
+            "kind": "hook",
+            "text": "Saturno tiene anillos y no es el único. ¡Mi planeta favorito los muestra con orgullo!",
+            "visual": "hook",
+            "label": "",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 1,
+            "kind": "idea",
+            "text": "Los anillos de Saturno están hechos de hielo, roca y polvo.",
+            "visual": "screen",
+            "label": "Hielo y roca",
+            "key": "Composición",
+            "title": ""
+          },
+          {
+            "index": 2,
+            "kind": "idea",
+            "text": "Se formaron cuando una luna o cometa se acercó demasiado y se rompió.",
+            "visual": "chip",
+            "label": "Luna rota",
+            "key": "Origen",
+            "title": ""
+          },
+          {
+            "index": 3,
+            "kind": "idea",
+            "text": "Por eso otros planetas como Júpiter también tienen anillos, aunque más tenues.",
+            "visual": "heart",
+            "label": "Otros planetas",
+            "key": "Júpiter",
+            "title": ""
+          },
+          {
+            "index": 4,
+            "kind": "outro",
+            "text": "Los anillos son restos de cuerpos que se rompieron. Sígueme para más curiosidades.",
+            "visual": "outro",
+            "label": "",
+            "key": "",
+            "title": ""
+          }
+        ],
+        "full_text": "Saturno tiene anillos y no es el único. ¡Mi planeta favorito los muestra con orgullo! Los anillos de Saturno están hechos de hielo, roca y polvo. Se formaron cuando una luna o cometa se acercó demasiado y se rompió. Por eso otros planetas como Júpiter también tienen anillos, aunque más tenues. Los anillos son restos de cuerpos que se rompieron. Sígueme para más curiosidades.",
+        "word_count": 64,
+        "created_at": "2027-01-01T07:11:56+00:00",
+        "generator": "local-plantillas",
+        "topic_source": "banco-local",
+        "notes": ""
+      },
+      "generator": "local-plantillas",
+      "tts": {
+        "engine": "edge-tts",
+        "model": "edge-tts",
+        "voice": "es-AR-ElenaNeural",
+        "language": "es-419 (es-MX)",
+        "license": "Voz neuronal de Microsoft Edge via edge-tts (gratuita, en línea)",
+        "fallback": "es_MX-ald-medium"
+      },
+      "music_license": {
+        "license": "CC0-1.0",
+        "title": "Fondo cósmico sintetizado",
+        "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros."
+      },
+      "subtitles_path": "output/2027-01-01_por-que-saturno-tiene-anillos/subtitles.srt",
+      "verification": {
+        "duration_seconds": 32.533,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "video_codec": "h264",
+        "pix_fmt": "yuv420p",
+        "video_profile": "High",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_duration_seconds": 32.533,
+        "has_audio": true,
+        "size_bytes": 4177795,
+        "bit_rate": 1027336,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "audio_mean_volume_db": -20.8
+      },
+      "errors": [],
+      "app_version": "1.0.0"
+    },
+    {
+      "run_id": "2027-01-01_que-pasaria-si-la-tierra-cayera-al-sol",
+      "created_at": "2027-01-01T06:50:45+00:00",
+      "updated_at": "2027-01-01T07:11:56+00:00",
+      "finished_at": "2027-01-01T07:11:56+00:00",
+      "status": "success",
+      "mode": "long",
+      "topic_id": "que-pasaria-si-la-tierra-cayera-al-sol",
+      "topic": "La Tierra cae hacia el sol",
+      "category": "ciencia",
+      "title": "¿Qué pasaría si la Tierra se frenara y empezara a caer al sol?",
+      "video_path": "output/2027-01-01_que-pasaria-si-la-tierra-cayera-al-sol/2027-01-01_que-pasaria-si-la-tierra-cayera-al-sol.mp4",
+      "run_dir": "output/2027-01-01_que-pasaria-si-la-tierra-cayera-al-sol",
+      "duration_seconds": 1315.233,
+      "script": {
+        "topic_id": "que-pasaria-si-la-tierra-cayera-al-sol",
+        "topic": "La Tierra cae hacia el sol",
+        "category": "ciencia",
+        "title": "¿Qué pasaría si la Tierra se frenara y empezara a caer al sol?",
+        "hook": "¡La Tierra dejó de girar alrededor del sol y empezó a caer hacia él! Cada día estamos más cerca. ¿Cuánto tiempo nos queda y se puede hacer algo?",
+        "ideas": [
+          "Lunes.\nVas a la escuela y el sol se ve más grande que ayer.\nAl mediodía las sombras son más cortas y el calor pega distinto.\nLucía te pregunta si el sol se está acercando.\nLe decís que es una ilusión.\nNo es una ilusión.\nEl problema nuevo: la Tierra empezó a caer hacia el sol.\nLucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nVas a la escuela y el sol se ve más grande que ayer. Al mediodía las sombras son más cortas y el calor pega distinto. Lucía te pregunta si el sol se está acercando. Le decís que es una ilusión. No es una ilusión. El problema nuevo es este: la Tierra empezó a caer hacia el sol. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. La Tierra viaja a unos ciento siete mil kilómetros por hora alrededor del sol. Si esa velocidad se frena, la gravedad tira del planeta hacia adentro y la órbita se vuelve una espiral.",
+          "Martes.\nEn la tele dicen que los científicos detectaron un cambio en la órbita.\nLa Tierra se acerca al sol unos cuantos kilómetros por día.\nRivas dice que es mentira.\nMarcos dice que él ya lo notó en el verano.\nDani busca en internet y encuentra lo mismo.\nEl problema nuevo: cada día estamos un poco más cerca del sol.\nLucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las seis.\nEn la tele dicen que los científicos detectaron un cambio en la órbita. La Tierra se acerca al sol unos cuantos kilómetros por día. Rivas dice que es mentira. Marcos dice que él ya lo notó en el verano. Dani busca en internet y encuentra lo mismo. El problema nuevo es este: cada día estamos un poco más cerca del sol. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. La distancia entre la Tierra y el sol es de ciento cincuenta millones de kilómetros. Al principio, acercarse unos kilómetros por día parece poquito, pero el efecto se suma.",
+          "Miércoles.\nEn el patio del instituto no se puede estar.\nEl asfalto quema y el aire tiembla arriba de las rejas.\nEl agua de la canilla sale tibia.\nFermín barre a la sombra y dice que nunca sintió algo así.\nEl problema nuevo: la temperatura sube en todo el planeta.\nLucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nEn el patio del instituto no se puede estar. El asfalto quema y el aire tiembla arriba de las rejas. El agua de la canilla sale tibia. Fermín barre a la sombra y dice que nunca sintió algo así. El problema nuevo es este: la temperatura sube en todo el planeta. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. Si la Tierra se acerca al sol, recibe más energía. Un diez por ciento más de calor ya cambia el clima, los cultivos y el agua de los océanos.",
+          "Jueves.\nLas noticias muestran osos polares nadando entre témpanos que se rompen.\nEl nivel del mar sube y las playas se hacen más chicas.\nTu tía que vive cerca de la costa manda fotos de la calle inundada.\nEl problema nuevo: el hielo de los polos se derrite rápido.\nLucía te mira con los ojos grandes. «¿Esto es de verdad?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nLas noticias muestran osos polares nadando entre témpanos que se rompen. El nivel del mar sube y las playas se hacen más chicas. Tu tía que vive cerca de la costa manda fotos de la calle inundada. El problema nuevo es este: el hielo de los polos se derrite rápido. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» Los polos guardan enormes cantidades de hielo. Si se derriten, el agua sube en todas las costas del mundo y muchas ciudades costeras tienen que mudarse.",
+          "Viernes.\nEl sol ya no se ve amarillo: es una mancha blanca que lastima los ojos.\nHay que usar lentes oscuros para salir.\nLas plantas del balcón se secan en dos días y los pájaros se esconden al mediodía.\nEl problema nuevo: la luz del sol quema la piel.\nLucía te aprieta la mano. «¿Vamos a estar bien?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las doce.\nEl sol ya no se ve amarillo: es una mancha blanca que lastima los ojos. Hay que usar lentes oscuros para salir. Las plantas del balcón se secan en dos días y los pájaros se esconden al mediodía. El problema nuevo es este: la luz del sol quema la piel. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. La luz ultravioleta del sol se vuelve más intensa al acercarse. Sin protección, puede quemar la piel y dañar los ojos en pocos minutos.",
+          "Sábado.\nCortan el agua por horas.\nEn tu casa llenan baldes y botellas.\nLucía llora porque no puede bañarse con agua fría.\nEn el barrio se arma una fila larga en la única canilla pública que funciona.\nEl problema nuevo: el agua potable se agota.\nLucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nCortan el agua por horas. En tu casa llenan baldes y botellas. Lucía llora porque no puede bañarse con agua fría. En el barrio se arma una fila larga en la única canilla pública que funciona. El problema nuevo es este: el agua potable se agota. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. Las sequías y el calor evaporan el agua de ríos y lagos. Si no llueve y el sol pega fuerte, el agua potable empieza a faltar en las ciudades.",
+          "Domingo.\nEn una conferencia mundial proponen una idea loca: mandar cohetes gigantes para empujar la Tierra y devolverle velocidad.\nTu profe Rivas se ríe.\nMarcos dice que él maneja el cohete.\nDani pregunta cuántos hacen falta.\nMuchísimos.\nEl problema nuevo: hay que empujar a todo un planeta.\nLucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las seis.\nEn una conferencia mundial proponen una idea loca: mandar cohetes gigantes para empujar la Tierra y devolverle velocidad. Tu profe Rivas se ríe. Marcos dice que él maneja el cohete. Dani pregunta cuántos hacen falta. Muchísimos. El problema nuevo es este: hay que empujar a todo un planeta. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. Para mover la Tierra harían falta millones de motores o explosiones enormes. La energía necesaria es tan grande que hoy no existe una tecnología así.",
+          "Lunes.\nLa Luna se ve más chica en el cielo.\nLa gravedad del sol la tira más fuerte y se aleja de nosotros.\nSin la Luna, las mareas son más chicas y los días se vuelven un poco más largos.\nEl problema nuevo: la Luna se está yendo de nuestro lado.\nLucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nLa Luna se ve más chica en el cielo. La gravedad del sol la tira más fuerte y se aleja de nosotros. Sin la Luna, las mareas son más chicas y los días se vuelven un poco más largos. El problema nuevo es este: la Luna se está yendo de nuestro lado. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. La Luna acompaña a la Tierra hace miles de millones de años. Si se aleja, cambian las mareas y la inclinación del planeta, que regula las estaciones.",
+          "Martes.\nLlega la noche y sigue haciendo calor.\nLa gente duerme en las veredas con frazadas finas y agua al lado.\nEl reloj marca las tres y el termómetro sigue arriba de treinta grados.\nYa no hay hora fresca.\nEl problema nuevo: las noches ya no dan alivio.\nLucía te mira con los ojos grandes. «¿Esto es de verdad?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nLlega la noche y sigue haciendo calor. La gente duerme en las veredas con frazadas finas y agua al lado. El reloj marca las tres y el termómetro sigue arriba de treinta grados. Ya no hay hora fresca. El problema nuevo es este: las noches ya no dan alivio. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» Las noches frescas ayudan a que el cuerpo descanse. Cuando la temperatura no baja, la gente se agota y aumenta el riesgo de golpes de calor.",
+          "Miércoles.\nVes bandadas de pájaros que vuelan hacia el sur en pleno día.\nEn el parque aparecen insectos que nunca habías visto.\nLos osos del zoológico se meten en el agua de la pileta y no quieren salir.\nTodos buscan un lugar más fresco.\nEl problema nuevo: los animales huyen del calor.\nLucía te aprieta la mano. «¿Vamos a estar bien?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las doce.\nVes bandadas de pájaros que vuelan hacia el sur en pleno día. En el parque aparecen insectos que nunca habías visto. Los osos del zoológico se meten en el agua de la pileta y no quieren salir. Todos buscan un lugar más fresco. El problema nuevo es este: los animales huyen del calor. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. Muchas especies se mudan hacia los polos o hacia zonas más altas cuando el clima cambia. Si el cambio es rápido, algunas no llegan a adaptarse.",
+          "Jueves.\nLas clases pasan al sótano, que es el lugar más fresco del edificio.\nBajan sillas, pizarrones y ventiladores.\nFermín barre el pasillo oscuro y dice: «Buenos días, buenos días».\nAhora las ventanas tienen frazadas mojadas para que entre aire fresco.\nEl problema nuevo: hay que vivir en la sombra.\nLucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nLas clases pasan al sótano, que es el lugar más fresco del edificio. Bajan sillas, pizarrones y ventiladores. Fermín barre el pasillo oscuro y dice: «Buenos días, buenos días». Ahora las ventanas tienen frazadas mojadas para que entre aire fresco. El problema nuevo es este: hay que vivir en la sombra. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. En el sótano la temperatura cambia menos que afuera. Con frazadas mojadas y ventiladores, el aire se enfría un poco y permite aguantar el calor.",
+          "Viernes.\nLos científicos anuncian que la órbita se está estabilizando de a poco gracias a un empuje mínimo de motores en órbita.\nNo fue un plan secreto: fue la gravedad de Júpiter, que tira de nosotros con fuerza.\nTodos miran el cielo y buscan el punto brillante del planeta gigante.\nEl problema nuevo: Júpiter nos está ayudando a no caer.\nLucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las seis.\nLos científicos anuncian que la órbita se está estabilizando de a poco gracias a un empuje mínimo de motores en órbita. No fue un plan secreto: fue la gravedad de Júpiter, que tira de nosotros con fuerza. Todos miran el cielo y buscan el punto brillante del planeta gigante. El problema nuevo es este: Júpiter nos está ayudando a no caer. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. Júpiter es el planeta más grande del sistema solar y su gravedad afecta las órbitas de todos los demás. Un pequeño empujón puede cambiar mucho el rumbo de la Tierra.",
+          "Sábado.\nEl sol se ve un poquito más chico cada mañana.\nLas sombras vuelven a ser largas y el aire de la mañana se siente fresco.\nEn la plaza la gente aplaude sin entender del todo, pero aplaude.\nLucía sale a bailar con los brazos abiertos.\nEl problema nuevo: la Tierra vuelve a su órbita normal.\nLucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nEl sol se ve un poquito más chico cada mañana. Las sombras vuelven a ser largas y el aire de la mañana se siente fresco. En la plaza la gente aplaude sin entender del todo, pero aplaude. Lucía sale a bailar con los brazos abiertos. El problema nuevo es este: la Tierra vuelve a su órbita normal. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. La órbita de la Tierra es estable porque la velocidad del planeta contrarresta la gravedad del sol. Como dos bailarines que se sostienen sin tocarse.",
+          "Domingo.\nEn la clase, Rivas ya no dice que es mentira.\nDani hace una maqueta de la Tierra cayendo hacia el sol y Marcos quiere llevársela.\nFermín barre alrededor de la maqueta sin tocarla.\nTú dibujás en el pizarrón la órbita y una flecha que dice: «Este equilibrio nos salva todos los días».\nEl problema nuevo: la órbita es un equilibrio que parece sencillo y no lo es.\nLucía te mira con los ojos grandes. «¿Esto es de verdad?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nEn la clase, Rivas ya no dice que es mentira. Dani hace una maqueta de la Tierra cayendo hacia el sol y Marcos quiere llevársela. Fermín barre alrededor de la maqueta sin tocarla. Tú dibujás en el pizarrón la órbita y una flecha que dice: «Este equilibrio nos salva todos los días». El problema nuevo es este: la órbita es un equilibrio que parece sencillo y no lo es. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» La Tierra cae hacia el sol todos los días, pero su velocidad la hace fallar de costado. Ese equilibrio perfecto mantiene la vida desde hace miles de millones de años.",
+          "Al final.\nTe sentás en el patio con Lucía y mirás el atardecer.\nEl sol se ve normal otra vez.\nElla te pregunta si algún día nos vamos a caer de verdad.\nLe decís que no, y por primera vez entendés por qué: porque estamos justo donde tenemos que estar.\nEl problema nuevo: vivimos en el lugar exacto para la vida.\nLucía te aprieta la mano. «¿Vamos a estar bien?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las doce.\nTe sentás en el patio con Lucía y mirás el atardecer. El sol se ve normal otra vez. Ella te pregunta si algún día nos vamos a caer de verdad. Le decís que no, y por primera vez entendés por qué: porque estamos justo donde tenemos que estar. El problema nuevo es este: vivimos en el lugar exacto para la vida. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. La zona habitable es la franja alrededor de una estrella donde puede haber agua líquida. La Tierra está en esa franja, ni muy cerca ni muy lejos del sol."
+        ],
+        "closing": "Si te gustó esta historia, sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+        "scenes": [
+          {
+            "index": 0,
+            "kind": "hook",
+            "text": "¡La Tierra dejó de girar alrededor del sol y empezó a caer hacia él! Cada día estamos más cerca. ¿Cuánto tiempo nos queda y se puede hacer algo?",
+            "visual": "hook",
+            "label": "",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 1,
+            "kind": "idea",
+            "text": "Lunes. Vas a la escuela y el sol se ve más grande que ayer. Al mediodía las sombras son más cortas y el calor pega distinto. Lucía te pregunta si el sol se está acercando.",
+            "visual": "planets",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "El sol más grande"
+          },
+          {
+            "index": 2,
+            "kind": "idea",
+            "text": "Le decís que es una ilusión. No es una ilusión. El problema nuevo: la Tierra empezó a caer hacia el sol. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad.",
+            "visual": "planets",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "El sol más grande"
+          },
+          {
+            "index": 3,
+            "kind": "idea",
+            "text": "Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. Vas a la escuela y el sol se ve más grande que ayer. Al mediodía las sombras son más cortas y el calor pega distinto.",
+            "visual": "planets",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "El sol más grande"
+          },
+          {
+            "index": 4,
+            "kind": "idea",
+            "text": "Lucía te pregunta si el sol se está acercando. Le decís que es una ilusión. No es una ilusión. El problema nuevo es este: la Tierra empezó a caer hacia el sol.",
+            "visual": "planets",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "El sol más grande"
+          },
+          {
+            "index": 5,
+            "kind": "idea",
+            "text": "Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. La Tierra viaja a unos ciento siete mil kilómetros por hora alrededor del sol.",
+            "visual": "planets",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "El sol más grande"
+          },
+          {
+            "index": 6,
+            "kind": "idea",
+            "text": "Si esa velocidad se frena, la gravedad tira del planeta hacia adentro y la órbita se vuelve una espiral.",
+            "visual": "planets",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "El sol más grande"
+          },
+          {
+            "index": 7,
+            "kind": "idea",
+            "text": "Martes. En la tele dicen que los científicos detectaron un cambio en la órbita. La Tierra se acerca al sol unos cuantos kilómetros por día. Rivas dice que es mentira.",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día dos: la noticia"
+          },
+          {
+            "index": 8,
+            "kind": "idea",
+            "text": "Marcos dice que él ya lo notó en el verano. Dani busca en internet y encuentra lo mismo. El problema nuevo: cada día estamos un poco más cerca del sol.",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día dos: la noticia"
+          },
+          {
+            "index": 9,
+            "kind": "idea",
+            "text": "Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. En la tele dicen que los científicos detectaron un cambio en la órbita.",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día dos: la noticia"
+          },
+          {
+            "index": 10,
+            "kind": "idea",
+            "text": "La Tierra se acerca al sol unos cuantos kilómetros por día. Rivas dice que es mentira. Marcos dice que él ya lo notó en el verano. Dani busca en internet y encuentra lo mismo.",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día dos: la noticia"
+          },
+          {
+            "index": 11,
+            "kind": "idea",
+            "text": "El problema nuevo es este: cada día estamos un poco más cerca del sol. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo.",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día dos: la noticia"
+          },
+          {
+            "index": 12,
+            "kind": "idea",
+            "text": "Dani le pregunta por qué tiembla. Marcos se calla. La distancia entre la Tierra y el sol es de ciento cincuenta millones de kilómetros. Al principio, acercarse unos kilómetros por día parece poquito, pero el efecto se suma.",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día dos: la noticia"
+          },
+          {
+            "index": 13,
+            "kind": "idea",
+            "text": "Miércoles. En el patio del instituto no se puede estar. El asfalto quema y el aire tiembla arriba de las rejas. El agua de la canilla sale tibia. Fermín barre a la sombra y dice que nunca sintió algo así.",
+            "visual": "planets",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día tres: el calor cambia"
+          },
+          {
+            "index": 14,
+            "kind": "idea",
+            "text": "El problema nuevo: la temperatura sube en todo el planeta. Lucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez.",
+            "visual": "planets",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día tres: el calor cambia"
+          },
+          {
+            "index": 15,
+            "kind": "idea",
+            "text": "En el patio del instituto no se puede estar. El asfalto quema y el aire tiembla arriba de las rejas. El agua de la canilla sale tibia. Fermín barre a la sombra y dice que nunca sintió algo así.",
+            "visual": "planets",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día tres: el calor cambia"
+          },
+          {
+            "index": 16,
+            "kind": "idea",
+            "text": "El problema nuevo es este: la temperatura sube en todo el planeta. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular.",
+            "visual": "planets",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día tres: el calor cambia"
+          },
+          {
+            "index": 17,
+            "kind": "idea",
+            "text": "Dani le dice que la cámara no lo va a entender. Si la Tierra se acerca al sol, recibe más energía. Un diez por ciento más de calor ya cambia el clima, los cultivos y el agua de los océanos.",
+            "visual": "planets",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día tres: el calor cambia"
+          },
+          {
+            "index": 18,
+            "kind": "idea",
+            "text": "Jueves. Las noticias muestran osos polares nadando entre témpanos que se rompen. El nivel del mar sube y las playas se hacen más chicas. Tu tía que vive cerca de la costa manda fotos de la calle inundada.",
+            "visual": "wave",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día cuatro: los polos se derriten"
+          },
+          {
+            "index": 19,
+            "kind": "idea",
+            "text": "El problema nuevo: el hielo de los polos se derrite rápido. Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las nueve.",
+            "visual": "wave",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día cuatro: los polos se derriten"
+          },
+          {
+            "index": 20,
+            "kind": "idea",
+            "text": "Las noticias muestran osos polares nadando entre témpanos que se rompen. El nivel del mar sube y las playas se hacen más chicas. Tu tía que vive cerca de la costa manda fotos de la calle inundada.",
+            "visual": "wave",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día cuatro: los polos se derriten"
+          },
+          {
+            "index": 21,
+            "kind": "idea",
+            "text": "El problema nuevo es este: el hielo de los polos se derrite rápido. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo.",
+            "visual": "wave",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día cuatro: los polos se derriten"
+          },
+          {
+            "index": 22,
+            "kind": "idea",
+            "text": "Marcos: «Lo leí en internet.» Los polos guardan enormes cantidades de hielo. Si se derriten, el agua sube en todas las costas del mundo y muchas ciudades costeras tienen que mudarse.",
+            "visual": "wave",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día cuatro: los polos se derriten"
+          },
+          {
+            "index": 23,
+            "kind": "idea",
+            "text": "Viernes. El sol ya no se ve amarillo: es una mancha blanca que lastima los ojos. Hay que usar lentes oscuros para salir. Las plantas del balcón se secan en dos días y los pájaros se esconden al mediodía.",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día cinco: el cielo se pone blanco"
+          },
+          {
+            "index": 24,
+            "kind": "idea",
+            "text": "El problema nuevo: la luz del sol quema la piel. Lucía te aprieta la mano. «¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce.",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día cinco: el cielo se pone blanco"
+          },
+          {
+            "index": 25,
+            "kind": "idea",
+            "text": "El sol ya no se ve amarillo: es una mancha blanca que lastima los ojos. Hay que usar lentes oscuros para salir. Las plantas del balcón se secan en dos días y los pájaros se esconden al mediodía.",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día cinco: el cielo se pone blanco"
+          },
+          {
+            "index": 26,
+            "kind": "idea",
+            "text": "El problema nuevo es este: la luz del sol quema la piel. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal.",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día cinco: el cielo se pone blanco"
+          },
+          {
+            "index": 27,
+            "kind": "idea",
+            "text": "Marcos no escucha. La luz ultravioleta del sol se vuelve más intensa al acercarse. Sin protección, puede quemar la piel y dañar los ojos en pocos minutos.",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día cinco: el cielo se pone blanco"
+          },
+          {
+            "index": 28,
+            "kind": "idea",
+            "text": "Sábado. Cortan el agua por horas. En tu casa llenan baldes y botellas. Lucía llora porque no puede bañarse con agua fría. En el barrio se arma una fila larga en la única canilla pública que funciona.",
+            "visual": "wave",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día seis: el agua escasea"
+          },
+          {
+            "index": 29,
+            "kind": "idea",
+            "text": "El problema nuevo: el agua potable se agota. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres.",
+            "visual": "wave",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día seis: el agua escasea"
+          },
+          {
+            "index": 30,
+            "kind": "idea",
+            "text": "Cortan el agua por horas. En tu casa llenan baldes y botellas. Lucía llora porque no puede bañarse con agua fría. En el barrio se arma una fila larga en la única canilla pública que funciona.",
+            "visual": "wave",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día seis: el agua escasea"
+          },
+          {
+            "index": 31,
+            "kind": "idea",
+            "text": "El problema nuevo es este: el agua potable se agota. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira.",
+            "visual": "wave",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día seis: el agua escasea"
+          },
+          {
+            "index": 32,
+            "kind": "idea",
+            "text": "Las sequías y el calor evaporan el agua de ríos y lagos. Si no llueve y el sol pega fuerte, el agua potable empieza a faltar en las ciudades.",
+            "visual": "wave",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día seis: el agua escasea"
+          },
+          {
+            "index": 33,
+            "kind": "idea",
+            "text": "Domingo. En una conferencia mundial proponen una idea loca: mandar cohetes gigantes para empujar la Tierra y devolverle velocidad. Tu profe Rivas se ríe. Marcos dice que él maneja el cohete.",
+            "visual": "rocket",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día siete: el plan de los científicos"
+          },
+          {
+            "index": 34,
+            "kind": "idea",
+            "text": "Dani pregunta cuántos hacen falta. Muchísimos. El problema nuevo: hay que empujar a todo un planeta. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad.",
+            "visual": "rocket",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día siete: el plan de los científicos"
+          },
+          {
+            "index": 35,
+            "kind": "idea",
+            "text": "Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. En una conferencia mundial proponen una idea loca: mandar cohetes gigantes para empujar la Tierra y devolverle velocidad.",
+            "visual": "rocket",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día siete: el plan de los científicos"
+          },
+          {
+            "index": 36,
+            "kind": "idea",
+            "text": "Tu profe Rivas se ríe. Marcos dice que él maneja el cohete. Dani pregunta cuántos hacen falta. Muchísimos. El problema nuevo es este: hay que empujar a todo un planeta.",
+            "visual": "rocket",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día siete: el plan de los científicos"
+          },
+          {
+            "index": 37,
+            "kind": "idea",
+            "text": "Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla.",
+            "visual": "rocket",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día siete: el plan de los científicos"
+          },
+          {
+            "index": 38,
+            "kind": "idea",
+            "text": "Para mover la Tierra harían falta millones de motores o explosiones enormes. La energía necesaria es tan grande que hoy no existe una tecnología así.",
+            "visual": "rocket",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día siete: el plan de los científicos"
+          },
+          {
+            "index": 39,
+            "kind": "idea",
+            "text": "Lunes. La Luna se ve más chica en el cielo. La gravedad del sol la tira más fuerte y se aleja de nosotros. Sin la Luna, las mareas son más chicas y los días se vuelven un poco más largos.",
+            "visual": "orbit",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día ocho: la luna se aleja"
+          },
+          {
+            "index": 40,
+            "kind": "idea",
+            "text": "El problema nuevo: la Luna se está yendo de nuestro lado. Lucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez.",
+            "visual": "orbit",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día ocho: la luna se aleja"
+          },
+          {
+            "index": 41,
+            "kind": "idea",
+            "text": "La Luna se ve más chica en el cielo. La gravedad del sol la tira más fuerte y se aleja de nosotros. Sin la Luna, las mareas son más chicas y los días se vuelven un poco más largos.",
+            "visual": "orbit",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día ocho: la luna se aleja"
+          },
+          {
+            "index": 42,
+            "kind": "idea",
+            "text": "El problema nuevo es este: la Luna se está yendo de nuestro lado. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular.",
+            "visual": "orbit",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día ocho: la luna se aleja"
+          },
+          {
+            "index": 43,
+            "kind": "idea",
+            "text": "Dani le dice que la cámara no lo va a entender. La Luna acompaña a la Tierra hace miles de millones de años. Si se aleja, cambian las mareas y la inclinación del planeta, que regula las estaciones.",
+            "visual": "orbit",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día ocho: la luna se aleja"
+          },
+          {
+            "index": 44,
+            "kind": "idea",
+            "text": "Martes. Llega la noche y sigue haciendo calor. La gente duerme en las veredas con frazadas finas y agua al lado. El reloj marca las tres y el termómetro sigue arriba de treinta grados.",
+            "visual": "clock",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día nueve: la noche no refresca"
+          },
+          {
+            "index": 45,
+            "kind": "idea",
+            "text": "Ya no hay hora fresca. El problema nuevo: las noches ya no dan alivio. Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las nueve.",
+            "visual": "clock",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día nueve: la noche no refresca"
+          },
+          {
+            "index": 46,
+            "kind": "idea",
+            "text": "Llega la noche y sigue haciendo calor. La gente duerme en las veredas con frazadas finas y agua al lado. El reloj marca las tres y el termómetro sigue arriba de treinta grados.",
+            "visual": "clock",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día nueve: la noche no refresca"
+          },
+          {
+            "index": 47,
+            "kind": "idea",
+            "text": "Ya no hay hora fresca. El problema nuevo es este: las noches ya no dan alivio. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista.",
+            "visual": "clock",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día nueve: la noche no refresca"
+          },
+          {
+            "index": 48,
+            "kind": "idea",
+            "text": "Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» Las noches frescas ayudan a que el cuerpo descanse. Cuando la temperatura no baja, la gente se agota y aumenta el riesgo de golpes de calor.",
+            "visual": "clock",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día nueve: la noche no refresca"
+          },
+          {
+            "index": 49,
+            "kind": "idea",
+            "text": "Miércoles. Ves bandadas de pájaros que vuelan hacia el sur en pleno día. En el parque aparecen insectos que nunca habías visto. Los osos del zoológico se meten en el agua de la pileta y no quieren salir.",
+            "visual": "heart",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día diez: los animales se mudan"
+          },
+          {
+            "index": 50,
+            "kind": "idea",
+            "text": "Todos buscan un lugar más fresco. El problema nuevo: los animales huyen del calor. Lucía te aprieta la mano. «¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce.",
+            "visual": "heart",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día diez: los animales se mudan"
+          },
+          {
+            "index": 51,
+            "kind": "idea",
+            "text": "Ves bandadas de pájaros que vuelan hacia el sur en pleno día. En el parque aparecen insectos que nunca habías visto. Los osos del zoológico se meten en el agua de la pileta y no quieren salir.",
+            "visual": "heart",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día diez: los animales se mudan"
+          },
+          {
+            "index": 52,
+            "kind": "idea",
+            "text": "Todos buscan un lugar más fresco. El problema nuevo es este: los animales huyen del calor. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde.",
+            "visual": "heart",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día diez: los animales se mudan"
+          },
+          {
+            "index": 53,
+            "kind": "idea",
+            "text": "Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. Muchas especies se mudan hacia los polos o hacia zonas más altas cuando el clima cambia.",
+            "visual": "heart",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día diez: los animales se mudan"
+          },
+          {
+            "index": 54,
+            "kind": "idea",
+            "text": "Si el cambio es rápido, algunas no llegan a adaptarse.",
+            "visual": "heart",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día diez: los animales se mudan"
+          },
+          {
+            "index": 55,
+            "kind": "idea",
+            "text": "Jueves. Las clases pasan al sótano, que es el lugar más fresco del edificio. Bajan sillas, pizarrones y ventiladores. Fermín barre el pasillo oscuro y dice: «Buenos días, buenos días».",
+            "visual": "battery",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día once: la escuela en el sótano"
+          },
+          {
+            "index": 56,
+            "kind": "idea",
+            "text": "Ahora las ventanas tienen frazadas mojadas para que entre aire fresco. El problema nuevo: hay que vivir en la sombra. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad.",
+            "visual": "battery",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día once: la escuela en el sótano"
+          },
+          {
+            "index": 57,
+            "kind": "idea",
+            "text": "Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. Las clases pasan al sótano, que es el lugar más fresco del edificio. Bajan sillas, pizarrones y ventiladores.",
+            "visual": "battery",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día once: la escuela en el sótano"
+          },
+          {
+            "index": 58,
+            "kind": "idea",
+            "text": "Fermín barre el pasillo oscuro y dice: «Buenos días, buenos días». Ahora las ventanas tienen frazadas mojadas para que entre aire fresco. El problema nuevo es este: hay que vivir en la sombra.",
+            "visual": "battery",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día once: la escuela en el sótano"
+          },
+          {
+            "index": 59,
+            "kind": "idea",
+            "text": "Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. En el sótano la temperatura cambia menos que afuera.",
+            "visual": "battery",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día once: la escuela en el sótano"
+          },
+          {
+            "index": 60,
+            "kind": "idea",
+            "text": "Con frazadas mojadas y ventiladores, el aire se enfría un poco y permite aguantar el calor.",
+            "visual": "battery",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día once: la escuela en el sótano"
+          },
+          {
+            "index": 61,
+            "kind": "idea",
+            "text": "Viernes. Los científicos anuncian que la órbita se está estabilizando de a poco gracias a un empuje mínimo de motores en órbita. No fue un plan secreto: fue la gravedad de Júpiter, que tira de nosotros con fuerza.",
+            "visual": "telescope",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día doce: la última esperanza"
+          },
+          {
+            "index": 62,
+            "kind": "idea",
+            "text": "Todos miran el cielo y buscan el punto brillante del planeta gigante. El problema nuevo: Júpiter nos está ayudando a no caer. Lucía te pregunta si las estrellas siguen ahí.",
+            "visual": "telescope",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día doce: la última esperanza"
+          },
+          {
+            "index": 63,
+            "kind": "idea",
+            "text": "Tú le dices que sí. Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. Los científicos anuncian que la órbita se está estabilizando de a poco gracias a un empuje mínimo de motores en órbita.",
+            "visual": "telescope",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día doce: la última esperanza"
+          },
+          {
+            "index": 64,
+            "kind": "idea",
+            "text": "No fue un plan secreto: fue la gravedad de Júpiter, que tira de nosotros con fuerza. Todos miran el cielo y buscan el punto brillante del planeta gigante. El problema nuevo es este: Júpiter nos está ayudando a no caer.",
+            "visual": "telescope",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día doce: la última esperanza"
+          },
+          {
+            "index": 65,
+            "kind": "idea",
+            "text": "Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla.",
+            "visual": "telescope",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día doce: la última esperanza"
+          },
+          {
+            "index": 66,
+            "kind": "idea",
+            "text": "Júpiter es el planeta más grande del sistema solar y su gravedad afecta las órbitas de todos los demás. Un pequeño empujón puede cambiar mucho el rumbo de la Tierra.",
+            "visual": "telescope",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día doce: la última esperanza"
+          },
+          {
+            "index": 67,
+            "kind": "idea",
+            "text": "Sábado. El sol se ve un poquito más chico cada mañana. Las sombras vuelven a ser largas y el aire de la mañana se siente fresco. En la plaza la gente aplaude sin entender del todo, pero aplaude.",
+            "visual": "planets",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día trece: el sol vuelve a su lugar"
+          },
+          {
+            "index": 68,
+            "kind": "idea",
+            "text": "Lucía sale a bailar con los brazos abiertos. El problema nuevo: la Tierra vuelve a su órbita normal. Lucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse.",
+            "visual": "planets",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día trece: el sol vuelve a su lugar"
+          },
+          {
+            "index": 69,
+            "kind": "idea",
+            "text": "Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez. El sol se ve un poquito más chico cada mañana. Las sombras vuelven a ser largas y el aire de la mañana se siente fresco.",
+            "visual": "planets",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día trece: el sol vuelve a su lugar"
+          },
+          {
+            "index": 70,
+            "kind": "idea",
+            "text": "En la plaza la gente aplaude sin entender del todo, pero aplaude. Lucía sale a bailar con los brazos abiertos. El problema nuevo es este: la Tierra vuelve a su órbita normal.",
+            "visual": "planets",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día trece: el sol vuelve a su lugar"
+          },
+          {
+            "index": 71,
+            "kind": "idea",
+            "text": "Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. La órbita de la Tierra es estable porque la velocidad del planeta contrarresta la gravedad del sol.",
+            "visual": "planets",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día trece: el sol vuelve a su lugar"
+          },
+          {
+            "index": 72,
+            "kind": "idea",
+            "text": "Como dos bailarines que se sostienen sin tocarse.",
+            "visual": "planets",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día trece: el sol vuelve a su lugar"
+          },
+          {
+            "index": 73,
+            "kind": "idea",
+            "text": "Domingo. En la clase, Rivas ya no dice que es mentira. Dani hace una maqueta de la Tierra cayendo hacia el sol y Marcos quiere llevársela. Fermín barre alrededor de la maqueta sin tocarla.",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día catorce: lo que aprendimos"
+          },
+          {
+            "index": 74,
+            "kind": "idea",
+            "text": "Tú dibujás en el pizarrón la órbita y una flecha que dice: «Este equilibrio nos salva todos los días». El problema nuevo: la órbita es un equilibrio que parece sencillo y no lo es.",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día catorce: lo que aprendimos"
+          },
+          {
+            "index": 75,
+            "kind": "idea",
+            "text": "Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las nueve. En la clase, Rivas ya no dice que es mentira.",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día catorce: lo que aprendimos"
+          },
+          {
+            "index": 76,
+            "kind": "idea",
+            "text": "Dani hace una maqueta de la Tierra cayendo hacia el sol y Marcos quiere llevársela. Fermín barre alrededor de la maqueta sin tocarla. Tú dibujás en el pizarrón la órbita y una flecha que dice: «Este equilibrio nos salva todos los días».",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día catorce: lo que aprendimos"
+          },
+          {
+            "index": 77,
+            "kind": "idea",
+            "text": "El problema nuevo es este: la órbita es un equilibrio que parece sencillo y no lo es. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista.",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día catorce: lo que aprendimos"
+          },
+          {
+            "index": 78,
+            "kind": "idea",
+            "text": "Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» La Tierra cae hacia el sol todos los días, pero su velocidad la hace fallar de costado.",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día catorce: lo que aprendimos"
+          },
+          {
+            "index": 79,
+            "kind": "idea",
+            "text": "Ese equilibrio perfecto mantiene la vida desde hace miles de millones de años.",
+            "visual": "screen",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Día catorce: lo que aprendimos"
+          },
+          {
+            "index": 80,
+            "kind": "idea",
+            "text": "Al final. Te sentás en el patio con Lucía y mirás el atardecer. El sol se ve normal otra vez. Ella te pregunta si algún día nos vamos a caer de verdad.",
+            "visual": "heart",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Cierre: nuestro lugar en el sol"
+          },
+          {
+            "index": 81,
+            "kind": "idea",
+            "text": "Le decís que no, y por primera vez entendés por qué: porque estamos justo donde tenemos que estar. El problema nuevo: vivimos en el lugar exacto para la vida. Lucía te aprieta la mano.",
+            "visual": "heart",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Cierre: nuestro lugar en el sol"
+          },
+          {
+            "index": 82,
+            "kind": "idea",
+            "text": "«¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce. Te sentás en el patio con Lucía y mirás el atardecer. El sol se ve normal otra vez.",
+            "visual": "heart",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Cierre: nuestro lugar en el sol"
+          },
+          {
+            "index": 83,
+            "kind": "idea",
+            "text": "Ella te pregunta si algún día nos vamos a caer de verdad. Le decís que no, y por primera vez entendés por qué: porque estamos justo donde tenemos que estar.",
+            "visual": "heart",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Cierre: nuestro lugar en el sol"
+          },
+          {
+            "index": 84,
+            "kind": "idea",
+            "text": "El problema nuevo es este: vivimos en el lugar exacto para la vida. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal.",
+            "visual": "heart",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Cierre: nuestro lugar en el sol"
+          },
+          {
+            "index": 85,
+            "kind": "idea",
+            "text": "Marcos no escucha. La zona habitable es la franja alrededor de una estrella donde puede haber agua líquida. La Tierra está en esa franja, ni muy cerca ni muy lejos del sol.",
+            "visual": "heart",
+            "label": "La Tierra cae hacia el sol",
+            "key": "",
+            "title": "Cierre: nuestro lugar en el sol"
+          },
+          {
+            "index": 86,
+            "kind": "outro",
+            "text": "Si te gustó esta historia, sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+            "visual": "outro",
+            "label": "",
+            "key": "",
+            "title": ""
+          }
+        ],
+        "full_text": "¡La Tierra dejó de girar alrededor del sol y empezó a caer hacia él! Cada día estamos más cerca. ¿Cuánto tiempo nos queda y se puede hacer algo? Lunes. Vas a la escuela y el sol se ve más grande que ayer. Al mediodía las sombras son más cortas y el calor pega distinto. Lucía te pregunta si el sol se está acercando. Le decís que es una ilusión. No es una ilusión. El problema nuevo: la Tierra empezó a caer hacia el sol. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. Vas a la escuela y el sol se ve más grande que ayer. Al mediodía las sombras son más cortas y el calor pega distinto. Lucía te pregunta si el sol se está acercando. Le decís que es una ilusión. No es una ilusión. El problema nuevo es este: la Tierra empezó a caer hacia el sol. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. La Tierra viaja a unos ciento siete mil kilómetros por hora alrededor del sol. Si esa velocidad se frena, la gravedad tira del planeta hacia adentro y la órbita se vuelve una espiral. Martes. En la tele dicen que los científicos detectaron un cambio en la órbita. La Tierra se acerca al sol unos cuantos kilómetros por día. Rivas dice que es mentira. Marcos dice que él ya lo notó en el verano. Dani busca en internet y encuentra lo mismo. El problema nuevo: cada día estamos un poco más cerca del sol. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. En la tele dicen que los científicos detectaron un cambio en la órbita. La Tierra se acerca al sol unos cuantos kilómetros por día. Rivas dice que es mentira. Marcos dice que él ya lo notó en el verano. Dani busca en internet y encuentra lo mismo. El problema nuevo es este: cada día estamos un poco más cerca del sol. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. La distancia entre la Tierra y el sol es de ciento cincuenta millones de kilómetros. Al principio, acercarse unos kilómetros por día parece poquito, pero el efecto se suma. Miércoles. En el patio del instituto no se puede estar. El asfalto quema y el aire tiembla arriba de las rejas. El agua de la canilla sale tibia. Fermín barre a la sombra y dice que nunca sintió algo así. El problema nuevo: la temperatura sube en todo el planeta. Lucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez. En el patio del instituto no se puede estar. El asfalto quema y el aire tiembla arriba de las rejas. El agua de la canilla sale tibia. Fermín barre a la sombra y dice que nunca sintió algo así. El problema nuevo es este: la temperatura sube en todo el planeta. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. Si la Tierra se acerca al sol, recibe más energía. Un diez por ciento más de calor ya cambia el clima, los cultivos y el agua de los océanos. Jueves. Las noticias muestran osos polares nadando entre témpanos que se rompen. El nivel del mar sube y las playas se hacen más chicas. Tu tía que vive cerca de la costa manda fotos de la calle inundada. El problema nuevo: el hielo de los polos se derrite rápido. Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las nueve. Las noticias muestran osos polares nadando entre témpanos que se rompen. El nivel del mar sube y las playas se hacen más chicas. Tu tía que vive cerca de la costa manda fotos de la calle inundada. El problema nuevo es este: el hielo de los polos se derrite rápido. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» Los polos guardan enormes cantidades de hielo. Si se derriten, el agua sube en todas las costas del mundo y muchas ciudades costeras tienen que mudarse. Viernes. El sol ya no se ve amarillo: es una mancha blanca que lastima los ojos. Hay que usar lentes oscuros para salir. Las plantas del balcón se secan en dos días y los pájaros se esconden al mediodía. El problema nuevo: la luz del sol quema la piel. Lucía te aprieta la mano. «¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce. El sol ya no se ve amarillo: es una mancha blanca que lastima los ojos. Hay que usar lentes oscuros para salir. Las plantas del balcón se secan en dos días y los pájaros se esconden al mediodía. El problema nuevo es este: la luz del sol quema la piel. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. La luz ultravioleta del sol se vuelve más intensa al acercarse. Sin protección, puede quemar la piel y dañar los ojos en pocos minutos. Sábado. Cortan el agua por horas. En tu casa llenan baldes y botellas. Lucía llora porque no puede bañarse con agua fría. En el barrio se arma una fila larga en la única canilla pública que funciona. El problema nuevo: el agua potable se agota. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. Cortan el agua por horas. En tu casa llenan baldes y botellas. Lucía llora porque no puede bañarse con agua fría. En el barrio se arma una fila larga en la única canilla pública que funciona. El problema nuevo es este: el agua potable se agota. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. Las sequías y el calor evaporan el agua de ríos y lagos. Si no llueve y el sol pega fuerte, el agua potable empieza a faltar en las ciudades. Domingo. En una conferencia mundial proponen una idea loca: mandar cohetes gigantes para empujar la Tierra y devolverle velocidad. Tu profe Rivas se ríe. Marcos dice que él maneja el cohete. Dani pregunta cuántos hacen falta. Muchísimos. El problema nuevo: hay que empujar a todo un planeta. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. En una conferencia mundial proponen una idea loca: mandar cohetes gigantes para empujar la Tierra y devolverle velocidad. Tu profe Rivas se ríe. Marcos dice que él maneja el cohete. Dani pregunta cuántos hacen falta. Muchísimos. El problema nuevo es este: hay que empujar a todo un planeta. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. Para mover la Tierra harían falta millones de motores o explosiones enormes. La energía necesaria es tan grande que hoy no existe una tecnología así. Lunes. La Luna se ve más chica en el cielo. La gravedad del sol la tira más fuerte y se aleja de nosotros. Sin la Luna, las mareas son más chicas y los días se vuelven un poco más largos. El problema nuevo: la Luna se está yendo de nuestro lado. Lucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez. La Luna se ve más chica en el cielo. La gravedad del sol la tira más fuerte y se aleja de nosotros. Sin la Luna, las mareas son más chicas y los días se vuelven un poco más largos. El problema nuevo es este: la Luna se está yendo de nuestro lado. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. La Luna acompaña a la Tierra hace miles de millones de años. Si se aleja, cambian las mareas y la inclinación del planeta, que regula las estaciones. Martes. Llega la noche y sigue haciendo calor. La gente duerme en las veredas con frazadas finas y agua al lado. El reloj marca las tres y el termómetro sigue arriba de treinta grados. Ya no hay hora fresca. El problema nuevo: las noches ya no dan alivio. Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las nueve. Llega la noche y sigue haciendo calor. La gente duerme en las veredas con frazadas finas y agua al lado. El reloj marca las tres y el termómetro sigue arriba de treinta grados. Ya no hay hora fresca. El problema nuevo es este: las noches ya no dan alivio. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» Las noches frescas ayudan a que el cuerpo descanse. Cuando la temperatura no baja, la gente se agota y aumenta el riesgo de golpes de calor. Miércoles. Ves bandadas de pájaros que vuelan hacia el sur en pleno día. En el parque aparecen insectos que nunca habías visto. Los osos del zoológico se meten en el agua de la pileta y no quieren salir. Todos buscan un lugar más fresco. El problema nuevo: los animales huyen del calor. Lucía te aprieta la mano. «¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce. Ves bandadas de pájaros que vuelan hacia el sur en pleno día. En el parque aparecen insectos que nunca habías visto. Los osos del zoológico se meten en el agua de la pileta y no quieren salir. Todos buscan un lugar más fresco. El problema nuevo es este: los animales huyen del calor. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. Muchas especies se mudan hacia los polos o hacia zonas más altas cuando el clima cambia. Si el cambio es rápido, algunas no llegan a adaptarse. Jueves. Las clases pasan al sótano, que es el lugar más fresco del edificio. Bajan sillas, pizarrones y ventiladores. Fermín barre el pasillo oscuro y dice: «Buenos días, buenos días». Ahora las ventanas tienen frazadas mojadas para que entre aire fresco. El problema nuevo: hay que vivir en la sombra. Lucía te manda un mensaje: «¿Estás ahí?» Tú respondes: «Sí.» Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. Las clases pasan al sótano, que es el lugar más fresco del edificio. Bajan sillas, pizarrones y ventiladores. Fermín barre el pasillo oscuro y dice: «Buenos días, buenos días». Ahora las ventanas tienen frazadas mojadas para que entre aire fresco. El problema nuevo es este: hay que vivir en la sombra. Rivas escribe en el pizarrón. «Hoy tomamos lección.» Nadie lo escucha. Dani le pregunta a Marcos qué opina. Marcos: «Que no pasa nada.» Dani suspira. En el sótano la temperatura cambia menos que afuera. Con frazadas mojadas y ventiladores, el aire se enfría un poco y permite aguantar el calor. Viernes. Los científicos anuncian que la órbita se está estabilizando de a poco gracias a un empuje mínimo de motores en órbita. No fue un plan secreto: fue la gravedad de Júpiter, que tira de nosotros con fuerza. Todos miran el cielo y buscan el punto brillante del planeta gigante. El problema nuevo: Júpiter nos está ayudando a no caer. Lucía te pregunta si las estrellas siguen ahí. Tú le dices que sí. Es verdad. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. Los científicos anuncian que la órbita se está estabilizando de a poco gracias a un empuje mínimo de motores en órbita. No fue un plan secreto: fue la gravedad de Júpiter, que tira de nosotros con fuerza. Todos miran el cielo y buscan el punto brillante del planeta gigante. El problema nuevo es este: Júpiter nos está ayudando a no caer. Rivas mira por la ventana un segundo y vuelve al móvil. «Es un eclipse», dice. Marcos dice que él no tiene miedo. Dani le pregunta por qué tiembla. Marcos se calla. Júpiter es el planeta más grande del sistema solar y su gravedad afecta las órbitas de todos los demás. Un pequeño empujón puede cambiar mucho el rumbo de la Tierra. Sábado. El sol se ve un poquito más chico cada mañana. Las sombras vuelven a ser largas y el aire de la mañana se siente fresco. En la plaza la gente aplaude sin entender del todo, pero aplaude. Lucía sale a bailar con los brazos abiertos. El problema nuevo: la Tierra vuelve a su órbita normal. Lucía te llama por teléfono. No dice nada y tú tampoco. Alcanza con escucharse. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez. El sol se ve un poquito más chico cada mañana. Las sombras vuelven a ser largas y el aire de la mañana se siente fresco. En la plaza la gente aplaude sin entender del todo, pero aplaude. Lucía sale a bailar con los brazos abiertos. El problema nuevo es este: la Tierra vuelve a su órbita normal. Rivas entra tarde. «Perdón, muchachos.» Se sienta sin mirar el cielo. Marcos saca una foto con el celular. Dani le dice que la cámara no lo va a entender. La órbita de la Tierra es estable porque la velocidad del planeta contrarresta la gravedad del sol. Como dos bailarines que se sostienen sin tocarse. Domingo. En la clase, Rivas ya no dice que es mentira. Dani hace una maqueta de la Tierra cayendo hacia el sol y Marcos quiere llevársela. Fermín barre alrededor de la maqueta sin tocarla. Tú dibujás en el pizarrón la órbita y una flecha que dice: «Este equilibrio nos salva todos los días». El problema nuevo: la órbita es un equilibrio que parece sencillo y no lo es. Lucía te mira con los ojos grandes. «¿Esto es de verdad?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las nueve. En la clase, Rivas ya no dice que es mentira. Dani hace una maqueta de la Tierra cayendo hacia el sol y Marcos quiere llevársela. Fermín barre alrededor de la maqueta sin tocarla. Tú dibujás en el pizarrón la órbita y una flecha que dice: «Este equilibrio nos salva todos los días». El problema nuevo es este: la órbita es un equilibrio que parece sencillo y no lo es. Rivas entra a clase mirando el móvil. «Buenos días, clase.» No levanta la vista. Marcos presume: «Yo ya sabía que iba a pasar.» Dani le pregunta cómo. Marcos: «Lo leí en internet.» La Tierra cae hacia el sol todos los días, pero su velocidad la hace fallar de costado. Ese equilibrio perfecto mantiene la vida desde hace miles de millones de años. Al final. Te sentás en el patio con Lucía y mirás el atardecer. El sol se ve normal otra vez. Ella te pregunta si algún día nos vamos a caer de verdad. Le decís que no, y por primera vez entendés por qué: porque estamos justo donde tenemos que estar. El problema nuevo: vivimos en el lugar exacto para la vida. Lucía te aprieta la mano. «¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce. Te sentás en el patio con Lucía y mirás el atardecer. El sol se ve normal otra vez. Ella te pregunta si algún día nos vamos a caer de verdad. Le decís que no, y por primera vez entendés por qué: porque estamos justo donde tenemos que estar. El problema nuevo es este: vivimos en el lugar exacto para la vida. Rivas sigue con el móvil en la mano. «¿Alguien vio algo raro afuera?» Nadie responde. Marcos se ríe: «Es normal.» Dani le dice que no es normal. Marcos no escucha. La zona habitable es la franja alrededor de una estrella donde puede haber agua líquida. La Tierra está en esa franja, ni muy cerca ni muy lejos del sol. Si te gustó esta historia, sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+        "word_count": 2894,
+        "created_at": "2027-01-01T06:50:45+00:00",
+        "generator": "historia-larga-banco-local",
+        "topic_source": "banco-historias-largas",
+        "notes": "Historia larga de un solo tema: La Tierra cae hacia el sol (15 capítulos)."
+      },
+      "generator": "historia-larga-banco-local",
+      "tts": {
+        "engine": "edge-tts",
+        "model": "edge-tts",
+        "voice": "es-AR-ElenaNeural",
+        "language": "es-419 (es-MX)",
+        "license": "Voz neuronal de Microsoft Edge via edge-tts (gratuita, en línea)",
+        "fallback": "es_MX-ald-medium"
+      },
+      "music_license": {
+        "license": "CC0-1.0",
+        "title": "Fondo cósmico sintetizado",
+        "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros."
+      },
+      "subtitles_path": "output/2027-01-01_que-pasaria-si-la-tierra-cayera-al-sol/subtitles.srt",
+      "verification": {
+        "duration_seconds": 1315.233,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "video_codec": "h264",
+        "pix_fmt": "yuv420p",
+        "video_profile": "High",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_duration_seconds": 1315.233,
+        "has_audio": true,
+        "size_bytes": 163115828,
+        "bit_rate": 992163,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "audio_mean_volume_db": -20.9
+      },
+      "errors": [],
+      "app_version": "1.0.0",
+      "story": {
+        "id": "que-pasaria-si-la-tierra-cayera-al-sol",
+        "chapters": 15
+      }
+    },
+    {
       "run_id": "2026-12-31_por-que-la-luna-cambia-de-forma",
       "created_at": "2026-12-31T07:07:05+00:00",
       "updated_at": "2026-12-31T15:38:29+00:00",
