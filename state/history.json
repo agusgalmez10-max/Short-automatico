@@ -4,7 +4,7 @@
     {
       "run_id": "2027-01-01_por-que-saturno-tiene-anillos",
       "created_at": "2027-01-01T07:11:56+00:00",
-      "updated_at": "2027-01-01T07:12:30+00:00",
+      "updated_at": "2027-01-01T15:39:38+00:00",
       "finished_at": "2027-01-01T07:12:30+00:00",
       "status": "success",
       "mode": "auto",
@@ -115,7 +115,48 @@
         "audio_mean_volume_db": -20.8
       },
       "errors": [],
-      "app_version": "1.0.0"
+      "app_version": "1.0.0",
+      "youtube": {
+        "status": "uploaded",
+        "video_id": "t5ftxEKrEuI",
+        "url": "https://youtube.com/shorts/t5ftxEKrEuI",
+        "title": "Por qué Saturno tiene anillos y los demás planetas no #Shorts",
+        "visibility": "public",
+        "privacy_status": "public",
+        "publish_at": null,
+        "state": "processing",
+        "sha256": "4f59ef422e87c91ed328e8931da0d7a2ca1808ab267b2b0d23a3161eaaaac4c6",
+        "duplicate": false,
+        "matched_by": null,
+        "attempts": 1,
+        "verification": {
+          "video_id": "t5ftxEKrEuI",
+          "title": "Por qué Saturno tiene anillos y los demás planetas no #Shorts",
+          "privacy_status": "public",
+          "upload_status": "uploaded",
+          "publish_at": null,
+          "self_declared_made_for_kids": false,
+          "made_for_kids": false,
+          "failure_reason": null,
+          "rejection_reason": null,
+          "processing_status": "processing",
+          "processing_progress": null,
+          "processing_failure_reason": null,
+          "snippet_published_at": "2027-01-01T15:39:28Z",
+          "channel_title": "mundo stickman",
+          "channel_id": "UCPj4rKEXDauKfOq2U9fI_iw",
+          "category_id": "24",
+          "default_language": "es-419",
+          "default_audio_language": "es-419",
+          "checked_at": "2027-01-01T15:39:36+00:00",
+          "state": "processing",
+          "url": "https://youtube.com/shorts/t5ftxEKrEuI",
+          "poll_attempts": 3,
+          "thumbnail": "uploaded"
+        },
+        "error": null,
+        "updated_at": "2027-01-01T15:39:38+00:00"
+      }
     },
     {
       "run_id": "2027-01-01_que-pasaria-si-la-tierra-cayera-al-sol",
