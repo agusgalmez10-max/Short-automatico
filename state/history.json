@@ -161,7 +161,7 @@
     {
       "run_id": "2027-01-01_que-pasaria-si-la-tierra-cayera-al-sol",
       "created_at": "2027-01-01T06:50:45+00:00",
-      "updated_at": "2027-01-01T07:11:56+00:00",
+      "updated_at": "2027-01-01T21:26:50+00:00",
       "finished_at": "2027-01-01T07:11:56+00:00",
       "status": "success",
       "mode": "long",
@@ -1026,6 +1026,47 @@
       "story": {
         "id": "que-pasaria-si-la-tierra-cayera-al-sol",
         "chapters": 15
+      },
+      "youtube": {
+        "status": "uploaded",
+        "video_id": "Pl4Qe5M7G7Y",
+        "url": "https://www.youtube.com/watch?v=Pl4Qe5M7G7Y",
+        "title": "¿Qué pasaría si la Tierra se frenara y empezara a caer al sol?",
+        "visibility": "public",
+        "privacy_status": "public",
+        "publish_at": null,
+        "state": "processing",
+        "sha256": "060c816cce413e0b9846a3efc5b69ae61dc76f0381d5082415d2f6eb67b84e25",
+        "duplicate": false,
+        "matched_by": null,
+        "attempts": 1,
+        "verification": {
+          "video_id": "Pl4Qe5M7G7Y",
+          "title": "¿Qué pasaría si la Tierra se frenara y empezara a caer al sol?",
+          "privacy_status": "public",
+          "upload_status": "uploaded",
+          "publish_at": null,
+          "self_declared_made_for_kids": false,
+          "made_for_kids": false,
+          "failure_reason": null,
+          "rejection_reason": null,
+          "processing_status": "processing",
+          "processing_progress": null,
+          "processing_failure_reason": null,
+          "snippet_published_at": "2027-01-01T21:26:37Z",
+          "channel_title": "mundo stickman",
+          "channel_id": "UCPj4rKEXDauKfOq2U9fI_iw",
+          "category_id": "24",
+          "default_language": "es-419",
+          "default_audio_language": "es-419",
+          "checked_at": "2027-01-01T21:26:47+00:00",
+          "state": "processing",
+          "url": "https://www.youtube.com/watch?v=Pl4Qe5M7G7Y",
+          "poll_attempts": 3,
+          "thumbnail": "uploaded"
+        },
+        "error": null,
+        "updated_at": "2027-01-01T21:26:50+00:00"
       }
     },
     {
