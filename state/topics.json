@@ -5,7 +5,8 @@
     "por-que-el-espacio-es-negro",
     "por-que-los-cometas-tienen-cola",
     "por-que-la-luna-cambia-de-forma",
-    "por-que-saturno-tiene-anillos"
+    "por-que-saturno-tiene-anillos",
+    "por-que-el-sonido-no-viaja-en-vacio"
   ],
   "history": {
     "por-que-el-espacio-es-negro": {
@@ -26,6 +27,11 @@
     "por-que-saturno-tiene-anillos": {
       "uses": 1,
       "last_used": "2027-01-01T07:12:30+00:00",
+      "cycle": 5
+    },
+    "por-que-el-sonido-no-viaja-en-vacio": {
+      "uses": 1,
+      "last_used": "2027-01-02T06:47:52+00:00",
       "cycle": 5
     }
   }

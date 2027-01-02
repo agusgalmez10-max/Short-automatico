@@ -2,6 +2,889 @@
   "version": 1,
   "entries": [
     {
+      "run_id": "2027-01-02_por-que-el-sonido-no-viaja-en-vacio",
+      "created_at": "2027-01-02T06:47:22+00:00",
+      "updated_at": "2027-01-02T06:47:52+00:00",
+      "finished_at": "2027-01-02T06:47:52+00:00",
+      "status": "success",
+      "mode": "auto",
+      "topic_id": "por-que-el-sonido-no-viaja-en-vacio",
+      "topic": "Por qué el sonido no viaja en el vacío",
+      "category": "ciencia",
+      "title": "Por qué el sonido no viaja en el vacío del espacio",
+      "video_path": "output/2027-01-02_por-que-el-sonido-no-viaja-en-vacio/2027-01-02_por-que-el-sonido-no-viaja-en-vacio.mp4",
+      "run_dir": "output/2027-01-02_por-que-el-sonido-no-viaja-en-vacio",
+      "duration_seconds": 29.733,
+      "script": {
+        "topic_id": "por-que-el-sonido-no-viaja-en-vacio",
+        "topic": "Por qué el sonido no viaja en el vacío",
+        "category": "ciencia",
+        "title": "Por qué el sonido no viaja en el vacío del espacio",
+        "hook": "El sonido necesita aire para viajar. ¡Mi voz no se oye en el espacio!",
+        "ideas": [
+          "El sonido se propaga por vibraciones en un medio, como el aire o el agua.",
+          "En el vacío no hay moléculas que transmitan esas vibraciones.",
+          "Por eso en el espacio nadie puede oírte gritar."
+        ],
+        "closing": "El sonido necesita un medio para viajar. Sígueme para más curiosidades.",
+        "scenes": [
+          {
+            "index": 0,
+            "kind": "hook",
+            "text": "El sonido necesita aire para viajar. ¡Mi voz no se oye en el espacio!",
+            "visual": "hook",
+            "label": "",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 1,
+            "kind": "idea",
+            "text": "El sonido se propaga por vibraciones en un medio, como el aire o el agua.",
+            "visual": "screen",
+            "label": "Vibraciones",
+            "key": "Medio",
+            "title": ""
+          },
+          {
+            "index": 2,
+            "kind": "idea",
+            "text": "En el vacío no hay moléculas que transmitan esas vibraciones.",
+            "visual": "chip",
+            "label": "Sin moléculas",
+            "key": "Vacío",
+            "title": ""
+          },
+          {
+            "index": 3,
+            "kind": "idea",
+            "text": "Por eso en el espacio nadie puede oírte gritar.",
+            "visual": "heart",
+            "label": "Silencio",
+            "key": "Espacio",
+            "title": ""
+          },
+          {
+            "index": 4,
+            "kind": "outro",
+            "text": "El sonido necesita un medio para viajar. Sígueme para más curiosidades.",
+            "visual": "outro",
+            "label": "",
+            "key": "",
+            "title": ""
+          }
+        ],
+        "full_text": "El sonido necesita aire para viajar. ¡Mi voz no se oye en el espacio! El sonido se propaga por vibraciones en un medio, como el aire o el agua. En el vacío no hay moléculas que transmitan esas vibraciones. Por eso en el espacio nadie puede oírte gritar. El sonido necesita un medio para viajar. Sígueme para más curiosidades.",
+        "word_count": 59,
+        "created_at": "2027-01-02T06:47:22+00:00",
+        "generator": "local-plantillas",
+        "topic_source": "banco-local",
+        "notes": ""
+      },
+      "generator": "local-plantillas",
+      "tts": {
+        "engine": "edge-tts",
+        "model": "edge-tts",
+        "voice": "es-AR-ElenaNeural",
+        "language": "es-419 (es-MX)",
+        "license": "Voz neuronal de Microsoft Edge via edge-tts (gratuita, en línea)",
+        "fallback": "es_MX-ald-medium"
+      },
+      "music_license": {
+        "license": "CC0-1.0",
+        "title": "Fondo cósmico sintetizado",
+        "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros."
+      },
+      "subtitles_path": "output/2027-01-02_por-que-el-sonido-no-viaja-en-vacio/subtitles.srt",
+      "verification": {
+        "duration_seconds": 29.733,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "video_codec": "h264",
+        "pix_fmt": "yuv420p",
+        "video_profile": "High",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_duration_seconds": 29.733,
+        "has_audio": true,
+        "size_bytes": 3828179,
+        "bit_rate": 1030003,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "audio_mean_volume_db": -20.9
+      },
+      "errors": [],
+      "app_version": "1.0.0"
+    },
+    {
+      "run_id": "2027-01-02_que-pasaria-si-la-tierra-fuera-el-doble-de-g",
+      "created_at": "2027-01-02T06:30:55+00:00",
+      "updated_at": "2027-01-02T06:47:22+00:00",
+      "finished_at": "2027-01-02T06:47:22+00:00",
+      "status": "success",
+      "mode": "long",
+      "topic_id": "que-pasaria-si-la-tierra-fuera-el-doble-de-grande",
+      "topic": "La Tierra del doble de tamaño",
+      "category": "ciencia",
+      "title": "¿Qué pasaría si la Tierra fuera el doble de grande?",
+      "video_path": "output/2027-01-02_que-pasaria-si-la-tierra-fuera-el-doble-de-g/2027-01-02_que-pasaria-si-la-tierra-fuera-el-doble-de-g.mp4",
+      "run_dir": "output/2027-01-02_que-pasaria-si-la-tierra-fuera-el-doble-de-g",
+      "duration_seconds": 1102.0,
+      "script": {
+        "topic_id": "que-pasaria-si-la-tierra-fuera-el-doble-de-grande",
+        "topic": "La Tierra del doble de tamaño",
+        "category": "ciencia",
+        "title": "¿Qué pasaría si la Tierra fuera el doble de grande?",
+        "hook": "¡La Tierra creció al doble de tamaño de un día para el otro! Todo pesa más, los saltos son más cortos y el cielo se ve distinto. ¿Se puede vivir en un planeta así?",
+        "ideas": [
+          "Lunes a la mañana.\nTe levantás de la cama y la cama parece más dura.\nEn el patio, Lucía te pasa una pelota y la pelota pesa el doble.\nSaltás y caés antes de lo normal.\nEl problema nuevo: la Tierra es el doble de grande que ayer.\nLucía se agacha y recoge una piedra.\n«¿También pesa más?», pregunta.\nSí. Todo pesa el doble.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las ocho.\nSi un planeta tiene el doble de radio y la misma densidad, su masa crece ocho veces y la gravedad en la superficie se vuelve el doble de fuerte.",
+          "Martes.\nEn la tele dicen que los científicos midieron el planeta y no lo pueden creer.\nEl radio de la Tierra se duplicó. Ahora mide unos doce mil setecientos kilómetros.\nEl problema nuevo: la gravedad también se duplicó.\nRivas entra al aula y deja caer un borrador.\nEl borrador cae al piso la mitad de rápido que siempre.\nMarcos dice que él ya lo había notado.\nDani se ríe. Tú no.\nLucía te mira con los ojos grandes. «¿Vamos a estar bien?»\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las doce.\nLa gravedad es la fuerza que nos tira hacia el centro de la Tierra. Si el planeta tiene más masa, esa fuerza tira más fuerte.",
+          "Martes a la tarde.\nEn la plaza hacen una prueba con una regla y una pelota.\nEn la Tierra de siempre, una pelota tarda medio segundo en caer un metro.\nAhora tarda menos.\nEl problema nuevo: si la gravedad es el doble, los saltos son la mitad de altos y las caídas más peligrosas.\nRivas dice que en la Luna la gravedad es seis veces más débil, y por eso los astronautas saltan como canguros.\nDani dice que ahora entiende.\nMarcos intenta saltar un charco y casi se cae.\nLucía se ríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nEn un planeta con el doble de gravedad, tu peso en la balanza también se duplica, aunque tu cuerpo siga teniendo la misma masa.",
+          "Miércoles.\nTe despertás cansado.\nSubir la escalera de tu casa cuesta el doble.\nEl corazón late más rápido para llevar sangre a todo el cuerpo.\nEl problema nuevo: nuestro cuerpo está hecho para la gravedad de siempre.\nRivas explica que las personas altas sufren más con la gravedad fuerte.\nDani dice que le duelen las rodillas.\nMarcos dice que él ya no puede correr.\nLucía te pregunta si nos vamos a achicar.\nLe contás que con el tiempo, en muchas generaciones, la vida se adapta: los cuerpos se vuelven más bajos y fornidos.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once.\nLos animales de cuerpo chico y patas cortas se manejan mejor con gravedad fuerte; los insectos casi ni la notan.",
+          "Miércoles a la tarde.\nEn el parque, los árboles se ven un poco más bajos.\nLos troncos aguantan su propio peso, y con el doble de gravedad cuesta más sostener ramas altas.\nLas montañas también se achican.\nEl problema nuevo: las montañas que antes medían ocho mil metros ahora no pasan de cuatro mil.\nRivas dice que las montañas son como torres de piedra: la gravedad las empuja hacia abajo.\nDani pregunta si el Everest sigue ahí.\nTú le decís que sí, pero más chico.\nMarcos dice que ahora es más fácil escalarlo.\nLucía se ríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las cuatro.\nEn Marte, con menos gravedad, hay una montaña enorme, el Monte Olimpo, de más de veinte kilómetros de altura.",
+          "Jueves.\nEl aire se siente más denso.\nCuesta un poco más respirar, como si estuvieras en un día húmedo.\nLa atmósfera, atraída por más gravedad, se aprieta contra el suelo.\nEl problema nuevo: hay más aire encima de nosotros y más presión.\nRivas dice que la presión atmosférica también se duplica.\nDani pregunta si el agua hierve antes.\nTú le explicás que con más presión, el agua hierve a más de cien grados.\nMarcos dice que entonces la sopa va a tardar más.\nLucía se ríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nMás aire también significa más oxígeno en cada respiración y vientos diferentes, porque el aire pesa más.",
+          "Jueves a la tarde.\nEn el aeropuerto, los aviones despegan apenas.\nLos motores tienen que empujar más y el combustible rinde menos.\nLos cohetes sufren todavía más: la velocidad para escapar de la Tierra casi se duplica.\nEl problema nuevo: salir del planeta se vuelve mucho más caro y difícil.\nRivas dice que la velocidad de escape de la Tierra hoy es de unos once kilómetros por segundo.\nDani pregunta cuánto sería ahora.\nTú le respondés que como unos dieciséis.\nMarcos dice que los cohetes van a necesitar más motores.\nLucía dibuja un cohete gigante en su carpeta.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nLa velocidad de escape depende de la masa y del radio del planeta: cuanto más grande es, más rápido hay que ir para vencer su gravedad.",
+          "Viernes.\nLos relojes siguen marcando veinticuatro horas para un día completo.\nLa Tierra gira a la misma velocidad que antes, pero ahora es más grande.\nEn el ecuador, la superficie se mueve mucho más rápido.\nEl problema nuevo: ese giro más rápido empuja un poco hacia afuera y te hace sentir más liviano en el ecuador que en los polos.\nRivas lo explica con una calesita: cuanto más lejos del centro, más rápido vas.\nDani dice que quiere vivir cerca del ecuador.\nMarcos dice que él quiere vivir en el polo.\nLucía se ríe y te pregunta dónde vivirías vos.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las nueve.\nEn la Tierra actual ya pasa algo parecido: en el ecuador pesás un poquito menos que en los polos por el giro del planeta.",
+          "Viernes a la noche.\nLa Luna se ve un poco más chica que antes.\nCon más gravedad, la Tierra tira más fuerte de ella.\nEl problema nuevo: la Luna se está alejando de nosotros, pero ahora más despacio.\nRivas dice que la Luna se aleja unos tres centímetros por año desde hace mucho tiempo.\nDani pregunta si puede caerse.\nTú le contás que no: mientras siga girando, sigue en órbita.\nMarcos dice que él quiere que se quede.\nLucía te mira y sonríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nLas mareas también cambian con el doble de gravedad: el agua se abulta más y las subidas y bajadas del mar son más grandes.",
+          "Sábado a la mañana.\nLa maestra Rivas pone un video sobre planetas parecidos a la Tierra.\nLos astrónomos buscan mundos en la zona habitable: ni muy calientes ni muy fríos.\nEl problema nuevo: un planeta más grande puede tener más gravedad y retener más aire.\nRivas dice que algunos exoplanetas son «supertierras», más grandes que nuestro planeta.\nDani pregunta si se puede vivir en uno.\nTú le decís que depende de muchas cosas.\nMarcos dice que él iría.\nLucía dibuja un planeta con árboles bajitos.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once.\nLa gravedad de un planeta influye en su atmósfera, en sus océanos y en el tamaño de los seres vivos que lo habitan.",
+          "Sábado a la tarde.\nEn la cancha, la pelota parece de piedra.\nCada pase es más lento y las gambetas cuestan el doble.\nEl problema nuevo: el fútbol ya no es el mismo deporte.\nRivas organiza un partido para probar.\nDani patea y la pelota vuela poco.\nMarcos cabecea y le duele la cabeza.\nLucía ataja dos tiros y se ríe.\nTú hacés un gol de cabeza y te aplauden todos.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las cinco.\nLos deportes de fuerza y de contacto cambian con la gravedad: los saltos son más bajos y las caídas duelen más.",
+          "Domingo.\nEmpieza a llover.\nLas gotas caen más rápido que antes y golpean fuerte contra el techo.\nLos ríos bajan con más fuerza por las laderas.\nEl problema nuevo: con más gravedad, el agua corre más rápido y erosiona más la tierra.\nRivas dice que eso puede cambiar los valles y los deltas.\nDani mira por la ventana.\nTú pensás en las montañas, que ahora son más bajas.\nMarcos dice que el agua le moja los zapatos.\nLucía se ríe y te presta un paraguas.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las dos.\nLa lluvia cae en todas partes, pero con más gravedad las gotas alcanzan más velocidad y el paisaje cambia más rápido.",
+          "Lunes.\nEn clase de biología, Rivas habla de la evolución.\nLos seres vivos van cambiando poco a poco según el ambiente.\nEl problema nuevo: con más gravedad, sobreviven mejor los cuerpos fuertes y bajos.\nRivas cuenta que en las islas las aves grandes pierden la capacidad de volar.\nDani pregunta si nosotros también vamos a cambiar.\nTú le respondés que sí, pero en miles o millones de años.\nMarcos dice que él quiere volar igual.\nLucía se ríe y dibuja un pájaro gordito.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca la una.\nLa Tierra tal como es tiene la gravedad justa para que existan árboles altos, aves que vuelan y personas como nosotros.",
+          "Martes.\nEn la playa, las olas son más grandes y pesadas.\nEl agua tarda más en volver al mar después de cada ola.\nEl problema nuevo: con más gravedad, el agua pesa más y las mareas son distintas.\nRivas explica que la Luna tira del agua, y ahora el agua también responde más fuerte a esa atracción.\nDani se moja los pies.\nMarcos quiere meterse a nadar.\nTú le decís que las olas están fuertes.\nLucía mira el horizonte y sonríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las tres.\nLos océanos cubren más del setenta por ciento de la Tierra, y su profundidad también cambia con la gravedad y la presión.",
+          "Martes a la noche.\nVolvés al patio con Lucía y el telescopio.\nEl cielo se ve igual de estrellado, pero el aire más denso hace que las estrellas titilen un poco más.\nEl problema nuevo: con más atmósfera, la luz se desvía más y las imágenes se ven más borrosas.\nRivas dice que los astrónomos ya usan telescopios en montañas altas para escapar del aire.\nDani pregunta si se puede ver Saturno igual.\nTú le mostrás el punto brillante con anillos por el telescopio.\nMarcos empuja para mirar.\nLucía se ríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nLa atmósfera de la Tierra es una capa delgada que nos protege y también distorsiona un poco la luz de las estrellas.",
+          "Miércoles.\nEn el parque, las hormigas y los escarabajos corren igual que siempre.\nLos pájaros saltan con más cuidado.\nLos perros se cansan más rápido.\nEl problema nuevo: la gravedad fuerte cambia la vida de todos los animales.\nRivas dice que los insectos son tan chicos que casi no la sienten.\nDani observa una hormiga con una lupa.\nMarcos dice que le gustaría ser hormiga.\nLucía se ríe y le dice que barra el patio.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca la una.\nLos animales más grandes necesitan huesos y músculos más fuertes para moverse en un planeta con el doble de gravedad.",
+          "Jueves.\nLos científicos dicen que la Tierra no cambió de golpe para siempre.\nCon el tiempo, el planeta y sus habitantes encuentran un nuevo equilibrio.\nLos árboles crecen más bajos, los ríos cambian de cauce y las montañas se acomodan.\nEl problema nuevo: nosotros también tenemos que adaptarnos.\nRivas dice que la vida es flexible y siempre busca la manera.\nDani dice que va a extrañar saltar alto.\nTú le decís que ahora el doble de gravedad hace que todo caiga más rápido, y eso tiene su lado divertido.\nMarcos deja caer una pelota y la atrapa al vuelo.\nLucía se ríe.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las cuatro.\nLa Tierra encuentra su forma desde hace más de cuatro mil millones de años, y la gravedad es una de las fuerzas que la modelan.",
+          "Viernes a la tarde.\nEl club de astronomía se junta en el patio para mirar el cielo.\nYa nadie se queja de que todo pese el doble.\nDani trae galletas, Marcos trae una pelota y Lucía trae el telescopio.\nEl problema nuevo: la Tierra sigue siendo más grande y nosotros seguimos acá.\nRivas dice que adaptarse es lo que mejor hacemos los seres vivos.\nMarcos patea la pelota y vuela apenas.\nDani se ríe.\nTú mirás el horizonte y pensás en todo lo que cambió en dos semanas.\nLucía se sienta a tu lado.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las seis.\nLa vida en la Tierra lleva millones de años cambiando con el planeta, y siempre encuentra la forma de seguir.",
+          "Lunes siguiente.\nRivas pone un video del sistema solar y compara tamaños.\nLa Tierra ahora se ve más grande en la fila de los planetas.\nJúpiter sigue siendo el gigante, pero nosotros nos acercamos un poco.\nEl problema nuevo: en la escuela hay que actualizar todos los libros de geografía.\nDani ayuda a pegar las láminas nuevas.\nMarcos dice que él ya sabía que la Tierra era grande.\nLucía se ríe y te mira.\nTú pensás que el planeta entero es un aula enorme.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las once.\nLa Tierra tiene un radio de unos seis mil trescientos setenta y un kilómetros, y ahora sería el doble.",
+          "Lunes a la noche.\nVolvés al patio con Lucía y el telescopio.\nLa Tierra está debajo de tus pies, enorme y pesada.\nEl problema nuevo ya no es un problema: es una idea.\nLucía te pregunta si te gusta más grande o como era antes.\nLe decís que como antes, aunque el doble de gravedad tiene sus ventajas: todo cae más rápido.\nRivas dice que cada planeta es un equilibrio.\nDani mira las estrellas.\nMarcos salta y cae al piso.\nFermín barre el pasillo. «Buenos días, buenos días.»\nEl reloj marca las diez.\nLa Tierra que conocemos está justo a nuestra medida, y vale la pena cuidarla."
+        ],
+        "closing": "La Tierra que conocemos está justo a nuestra medida, y vale la pena cuidarla. Sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+        "scenes": [
+          {
+            "index": 0,
+            "kind": "hook",
+            "text": "¡La Tierra creció al doble de tamaño de un día para el otro! Todo pesa más, los saltos son más cortos y el cielo se ve distinto. ¿Se puede vivir en un planeta así?",
+            "visual": "hook",
+            "label": "",
+            "key": "",
+            "title": ""
+          },
+          {
+            "index": 1,
+            "kind": "idea",
+            "text": "Lunes a la mañana. Te levantás de la cama y la cama parece más dura. En el patio, Lucía te pasa una pelota y la pelota pesa el doble. Saltás y caés antes de lo normal.",
+            "visual": "planets",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "El patio se siente pesado"
+          },
+          {
+            "index": 2,
+            "kind": "idea",
+            "text": "El problema nuevo: la Tierra es el doble de grande que ayer. Lucía se agacha y recoge una piedra. «¿También pesa más?», pregunta. Sí. Todo pesa el doble. Fermín barre el pasillo.",
+            "visual": "planets",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "El patio se siente pesado"
+          },
+          {
+            "index": 3,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las ocho. Si un planeta tiene el doble de radio y la misma densidad, su masa crece ocho veces y la gravedad en la superficie se vuelve el doble de fuerte.",
+            "visual": "planets",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "El patio se siente pesado"
+          },
+          {
+            "index": 4,
+            "kind": "idea",
+            "text": "Martes. En la tele dicen que los científicos midieron el planeta y no lo pueden creer. El radio de la Tierra se duplicó. Ahora mide unos doce mil setecientos kilómetros.",
+            "visual": "screen",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día uno: la noticia"
+          },
+          {
+            "index": 5,
+            "kind": "idea",
+            "text": "El problema nuevo: la gravedad también se duplicó. Rivas entra al aula y deja caer un borrador. El borrador cae al piso la mitad de rápido que siempre. Marcos dice que él ya lo había notado.",
+            "visual": "screen",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día uno: la noticia"
+          },
+          {
+            "index": 6,
+            "kind": "idea",
+            "text": "Dani se ríe. Tú no. Lucía te mira con los ojos grandes. «¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce. La gravedad es la fuerza que nos tira hacia el centro de la Tierra.",
+            "visual": "screen",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día uno: la noticia"
+          },
+          {
+            "index": 7,
+            "kind": "idea",
+            "text": "Si el planeta tiene más masa, esa fuerza tira más fuerte.",
+            "visual": "screen",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día uno: la noticia"
+          },
+          {
+            "index": 8,
+            "kind": "idea",
+            "text": "Martes a la tarde. En la plaza hacen una prueba con una regla y una pelota. En la Tierra de siempre, una pelota tarda medio segundo en caer un metro.",
+            "visual": "scale",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día uno: todo cae más rápido"
+          },
+          {
+            "index": 9,
+            "kind": "idea",
+            "text": "Ahora tarda menos. El problema nuevo: si la gravedad es el doble, los saltos son la mitad de altos y las caídas más peligrosas. Rivas dice que en la Luna la gravedad es seis veces más débil, y por eso los astronautas saltan como canguros.",
+            "visual": "scale",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día uno: todo cae más rápido"
+          },
+          {
+            "index": 10,
+            "kind": "idea",
+            "text": "Dani dice que ahora entiende. Marcos intenta saltar un charco y casi se cae. Lucía se ríe. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres.",
+            "visual": "scale",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día uno: todo cae más rápido"
+          },
+          {
+            "index": 11,
+            "kind": "idea",
+            "text": "En un planeta con el doble de gravedad, tu peso en la balanza también se duplica, aunque tu cuerpo siga teniendo la misma masa.",
+            "visual": "scale",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día uno: todo cae más rápido"
+          },
+          {
+            "index": 12,
+            "kind": "idea",
+            "text": "Miércoles. Te despertás cansado. Subir la escalera de tu casa cuesta el doble. El corazón late más rápido para llevar sangre a todo el cuerpo. El problema nuevo: nuestro cuerpo está hecho para la gravedad de siempre.",
+            "visual": "heart",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día dos: el cuerpo"
+          },
+          {
+            "index": 13,
+            "kind": "idea",
+            "text": "Rivas explica que las personas altas sufren más con la gravedad fuerte. Dani dice que le duelen las rodillas. Marcos dice que él ya no puede correr. Lucía te pregunta si nos vamos a achicar.",
+            "visual": "heart",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día dos: el cuerpo"
+          },
+          {
+            "index": 14,
+            "kind": "idea",
+            "text": "Le contás que con el tiempo, en muchas generaciones, la vida se adapta: los cuerpos se vuelven más bajos y fornidos. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las once.",
+            "visual": "heart",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día dos: el cuerpo"
+          },
+          {
+            "index": 15,
+            "kind": "idea",
+            "text": "Los animales de cuerpo chico y patas cortas se manejan mejor con gravedad fuerte; los insectos casi ni la notan.",
+            "visual": "heart",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día dos: el cuerpo"
+          },
+          {
+            "index": 16,
+            "kind": "idea",
+            "text": "Miércoles a la tarde. En el parque, los árboles se ven un poco más bajos. Los troncos aguantan su propio peso, y con el doble de gravedad cuesta más sostener ramas altas.",
+            "visual": "planets",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día dos: árboles y montañas"
+          },
+          {
+            "index": 17,
+            "kind": "idea",
+            "text": "Las montañas también se achican. El problema nuevo: las montañas que antes medían ocho mil metros ahora no pasan de cuatro mil. Rivas dice que las montañas son como torres de piedra: la gravedad las empuja hacia abajo.",
+            "visual": "planets",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día dos: árboles y montañas"
+          },
+          {
+            "index": 18,
+            "kind": "idea",
+            "text": "Dani pregunta si el Everest sigue ahí. Tú le decís que sí, pero más chico. Marcos dice que ahora es más fácil escalarlo. Lucía se ríe. Fermín barre el pasillo.",
+            "visual": "planets",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día dos: árboles y montañas"
+          },
+          {
+            "index": 19,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las cuatro. En Marte, con menos gravedad, hay una montaña enorme, el Monte Olimpo, de más de veinte kilómetros de altura.",
+            "visual": "planets",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día dos: árboles y montañas"
+          },
+          {
+            "index": 20,
+            "kind": "idea",
+            "text": "Jueves. El aire se siente más denso. Cuesta un poco más respirar, como si estuvieras en un día húmedo. La atmósfera, atraída por más gravedad, se aprieta contra el suelo.",
+            "visual": "wave",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día tres: el aire"
+          },
+          {
+            "index": 21,
+            "kind": "idea",
+            "text": "El problema nuevo: hay más aire encima de nosotros y más presión. Rivas dice que la presión atmosférica también se duplica. Dani pregunta si el agua hierve antes. Tú le explicás que con más presión, el agua hierve a más de cien grados.",
+            "visual": "wave",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día tres: el aire"
+          },
+          {
+            "index": 22,
+            "kind": "idea",
+            "text": "Marcos dice que entonces la sopa va a tardar más. Lucía se ríe. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez. Más aire también significa más oxígeno en cada respiración y vientos diferentes, porque el aire pesa más.",
+            "visual": "wave",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día tres: el aire"
+          },
+          {
+            "index": 23,
+            "kind": "idea",
+            "text": "Jueves a la tarde. En el aeropuerto, los aviones despegan apenas. Los motores tienen que empujar más y el combustible rinde menos. Los cohetes sufren todavía más: la velocidad para escapar de la Tierra casi se duplica.",
+            "visual": "rocket",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día tres: aviones y cohetes"
+          },
+          {
+            "index": 24,
+            "kind": "idea",
+            "text": "El problema nuevo: salir del planeta se vuelve mucho más caro y difícil. Rivas dice que la velocidad de escape de la Tierra hoy es de unos once kilómetros por segundo.",
+            "visual": "rocket",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día tres: aviones y cohetes"
+          },
+          {
+            "index": 25,
+            "kind": "idea",
+            "text": "Dani pregunta cuánto sería ahora. Tú le respondés que como unos dieciséis. Marcos dice que los cohetes van a necesitar más motores. Lucía dibuja un cohete gigante en su carpeta.",
+            "visual": "rocket",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día tres: aviones y cohetes"
+          },
+          {
+            "index": 26,
+            "kind": "idea",
+            "text": "Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. La velocidad de escape depende de la masa y del radio del planeta: cuanto más grande es, más rápido hay que ir para vencer su gravedad.",
+            "visual": "rocket",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día tres: aviones y cohetes"
+          },
+          {
+            "index": 27,
+            "kind": "idea",
+            "text": "Viernes. Los relojes siguen marcando veinticuatro horas para un día completo. La Tierra gira a la misma velocidad que antes, pero ahora es más grande. En el ecuador, la superficie se mueve mucho más rápido.",
+            "visual": "clock",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día cuatro: el día y la noche"
+          },
+          {
+            "index": 28,
+            "kind": "idea",
+            "text": "El problema nuevo: ese giro más rápido empuja un poco hacia afuera y te hace sentir más liviano en el ecuador que en los polos. Rivas lo explica con una calesita: cuanto más lejos del centro, más rápido vas.",
+            "visual": "clock",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día cuatro: el día y la noche"
+          },
+          {
+            "index": 29,
+            "kind": "idea",
+            "text": "Dani dice que quiere vivir cerca del ecuador. Marcos dice que él quiere vivir en el polo. Lucía se ríe y te pregunta dónde vivirías vos. Fermín barre el pasillo.",
+            "visual": "clock",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día cuatro: el día y la noche"
+          },
+          {
+            "index": 30,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las nueve. En la Tierra actual ya pasa algo parecido: en el ecuador pesás un poquito menos que en los polos por el giro del planeta.",
+            "visual": "clock",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día cuatro: el día y la noche"
+          },
+          {
+            "index": 31,
+            "kind": "idea",
+            "text": "Viernes a la noche. La Luna se ve un poco más chica que antes. Con más gravedad, la Tierra tira más fuerte de ella. El problema nuevo: la Luna se está alejando de nosotros, pero ahora más despacio.",
+            "visual": "orbit",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día cuatro: la Luna"
+          },
+          {
+            "index": 32,
+            "kind": "idea",
+            "text": "Rivas dice que la Luna se aleja unos tres centímetros por año desde hace mucho tiempo. Dani pregunta si puede caerse. Tú le contás que no: mientras siga girando, sigue en órbita.",
+            "visual": "orbit",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día cuatro: la Luna"
+          },
+          {
+            "index": 33,
+            "kind": "idea",
+            "text": "Marcos dice que él quiere que se quede. Lucía te mira y sonríe. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez.",
+            "visual": "orbit",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día cuatro: la Luna"
+          },
+          {
+            "index": 34,
+            "kind": "idea",
+            "text": "Las mareas también cambian con el doble de gravedad: el agua se abulta más y las subidas y bajadas del mar son más grandes.",
+            "visual": "orbit",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día cuatro: la Luna"
+          },
+          {
+            "index": 35,
+            "kind": "idea",
+            "text": "Sábado a la mañana. La maestra Rivas pone un video sobre planetas parecidos a la Tierra. Los astrónomos buscan mundos en la zona habitable: ni muy calientes ni muy fríos.",
+            "visual": "screen",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día cinco: la escuela"
+          },
+          {
+            "index": 36,
+            "kind": "idea",
+            "text": "El problema nuevo: un planeta más grande puede tener más gravedad y retener más aire. Rivas dice que algunos exoplanetas son «supertierras», más grandes que nuestro planeta. Dani pregunta si se puede vivir en uno.",
+            "visual": "screen",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día cinco: la escuela"
+          },
+          {
+            "index": 37,
+            "kind": "idea",
+            "text": "Tú le decís que depende de muchas cosas. Marcos dice que él iría. Lucía dibuja un planeta con árboles bajitos. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las once.",
+            "visual": "screen",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día cinco: la escuela"
+          },
+          {
+            "index": 38,
+            "kind": "idea",
+            "text": "La gravedad de un planeta influye en su atmósfera, en sus océanos y en el tamaño de los seres vivos que lo habitan.",
+            "visual": "screen",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día cinco: la escuela"
+          },
+          {
+            "index": 39,
+            "kind": "idea",
+            "text": "Sábado a la tarde. En la cancha, la pelota parece de piedra. Cada pase es más lento y las gambetas cuestan el doble. El problema nuevo: el fútbol ya no es el mismo deporte.",
+            "visual": "heart",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día cinco: el fútbol"
+          },
+          {
+            "index": 40,
+            "kind": "idea",
+            "text": "Rivas organiza un partido para probar. Dani patea y la pelota vuela poco. Marcos cabecea y le duele la cabeza. Lucía ataja dos tiros y se ríe. Tú hacés un gol de cabeza y te aplauden todos.",
+            "visual": "heart",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día cinco: el fútbol"
+          },
+          {
+            "index": 41,
+            "kind": "idea",
+            "text": "Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las cinco. Los deportes de fuerza y de contacto cambian con la gravedad: los saltos son más bajos y las caídas duelen más.",
+            "visual": "heart",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día cinco: el fútbol"
+          },
+          {
+            "index": 42,
+            "kind": "idea",
+            "text": "Domingo. Empieza a llover. Las gotas caen más rápido que antes y golpean fuerte contra el techo. Los ríos bajan con más fuerza por las laderas. El problema nuevo: con más gravedad, el agua corre más rápido y erosiona más la tierra.",
+            "visual": "wave",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día seis: lluvia y ríos"
+          },
+          {
+            "index": 43,
+            "kind": "idea",
+            "text": "Rivas dice que eso puede cambiar los valles y los deltas. Dani mira por la ventana. Tú pensás en las montañas, que ahora son más bajas. Marcos dice que el agua le moja los zapatos.",
+            "visual": "wave",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día seis: lluvia y ríos"
+          },
+          {
+            "index": 44,
+            "kind": "idea",
+            "text": "Lucía se ríe y te presta un paraguas. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las dos. La lluvia cae en todas partes, pero con más gravedad las gotas alcanzan más velocidad y el paisaje cambia más rápido.",
+            "visual": "wave",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día seis: lluvia y ríos"
+          },
+          {
+            "index": 45,
+            "kind": "idea",
+            "text": "Lunes. En clase de biología, Rivas habla de la evolución. Los seres vivos van cambiando poco a poco según el ambiente. El problema nuevo: con más gravedad, sobreviven mejor los cuerpos fuertes y bajos.",
+            "visual": "dna",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día siete: la vida se adapta"
+          },
+          {
+            "index": 46,
+            "kind": "idea",
+            "text": "Rivas cuenta que en las islas las aves grandes pierden la capacidad de volar. Dani pregunta si nosotros también vamos a cambiar. Tú le respondés que sí, pero en miles o millones de años.",
+            "visual": "dna",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día siete: la vida se adapta"
+          },
+          {
+            "index": 47,
+            "kind": "idea",
+            "text": "Marcos dice que él quiere volar igual. Lucía se ríe y dibuja un pájaro gordito. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca la una.",
+            "visual": "dna",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día siete: la vida se adapta"
+          },
+          {
+            "index": 48,
+            "kind": "idea",
+            "text": "La Tierra tal como es tiene la gravedad justa para que existan árboles altos, aves que vuelan y personas como nosotros.",
+            "visual": "dna",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día siete: la vida se adapta"
+          },
+          {
+            "index": 49,
+            "kind": "idea",
+            "text": "Martes. En la playa, las olas son más grandes y pesadas. El agua tarda más en volver al mar después de cada ola. El problema nuevo: con más gravedad, el agua pesa más y las mareas son distintas.",
+            "visual": "wave",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día ocho: los océanos"
+          },
+          {
+            "index": 50,
+            "kind": "idea",
+            "text": "Rivas explica que la Luna tira del agua, y ahora el agua también responde más fuerte a esa atracción. Dani se moja los pies. Marcos quiere meterse a nadar. Tú le decís que las olas están fuertes.",
+            "visual": "wave",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día ocho: los océanos"
+          },
+          {
+            "index": 51,
+            "kind": "idea",
+            "text": "Lucía mira el horizonte y sonríe. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. Los océanos cubren más del setenta por ciento de la Tierra, y su profundidad también cambia con la gravedad y la presión.",
+            "visual": "wave",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día ocho: los océanos"
+          },
+          {
+            "index": 52,
+            "kind": "idea",
+            "text": "Martes a la noche. Volvés al patio con Lucía y el telescopio. El cielo se ve igual de estrellado, pero el aire más denso hace que las estrellas titilen un poco más.",
+            "visual": "telescope",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día nueve: el cielo de noche"
+          },
+          {
+            "index": 53,
+            "kind": "idea",
+            "text": "El problema nuevo: con más atmósfera, la luz se desvía más y las imágenes se ven más borrosas. Rivas dice que los astrónomos ya usan telescopios en montañas altas para escapar del aire.",
+            "visual": "telescope",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día nueve: el cielo de noche"
+          },
+          {
+            "index": 54,
+            "kind": "idea",
+            "text": "Dani pregunta si se puede ver Saturno igual. Tú le mostrás el punto brillante con anillos por el telescopio. Marcos empuja para mirar. Lucía se ríe. Fermín barre el pasillo.",
+            "visual": "telescope",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día nueve: el cielo de noche"
+          },
+          {
+            "index": 55,
+            "kind": "idea",
+            "text": "«Buenos días, buenos días.» El reloj marca las diez. La atmósfera de la Tierra es una capa delgada que nos protege y también distorsiona un poco la luz de las estrellas.",
+            "visual": "telescope",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día nueve: el cielo de noche"
+          },
+          {
+            "index": 56,
+            "kind": "idea",
+            "text": "Miércoles. En el parque, las hormigas y los escarabajos corren igual que siempre. Los pájaros saltan con más cuidado. Los perros se cansan más rápido. El problema nuevo: la gravedad fuerte cambia la vida de todos los animales.",
+            "visual": "dna",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día diez: los animales pequeños"
+          },
+          {
+            "index": 57,
+            "kind": "idea",
+            "text": "Rivas dice que los insectos son tan chicos que casi no la sienten. Dani observa una hormiga con una lupa. Marcos dice que le gustaría ser hormiga. Lucía se ríe y le dice que barra el patio.",
+            "visual": "dna",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día diez: los animales pequeños"
+          },
+          {
+            "index": 58,
+            "kind": "idea",
+            "text": "Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca la una. Los animales más grandes necesitan huesos y músculos más fuertes para moverse en un planeta con el doble de gravedad.",
+            "visual": "dna",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día diez: los animales pequeños"
+          },
+          {
+            "index": 59,
+            "kind": "idea",
+            "text": "Jueves. Los científicos dicen que la Tierra no cambió de golpe para siempre. Con el tiempo, el planeta y sus habitantes encuentran un nuevo equilibrio. Los árboles crecen más bajos, los ríos cambian de cauce y las montañas se acomodan.",
+            "visual": "planets",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día once: el planeta se acomoda"
+          },
+          {
+            "index": 60,
+            "kind": "idea",
+            "text": "El problema nuevo: nosotros también tenemos que adaptarnos. Rivas dice que la vida es flexible y siempre busca la manera. Dani dice que va a extrañar saltar alto.",
+            "visual": "planets",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día once: el planeta se acomoda"
+          },
+          {
+            "index": 61,
+            "kind": "idea",
+            "text": "Tú le decís que ahora el doble de gravedad hace que todo caiga más rápido, y eso tiene su lado divertido. Marcos deja caer una pelota y la atrapa al vuelo.",
+            "visual": "planets",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día once: el planeta se acomoda"
+          },
+          {
+            "index": 62,
+            "kind": "idea",
+            "text": "Lucía se ríe. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las cuatro. La Tierra encuentra su forma desde hace más de cuatro mil millones de años, y la gravedad es una de las fuerzas que la modelan.",
+            "visual": "planets",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día once: el planeta se acomoda"
+          },
+          {
+            "index": 63,
+            "kind": "idea",
+            "text": "Viernes a la tarde. El club de astronomía se junta en el patio para mirar el cielo. Ya nadie se queja de que todo pese el doble. Dani trae galletas, Marcos trae una pelota y Lucía trae el telescopio.",
+            "visual": "heart",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día doce: la vida sigue"
+          },
+          {
+            "index": 64,
+            "kind": "idea",
+            "text": "El problema nuevo: la Tierra sigue siendo más grande y nosotros seguimos acá. Rivas dice que adaptarse es lo que mejor hacemos los seres vivos. Marcos patea la pelota y vuela apenas.",
+            "visual": "heart",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día doce: la vida sigue"
+          },
+          {
+            "index": 65,
+            "kind": "idea",
+            "text": "Dani se ríe. Tú mirás el horizonte y pensás en todo lo que cambió en dos semanas. Lucía se sienta a tu lado. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis.",
+            "visual": "heart",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día doce: la vida sigue"
+          },
+          {
+            "index": 66,
+            "kind": "idea",
+            "text": "La vida en la Tierra lleva millones de años cambiando con el planeta, y siempre encuentra la forma de seguir.",
+            "visual": "heart",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día doce: la vida sigue"
+          },
+          {
+            "index": 67,
+            "kind": "idea",
+            "text": "Lunes siguiente. Rivas pone un video del sistema solar y compara tamaños. La Tierra ahora se ve más grande en la fila de los planetas. Júpiter sigue siendo el gigante, pero nosotros nos acercamos un poco.",
+            "visual": "screen",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día trece: el planeta en la escuela"
+          },
+          {
+            "index": 68,
+            "kind": "idea",
+            "text": "El problema nuevo: en la escuela hay que actualizar todos los libros de geografía. Dani ayuda a pegar las láminas nuevas. Marcos dice que él ya sabía que la Tierra era grande.",
+            "visual": "screen",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día trece: el planeta en la escuela"
+          },
+          {
+            "index": 69,
+            "kind": "idea",
+            "text": "Lucía se ríe y te mira. Tú pensás que el planeta entero es un aula enorme. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las once.",
+            "visual": "screen",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día trece: el planeta en la escuela"
+          },
+          {
+            "index": 70,
+            "kind": "idea",
+            "text": "La Tierra tiene un radio de unos seis mil trescientos setenta y un kilómetros, y ahora sería el doble.",
+            "visual": "screen",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Día trece: el planeta en la escuela"
+          },
+          {
+            "index": 71,
+            "kind": "idea",
+            "text": "Lunes a la noche. Volvés al patio con Lucía y el telescopio. La Tierra está debajo de tus pies, enorme y pesada. El problema nuevo ya no es un problema: es una idea.",
+            "visual": "planets",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Cierre: nuestro planeta ideal"
+          },
+          {
+            "index": 72,
+            "kind": "idea",
+            "text": "Lucía te pregunta si te gusta más grande o como era antes. Le decís que como antes, aunque el doble de gravedad tiene sus ventajas: todo cae más rápido. Rivas dice que cada planeta es un equilibrio.",
+            "visual": "planets",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Cierre: nuestro planeta ideal"
+          },
+          {
+            "index": 73,
+            "kind": "idea",
+            "text": "Dani mira las estrellas. Marcos salta y cae al piso. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez. La Tierra que conocemos está justo a nuestra medida, y vale la pena cuidarla.",
+            "visual": "planets",
+            "label": "La Tierra del doble de tamaño",
+            "key": "",
+            "title": "Cierre: nuestro planeta ideal"
+          },
+          {
+            "index": 74,
+            "kind": "outro",
+            "text": "La Tierra que conocemos está justo a nuestra medida, y vale la pena cuidarla. Sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+            "visual": "outro",
+            "label": "",
+            "key": "",
+            "title": ""
+          }
+        ],
+        "full_text": "¡La Tierra creció al doble de tamaño de un día para el otro! Todo pesa más, los saltos son más cortos y el cielo se ve distinto. ¿Se puede vivir en un planeta así? Lunes a la mañana. Te levantás de la cama y la cama parece más dura. En el patio, Lucía te pasa una pelota y la pelota pesa el doble. Saltás y caés antes de lo normal. El problema nuevo: la Tierra es el doble de grande que ayer. Lucía se agacha y recoge una piedra. «¿También pesa más?», pregunta. Sí. Todo pesa el doble. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las ocho. Si un planeta tiene el doble de radio y la misma densidad, su masa crece ocho veces y la gravedad en la superficie se vuelve el doble de fuerte. Martes. En la tele dicen que los científicos midieron el planeta y no lo pueden creer. El radio de la Tierra se duplicó. Ahora mide unos doce mil setecientos kilómetros. El problema nuevo: la gravedad también se duplicó. Rivas entra al aula y deja caer un borrador. El borrador cae al piso la mitad de rápido que siempre. Marcos dice que él ya lo había notado. Dani se ríe. Tú no. Lucía te mira con los ojos grandes. «¿Vamos a estar bien?» Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las doce. La gravedad es la fuerza que nos tira hacia el centro de la Tierra. Si el planeta tiene más masa, esa fuerza tira más fuerte. Martes a la tarde. En la plaza hacen una prueba con una regla y una pelota. En la Tierra de siempre, una pelota tarda medio segundo en caer un metro. Ahora tarda menos. El problema nuevo: si la gravedad es el doble, los saltos son la mitad de altos y las caídas más peligrosas. Rivas dice que en la Luna la gravedad es seis veces más débil, y por eso los astronautas saltan como canguros. Dani dice que ahora entiende. Marcos intenta saltar un charco y casi se cae. Lucía se ríe. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. En un planeta con el doble de gravedad, tu peso en la balanza también se duplica, aunque tu cuerpo siga teniendo la misma masa. Miércoles. Te despertás cansado. Subir la escalera de tu casa cuesta el doble. El corazón late más rápido para llevar sangre a todo el cuerpo. El problema nuevo: nuestro cuerpo está hecho para la gravedad de siempre. Rivas explica que las personas altas sufren más con la gravedad fuerte. Dani dice que le duelen las rodillas. Marcos dice que él ya no puede correr. Lucía te pregunta si nos vamos a achicar. Le contás que con el tiempo, en muchas generaciones, la vida se adapta: los cuerpos se vuelven más bajos y fornidos. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las once. Los animales de cuerpo chico y patas cortas se manejan mejor con gravedad fuerte; los insectos casi ni la notan. Miércoles a la tarde. En el parque, los árboles se ven un poco más bajos. Los troncos aguantan su propio peso, y con el doble de gravedad cuesta más sostener ramas altas. Las montañas también se achican. El problema nuevo: las montañas que antes medían ocho mil metros ahora no pasan de cuatro mil. Rivas dice que las montañas son como torres de piedra: la gravedad las empuja hacia abajo. Dani pregunta si el Everest sigue ahí. Tú le decís que sí, pero más chico. Marcos dice que ahora es más fácil escalarlo. Lucía se ríe. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las cuatro. En Marte, con menos gravedad, hay una montaña enorme, el Monte Olimpo, de más de veinte kilómetros de altura. Jueves. El aire se siente más denso. Cuesta un poco más respirar, como si estuvieras en un día húmedo. La atmósfera, atraída por más gravedad, se aprieta contra el suelo. El problema nuevo: hay más aire encima de nosotros y más presión. Rivas dice que la presión atmosférica también se duplica. Dani pregunta si el agua hierve antes. Tú le explicás que con más presión, el agua hierve a más de cien grados. Marcos dice que entonces la sopa va a tardar más. Lucía se ríe. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez. Más aire también significa más oxígeno en cada respiración y vientos diferentes, porque el aire pesa más. Jueves a la tarde. En el aeropuerto, los aviones despegan apenas. Los motores tienen que empujar más y el combustible rinde menos. Los cohetes sufren todavía más: la velocidad para escapar de la Tierra casi se duplica. El problema nuevo: salir del planeta se vuelve mucho más caro y difícil. Rivas dice que la velocidad de escape de la Tierra hoy es de unos once kilómetros por segundo. Dani pregunta cuánto sería ahora. Tú le respondés que como unos dieciséis. Marcos dice que los cohetes van a necesitar más motores. Lucía dibuja un cohete gigante en su carpeta. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. La velocidad de escape depende de la masa y del radio del planeta: cuanto más grande es, más rápido hay que ir para vencer su gravedad. Viernes. Los relojes siguen marcando veinticuatro horas para un día completo. La Tierra gira a la misma velocidad que antes, pero ahora es más grande. En el ecuador, la superficie se mueve mucho más rápido. El problema nuevo: ese giro más rápido empuja un poco hacia afuera y te hace sentir más liviano en el ecuador que en los polos. Rivas lo explica con una calesita: cuanto más lejos del centro, más rápido vas. Dani dice que quiere vivir cerca del ecuador. Marcos dice que él quiere vivir en el polo. Lucía se ríe y te pregunta dónde vivirías vos. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las nueve. En la Tierra actual ya pasa algo parecido: en el ecuador pesás un poquito menos que en los polos por el giro del planeta. Viernes a la noche. La Luna se ve un poco más chica que antes. Con más gravedad, la Tierra tira más fuerte de ella. El problema nuevo: la Luna se está alejando de nosotros, pero ahora más despacio. Rivas dice que la Luna se aleja unos tres centímetros por año desde hace mucho tiempo. Dani pregunta si puede caerse. Tú le contás que no: mientras siga girando, sigue en órbita. Marcos dice que él quiere que se quede. Lucía te mira y sonríe. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez. Las mareas también cambian con el doble de gravedad: el agua se abulta más y las subidas y bajadas del mar son más grandes. Sábado a la mañana. La maestra Rivas pone un video sobre planetas parecidos a la Tierra. Los astrónomos buscan mundos en la zona habitable: ni muy calientes ni muy fríos. El problema nuevo: un planeta más grande puede tener más gravedad y retener más aire. Rivas dice que algunos exoplanetas son «supertierras», más grandes que nuestro planeta. Dani pregunta si se puede vivir en uno. Tú le decís que depende de muchas cosas. Marcos dice que él iría. Lucía dibuja un planeta con árboles bajitos. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las once. La gravedad de un planeta influye en su atmósfera, en sus océanos y en el tamaño de los seres vivos que lo habitan. Sábado a la tarde. En la cancha, la pelota parece de piedra. Cada pase es más lento y las gambetas cuestan el doble. El problema nuevo: el fútbol ya no es el mismo deporte. Rivas organiza un partido para probar. Dani patea y la pelota vuela poco. Marcos cabecea y le duele la cabeza. Lucía ataja dos tiros y se ríe. Tú hacés un gol de cabeza y te aplauden todos. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las cinco. Los deportes de fuerza y de contacto cambian con la gravedad: los saltos son más bajos y las caídas duelen más. Domingo. Empieza a llover. Las gotas caen más rápido que antes y golpean fuerte contra el techo. Los ríos bajan con más fuerza por las laderas. El problema nuevo: con más gravedad, el agua corre más rápido y erosiona más la tierra. Rivas dice que eso puede cambiar los valles y los deltas. Dani mira por la ventana. Tú pensás en las montañas, que ahora son más bajas. Marcos dice que el agua le moja los zapatos. Lucía se ríe y te presta un paraguas. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las dos. La lluvia cae en todas partes, pero con más gravedad las gotas alcanzan más velocidad y el paisaje cambia más rápido. Lunes. En clase de biología, Rivas habla de la evolución. Los seres vivos van cambiando poco a poco según el ambiente. El problema nuevo: con más gravedad, sobreviven mejor los cuerpos fuertes y bajos. Rivas cuenta que en las islas las aves grandes pierden la capacidad de volar. Dani pregunta si nosotros también vamos a cambiar. Tú le respondés que sí, pero en miles o millones de años. Marcos dice que él quiere volar igual. Lucía se ríe y dibuja un pájaro gordito. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca la una. La Tierra tal como es tiene la gravedad justa para que existan árboles altos, aves que vuelan y personas como nosotros. Martes. En la playa, las olas son más grandes y pesadas. El agua tarda más en volver al mar después de cada ola. El problema nuevo: con más gravedad, el agua pesa más y las mareas son distintas. Rivas explica que la Luna tira del agua, y ahora el agua también responde más fuerte a esa atracción. Dani se moja los pies. Marcos quiere meterse a nadar. Tú le decís que las olas están fuertes. Lucía mira el horizonte y sonríe. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las tres. Los océanos cubren más del setenta por ciento de la Tierra, y su profundidad también cambia con la gravedad y la presión. Martes a la noche. Volvés al patio con Lucía y el telescopio. El cielo se ve igual de estrellado, pero el aire más denso hace que las estrellas titilen un poco más. El problema nuevo: con más atmósfera, la luz se desvía más y las imágenes se ven más borrosas. Rivas dice que los astrónomos ya usan telescopios en montañas altas para escapar del aire. Dani pregunta si se puede ver Saturno igual. Tú le mostrás el punto brillante con anillos por el telescopio. Marcos empuja para mirar. Lucía se ríe. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez. La atmósfera de la Tierra es una capa delgada que nos protege y también distorsiona un poco la luz de las estrellas. Miércoles. En el parque, las hormigas y los escarabajos corren igual que siempre. Los pájaros saltan con más cuidado. Los perros se cansan más rápido. El problema nuevo: la gravedad fuerte cambia la vida de todos los animales. Rivas dice que los insectos son tan chicos que casi no la sienten. Dani observa una hormiga con una lupa. Marcos dice que le gustaría ser hormiga. Lucía se ríe y le dice que barra el patio. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca la una. Los animales más grandes necesitan huesos y músculos más fuertes para moverse en un planeta con el doble de gravedad. Jueves. Los científicos dicen que la Tierra no cambió de golpe para siempre. Con el tiempo, el planeta y sus habitantes encuentran un nuevo equilibrio. Los árboles crecen más bajos, los ríos cambian de cauce y las montañas se acomodan. El problema nuevo: nosotros también tenemos que adaptarnos. Rivas dice que la vida es flexible y siempre busca la manera. Dani dice que va a extrañar saltar alto. Tú le decís que ahora el doble de gravedad hace que todo caiga más rápido, y eso tiene su lado divertido. Marcos deja caer una pelota y la atrapa al vuelo. Lucía se ríe. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las cuatro. La Tierra encuentra su forma desde hace más de cuatro mil millones de años, y la gravedad es una de las fuerzas que la modelan. Viernes a la tarde. El club de astronomía se junta en el patio para mirar el cielo. Ya nadie se queja de que todo pese el doble. Dani trae galletas, Marcos trae una pelota y Lucía trae el telescopio. El problema nuevo: la Tierra sigue siendo más grande y nosotros seguimos acá. Rivas dice que adaptarse es lo que mejor hacemos los seres vivos. Marcos patea la pelota y vuela apenas. Dani se ríe. Tú mirás el horizonte y pensás en todo lo que cambió en dos semanas. Lucía se sienta a tu lado. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las seis. La vida en la Tierra lleva millones de años cambiando con el planeta, y siempre encuentra la forma de seguir. Lunes siguiente. Rivas pone un video del sistema solar y compara tamaños. La Tierra ahora se ve más grande en la fila de los planetas. Júpiter sigue siendo el gigante, pero nosotros nos acercamos un poco. El problema nuevo: en la escuela hay que actualizar todos los libros de geografía. Dani ayuda a pegar las láminas nuevas. Marcos dice que él ya sabía que la Tierra era grande. Lucía se ríe y te mira. Tú pensás que el planeta entero es un aula enorme. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las once. La Tierra tiene un radio de unos seis mil trescientos setenta y un kilómetros, y ahora sería el doble. Lunes a la noche. Volvés al patio con Lucía y el telescopio. La Tierra está debajo de tus pies, enorme y pesada. El problema nuevo ya no es un problema: es una idea. Lucía te pregunta si te gusta más grande o como era antes. Le decís que como antes, aunque el doble de gravedad tiene sus ventajas: todo cae más rápido. Rivas dice que cada planeta es un equilibrio. Dani mira las estrellas. Marcos salta y cae al piso. Fermín barre el pasillo. «Buenos días, buenos días.» El reloj marca las diez. La Tierra que conocemos está justo a nuestra medida, y vale la pena cuidarla. La Tierra que conocemos está justo a nuestra medida, y vale la pena cuidarla. Sígueme para más videos de ciencia y astronomía. ¡Hasta la próxima!",
+        "word_count": 2480,
+        "created_at": "2027-01-02T06:30:55+00:00",
+        "generator": "historia-larga-banco-local",
+        "topic_source": "banco-historias-largas",
+        "notes": "Historia larga de un solo tema: La Tierra del doble de tamaño (20 capítulos)."
+      },
+      "generator": "historia-larga-banco-local",
+      "tts": {
+        "engine": "edge-tts",
+        "model": "edge-tts",
+        "voice": "es-AR-ElenaNeural",
+        "language": "es-419 (es-MX)",
+        "license": "Voz neuronal de Microsoft Edge via edge-tts (gratuita, en línea)",
+        "fallback": "es_MX-ald-medium"
+      },
+      "music_license": {
+        "license": "CC0-1.0",
+        "title": "Fondo cósmico sintetizado",
+        "source": "Generada por código con NumPy (shorts/music.py); sin samples ni melodías de terceros."
+      },
+      "subtitles_path": "output/2027-01-02_que-pasaria-si-la-tierra-fuera-el-doble-de-g/subtitles.srt",
+      "verification": {
+        "duration_seconds": 1102.0,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "video_codec": "h264",
+        "pix_fmt": "yuv420p",
+        "video_profile": "High",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_duration_seconds": 1102.0,
+        "has_audio": true,
+        "size_bytes": 155694509,
+        "bit_rate": 1130268,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "audio_mean_volume_db": -20.9
+      },
+      "errors": [],
+      "app_version": "1.0.0",
+      "story": {
+        "id": "que-pasaria-si-la-tierra-fuera-el-doble-de-grande",
+        "chapters": 20
+      }
+    },
+    {
       "run_id": "2027-01-01_por-que-saturno-tiene-anillos",
       "created_at": "2027-01-01T07:11:56+00:00",
       "updated_at": "2027-01-01T15:39:38+00:00",

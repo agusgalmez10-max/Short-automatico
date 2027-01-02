@@ -4,7 +4,8 @@
     "que-pasaria-si-la-luna-desapareciera",
     "que-pasaria-si-un-cometa-gigante-pasara-cerca-de-la-tierra",
     "que-pasaria-si-la-tierra-dejara-de-girar",
-    "que-pasaria-si-la-tierra-cayera-al-sol"
+    "que-pasaria-si-la-tierra-cayera-al-sol",
+    "que-pasaria-si-la-tierra-fuera-el-doble-de-grande"
   ],
   "history": {
     "que-pasaria-si-el-sol-se-apagara": {
@@ -30,6 +31,10 @@
     "que-pasaria-si-la-tierra-cayera-al-sol": {
       "uses": 1,
       "last_used": "2027-01-01T07:11:56+00:00"
+    },
+    "que-pasaria-si-la-tierra-fuera-el-doble-de-grande": {
+      "uses": 1,
+      "last_used": "2027-01-02T06:47:22+00:00"
     }
   }
 }
